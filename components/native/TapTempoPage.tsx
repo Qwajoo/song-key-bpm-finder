@@ -1,0 +1,54 @@
+import { HeroTool, Section, Points, Faq, Closing } from "@/components/Layout";
+import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
+import { AdSlot } from "@/components/site/AdSlot";
+import { TapTempo } from "@/components/native/TapTempo";
+import { uiStringsFor } from "@/lib/ui-strings";
+import type { PageSection } from "@/lib/content";
+import type { NativeRouteProps } from "@/components/native/registry";
+
+// /tap-tempo/ — the tap pad is the page: H1 + pad first, the one-line answer
+// under it, then how to tap and why tapping works in the main column, the FAQ
+// in the sticky aside, and one way back to the pad.
+function sectionPart(section: PageSection) {
+  const items = (section.steps ?? section.items)?.map((item) => ({ title: item.title, text: item.body }));
+  return (
+    <Section key={section.id} id={section.id} title={section.title} lead={section.body || undefined}>
+      {items ? <Points items={items} ordered={Boolean(section.steps)} /> : null}
+    </Section>
+  );
+}
+
+export function TapTempoPage({ content, config }: NativeRouteProps) {
+  const ui = uiStringsFor(config.language);
+  const faq = content.faq ?? [];
+  const main = content.sections.filter((section) => section.id !== "faq");
+  const aside = content.sections.find((section) => section.id === "faq");
+  return (
+    <>
+      <SiteHeader />
+      <main id="main">
+        <HeroTool id="tap-tool" title={content.h1} intro={content.heroText}>
+          <TapTempo ui={ui} />
+        </HeroTool>
+        <div className="ss-container kb-cols">
+          <div className="kb-main">{main.map(sectionPart)}</div>
+          <aside className="kb-side">
+            <div className="kb-sticky">
+              <Section id="faq" title="Frequently asked questions" className="kb-side-card">
+                <Faq items={faq.map((entry) => ({ question: entry.question, answer: entry.answer }))} />
+              </Section>
+            </div>
+          </aside>
+        </div>
+        <AdSlot />
+        <Closing
+          id="closing"
+          title="No file, no upload — just the beat"
+          line="Tap along with any playing song and read its tempo as you go."
+          action={<a className="kb-action-link" href="#tap-tool">Tap a tempo now</a>}
+        />
+      </main>
+      <SiteFooter />
+    </>
+  );
+}

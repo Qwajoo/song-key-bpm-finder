@@ -1,0 +1,38 @@
+{
+  "title": "Contact Song Key BPM Finder",
+  "description": "Write to the site's owner about a wrong result, a missing feature, a billing question or a privacy request. Every message is read.",
+  "h1": "Contact Song Key BPM Finder",
+  "heroText": "The message form below reaches the site's owner directly. Tell me what you were doing and what went wrong, and I will answer by email.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Every message about this site is welcome. A few kinds come up often:",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Include the file's name, the key and BPM the tool reported, and what you expected. I re-run the file and fix the detection where I can."
+        },
+        {
+          "title": "A missing feature or a paid plan question",
+          "body": "Say what you were trying to do. Questions about [Pro plans](/pricing/) and billing come straight to me."
+        },
+        {
+          "title": "Privacy and data requests",
+          "body": "Ask for deletion or a copy of anything stored. The [privacy policy](/privacy/) explains what the site keeps, which is very little."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help",
+      "title": "What this site cannot help with",
+      "body": "I cannot identify a song from a recording, remove vocals, or give music copyright advice. The site analyses keys and tempos; that is the whole job."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact Song Key BPM Finder"
+  }
+}

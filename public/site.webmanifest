@@ -1,0 +1,16 @@
+{
+  "name": "Song Key BPM Finder",
+  "short_name": "Song Key BPM Finder",
+  "description": "Find any song's key, Camelot code and BPM free in your browser. Full-track analysis with confidence levels, no sign-up, nothing uploaded. Pro adds batch, DJ exports and WAV.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#eef1ef",
+  "theme_color": "#eef1ef",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

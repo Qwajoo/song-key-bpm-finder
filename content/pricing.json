@@ -1,0 +1,219 @@
+{
+  "title": "Pricing – Song Key BPM Finder Free & Pro Plans",
+  "description": "Free key and BPM detection, tap tempo and a pitch changer with MP3 export. Pro adds batch analysis, DJ exports and WAV export with no length cap from $3.99 a month.",
+  "h1": "Pricing: Free and Pro plans",
+  "heroText": "Song Key BPM Finder is for DJs, producers and cover writers who need a track's key and tempo before they play or record. Use the tools free, or take Pro when you work through whole folders of music.",
+  "ctas": [
+    {
+      "label": "Detect a key and BPM free",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Get Pro monthly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pro"
+    },
+    {
+      "label": "Get Pro yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pro-yearly"
+    },
+    {
+      "label": "Get Pro Lifetime",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pro-lifetime"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Three ways to use the site: free for occasional checks, Pro monthly or yearly for regular work, and a one-time lifetime licence if you would rather pay once.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "For trying the tools. $0. Includes 1 key and BPM detection per session, tap tempo, and pitch changer export as MP3 up to 10 minutes. The analysis runs in your browser and the file is never uploaded."
+        },
+        {
+          "title": "Pro monthly",
+          "body": "For working DJs who want the whole workflow. $3.99 a month. Everything in Free, plus batch analysis of up to 50 files per run, CSV, Rekordbox and Serato export with ID3 tag writing, Camelot wheel sorting with next-track suggestions, WAV export with no length cap, and no ads."
+        },
+        {
+          "title": "Pro yearly",
+          "body": "Same Pro workflow for regulars who bill once a year. $3.25 a month, save 19%, billed $39 yearly. Includes everything in Pro monthly."
+        },
+        {
+          "title": "Pro Lifetime",
+          "body": "Pay once, keep Pro for good. $49, billed once, no renewal. Includes everything in Pro monthly, with yearly billing and renewals removed entirely."
+        }
+      ],
+      "table": {
+        "caption": "Choose Pro billing",
+        "columns": [
+          "Billing",
+          "Price",
+          "What you pay today"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Monthly",
+              "$3.99 /month",
+              "$3.99 today, renews monthly"
+            ],
+            "status": "working",
+            "recordKey": "pro-monthly",
+            "observedAt": "2026-12-21"
+          },
+          {
+            "cells": [
+              "Yearly",
+              "$3.25 /month",
+              "$39 today, renews yearly — save 19% against monthly"
+            ],
+            "status": "working",
+            "recordKey": "pro-yearly",
+            "observedAt": "2026-12-21"
+          },
+          {
+            "cells": [
+              "Lifetime",
+              "$49 once",
+              "$49 today, never renews"
+            ],
+            "status": "working",
+            "recordKey": "pro-lifetime",
+            "observedAt": "2026-12-21"
+          }
+        ],
+        "lastCheckedAt": "2026-12-21"
+      }
+    },
+    {
+      "id": "comparison",
+      "title": "What Pro changes",
+      "body": "One table, the rows where the plans differ.",
+      "table": {
+        "caption": "Free compared with Pro",
+        "columns": [
+          "What you get",
+          "Free",
+          "Pro"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Batch analysis",
+              "1 file per session",
+              "Up to 50 files per run"
+            ],
+            "status": "working",
+            "recordKey": "cmp-batch",
+            "observedAt": "2026-12-21"
+          },
+          {
+            "cells": [
+              "Key and BPM export",
+              "Not included",
+              "CSV, Rekordbox and Serato, with ID3 tag writing"
+            ],
+            "status": "working",
+            "recordKey": "cmp-export",
+            "observedAt": "2026-12-21"
+          },
+          {
+            "cells": [
+              "Harmonic mixing",
+              "Key and Camelot code shown",
+              "Camelot wheel sorting with next-track suggestions"
+            ],
+            "status": "working",
+            "recordKey": "cmp-camelot",
+            "observedAt": "2026-12-21"
+          },
+          {
+            "cells": [
+              "Pitch changer export",
+              "MP3 up to 10 minutes",
+              "WAV with no length cap"
+            ],
+            "status": "working",
+            "recordKey": "cmp-wav",
+            "observedAt": "2026-12-21"
+          },
+          {
+            "cells": [
+              "Ads",
+              "Shown",
+              "None"
+            ],
+            "status": "working",
+            "recordKey": "cmp-ads",
+            "observedAt": "2026-12-21"
+          }
+        ],
+        "lastCheckedAt": "2026-12-21"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "How billing, cancelling and refunds work, answered below the plans. If a result from the tool looks wrong or a feature you need is missing, that is a message for the contact page, not billing."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I cancel Pro?",
+      "answer": "Yes. Cancel from your account at any time and you keep Pro until the end of the period you have already paid for. Pro Lifetime never renews, so there is nothing to cancel."
+    },
+    {
+      "question": "Do you offer refunds?",
+      "answer": "If a purchase does not work the way this page describes it, write through the contact form and we will make it right, including a refund where the plan has not delivered. Details are on the refund policy page."
+    },
+    {
+      "question": "Which payment methods can I use?",
+      "answer": "Checkout runs through our payment provider's secure hosted page, so you can pay with the major credit and debit cards it supports in your country."
+    },
+    {
+      "question": "Does the free plan expire?",
+      "answer": "No. The free tools keep working: 1 key and BPM detection per session, tap tempo, and MP3 pitch changer exports up to 10 minutes. Pro adds capacity and exports, it does not switch the free tools off."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Product",
+        "name": "Song Key BPM Finder Pro",
+        "description": "Batch key and BPM analysis, DJ exports and WAV export with no length cap.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Pro monthly",
+            "price": "3.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro yearly",
+            "price": "39.00",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro Lifetime",
+            "price": "49.00",
+            "priceCurrency": "USD"
+          }
+        ]
+      }
+    ]
+  }
+}

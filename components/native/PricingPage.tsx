@@ -1,0 +1,141 @@
+// Pricing: the conventional pricing page — plans side by side with the
+// monthly/yearly switch, the two contract tables with their check dates,
+// billing questions, and the close back to the free tool. The site launches
+// free first (owner-accounts): while sign-in and payments are not connected
+// the paid tiers show Coming soon with nothing to buy today — no checkout
+// control anywhere on the site.
+import { Closing, Faq, PlanCard, Plans, Section } from "@/components/Layout";
+import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
+import type { PageSection, PageTable } from "@/lib/content";
+import { uiStringsFor } from "@/lib/ui-strings";
+import { linkedText } from "@/components/site/linked";
+import type { NativeRouteProps } from "./registry";
+
+function comingSoon(label: string) {
+  return <span className="ss-soon">{label}</span>;
+}
+
+
+function DataTable({ table, checkedLabel }: { table: PageTable; checkedLabel: string }) {
+  return (
+    <figure className="kb-table">
+      <div className="ss-scroll">
+        <table>
+          {table.caption ? <caption>{table.caption}</caption> : null}
+          <thead>
+            <tr>
+              {table.columns.map((column) => (
+                <th key={column} scope="col">{column}</th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {table.rows.map((row, index) => (
+              <tr key={row.recordKey ?? index}>
+                <th scope="row">{row.cells[0]}</th>
+                {row.cells.slice(1).map((cell, cellIndex) => (
+                  <td key={cellIndex}>{cell}</td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      {table.lastCheckedAt ? (
+        <figcaption className="kb-checkline">
+          {checkedLabel} <time dateTime={table.lastCheckedAt}>{table.lastCheckedAt}</time>
+        </figcaption>
+      ) : null}
+    </figure>
+  );
+}
+
+export function PricingPage({ content, config }: NativeRouteProps) {
+  const ui = uiStringsFor(config.language);
+  const faq = (content.faq ?? []).map((entry) => ({ question: entry.question, answer: entry.answer }));
+  return (
+    <>
+      <SiteHeader language={config.language} />
+      <main id="main">
+        <div className="ss-container">
+          <header className="kb-page-head">
+            <h1>{content.h1}</h1>
+            <p className="kb-page-lede">{linkedText(content.heroText)}</p>
+          </header>
+          {content.sections.map((section: PageSection) => {
+            if (section.id === "plans") {
+              return (
+                <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
+                  <Plans
+                    periods={{ month: ui.pricing.periodMonth, year: ui.pricing.periodYear, label: ui.pricing.periodsLabel }}
+                  >
+                    <PlanCard
+                      name={section.items?.[0]?.title ?? "Free"}
+                      price="$0"
+                      period={ui.pricing.periodForever}
+                      terms={ui.pricing.freeTerms}
+                      features={ui.pricing.freeFeatures}
+                      action={<a className="ss-secondary" href="/">{ui.pricing.freeAction}</a>}
+                    />
+                    <PlanCard
+                      featured
+                      billing="month"
+                      name={section.items?.[1]?.title ?? "Pro monthly"}
+                      price="$3.99"
+                      period={ui.pricing.proPeriodMonth}
+                      terms={ui.pricing.proTermsMonthly}
+                      features={ui.pricing.proFeatures}
+                      action={comingSoon(ui.pricing.comingSoon)}
+                    />
+                    <PlanCard
+                      featured
+                      billing="year"
+                      name={section.items?.[2]?.title ?? "Pro yearly"}
+                      price="$3.25"
+                      period={ui.pricing.proPeriodMonth}
+                      terms={ui.pricing.proTermsYearly}
+                      features={ui.pricing.yearlyFeatures}
+                      action={comingSoon(ui.pricing.comingSoon)}
+                    />
+                    <PlanCard
+                      name={section.items?.[3]?.title ?? "Pro Lifetime"}
+                      price="$49"
+                      period={ui.pricing.periodOnce}
+                      terms={ui.pricing.proTermsLifetime}
+                      features={ui.pricing.lifetimeFeatures}
+                      action={comingSoon(ui.pricing.comingSoon)}
+                    />
+                  </Plans>
+                  {section.table ? <DataTable table={section.table} checkedLabel={ui.doc.checked} /> : null}
+                </Section>
+              );
+            }
+            if (section.id === "comparison") {
+              return (
+                <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
+                  {section.table ? <DataTable table={section.table} checkedLabel={ui.doc.checked} /> : null}
+                </Section>
+              );
+            }
+            if (section.id === "faq") {
+              return (
+                <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
+                  <Faq items={faq} />
+                </Section>
+              );
+            }
+            return (
+              <Section key={section.id} id={section.id} title={section.title} lead={section.body} />
+            );
+          })}
+          <Closing
+            id="start"
+            title={ui.pricing.closingTitle}
+            action={<a className="ss-primary" href="/">{ui.pricing.closing}</a>}
+          />
+        </div>
+      </main>
+      <SiteFooter language={config.language} />
+    </>
+  );
+}

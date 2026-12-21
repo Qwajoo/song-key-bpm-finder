@@ -1,0 +1,875 @@
+@import "tailwindcss";
+@import "./frame-theme.css";
+
+/* Song Key & BPM Finder — the site's look. Geometry, spacing and type scale come from the
+   platform's frame.css; this sheet sets the palette, the type families, control skins and the
+   analyzer's own figures. No gradients, no shadows at rest: surfaces step in lightness and
+   carry a hairline edge. */
+
+:root {
+  --background: #eef1ef;
+  --surface: #ffffff;
+  --surface-alt: #e6ece9;
+  --surface-deep: #dde5e1;
+  --text: #14201c;
+  --text-muted: #52615a;
+  --line: #d3ddd8;
+  --line-strong: #b9c8c1;
+
+  --accent: #0b7a5f;
+  --accent-ink: #085d49;
+
+  /* real values */
+  --accent-hover: #085d49;
+  --accent-active: #06493a;
+  --on-accent: #ffffff;
+  --accent-soft: #d9ebe4;
+  --accent-line: #9ccabb;
+
+  --secondary: #8a5a00;
+  --secondary-hover: #6e4700;
+  --on-secondary: #ffffff;
+  --secondary-soft: #f1e6cd;
+  --secondary-line: #d9c193;
+
+  --ok: #0b7a5f;
+  --ok-soft: #d9ebe4;
+  --ok-line: #9ccabb;
+  --ok-ink: #085d49;
+  --warn: #8a5a00;
+  --warn-soft: #f1e6cd;
+  --warn-line: #d9c193;
+  --warn-ink: #6e4700;
+  --bad: #a53a2e;
+  --bad-soft: #f4dfdb;
+  --bad-line: #dbb0a8;
+  --bad-ink: #7c2a21;
+
+  --radius: 10px;
+  --radius-control: 6px;
+
+  --font-display: "Onest", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+}
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-alt: var(--surface-alt);
+  --color-foreground: var(--text);
+  --color-muted: var(--text-muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-on-accent: var(--on-accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-line: var(--accent-line);
+  --color-secondary: var(--secondary);
+  --color-secondary-ink: var(--secondary-ink);
+  --color-secondary-soft: var(--secondary-soft);
+  --color-secondary-line: var(--secondary-line);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-bad: var(--bad);
+  --color-ok-ink: var(--ok-ink);
+  --color-warn-ink: var(--warn-ink);
+  --color-bad-ink: var(--bad-ink);
+  --color-ok-soft: var(--ok-soft);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad-soft: var(--bad-soft);
+  --color-ok-line: var(--ok-line);
+  --color-warn-line: var(--warn-line);
+  --color-bad-line: var(--bad-line);
+
+  --radius-panel: var(--radius);
+  --radius-control: var(--radius-control);
+}
+
+/* ---------------------------------------------------------------- base */
+
+html {
+  background: var(--background);
+  color: var(--text);
+  font-family: var(--font-body);
+}
+
+body {
+  background: var(--background);
+  color: var(--text);
+}
+
+h1, h2, h3, h4, h5, h6,
+.ss-head,
+.ss-footer-head {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+a {
+  color: var(--accent);
+}
+
+a:hover {
+  color: var(--accent-hover);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* skip link (the site's own) */
+.ss-skip {
+  position: absolute;
+  left: 16px;
+  top: -48px;
+  z-index: 60;
+  background: var(--surface);
+  border: 1px solid var(--accent-line);
+  border-radius: var(--radius-control);
+  color: var(--text);
+  font: inherit;
+  padding: 10px 14px;
+  transition: top 120ms ease;
+}
+.ss-skip:focus {
+  top: 12px;
+}
+
+/* chrome paints from the tokens */
+.ss-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+.ss-footer {
+  background: var(--surface-alt);
+  border-top: 1px solid var(--line);
+}
+
+.kb-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-decoration: none;
+}
+.kb-brand:hover {
+  color: var(--text);
+}
+.kb-brand-mark {
+  width: 26px;
+  height: 26px;
+  flex: none;
+}
+.kb-navlink {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 12px 2px;
+}
+.kb-navlink:hover {
+  color: var(--text);
+}
+.kb-navlink[aria-current="page"] {
+  color: var(--accent-ink);
+  font-weight: 600;
+}
+.kb-footer-title {
+  margin: 0 0 10px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text);
+}
+.kb-footer-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.kb-footer-links a {
+  color: var(--text-muted);
+  text-decoration: none;
+  display: inline-block;
+  padding: 4px 0;
+}
+.kb-footer-links a:hover {
+  color: var(--text);
+  text-decoration: underline;
+}
+.kb-footer-note,
+.kb-footer-fine {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+.kb-footer-fine {
+  font-size: 0.8rem;
+}
+
+/* ---------------------------------------------------------------- controls */
+
+/* buttons answer with a deepen, never a lift */
+.ss-primary {
+  background: var(--accent);
+  color: var(--on-accent);
+  transition: background 120ms ease;
+}
+.ss-primary:hover {
+  background: var(--accent-hover);
+}
+.ss-primary:active {
+  background: var(--accent-active);
+}
+.ss-primary[aria-disabled="true"],
+.ss-primary:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.ss-primary[aria-disabled="true"]:hover {
+  background: var(--accent);
+}
+
+.ss-secondary:active {
+  background: var(--surface-deep);
+}
+
+.ss-drop {
+  transition: border-color 120ms ease, background 120ms ease;
+}
+.ss-drop:hover {
+  border-color: var(--accent);
+}
+.ss-drop.over {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+/* the file input sits inside the kit's visible label; keyboard focus lands on the label */
+.ss-file-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.ss-file:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+summary.ss-more::marker,
+.ss-tool-more summary::marker {
+  content: "";
+}
+
+/* the site's own number fields: one family with the dropzone and buttons */
+.kb-field input[type="number"] {
+  appearance: textfield;
+  -moz-appearance: textfield;
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid var(--text-muted);
+  border-radius: var(--radius-control);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 1rem;
+  padding: 0 12px;
+  transition: border-color 120ms ease;
+}
+.kb-field input[type="number"]:hover {
+  border-color: var(--accent);
+}
+.kb-field input[type="number"]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+/* ---------------------------------------------------------------- pages */
+
+.kb-cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 48px;
+  align-items: start;
+}
+.kb-main {
+  min-width: 0;
+}
+.kb-side {
+  min-width: 0;
+}
+.kb-sticky {
+  position: sticky;
+  top: 96px;
+}
+.kb-side-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px;
+}
+.kb-checked {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+.kb-action-link {
+  display: inline-block;
+  padding: 10px 2px;
+  color: var(--accent-ink);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ---------------------------------------------------------------- the tool input */
+
+.kb-input {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+.kb-drop-line {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.05rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.kb-drop-formats,
+.kb-hint {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+.kb-drop-title {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.kb-progressline {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.kb-progress {
+  display: block;
+  width: 100%;
+  height: 10px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface-deep);
+  overflow: hidden;
+}
+.kb-progress-fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 999px;
+  transition: width 200ms ease;
+}
+.kb-stage {
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.kb-errorbox {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+.kb-error {
+  border-left: 3px solid var(--bad-line);
+  background: var(--bad-soft);
+  color: var(--bad-ink);
+  border-radius: 0 var(--radius-control) var(--radius-control) 0;
+  padding: 10px 14px;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.kb-note {
+  border-left: 3px solid var(--warn-line);
+  background: var(--warn-soft);
+  color: var(--warn-ink);
+  border-radius: 0 var(--radius-control) var(--radius-control) 0;
+  padding: 10px 14px;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* ---------------------------------------------------------------- the readout */
+
+.kb-readoutline {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--text);
+  line-height: 1.55;
+}
+.kb-readoutline strong {
+  font-weight: 700;
+}
+
+.kb-result {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+.kb-result-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px 32px;
+}
+.kb-result-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.kb-readout {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+  flex: 1 1 260px;
+}
+p.kb-readout {
+  flex-direction: row;
+  align-items: baseline;
+  gap: 8px;
+}
+.kb-readout-muted,
+.kb-readout-muted dd {
+  color: var(--text-muted);
+}
+.kb-read-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.kb-read-main {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.kb-read-item dt,
+.kb-read-main dt,
+.kb-read-grid dt,
+.kb-read-alt dt {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+.kb-read-item dd,
+.kb-read-main dd,
+.kb-read-grid dd,
+.kb-read-alt dd {
+  margin: 0;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.kb-read-main dd {
+  font-weight: 600;
+}
+.kb-read-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px 24px;
+}
+.kb-read-grid.kb-abgrid {
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  background: var(--surface-alt);
+  border-radius: var(--radius-control);
+  padding: 14px 16px;
+}
+.kb-read-alt {
+  background: var(--surface-alt);
+  border-radius: var(--radius-control);
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.kb-keyline {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.kb-keyname {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+.kb-camelot {
+  display: inline-flex;
+  align-items: baseline;
+  background: var(--secondary-soft);
+  border: 1px solid var(--secondary-line);
+  border-radius: var(--radius-control);
+  color: var(--warn-ink);
+  padding: 3px 10px;
+  font-weight: 700;
+  font-size: 1.05rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.kb-bpmline {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.kb-big {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+.kb-unit {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+.kb-line {
+  display: block;
+}
+
+/* ---------------------------------------------------------------- Camelot ring */
+
+.kb-ringfig {
+  margin: 0;
+  flex: 0 1 220px;
+  min-width: 180px;
+}
+.kb-ring {
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+  display: block;
+}
+.kb-ring-seg {
+  fill: var(--surface-alt);
+  stroke: var(--line-strong);
+  stroke-width: 0.8;
+}
+.kb-ring-seg.nb {
+  fill: var(--accent-soft);
+  stroke: var(--accent-line);
+}
+.kb-ring-seg.on {
+  fill: var(--accent);
+  stroke: var(--accent-ink);
+}
+.kb-ring .kb-ring-key {
+  font-family: var(--font-body);
+  font-size: 11px;
+  fill: var(--text-muted);
+}
+.kb-ring .kb-ring-key.nb {
+  fill: var(--accent-ink);
+  font-weight: 600;
+}
+.kb-ring .kb-ring-key.on {
+  fill: var(--on-accent);
+  font-weight: 700;
+}
+.kb-ring-core {
+  fill: var(--surface);
+  stroke: var(--line);
+}
+.kb-ring-camelot {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 24px;
+  fill: var(--text);
+}
+.kb-ring-caption {
+  margin: 6px 0 0;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+/* ---------------------------------------------------------------- tap tempo */
+
+.kb-tap-in {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.kb-pad {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  min-height: 170px;
+  padding: 24px;
+  text-align: center;
+  border: 2px solid var(--accent-line);
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 100ms ease, border-color 100ms ease;
+}
+.kb-pad:hover {
+  border-color: var(--accent);
+  background: #cbdfd7;
+}
+.kb-pad:active {
+  background: var(--accent);
+  color: var(--on-accent);
+  border-color: var(--accent-active);
+}
+.kb-pad:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+.kb-tap-out {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.kb-tap-read {
+  min-width: 0;
+}
+.kb-empty {
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+  color: var(--text-muted);
+  background: var(--surface-alt);
+  border-radius: var(--radius-control);
+  font-size: 0.92rem;
+}
+.kb-quiet {
+  align-self: center;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.85rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  padding: 10px 6px;
+}
+.kb-quiet:hover {
+  color: var(--text);
+}
+.kb-meta {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 8px 18px;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+.kb-meta div {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.kb-meta dt {
+  font-weight: 600;
+}
+.kb-meta dd {
+  margin: 0;
+}
+
+/* ---------------------------------------------------------------- pitch & bpm changer */
+
+.kb-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 16px;
+}
+.kb-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+.kb-field-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+.kb-field-label em {
+  font-style: normal;
+}
+
+.kb-players {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 12px;
+}
+.kb-player {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  border: 1px solid var(--line);
+  background: var(--surface-alt);
+  border-radius: var(--radius);
+  padding: 12px 14px;
+}
+.kb-player-label {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
+}
+.kb-player-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+.kb-play {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: 1px solid var(--accent-line);
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1;
+  transition: background 100ms ease, border-color 100ms ease;
+}
+.kb-play:hover {
+  border-color: var(--accent);
+}
+.kb-play:active {
+  background: var(--accent-active);
+  border-color: var(--accent-active);
+  color: var(--on-accent);
+}
+.kb-play-on,
+.kb-play-on:hover {
+  background: var(--accent);
+  border-color: var(--accent-ink);
+  color: var(--on-accent);
+}
+.kb-seek {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 44px;
+  accent-color: var(--accent);
+}
+.kb-time {
+  flex: none;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.kb-exports {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 10px 16px;
+}
+.kb-export {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+/* ---------------------------------------------------------------- motion, ads, print */
+
+@media (max-width: 900px) {
+  .kb-cols {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+  .kb-sticky {
+    position: static;
+  }
+  .kb-fields {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kb-progress-fill,
+  .kb-pad,
+  .kb-play,
+  .ss-drop,
+  .ss-primary,
+  .ss-secondary {
+    transition: none;
+  }
+}
+
+/* AdSense is not approved yet: slots render nothing and take no space. When the owner's
+   AdSense id goes live the container gets its height back through the script's own markup. */
+.ad-slot {
+  min-height: 0;
+}
+
+@media print {
+  .ss-header, .ss-footer, .ad-slot {
+    display: none;
+  }
+}
+
+/* --- Inner pages: pricing, contact, legal --- */
+.kb-page-head h1 { margin: 0; font-size: clamp(1.8rem, 3.5vw, 2.4rem); }
+.kb-page-lede { margin: 0.5rem 0 0; color: var(--muted); max-inline-size: 62ch; }
+.kb-doc { max-inline-size: 46rem; margin-inline: auto; }
+.kb-checkline { margin: 0.5rem 0 0; color: var(--muted); font-size: 0.875rem; }
+.kb-checkline time { font-variant-numeric: tabular-nums; }
+.kb-table { margin: 1.4rem 0 0; }
+.kb-table table { inline-size: 100%; border-collapse: collapse; font-size: 0.9375rem; }
+.kb-table caption { text-align: start; font-weight: 600; padding: 0 0.8rem 0.55rem; }
+.kb-table th, .kb-table td { text-align: start; padding: 0.55rem 0.8rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+.kb-table tbody th { font-weight: 600; }
+.kb-contact-panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(1.2rem, 3vw, 2rem); max-inline-size: 40rem; }
+.kb-contact-form { display: grid; gap: 0.5rem; }
+.kb-contact-form label { font-weight: 600; margin-top: 0.4rem; }
+.kb-contact-form input, .kb-contact-form textarea { inline-size: 100%; padding: 0.7rem 0.85rem; background: var(--surface); color: var(--text); }
+.kb-contact-form textarea { min-height: 9rem; resize: vertical; }
+.kb-contact-form .ss-primary { min-height: 44px; justify-self: start; margin-top: 0.6rem; padding: 0.65rem 1.4rem; }
+.kb-hint { margin: 0; color: var(--muted); font-size: 0.875rem; }
+.kb-contact-status { margin: 0.2rem 0 0; min-height: 1.3em; font-size: 0.9375rem; }
+.kb-contact-status:empty { display: none; }
+a.ss-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0.65rem 1.3rem; text-decoration: none; font-weight: 600; }
+@media (max-width: 640px) { .kb-contact-form .ss-primary { inline-size: 100%; } }

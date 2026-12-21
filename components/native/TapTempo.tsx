@@ -1,0 +1,106 @@
+"use client";
+
+// Tap tempo: the visitor taps the big pad (a pointer press, or T / Space with the
+// keyboard) in time with the music playing around them. The pad keeps the last
+// WINDOW taps, the readout settles once four are in, and the median interval
+// steadies the number against one stray tap. Everything stays on the page.
+
+import { useCallback, useRef, useState } from "react";
+import { ToolFrame } from "@/components/Layout";
+import type { UiStrings } from "@/lib/ui-strings";
+
+const WINDOW = 8; // taps the pad keeps
+const GAP_MS = 2000; // a pause this long starts a fresh round
+const MIN_TAPS = 4; // where the readout settles
+
+function readingOf(taps: number[]): { bpm: number; interval: number } | null {
+  const deltas: number[] = [];
+  for (let i = 1; i < taps.length; i++) {
+    const gap = taps[i] - taps[i - 1];
+    if (gap > 50 && gap < GAP_MS) deltas.push(gap);
+  }
+  if (taps.length < MIN_TAPS || !deltas.length) return null;
+  const sorted = [...deltas].sort((a, b) => a - b);
+  const mid = sorted[Math.floor(sorted.length / 2)];
+  return { bpm: 60000 / mid, interval: mid };
+}
+
+export function TapTempo({ ui }: { ui: UiStrings }) {
+  const [taps, setTaps] = useState<number[]>([]);
+  const padRef = useRef<HTMLInputElement>(null);
+  const reading = readingOf(taps);
+
+  const tap = useCallback(() => {
+    setTaps((prev) => {
+      const last = prev[prev.length - 1];
+      const base = last !== undefined && performance.now() - last > GAP_MS ? [] : prev;
+      return [...base, performance.now()].slice(-WINDOW);
+    });
+  }, []);
+
+  return (
+    <ToolFrame
+      id="tap-tool"
+      label={ui.tap.label}
+      state={reading ? "result" : "idle"}
+      input={
+        <div className="kb-tap-in">
+          <input
+            ref={padRef}
+            className="kb-pad"
+            type="text"
+            aria-label={ui.tap.pad}
+            placeholder={ui.tap.pad}
+            data-tool-input="tap"
+            value=""
+            onChange={() => {}}
+            onPointerDown={(event) => {
+              event.preventDefault();
+              event.currentTarget.focus({ preventScroll: true });
+              tap();
+            }}
+            onKeyDown={(event) => {
+              if (event.key === " " || event.key === "Enter" || event.key === "t" || event.key === "T") {
+                event.preventDefault();
+                tap();
+              }
+            }}
+          />
+          <p className="ss-hint">{ui.tap.padHint}</p>
+        </div>
+      }
+      result={
+        <div className="kb-tap-out" data-tool-output>
+          {reading ? (
+            <div className="kb-tap-read">
+              <p className="kb-readout">
+                <span className="kb-big">{reading.bpm.toFixed(1)}</span>
+                <span className="kb-unit">{ui.tap.bpm}</span>
+              </p>
+              <dl className="kb-meta">
+                <div>
+                  <dt>{ui.tap.taps}</dt>
+                  <dd>{taps.length}</dd>
+                </div>
+                <div>
+                  <dt>{ui.tap.interval}</dt>
+                  <dd>{Math.round(reading.interval)} ms</dd>
+                </div>
+              </dl>
+            </div>
+          ) : (
+            <p className="kb-empty" data-state="empty">{ui.tap.empty}</p>
+          )}
+          <button
+            type="button"
+            className="kb-quiet"
+            onClick={() => setTaps([])}
+            disabled={taps.length === 0}
+          >
+            {ui.tap.reset}
+          </button>
+        </div>
+      }
+    />
+  );
+}
