@@ -145,6 +145,64 @@ a:hover {
   border-top: 1px solid var(--line);
 }
 
+/* coming-soon chip (pricing page, second-version features) */
+.ss-soon {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 2px 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--surface-alt);
+  color: var(--text-muted);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  vertical-align: 2px;
+}
+
+/* the wait offer: one quiet, dismissible card under the progress bar.
+   Never a modal, never over the tool (owner, 2026-12-07). */
+.kb-wait {
+  margin-top: 14px;
+  padding: 14px 18px;
+  border: 1px solid var(--accent-line);
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+}
+.kb-wait-title {
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+.kb-wait-facts {
+  margin: 0 0 6px;
+  padding-left: 20px;
+  display: grid;
+  gap: 4px;
+  color: var(--text);
+}
+.kb-wait-note {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+.kb-wait-dismiss {
+  appearance: none;
+  border: 0;
+  background: none;
+  padding: 8px 6px;
+  margin-left: -6px;
+  font: inherit;
+  font-size: 14px;
+  color: var(--accent-ink);
+  text-decoration: underline;
+  cursor: pointer;
+}
+.kb-wait-dismiss:hover,
+.kb-wait-dismiss:focus-visible {
+  color: var(--accent-active);
+}
+
 .kb-brand {
   display: inline-flex;
   align-items: center;

@@ -10,13 +10,17 @@ import { sessionUser } from "./auth.mjs";
 
 const PAID_PLANS = new Set(["pro_monthly", "pro_yearly", "pro_lifetime"]);
 
-const FREE_LIMITS = { batch: 1, dj_exports: 0, wav_export: false, mp3_cap_minutes: 10 };
-const PRO_LIMITS = { batch: 50, dj_exports: 1, wav_export: true, mp3_cap_minutes: null };
+// Limits per the backend contract's response_schema: batch / dj_exports /
+// wav_export are booleans, mp3_cap_minutes a number (0 = no cap, i.e. WAV
+// lossless export with the 10-minute cap lifted).
+const FREE_LIMITS = { batch: false, dj_exports: false, wav_export: false, mp3_cap_minutes: 10 };
+const PRO_LIMITS = { batch: true, dj_exports: true, wav_export: true, mp3_cap_minutes: 0 };
 
 export async function handlePay(request, env, url, path) {
   const db = env.DB;
 
   if (path === "/api/pay/plan") {
+    if (!rateLimit(`plan:${getIp(request)}`, 60, 60000)) return json({ error: "too_many_requests" }, 429);
     const user = await sessionUser(db, request);
     const tier = user?.tier || "free";
     let limits = tier === "free" ? FREE_LIMITS : PRO_LIMITS;
@@ -49,17 +53,19 @@ export async function handlePay(request, env, url, path) {
   }
 
   if (path === "/api/pay/return") {
-    if (!rateLimit(`return:${getIp(request)}`, 60, 60000)) return json({ error: "too_many_requests" }, 429);
+    if (!rateLimit(`return:${getIp(request)}`, 30, 60000)) return json({ error: "too_many_requests" }, 429);
     return json({ error: "payment_not_connected" }, 503);
   }
 
   if (path === "/api/pay/portal") {
+    if (!rateLimit(`portal:${getIp(request)}`, 10, 60000)) return json({ error: "too_many_requests" }, 429);
     const user = await sessionUser(db, request);
     if (!user) return json({ error: "payment_not_connected" }, 503);
     return json({ error: "payment_not_connected" }, 503);
   }
 
   if (path === "/api/pay/webhook") {
+    if (!rateLimit(`webhook:${getIp(request)}`, 60, 60000)) return json({ error: "too_many_requests" }, 429);
     const raw = await request.text();
     const signature = request.headers.get("x-waffo-signature") || "";
     let valid = false;

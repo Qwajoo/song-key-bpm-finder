@@ -1,12 +1,10 @@
-// The site's shared chrome: header with brand, nav, account area and phone menu,
-// footer with the config's link groups. Every page renders both around <main>.
+// The site's shared chrome: header with brand, nav and phone menu, footer with the config's link groups. Every page renders both around <main>.
 // Words come from lib/ui-strings.ts and lib/site-config.json (server-side);
 // client behaviour (aria-current, the menu, the account state) lives in the
 // kit's Header and the client modules it composes.
 import Link from "next/link";
 import { Brand, Header, Footer } from "@/components/Layout";
 import { NavLinks } from "@/components/site/NavLinks";
-import { AccountArea } from "@/components/AccountArea";
 import { siteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 
@@ -30,7 +28,6 @@ export function SiteHeader({ language }: { language?: string }) {
           />
         }
         links={<NavLinks items={siteConfig.nav} className="kb-navlink" />}
-        actions={<AccountArea />}
         menuLabel={ui.chrome.menu}
       />
     </header>

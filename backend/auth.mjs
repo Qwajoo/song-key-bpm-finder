@@ -78,12 +78,13 @@ export async function handleAuth(request, env, url, path) {
   }
 
   if (path === "/api/auth/me") {
-    if (!rateLimit(`me:${getIp(request)}`, 120, 60000)) return json({ error: "too_many_requests" }, 429);
+    if (!rateLimit(`me:${getIp(request)}`, 60, 60000)) return json({ error: "too_many_requests" }, 429);
     const user = await sessionUser(db, request);
     return json(user ? { signed_in: true, email: user.email, tier: user.tier } : { signed_in: false, tier: "free" });
   }
 
   if (path === "/api/auth/google/start") {
+    if (!rateLimit(`start:${getIp(request)}`, 10, 60000)) return json({ error: "too_many_requests" }, 429);
     const wantsHtml = (request.headers.get("accept") || "").includes("text/html");
     if (!signInReady(env)) {
       if (wantsHtml) {
@@ -107,6 +108,7 @@ export async function handleAuth(request, env, url, path) {
   }
 
   if (path === "/api/auth/google/callback") {
+    if (!rateLimit(`callback:${getIp(request)}`, 10, 60000)) return json({ error: "too_many_requests" }, 429);
     if (!signInReady(env)) return json({ error: "sign_in_not_connected" }, 409);
     const code = url.searchParams.get("code") || "";
     const state = url.searchParams.get("state") || "";
@@ -165,6 +167,7 @@ export async function handleAuth(request, env, url, path) {
   }
 
   if (path === "/api/auth/logout") {
+    if (!rateLimit(`logout:${getIp(request)}`, 30, 60000)) return json({ error: "too_many_requests" }, 429);
     const sid = readCookie(request);
     if (sid && db) {
       try {
@@ -173,7 +176,9 @@ export async function handleAuth(request, env, url, path) {
         /* the cookie is cleared regardless */
       }
     }
-    return new Response(null, { status: 204, headers: { "set-cookie": clearedSessionCookie() } });
+    // Contract response_schema {signed_in: boolean} — the body answers it even
+    // signed out, and the cleared cookie makes the route idempotent.
+    return json({ signed_in: false }, 200, { "set-cookie": clearedSessionCookie() });
   }
 
   return json({ error: "not_found" }, 404);
