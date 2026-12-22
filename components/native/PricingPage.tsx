@@ -2,8 +2,8 @@
 // monthly/yearly switch, the two contract tables with their check dates,
 // billing questions, and the close back to the free tool. The site launches
 // free first (owner-accounts): while sign-in and payments are not connected
-// the paid tiers show Coming soon with nothing to buy today — no checkout
-// control anywhere on the site.
+// the paid tiers note their features are live in-browser but billing opens
+// later — no checkout control anywhere on the site.
 import { Closing, Faq, PlanCard, Plans, Section } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import type { PageSection, PageTable } from "@/lib/content";
@@ -11,7 +11,7 @@ import { uiStringsFor } from "@/lib/ui-strings";
 import { linkedText } from "@/components/site/linked";
 import type { NativeRouteProps } from "./registry";
 
-function comingSoon(label: string) {
+function soonNote(label: string) {
   return <span className="ss-soon">{label}</span>;
 }
 
@@ -85,7 +85,7 @@ export function PricingPage({ content, config }: NativeRouteProps) {
                       period={ui.pricing.proPeriodMonth}
                       terms={ui.pricing.proTermsMonthly}
                       features={ui.pricing.proFeatures}
-                      action={comingSoon(ui.pricing.comingSoon)}
+                      action={soonNote(ui.pricing.proLive)}
                     />
                     <PlanCard
                       featured
@@ -95,7 +95,7 @@ export function PricingPage({ content, config }: NativeRouteProps) {
                       period={ui.pricing.proPeriodMonth}
                       terms={ui.pricing.proTermsYearly}
                       features={ui.pricing.yearlyFeatures}
-                      action={comingSoon(ui.pricing.comingSoon)}
+                      action={soonNote(ui.pricing.proLive)}
                     />
                     <PlanCard
                       name={section.items?.[3]?.title ?? "Pro Lifetime"}
@@ -103,7 +103,7 @@ export function PricingPage({ content, config }: NativeRouteProps) {
                       period={ui.pricing.periodOnce}
                       terms={ui.pricing.proTermsLifetime}
                       features={ui.pricing.lifetimeFeatures}
-                      action={comingSoon(ui.pricing.comingSoon)}
+                      action={soonNote(ui.pricing.proLive)}
                     />
                   </Plans>
                   {section.table ? <DataTable table={section.table} checkedLabel={ui.doc.checked} /> : null}

@@ -266,6 +266,18 @@
       "copyContractRef": "copy:c47be82aecd3079dd8535ce9fdcda1e404ce9b1e7c3e0e90c179d89bad2cfb3b",
       "verdict": "not_applicable",
       "lastModified": "2026-12-21"
+    },
+    {
+      "path": "/batch-analyzer/",
+      "contentKey": "batch_analyzer",
+      "title": "Batch Key & BPM Analyzer – Analyze Many Tracks at Once",
+      "description": "Drop in several tracks or a whole folder and read every song's key and BPM at once — analyzed in your browser, with Camelot sorting and DJ exports on Pro.",
+      "index": true,
+      "canonical": "/batch-analyzer/",
+      "navLabel": "Batch Analyzer",
+      "routeArchetype": "tool",
+      "publicExposure": true,
+      "lastModified": "2026-12-22"
     }
   ],
   "nav": [
@@ -276,6 +288,10 @@
     {
       "label": "Pricing",
       "href": "/pricing/"
+    },
+    {
+      "label": "Batch Analyzer",
+      "href": "/batch-analyzer/"
     }
   ],
   "navGroups": [
@@ -289,6 +305,10 @@
         {
           "label": "Pitch & BPM Changer",
           "href": "/pitch-bpm-changer/"
+        },
+        {
+          "label": "Batch Analyzer",
+          "href": "/batch-analyzer/"
         }
       ]
     }

@@ -12,17 +12,17 @@
     {
       "label": "Get Pro monthly",
       "href": "/pricing/",
-      "primary": false, "href": "/pricing/"
+      "primary": false
     },
     {
       "label": "Get Pro yearly",
       "href": "/pricing/",
-      "primary": false, "href": "/pricing/"
+      "primary": false
     },
     {
       "label": "Get Pro Lifetime",
       "href": "/pricing/",
-      "primary": false, "href": "/pricing/"
+      "primary": false
     }
   ],
   "sections": [
@@ -86,8 +86,7 @@
             "recordKey": "pro-lifetime",
             "observedAt": "2026-12-21"
           }
-        ],
-        "lastCheckedAt": "2026-12-21"
+        ]
       }
     },
     {
@@ -152,8 +151,7 @@
             "recordKey": "cmp-ads",
             "observedAt": "2026-12-21"
           }
-        ],
-        "lastCheckedAt": "2026-12-21"
+        ]
       }
     },
     {

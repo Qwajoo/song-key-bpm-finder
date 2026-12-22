@@ -1,0 +1,77 @@
+{
+  "title": "Batch Key & BPM Analyzer – Analyze Many Tracks at Once",
+  "description": "Drop in several tracks or a whole folder and read every song's key and BPM at once — analyzed in your browser, with Camelot sorting and DJ exports on Pro.",
+  "h1": "Batch Key & BPM Analyzer",
+  "heroText": "Drop in several tracks or a whole folder and read every song's key and BPM at once — analyzed on your device, never uploaded.",
+  "ctas": [
+    {
+      "label": "Analyze a batch",
+      "href": "#batch-tool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-to",
+      "title": "How to analyze a batch of tracks",
+      "steps": [
+        {
+          "title": "Drop in your tracks",
+          "body": "Pick several audio files, or point at a whole folder and every playable track in it is queued — up to 50 per run on Pro."
+        },
+        {
+          "title": "Read every file",
+          "body": "Each track is decoded and read in turn: its key with the Camelot code, its BPM, a confidence band and its length, one result row per file as soon as it is known."
+        },
+        {
+          "title": "Sort, suggest and export",
+          "body": "On Pro the results sort along the Camelot wheel with a next-track suggestion per song, export as CSV, rekordbox XML or Serato CSV, and write Key and BPM into an MP3's ID3 tags."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Batch limits and formats",
+      "items": [
+        {
+          "title": "Free plan",
+          "body": "1 key and BPM detection per session, single file — the same read the home tool gives."
+        },
+        {
+          "title": "Pro plan",
+          "body": "Up to 50 files per run, whole folders included, with Camelot sorting, next-track suggestions and the DJ exports."
+        },
+        {
+          "title": "Formats",
+          "body": "MP3, WAV, M4A, FLAC or OGG — decoded and read in your browser."
+        },
+        {
+          "title": "Privacy",
+          "body": "Analysis runs on your device. No track, no folder listing and no result is ever uploaded."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Batch analysis questions",
+      "body": ""
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I drop a whole folder in?",
+      "answer": "Yes — the folder picker queues every playable audio file inside it, up to the 50-file batch limit on Pro. The free plan reads one track per session."
+    },
+    {
+      "question": "Where do my files go?",
+      "answer": "Nowhere. The analysis decodes each file inside your browser tab and keeps every result on your device — there is no upload step in the batch tool either."
+    },
+    {
+      "question": "What does the export contain?",
+      "answer": "CSV gives you a spreadsheet of file, key, Camelot code, BPM, confidence and length. The rekordbox XML and Serato CSV carry the same facts into your DJ software. The ID3 writer produces an MP3 copy with the key in TKEY and the BPM in TBPM."
+    },
+    {
+      "question": "How does the next-track suggestion work?",
+      "answer": "On Pro, tracks are placed on the Camelot wheel and each song suggests its smooth-mix neighbours — the same number one step away on the wheel, plus the relative key — so you can pick what to mix into it."
+    }
+  ]
+}

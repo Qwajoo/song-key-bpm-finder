@@ -11,9 +11,10 @@ import { keyShifted } from "@/lib/audio/keys";
 import { ToolFrame, Dropzone, PrimaryAction } from "@/components/Layout";
 import { WaitOffer } from "@/components/site/WaitOffer";
 import type { UiStrings } from "@/lib/ui-strings";
+import { isPro, usePlan } from "@/lib/plan";
 
-/** The contract's free ceiling: MP3 export up to 10 minutes. */
-const FREE_MAX_SECONDS = 600;
+/** The free MP3 ceiling is read at runtime from /api/pay/plan
+ *  (mp3_cap_minutes: 10 on free, 0 = no cap on Pro). */
 
 type LameEncoder = {
   encodeBuffer(left: Int16Array, right?: Int16Array): Int8Array;
@@ -310,7 +311,11 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
   const silentRead = readout?.silent ?? false;
   const changedKey = readout && !readout.silent && readout.keyName ? keyShifted(readout.keyName, st) : null;
   const changedBpm = readout && !readout.silent && readout.bpm ? Math.round(readout.bpm * t * 10) / 10 : null;
-  const lengthBlocked = seconds > FREE_MAX_SECONDS;
+  const plan = usePlan();
+  const pro = isPro(plan);
+  const capSeconds =
+    plan.limits.mp3_cap_minutes > 0 ? plan.limits.mp3_cap_minutes * 60 : Infinity;
+  const lengthBlocked = seconds > capSeconds;
 
   const downloadName = useCallback((kind: "mp3" | "wav"): string => {
     const base = (file?.name ?? "track").replace(/\.[^.]+$/, "").replace(/[^\w- ]+/g, "").trim() || "track";
@@ -498,7 +503,14 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
             {!lengthBlocked ? <span className="kb-hint">{ui.pitch.mp3Note}</span> : null}
           </div>
           <div className="kb-export">
-            <span className="kb-hint">{ui.pitch.wavNote}</span>
+            {pro && plan.limits.wav_export ? (
+              <a className="ss-secondary" href={result.wavUrl} download={downloadName("wav")}>
+                {ui.pitch.exportWav}
+              </a>
+            ) : null}
+            <span className="kb-hint">
+              {pro && plan.limits.wav_export ? ui.pitch.wavProNote : ui.pitch.wavNote}
+            </span>
           </div>
         </div>
       </div>
