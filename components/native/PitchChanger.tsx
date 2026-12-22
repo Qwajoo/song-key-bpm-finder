@@ -12,6 +12,7 @@ import { ToolFrame, Dropzone, PrimaryAction } from "@/components/Layout";
 import { WaitOffer } from "@/components/site/WaitOffer";
 import type { UiStrings } from "@/lib/ui-strings";
 import { isPro, usePlan } from "@/lib/plan";
+import { track } from "@/lib/shipsite-events";
 
 /** The free MP3 ceiling is read at runtime from /api/pay/plan
  *  (mp3_cap_minutes: 10 on free, 0 = no cap on Pro). */
@@ -496,7 +497,7 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
                 {ui.pitch.capNote.replace("{minutes}", String(Math.ceil(seconds / 60)))}
               </p>
             ) : (
-              <a className="ss-secondary" href={result.mp3Url} download={downloadName("mp3")}>
+              <a className="ss-secondary" href={result.mp3Url} download={downloadName("mp3")} data-shipsite-export="mp3" onClick={() => track("export", { format: "mp3" })}>
                 {ui.pitch.exportMp3}
               </a>
             )}
@@ -504,7 +505,7 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
           </div>
           <div className="kb-export">
             {pro && plan.limits.wav_export ? (
-              <a className="ss-secondary" href={result.wavUrl} download={downloadName("wav")}>
+              <a className="ss-secondary" href={result.wavUrl} download={downloadName("wav")} data-shipsite-export="wav" onClick={() => track("export", { format: "wav" })}>
                 {ui.pitch.exportWav}
               </a>
             ) : null}

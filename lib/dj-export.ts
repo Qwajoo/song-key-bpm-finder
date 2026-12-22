@@ -7,6 +7,8 @@
 //  - toSeratoCsv: Serato-shaped CSV (Name, Artist, BPM, Key, Length, Location)
 //  - withId3Tags: writes ID3v2.3 TIT2 / TKEY / TBPM frames into an MP3 copy
 
+import { track } from "@/lib/shipsite-events";
+
 export type ExportRow = {
   fileName: string;
   title: string;
@@ -17,7 +19,7 @@ export type ExportRow = {
   durationSeconds: number | null;
 };
 
-export function downloadBlob(blob: Blob, name: string): void {
+export function downloadBlob(blob: Blob, name: string, format = ""): void {
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
@@ -26,6 +28,9 @@ export function downloadBlob(blob: Blob, name: string): void {
   a.click();
   a.remove();
   window.setTimeout(() => URL.revokeObjectURL(url), 4000);
+  // Report the download from the site itself: the measurement kit also watches
+  // a[download] presses, and its duplicate window sees this own report first.
+  track("export", /^[a-z0-9][a-z0-9_.-]{0,19}$/i.test(format) ? { format } : {});
 }
 
 /* ------------------------------------------------------------------ CSV */

@@ -58,11 +58,13 @@ export function PricingPage({ content, config }: NativeRouteProps) {
     <>
       <SiteHeader config={config} />
       <main id="main">
-        <div className="ss-container">
-          <header className="kb-page-head">
-            <h1>{content.h1}</h1>
-            <p className="kb-page-lede">{linkedText(content.heroText)}</p>
-          </header>
+        <div className="ss-lines">
+          <div className="ss-container">
+            <header className="kb-page-head">
+              <h1>{content.h1}</h1>
+              <p className="kb-page-lede">{linkedText(content.heroText)}</p>
+            </header>
+          </div>
         </div>
           {content.sections.map((section: PageSection) => {
             if (section.id === "plans") {

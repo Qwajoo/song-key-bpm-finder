@@ -149,6 +149,7 @@
         "name": "Song Key BPM Finder",
         "applicationCategory": "MultimediaApplication",
         "operatingSystem": "Web",
+        "dateModified": "2026-12-22",
         "description": "Free browser-based song key and BPM analyzer: full-track key, Camelot code, tempo and confidence score, with the file never uploaded.",
         "offers": [
           {

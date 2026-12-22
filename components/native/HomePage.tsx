@@ -31,6 +31,23 @@ function priceParts(title: string): { name: string; price: string; period?: stri
   return match ? { name, price: match[1], period: match[2] } : { name, price: title.slice(at + 2) };
 }
 
+/** The page's own last-updated date (schema.dateModified), shown as a marker line under the tool. */
+function lastUpdated(content: NativeRouteProps["content"]): string | null {
+  const nodes: Array<Record<string, unknown>> = [];
+  const walk = (value: unknown): void => {
+    if (Array.isArray(value)) { value.forEach(walk); return; }
+    if (value && typeof value === "object") {
+      nodes.push(value as Record<string, unknown>);
+      Object.values(value).forEach(walk);
+    }
+  };
+  walk((content as { schema?: unknown }).schema);
+  for (const node of nodes) {
+    if (typeof node.dateModified === "string") return node.dateModified;
+  }
+  return null;
+}
+
 function sectionPart(section: PageSection) {
   const items = (section.steps ?? section.items)?.map((item) => ({ title: item.title, text: item.body }));
   return (
@@ -72,6 +89,7 @@ function sectionPart(section: PageSection) {
 
 export function HomePage({ content, config }: NativeRouteProps) {
   const ui = uiStringsFor(config.language);
+  const updated = lastUpdated(content);
   const main = content.sections.filter((section) => section.id !== "free-vs-pro");
   const side = content.sections.find((section) => section.id === "free-vs-pro");
   const faq = content.faq ?? [];
@@ -82,9 +100,12 @@ export function HomePage({ content, config }: NativeRouteProps) {
         <HeroTool id="tool" title={content.h1} intro={content.heroText}>
           <KeyBpmFinder ui={ui} />
         </HeroTool>
-        <div className="ss-container">
-          {main.map(sectionPart)}
-        </div>
+        {updated ? (
+          <p className="kb-checked">
+            {ui.doc.updated} <time dateTime={updated}>{updated}</time>
+          </p>
+        ) : null}
+        {main.map(sectionPart)}
         {side ? (
           <Section id={side.id} title={side.title} lead={side.body || undefined}>
             <Plans>
