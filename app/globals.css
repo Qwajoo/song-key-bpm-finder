@@ -356,6 +356,9 @@ summary.ss-more::marker,
 .kb-main {
   min-width: 0;
 }
+.kb-main p { max-inline-size: 80ch; }
+/* 80ch of "0" glyphs still fits ~91 average characters: cap FAQ answers a touch tighter so no reading line passes 90. */
+.ss-faq-answer p { max-inline-size: 70ch; }
 .kb-side {
   min-width: 0;
 }
@@ -916,8 +919,9 @@ p.kb-readout {
 .kb-table caption { text-align: start; font-weight: 600; padding: 0 0.8rem 0.55rem; }
 .kb-table th, .kb-table td { text-align: start; padding: 0.55rem 0.8rem; border-bottom: 1px solid var(--line); vertical-align: top; }
 .kb-table tbody th { font-weight: 600; }
-/* Keep the label column wide enough for its words at phone width (the tables scroll inside .ss-scroll). */
+/* Keep every column wide enough for its words at phone width (the tables scroll inside .ss-scroll). */
 .kb-table thead th:first-child, .kb-table tbody th { min-inline-size: 10rem; }
+.kb-table thead th, .kb-table td { min-inline-size: 9rem; }
 .kb-contact-panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(1.2rem, 3vw, 2rem); max-inline-size: 40rem; }
 .kb-contact-form { display: grid; gap: 0.5rem; }
 .kb-contact-form label { font-weight: 600; margin-top: 0.4rem; }

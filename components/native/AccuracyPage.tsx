@@ -98,7 +98,7 @@ export function AccuracyPage({ content, config }: NativeRouteProps) {
         <Closing
           id="closing"
           title="Judge every read on the track itself"
-          line="Drop a file in, read its confidence and candidates, and confirm by ear — the read you checked is the one you can mix on."
+          line="Drop a file in, read its confidence and candidates, and confirm by ear: the read you checked is the one you can mix on."
           action={
             <>
               <a className="kb-action-link" href="#tool">
