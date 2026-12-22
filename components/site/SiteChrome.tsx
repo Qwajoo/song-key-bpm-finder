@@ -73,14 +73,7 @@ export function SiteFooter({ config, language }: { config: SiteConfig; language?
   const ui = uiStringsFor(language);
   void ui;
   return (
-    <Footer className="kb-footer" smallprint={
-      <>
-        <p className="kb-footer-note">{config.footerNote}</p>
-        <p className="kb-footer-fine">
-          <a href="https://shipsite.ai" rel="noreferrer">Site built with ShipSite</a>
-        </p>
-      </>
-    }>
+    <Footer className="kb-footer" smallprint={<p className="kb-footer-note">{config.footerNote}</p>}>
       {(config.footerGroups ?? []).map((group) => (
         <nav key={group.title} className="kb-footer-group" aria-label={group.title}>
           <h3 className="kb-footer-title">{group.title}</h3>

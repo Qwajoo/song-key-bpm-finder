@@ -1,4 +1,7 @@
 {
+  "path": "/",
+  "index": true,
+  "primary_keyword": "song key & bpm finder",
   "title": "Song Key & BPM Finder – Free Online Key and BPM Analyzer",
   "description": "Find any song's key, Camelot code and BPM free in your browser. Full-track analysis with a confidence score, and your file never uploads.",
   "h1": "Song Key & BPM Finder",
@@ -7,27 +10,37 @@
     {
       "label": "Change the key or tempo of a track",
       "href": "/pitch-bpm-changer/",
-      "primary": true
+      "primary": true,
+      "action": "link"
     },
     {
       "label": "Tap a tempo instead",
       "href": "/tap-tempo/",
-      "primary": false
+      "primary": false,
+      "action": "link"
     }
   ],
   "sections": [
     {
-      "id": "supported-formats",
-      "title": "Files this BPM detection reads",
-      "body": "The browser's own audio decoder does the reading, so the usual formats just work — no plugin, no install, no account.",
-      "items": [
+      "id": "worked-example",
+      "title": "A worked example: one read, end to end",
+      "body": "Here is what a full read looks like on a typical electronic track, from drop to decision. The analyzer names the file it read, then gives you every number in one block.",
+      "steps": [
         {
-          "title": "Formats and whole tracks",
-          "body": "MP3, WAV, M4A, FLAC and OGG files decode and analyse in place, at full length: the profile covers the whole duration, so the result is the same track you mixed, not a preview."
+          "title": "Pick a song and drop it in",
+          "body": "Drag an MP3 onto the analyzer, or click to pick a file. The browser decodes it locally; no upload request is ever made, which is also why there is no queue to wait in."
         },
         {
-          "title": "Other tools here",
-          "body": "Prefer tapping? The tap tempo page measures a tempo from beats you tap [tap tempo](/tap-tempo/). Need the key or tempo to change rather than just read? Use the pitch and BPM changer [pitch and BPM changer](/pitch-bpm-changer/)."
+          "title": "Read the result block",
+          "body": "The read returns the key (C major in this example), its Camelot code (8B), the relative key (A minor), the tempo in BPM (128), a confidence score, and the neighbouring keys that mix well: 7B, 8A and 9B."
+        },
+        {
+          "title": "Check it by ear",
+          "body": "When confidence is mid or low, hum the tonic the tool names, then its relative key. If one of the two feels like home, the answer is settled even when the major/minor split was close."
+        },
+        {
+          "title": "Use it",
+          "body": "Found 8B? Your next track should sit at 7B, 8A or 9B on the Camelot wheel. Or hand the key and tempo straight to the pitch and BPM changer to match another track."
         }
       ]
     },
@@ -51,6 +64,25 @@
         {
           "title": "Never uploaded",
           "body": "Everything runs in your browser tab on your own device. Nothing about your music reaches a server, which is stated plainly in the privacy policy [privacy policy](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "supported-formats",
+      "title": "Files this BPM detection reads",
+      "body": "The browser's own audio decoder does the reading, so the usual formats just work — no plugin, no install, no account.",
+      "items": [
+        {
+          "title": "Formats",
+          "body": "MP3, WAV, M4A, FLAC and OGG files decode and analyse in place."
+        },
+        {
+          "title": "Whole tracks",
+          "body": "Full-length files are fine: the profile covers the whole duration, and the result is the same track you mixed, not a preview."
+        },
+        {
+          "title": "Other tools here",
+          "body": "Prefer tapping? The tap tempo page measures a tempo from beats you tap [tap tempo](/tap-tempo/). Need the key or tempo to change rather than just read? Use the pitch and BPM changer [pitch and BPM changer](/pitch-bpm-changer/)."
         }
       ]
     },
@@ -169,5 +201,6 @@
         ]
       }
     ]
-  }
+  },
+  "assetCredits": []
 }
