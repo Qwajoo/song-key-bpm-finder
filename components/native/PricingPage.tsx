@@ -121,6 +121,17 @@ export function PricingPage({ content, config }: NativeRouteProps) {
                       action={checkoutLink("pro-lifetime", "Get Lifetime — $49 once")}
                     />
                   </Plans>
+                  <p className="kb-plan-more" id="billing">
+                    Already on Pro?{" "}
+                    <a
+                      href="/api/pay/portal"
+                      data-shipsite-billing-portal
+                      data-shipsite-moment="page"
+                      rel="nofollow"
+                    >
+                      Manage billing — cancel or change your plan
+                    </a>
+                  </p>
                   {section.table ? <DataTable table={section.table} checkedLabel={ui.doc.checked} /> : null}
                 </Section>
               );

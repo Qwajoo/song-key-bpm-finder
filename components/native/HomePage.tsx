@@ -77,8 +77,11 @@ function sectionPart(section: PageSection) {
 export function HomePage({ content, config }: NativeRouteProps) {
   const ui = uiStringsFor(config.language);
   const updated = lastUpdated(content);
-  const main = content.sections.filter((section) => section.id !== "free-vs-pro");
+  const main = content.sections.filter(
+    (section) => section.id !== "free-vs-pro" && section.id !== "faq"
+  );
   const side = content.sections.find((section) => section.id === "free-vs-pro");
+  const faqSection = content.sections.find((section) => section.id === "faq");
   const faq = content.faq ?? [];
   return (
     <>
@@ -118,7 +121,7 @@ export function HomePage({ content, config }: NativeRouteProps) {
           </Section>
         ) : null}
         {faq.length ? (
-          <Section id="faq" title="Frequently asked questions">
+          <Section id="faq" title={faqSection?.title || "Frequently asked questions"}>
             <Faq items={faq.map((entry) => ({ question: entry.question, answer: entry.answer }))} />
           </Section>
         ) : null}

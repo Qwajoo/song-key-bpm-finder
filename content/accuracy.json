@@ -51,7 +51,37 @@
           "title": "Low confidence",
           "body": "Low is normal, not a malfunction. Sparse arrangements, percussion-only passages and heavy remixes give a chroma read little to work with. Treat the key as a starting guess, lean on your ear, and re-read a busier section of the same track."
         }
-      ]
+      ],
+      "table": {
+        "caption": "What each confidence band asks of you",
+        "columns": [
+          "Band",
+          "What it means and what to do"
+        ],
+        "rows": [
+          {
+            "recordKey": "high",
+            "cells": [
+              "High",
+              "One key stands clearly above the candidates; take it straight to the mix."
+            ]
+          },
+          {
+            "recordKey": "mid",
+            "cells": [
+              "Mid",
+              "A runner-up sits close behind; check by ear against a known-key reference."
+            ]
+          },
+          {
+            "recordKey": "low",
+            "cells": [
+              "Low",
+              "Sparse or heavily remixed material; treat the read as a starting guess."
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "why-wrong",
@@ -74,7 +104,44 @@
           "title": "Very short samples",
           "body": "A one-bar loop may genuinely live in two keys. The fingerprint: the winner and a candidate sit nearly level. For loops, either answer will mix compatibly — pick the one whose Camelot code matches more of your crate."
         }
-      ]
+      ],
+      "table": {
+        "caption": "Four situations, and the fingerprint each leaves on a read",
+        "columns": [
+          "Situation",
+          "Fingerprint in the read"
+        ],
+        "rows": [
+          {
+            "recordKey": "modulations",
+            "cells": [
+              "Modulations",
+              "Mid confidence, with a runner-up appearing behind the winner."
+            ]
+          },
+          {
+            "recordKey": "sparse",
+            "cells": [
+              "Sparse or percussion-only passages",
+              "Low confidence on the whole file."
+            ]
+          },
+          {
+            "recordKey": "remixes",
+            "cells": [
+              "Heavy remixes",
+              "Mid confidence with candidates clustered around the winner."
+            ]
+          },
+          {
+            "recordKey": "loops",
+            "cells": [
+              "Very short samples",
+              "The winner and a candidate sit nearly level."
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "tempo-check",

@@ -16,6 +16,39 @@ function sectionPart(section: PageSection) {
   return (
     <Section key={section.id} id={section.id} title={section.title} lead={section.body || undefined}>
       {items ? <Points items={items} ordered={Boolean(section.steps)} /> : null}
+      {section.table ? (
+        <>
+          {section.table.lastCheckedAt ? (
+            <p className="kb-checked">
+              Checked <time dateTime={section.table.lastCheckedAt}>{section.table.lastCheckedAt}</time>
+            </p>
+          ) : null}
+          <figure className="kb-table">
+            <div className="ss-scroll">
+              <table>
+                {section.table.caption ? <caption>{section.table.caption}</caption> : null}
+                <thead>
+                  <tr>
+                    {section.table.columns.map((column) => (
+                      <th key={column} scope="col">{column}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {section.table.rows.map((row, index) => (
+                    <tr key={row.recordKey ?? index}>
+                      <th scope="row">{row.cells[0]}</th>
+                      {row.cells.slice(1).map((cell, cellIndex) => (
+                        <td key={cellIndex}>{cell}</td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </figure>
+        </>
+      ) : null}
     </Section>
   );
 }

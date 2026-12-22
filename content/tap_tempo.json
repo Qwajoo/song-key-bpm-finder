@@ -37,7 +37,51 @@
           "title": "Reset and re-check",
           "body": "Restart the count and tap the same passage again. When two runs agree, the BPM detection result is one you can trust."
         }
-      ]
+      ],
+      "table": {
+        "caption": "What a steady tap interval reads",
+        "columns": [
+          "Tap interval",
+          "Reads as"
+        ],
+        "rows": [
+          {
+            "recordKey": "500",
+            "cells": [
+              "500 ms",
+              "120 BPM"
+            ]
+          },
+          {
+            "recordKey": "462",
+            "cells": [
+              "462 ms",
+              "130 BPM"
+            ]
+          },
+          {
+            "recordKey": "429",
+            "cells": [
+              "429 ms",
+              "140 BPM"
+            ]
+          },
+          {
+            "recordKey": "400",
+            "cells": [
+              "400 ms",
+              "150 BPM"
+            ]
+          },
+          {
+            "recordKey": "375",
+            "cells": [
+              "375 ms",
+              "160 BPM"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "why-tap",

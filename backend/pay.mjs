@@ -422,8 +422,18 @@ export async function handlePay(request, env, url, path) {
   if (path === "/api/pay/portal") {
     if (!rateLimit(`portal:${getIp(request)}`, 10, 60000)) return json({ error: "too_many_requests" }, 429);
     const keys = paymentKeys(env);
+    if (!keys) return json({ error: "payment_not_connected" }, 503);
     const user = await sessionUser(db, request);
-    if (!keys || !user) return json({ error: "payment_not_connected" }, 503);
+    if (!user) {
+      // A visitor pressing "Manage billing" from the page is a browser, not an
+      // API call: send them to sign-in first, then straight back to the portal.
+      if (browserWants(request)) {
+        const back = encodeURIComponent(`${url.origin}/pricing/#billing`);
+        const target = `${url.origin}/api/auth/google/start?returnTo=${back}`;
+        return redirect(request, target, { redirect: target });
+      }
+      return json({ error: "payment_not_connected" }, 503);
+    }
     // The hosted customer portal is the provider's own: issue-session-token
     // with purpose "portal" answers the portalUrl and the token for exactly
     // this buyer; the URL is theirs, never a host this Worker names.
