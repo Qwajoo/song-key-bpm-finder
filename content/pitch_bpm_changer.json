@@ -71,7 +71,7 @@
     },
     {
       "question": "Why does the tool show a confidence score?",
-      "answer": "Key detection is a judgement. The tool compares the track's chroma profile, a summary of which notes sound strongest, against known key patterns and reports how well they match. High confidence means the key is solid; low confidence means check the runner-up keys it lists before you plan a set around it."
+      "answer": "Key detection is a judgement. The tool compares the track's chroma profile, a summary of which notes sound strongest, against known key patterns and reports how well they match. High confidence means the key is solid; low confidence means check the runner-up keys it lists before you plan a set around it. [How accurate is key detection?](/accuracy/) shows how to run that check on your own file."
     },
     {
       "question": "Is the export good enough for release?",

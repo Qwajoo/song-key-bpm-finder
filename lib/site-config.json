@@ -278,6 +278,17 @@
       "routeArchetype": "tool",
       "publicExposure": true,
       "lastModified": "2026-12-22"
+    },
+    {
+      "path": "/accuracy/",
+      "contentKey": "accuracy",
+      "role": "tool_variant",
+      "title": "Key Detection Accuracy – Check Any Read on Your Own File",
+      "description": "Check how accurate a key or BPM read is on your own file: confidence score, candidate keys, a tap-tempo check and full-track analysis, all in your browser.",
+      "index": true,
+      "navLabel": "Accuracy",
+      "lastModified": "2026-12-22",
+      "canonical": "/accuracy/"
     }
   ],
   "nav": [
@@ -292,6 +303,10 @@
     {
       "label": "Batch Analyzer",
       "href": "/batch-analyzer/"
+    },
+    {
+      "label": "Accuracy",
+      "href": "/accuracy/"
     }
   ],
   "navGroups": [
@@ -309,6 +324,10 @@
         {
           "label": "Batch Analyzer",
           "href": "/batch-analyzer/"
+        },
+        {
+          "label": "Accuracy",
+          "href": "/accuracy/"
         }
       ]
     }

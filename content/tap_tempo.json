@@ -75,7 +75,7 @@
     },
     {
       "question": "Is tapping as accurate as analyzing the audio file?",
-      "answer": "A steady hand gets within a beat per minute or so, which is fine for beatmatching and practice. A file analysis measures the waveform itself and also returns the key, the Camelot code and a confidence score, so for tagging a library the analyzer on the home page [the analyzer on the home page](/) is the stronger tool. Tapping wins when the sound is playing in the room."
+      "answer": "A steady hand gets within a beat per minute or so, which is fine for beatmatching and practice. A file analysis measures the waveform itself and also returns the key, the Camelot code and a confidence score, so for tagging a library the analyzer on the home page [the analyzer on the home page](/) is the stronger tool. Tapping wins when the sound is playing in the room. And to judge a key read before you tag it, [check key detection accuracy on your own file](/accuracy/)."
     },
     {
       "question": "Does the tap tempo cost anything?",

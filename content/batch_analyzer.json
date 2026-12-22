@@ -34,7 +34,7 @@
       "items": [
         {
           "title": "Free plan",
-          "body": "1 key and BPM detection per session, single file — the same read the home tool gives."
+          "body": "1 key and BPM detection per session, single file — the same read the home tool gives. Before you tag a whole batch from its reads, see [how accurate a key read is](/accuracy/) on one of your own tracks."
         },
         {
           "title": "Pro plan",
