@@ -21,7 +21,7 @@
         },
         {
           "title": "Payments",
-          "body": "Online checkout is not open yet, so no payment cookies are set today. Once checkout opens and you buy a Pro plan, the payment provider may set its own cookies during checkout to process the payment securely and detect fraud. We do not control those cookies; they follow the provider's own policy."
+          "body": "When you buy a Pro plan, the payment provider may set its own cookies during checkout to process the payment securely and detect fraud. We do not control those cookies; they follow the provider's own policy."
         }
       ]
     },

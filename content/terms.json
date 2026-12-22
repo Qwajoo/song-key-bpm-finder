@@ -18,7 +18,7 @@
     {
       "id": "subscriptions",
       "title": "Subscriptions and payment",
-      "body": "Paid plans are offered at the prices shown on the [pricing page](/pricing/). Online checkout is being prepared and will open shortly; until it opens, no payment is taken and no paid account is provisioned. Once you have a paid plan, the Manage billing link on the pricing page opens your billing portal at our payment provider, where you can cancel or change your plan; you keep access to the end of the paid period, and refunds follow the [refund policy](/refund/). Pro Lifetime is a one-time purchase and never renews."
+      "body": "Paid plans are offered at the prices shown on the [pricing page](/pricing/). Checkout runs through our payment provider's secure hosted page, and your card details go to the provider, never to this site. Once you have a paid plan, the Manage billing link on the pricing page opens your billing portal at our payment provider, where you can cancel or change your plan; you keep access to the end of the paid period, and refunds follow the [refund policy](/refund/). Pro Lifetime is a one-time purchase and never renews."
     },
     {
       "id": "acceptable-use",
