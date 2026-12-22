@@ -1174,6 +1174,7 @@
   ],
   "footerNote": "Song Key BPM Finder is an independent site run by its owner, not affiliated with any DJ software or streaming brand. Detection runs in your browser; your audio never reaches a server.",
   "attribution": false,
+  "contactEmail": "hello@songkeyandbpmfinder.com",
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
