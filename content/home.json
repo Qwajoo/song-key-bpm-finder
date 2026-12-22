@@ -1,0 +1,200 @@
+{
+  "title": "Song Key & BPM Finder – Free Online Key and BPM Analyzer",
+  "description": "Find any song's key, Camelot code and BPM free in your browser. Full-track analysis with a confidence score, and your file never uploads.",
+  "h1": "Song Key & BPM Finder",
+  "heroText": "Drop in an audio file and this song key & BPM finder reads its musical key, Camelot code and tempo in seconds — analysed on your device, not a server. Your file never uploads, no sign-up is needed, and every result comes with a confidence score so you know when to trust it and when to double-check by ear.",
+  "ctas": [
+    {
+      "label": "Change the key or tempo of a track",
+      "href": "/pitch-bpm-changer/",
+      "primary": true
+    },
+    {
+      "label": "Tap a tempo instead",
+      "href": "/tap-tempo/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "worked-example",
+      "title": "A worked example: one read, end to end",
+      "body": "Here is what a full read looks like on a typical electronic track, from drop to decision. The analyzer names the file it read, then gives you every number in one block.",
+      "steps": [
+        {
+          "title": "Pick a song and drop it in",
+          "body": "Drag an MP3 onto the analyzer, or click to pick a file. The browser decodes it locally; no upload request is ever made, which is also why there is no queue to wait in."
+        },
+        {
+          "title": "Read the result block",
+          "body": "The read returns the key (C major in this example), its Camelot code (8B), the relative key (A minor), the tempo in BPM (128), a confidence score, and the neighbouring keys that mix well: 7B, 8A and 9B."
+        },
+        {
+          "title": "Check it by ear",
+          "body": "When confidence is mid or low, hum the tonic the tool names, then its relative key. If one of the two feels like home, the answer is settled even when the major/minor split was close."
+        },
+        {
+          "title": "Use it",
+          "body": "Found 8B? Your next track should sit at 7B, 8A or 9B on the Camelot wheel. Or hand the key and tempo straight to the pitch and BPM changer to match another track."
+        }
+      ]
+    },
+    {
+      "id": "how-it-reads",
+      "title": "How the key and BPM detection works",
+      "body": "The analysis weighs evidence across the whole track, not a sample of it. Some free tools read only the first 90 seconds [MixMasterAI](https://www.mixmasterai.co/key-bpm-finder), as of 21 Dec 2026 — this one builds a chroma profile from the entire song, so an intro or outro that sits in a different key cannot fool it.",
+      "items": [
+        {
+          "title": "Chroma profile",
+          "body": "A summary of which of the twelve pitch classes the song leans on, tracked across the full duration. BPM detection runs on the same local decode, so one pass gives both answers."
+        },
+        {
+          "title": "Matched against 24 keys",
+          "body": "The profile is matched against the twelve major and twelve minor keys. The best match is shown with its Camelot code; the runners-up appear as candidate keys when the evidence is split."
+        },
+        {
+          "title": "Confidence score",
+          "body": "High means the read is settled. Mid means spend ten seconds checking by ear. Low is normal on sparse arrangements or heavy remixes — the tool tells you instead of hiding it."
+        },
+        {
+          "title": "Never uploaded",
+          "body": "Everything runs in your browser tab on your own device. Nothing about your music reaches a server, which is stated plainly in the privacy policy [privacy policy](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "supported-formats",
+      "title": "Files this BPM detection reads",
+      "body": "The browser's own audio decoder does the reading, so the usual formats just work — no plugin, no install, no account.",
+      "items": [
+        {
+          "title": "Formats",
+          "body": "MP3, WAV, M4A, FLAC and OGG files decode and analyse in place."
+        },
+        {
+          "title": "Whole tracks",
+          "body": "Full-length files are fine: the profile covers the whole duration, and the result is the same track you mixed, not a preview."
+        },
+        {
+          "title": "Other tools here",
+          "body": "Prefer tapping? The tap tempo page measures a tempo from beats you tap [tap tempo](/tap-tempo/). Need the key or tempo to change rather than just read? Use the pitch and BPM changer [pitch and BPM changer](/pitch-bpm-changer/)."
+        }
+      ]
+    },
+    {
+      "id": "free-vs-pro",
+      "title": "Free vs Pro",
+      "body": "The core job is free: reading a track's key and BPM in your browser costs nothing and asks for no account. Pro sells the workflow around it.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "One full-track key and BPM analysis, the tap tempo, and pitch/BPM changes exported as MP3 up to 10 minutes per track."
+        },
+        {
+          "title": "Pro, $3.99 a month or $39 a year",
+          "body": "No ads, batch analysis of up to 50 files per run, CSV, Rekordbox and Serato export with ID3 tags written in, Camelot sorting and next-track picks, and lossless WAV export with no length cap."
+        },
+        {
+          "title": "Pro Lifetime, $49 once",
+          "body": "Everything in Pro, paid once, no renewal."
+        },
+        {
+          "title": "See the plans",
+          "body": "Full plan details live on the pricing page [pricing](/pricing/)."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Questions about the finder",
+      "body": "Short answers to the questions people ask before they trust a key and BPM read."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is a Camelot code?",
+      "answer": "A Camelot code is a number-and-letter label for a musical key, from 1 to 12 with an A for minor or B for major — 8B is C major. It was popularised by Mixed In Key [Mixed In Key](https://mixedinkey.com), read 21 Dec 2026, and it makes harmonic mixing mechanical: codes next to each other on the Camelot wheel (one number up or down, or the same number with the other letter) mix smoothly together."
+    },
+    {
+      "question": "What is a relative key?",
+      "answer": "The relative key is the key that shares all seven notes with another key: C major's relative is A minor. Because the two share their notes, a track in C major and a track in A minor sit close together on the wheel and usually mix cleanly. The result names the relative key so you have a second compatible choice without doing any music theory yourself."
+    },
+    {
+      "question": "Does my file get uploaded anywhere?",
+      "answer": "No. The analysis runs entirely in your browser: the file is decoded and measured on your own device, and no copy of your music is sent to any server. That is also why the tool needs no sign-up and works fine on a phone. Questions about how data is handled go through the contact form [contact form](/contact/)."
+    },
+    {
+      "question": "What does a low confidence score mean?",
+      "answer": "It means the evidence in the audio was split, so the tool shows its best guess plus the runner-up keys worth checking. It is common on sparse piano or vocal material, live recordings, and heavy remixes where the original key is processed beyond recognition. Read the result as a shortlist and settle it in ten seconds by humming the two named keys."
+    },
+    {
+      "question": "Can it find the key of any song?",
+      "answer": "It reads the key and tempo out of the audio itself, so it works on anything you have as a file: released tracks, self-produced music, and AI-generated songs that carry no tags at all. It does not look songs up by title — a search by track name is a different kind of tool. What it cannot do is guarantee one right answer on material with no clear tonal centre; the confidence score is honest about that."
+    },
+    {
+      "question": "Is the key and BPM finder really free?",
+      "answer": "The core read is free with no account: one full-track analysis, every field in the result, nothing held back as a teaser. The paid plan is about volume and workflow — batch analysis of up to 50 files, DJ-software exports, ID3 tagging and lossless WAV — not about unlocking the basic answer. Details and prices are on the pricing page [pricing page](/pricing/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Song Key BPM Finder",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web",
+        "description": "Free browser-based song key and BPM analyzer: full-track key, Camelot code, tempo and confidence score, with the file never uploaded.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro",
+            "price": "3.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro Lifetime",
+            "price": "49",
+            "priceCurrency": "USD"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is a Camelot code?"
+          },
+          {
+            "@type": "Question",
+            "name": "What is a relative key?"
+          },
+          {
+            "@type": "Question",
+            "name": "Does my file get uploaded anywhere?"
+          },
+          {
+            "@type": "Question",
+            "name": "What does a low confidence score mean?"
+          },
+          {
+            "@type": "Question",
+            "name": "Can it find the key of any song?"
+          },
+          {
+            "@type": "Question",
+            "name": "Is the key and BPM finder really free?"
+          }
+        ]
+      }
+    ]
+  }
+}

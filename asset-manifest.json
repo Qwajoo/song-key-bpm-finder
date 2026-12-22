@@ -1,0 +1,13 @@
+{
+  "available": [
+    "/images/entities/pro-monthly.svg",
+    "/images/entities/pro-yearly.svg",
+    "/images/entities/pro-lifetime.svg",
+    "/images/entities/cmp-batch.svg",
+    "/images/entities/cmp-export.svg",
+    "/images/entities/cmp-camelot.svg",
+    "/images/entities/cmp-wav.svg",
+    "/images/entities/cmp-ads.svg"
+  ],
+  "missing": []
+}

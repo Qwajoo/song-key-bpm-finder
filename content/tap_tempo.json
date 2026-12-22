@@ -1,0 +1,97 @@
+{
+  "title": "Tap Tempo – Find Any Song's BPM by Tapping, Free Online",
+  "description": "Tap along to the beat and read the tempo in BPM instantly. Free online tap tempo with tap history, no sign-up, running entirely in your browser.",
+  "h1": "Tap Tempo",
+  "heroText": "Tap this tool in time with the music and it reads the tempo back in BPM, with your tap history kept so you can judge how steady the beat is. It runs in your browser, needs no account, and costs nothing — a tap tempo for DJs, producers, dancers and anyone timing a workout.",
+  "ctas": [
+    {
+      "label": "Measure the tempo of an audio file",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Change a track's key or tempo",
+      "href": "/pitch-bpm-changer/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-to",
+      "title": "How to find a tempo by tapping",
+      "body": "A tempo lives in the beat, and you already know where the beat is. Tapping turns that knowledge into a number in under ten seconds.",
+      "steps": [
+        {
+          "title": "Play the track",
+          "body": "Start the song anywhere a steady beat is clear — a chorus usually taps easier than an intro. Headphones help, but speakers are fine."
+        },
+        {
+          "title": "Tap with the beat",
+          "body": "Tap the button, or press a keyboard key, once on every beat. The first tap starts the count; the tool averages from the first few taps and refines as you continue."
+        },
+        {
+          "title": "Give it at least four taps",
+          "body": "One or two taps cannot separate 90 BPM from 180. Four to eight steady taps lock in the tempo; the tap history shows each interval so you can see if one tap landed early."
+        },
+        {
+          "title": "Reset and re-check",
+          "body": "Restart the count and tap the same passage again. When two runs agree, the BPM detection result is one you can trust."
+        }
+      ]
+    },
+    {
+      "id": "why-tap",
+      "title": "What the number is for",
+      "body": "BPM — beats per minute — is the number every DJ tool, drum machine and metronome speaks. Tapping gives it to you for anything playing out loud.",
+      "items": [
+        {
+          "title": "Matching and beatmatching",
+          "body": "Know a track sits at 124 BPM and you know how far to bend the next one to mix into it."
+        },
+        {
+          "title": "Practice and rehearsal",
+          "body": "Set a metronome or drum machine to the tempo you tapped and play along at the real speed."
+        },
+        {
+          "title": "Workouts and choreography",
+          "body": "Build a playlist around one tempo band, or check a routine's counting speed before you commit to it."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Tap tempo questions",
+      "body": "Short answers to the questions tappers ask about the number they get."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How many taps do I need for an accurate BPM?",
+      "answer": "Four taps give a rough reading; eight to sixteen steady taps give a dependable one. Accuracy comes from tapping exactly on the beat, not from tapping for a long time. If the number sits between two common values, such as 125 against 126, either is close enough for mixing — and a second run that agrees confirms it."
+    },
+    {
+      "question": "Why did I get double or half the tempo I expected?",
+      "answer": "Tempo is heard at different levels: you may tap the beat while the song's hats play twice as fast, or half as fast. A read of 85 on a house track is really 170; a read of 190 on a hip-hop track is really 95. Both describe the same music. Tap the level you feel, then halve or double to the range you need."
+    },
+    {
+      "question": "Is tapping as accurate as analyzing the audio file?",
+      "answer": "A steady hand gets within a beat per minute or so, which is fine for beatmatching and practice. A file analysis measures the waveform itself and also returns the key, the Camelot code and a confidence score, so for tagging a library the analyzer on the home page [the analyzer on the home page](/) is the stronger tool. Tapping wins when the sound is playing in the room."
+    },
+    {
+      "question": "Does the tap tempo cost anything?",
+      "answer": "No. It is free, with no sign-up and nothing uploaded — the taps never leave your browser. If you later want batch analysis of many files or lossless WAV exports, those are what the Pro plan sells [Pro plan](/pricing/), and problems or suggestions go through the contact form [contact form](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Song Key BPM Finder – Tap Tempo",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web",
+        "description": "Free online tap tempo: tap along to a beat and read the tempo in BPM, with tap history, in your browser."
+      }
+    ]
+  }
+}

@@ -1,0 +1,467 @@
+{
+ "collection": "keys",
+ "observedAt": "2026-12-21T21:58:38.702Z",
+ "recordCount": 49,
+ "records": [
+  {
+   "name": "C major",
+   "fields": {
+    "camelot-code": "8B",
+    "relative-minor": "A minor",
+    "relative-minor-camelot": "8A",
+    "notes-shared": "C major and A minor use the same seven notes",
+    "neighbour-keys": "7B, 8A and 9B mix well",
+    "mixing-rule": "Codes next to each other on the Camelot wheel mix smoothly",
+    "camelot": "8B"
+   },
+   "sourceUrl": "https://key-finder.net/"
+  },
+  {
+   "name": "A minor",
+   "fields": {
+    "camelot-code": "8A",
+    "relative-major": "C major",
+    "relative-major-camelot": "8B",
+    "notes-shared": "C major and A minor use the same seven notes",
+    "reported-when": "a song that leans on A is reported as A minor even though its notes would also fit C major",
+    "mixing-rule": "Codes next to each other on the Camelot wheel mix smoothly"
+   },
+   "sourceUrl": "https://key-finder.net/"
+  },
+  {
+   "name": "G major",
+   "fields": {
+    "camelot-code": "9B",
+    "relative-minor": "E minor",
+    "relative-minor-camelot": "9A",
+    "mixing-rule": "Codes next to each other on the Camelot wheel mix smoothly",
+    "camelot": "9B"
+   },
+   "sourceUrl": "https://key-finder.net/"
+  },
+  {
+   "name": "E minor",
+   "fields": {
+    "camelot-code": "9A",
+    "relative-major": "G major",
+    "relative-major-camelot": "9B",
+    "mixing-rule": "Codes next to each other on the Camelot wheel mix smoothly"
+   },
+   "sourceUrl": "https://key-finder.net/"
+  },
+  {
+   "name": "F major",
+   "fields": {
+    "camelot-code": "7B",
+    "relative-minor": "D minor",
+    "relative-minor-camelot": "7A",
+    "mixing-rule": "Codes next to each other on the Camelot wheel mix smoothly",
+    "camelot": "7B"
+   },
+   "sourceUrl": "https://key-finder.net/"
+  },
+  {
+   "name": "D minor",
+   "fields": {
+    "camelot-code": "7A",
+    "relative-major": "F major",
+    "relative-major-camelot": "7B",
+    "mixing-rule": "Codes next to each other on the Camelot wheel mix smoothly"
+   },
+   "sourceUrl": "https://key-finder.net/"
+  },
+  {
+   "name": "D major",
+   "fields": {
+    "camelot-code": "10B",
+    "relative-minor": "B minor",
+    "relative-minor-camelot": "10A",
+    "mixing-rule": "Codes next to each other on the Camelot wheel mix smoothly",
+    "camelot": "10B"
+   },
+   "sourceUrl": "https://key-finder.net/"
+  },
+  {
+   "name": "B minor",
+   "fields": {
+    "camelot-code": "10A",
+    "relative-major": "D major",
+    "relative-major-camelot": "10B",
+    "mixing-rule": "Codes next to each other on the Camelot wheel mix smoothly",
+    "open-key-code": "8m",
+    "confidence-in-sample-read": "Low"
+   },
+   "sourceUrl": "https://key-finder.net/"
+  },
+  {
+   "name": "B major",
+   "fields": {
+    "camelot-code": "1B",
+    "open-key-code": "6d",
+    "confidence-in-sample-read": "Low"
+   },
+   "sourceUrl": "https://tomidi.org/key-finder"
+  },
+  {
+   "name": "MP3",
+   "fields": {
+    "typical-source": "Downloads, most DAW bounce presets",
+    "note": "Decoded locally by the browser"
+   },
+   "sourceUrl": "https://key-finder.net/"
+  },
+  {
+   "name": "WAV",
+   "fields": {
+    "typical-source": "Studio exports and stems",
+    "note": "Largest files; still under the 100 MB cap for full songs"
+   },
+   "sourceUrl": "https://key-finder.net/"
+  },
+  {
+   "name": "FLAC",
+   "fields": {
+    "typical-source": "Lossless libraries",
+    "note": "Lossless gives the cleanest chroma evidence"
+   },
+   "sourceUrl": "https://key-finder.net/"
+  },
+  {
+   "name": "M4A / AAC",
+   "fields": {
+    "typical-source": "Phone recordings, streaming rips you own",
+    "note": "Handled like MP3"
+   },
+   "sourceUrl": "https://key-finder.net/"
+  },
+  {
+   "name": "OGG",
+   "fields": {
+    "typical-source": "Open-format exports",
+    "note": "Handled like MP3"
+   },
+   "sourceUrl": "https://key-finder.net/"
+  },
+  {
+   "name": "Speed",
+   "fields": {
+    "this-site-tomidi-key-finder": "ToMIDI key finder Seconds per song, many at once",
+    "by-ear": "By ear A minute or more per song",
+    "key-signature": "Key signature Instant, if you have the score"
+   },
+   "sourceUrl": "https://tomidi.org/key-finder"
+  },
+  {
+   "name": "Skill needed",
+   "fields": {
+    "this-site-tomidi-key-finder": "ToMIDI key finder None",
+    "by-ear": "By ear Some ear training",
+    "key-signature": "Key signature Reading music"
+   },
+   "sourceUrl": "https://tomidi.org/key-finder"
+  },
+  {
+   "name": "Major or relative minor",
+   "fields": {
+    "this-site-tomidi-key-finder": "ToMIDI key finder Scores both and shows the runner-up",
+    "by-ear": "By ear Decided by the home chord",
+    "key-signature": "Key signature Same signature for both; check the last chord"
+   },
+   "sourceUrl": "https://tomidi.org/key-finder"
+  },
+  {
+   "name": "Modal music",
+   "fields": {
+    "this-site-tomidi-key-finder": "ToMIDI key finder Nearest major or minor key",
+    "by-ear": "By ear Can name the mode",
+    "key-signature": "Key signature Signature plus the home note"
+   },
+   "sourceUrl": "https://tomidi.org/key-finder"
+  },
+  {
+   "name": "Key changes",
+   "fields": {
+    "this-site-tomidi-key-finder": "ToMIDI key finder A key per section in songs over a minute",
+    "by-ear": "By ear Hears every change",
+    "key-signature": "Key signature A new signature where it is written"
+   },
+   "sourceUrl": "https://tomidi.org/key-finder"
+  },
+  {
+   "name": "Camelot code",
+   "fields": {
+    "this-site-tomidi-key-finder": "ToMIDI key finder Yes",
+    "by-ear": "By ear Convert by hand",
+    "key-signature": "Key signature Convert by hand"
+   },
+   "sourceUrl": "https://tomidi.org/key-finder"
+  },
+  {
+   "name": "Best for",
+   "fields": {
+    "this-site-tomidi-key-finder": "ToMIDI key finder DJ crates, sample packs, quick answers",
+    "by-ear": "By ear Learning, jamming, settling close calls",
+    "key-signature": "Key signature Players reading from the page"
+   },
+   "sourceUrl": "https://tomidi.org/key-finder"
+  },
+  {
+   "name": "01 Voice or humming",
+   "fields": {
+    "what-to-expect": "Works well",
+    "tip": "Hum one clear note at a time in a quiet room. Slides and vibrato can split into extra notes. More in Voice to MIDI ."
+   },
+   "sourceUrl": "https://tomidi.org/"
+  },
+  {
+   "name": "02 Solo melody instrument",
+   "fields": {
+    "what-to-expect": "Works well",
+    "tip": "Flute, violin, sax or a lead synth with little reverb. A close mic reads cleaner than a room mic."
+   },
+   "sourceUrl": "https://tomidi.org/"
+  },
+  {
+   "name": "03 Solo piano",
+   "fields": {
+    "what-to-expect": "Good, check chords",
+    "tip": "Most notes come through; heavy sustain pedal can blur chords and add short ghost notes. More in piano audio to MIDI ."
+   },
+   "sourceUrl": "https://tomidi.org/"
+  },
+  {
+   "name": "04 Guitar chords",
+   "fields": {
+    "what-to-expect": "Approximate",
+    "tip": "Single notes read cleaner than strums. For tabs, try the guitar tab generator ."
+   },
+   "sourceUrl": "https://tomidi.org/"
+  },
+  {
+   "name": "05 Full band mix",
+   "fields": {
+    "what-to-expect": "Rough",
+    "tip": "Overlapping parts add extra notes. Convert one isolated part at a time, or split the mix first with the Stems + multitrack mode."
+   },
+   "sourceUrl": "https://tomidi.org/"
+  },
+  {
+   "name": "06 Drums",
+   "fields": {
+    "what-to-expect": "Not supported",
+    "tip": "Basic Pitch hears pitched notes, so audio to MIDI drums come out as random notes. Use your DAW's drum tool instead, such as Ableton Live's Convert Drums to New MIDI Track."
+   },
+   "sourceUrl": "https://tomidi.org/"
+  },
+  {
+   "name": "Free use",
+   "fields": {
+    "this-site-tomidi": "Free to try; files up to 300 MB, first 10 minutes analysed; downloads need an account (see Pricing)",
+    "basic-pitch-web-demo": "Free and open source",
+    "melodyne-5": "No free tier; 30 day trial, editions from $99",
+    "anthemscore": "Trial: first 30 seconds of each song; desktop from $29",
+    "klangio": "Unlimited 20 second demos; Studio Pro $19.99 a month"
+   },
+   "sourceUrl": "https://tomidi.org/"
+  },
+  {
+   "name": "Where it runs",
+   "fields": {
+    "this-site-tomidi": "In your browser, on your device",
+    "basic-pitch-web-demo": "In your browser, audio stays on your machine",
+    "melodyne-5": "Desktop app or DAW plug-in, macOS and Windows",
+    "anthemscore": "Desktop app (Windows, Mac, Linux) or AnthemScore Web",
+    "klangio": "Web app; also a DAW plugin"
+   },
+   "sourceUrl": "https://tomidi.org/"
+  },
+  {
+   "name": "Sign-in needed",
+   "fields": {
+    "this-site-tomidi": "Not to convert; downloads need an account",
+    "basic-pitch-web-demo": "No",
+    "melodyne-5": "Online registration to activate",
+    "anthemscore": "Desktop: activation key; Web: account",
+    "klangio": "Not for demos; account for paid plans"
+   },
+   "sourceUrl": "https://tomidi.org/"
+  },
+  {
+   "name": "Exports",
+   "fields": {
+    "this-site-tomidi": "MIDI (quantized or as played), MusicXML, PDF (print), PNG, SVG",
+    "basic-pitch-web-demo": "MIDI",
+    "melodyne-5": "MIDI in assistant, editor and studio",
+    "anthemscore": "PDF in Lite; MIDI and MusicXML from Professional ($39)",
+    "klangio": "PDF free; MIDI, MusicXML and Guitar Pro on paid plans"
+   },
+   "sourceUrl": "https://tomidi.org/"
+  },
+  {
+   "name": "Editing",
+   "fields": {
+    "this-site-tomidi": "Note edits with undo, quantize, snap to key, tempo, meter, instrument presets",
+    "basic-pitch-web-demo": "Detection sliders only",
+    "melodyne-5": "Deep pitch and timing edits of the audio",
+    "anthemscore": "Note and score editing in Professional",
+    "klangio": "Score editor from Studio Pro"
+   },
+   "sourceUrl": "https://tomidi.org/"
+  },
+  {
+   "name": "Sheet music",
+   "fields": {
+    "this-site-tomidi": "Yes, a score view in every result",
+    "basic-pitch-web-demo": "No",
+    "melodyne-5": "No",
+    "anthemscore": "Yes",
+    "klangio": "Yes"
+   },
+   "sourceUrl": "https://tomidi.org/"
+  },
+  {
+   "name": "Browser tools: player, editor, MIDI to MP3 and WAV, key, BPM, chords, transpose",
+   "fields": {
+    "no-account": "Free to use; sign up to download",
+    "free-account": "Free to use; downloads with any purchase",
+    "pro-or-premium": "Unlimited, downloads included"
+   },
+   "sourceUrl": "https://tomidi.org/pricing"
+  },
+  {
+   "name": "Fast transcription in your browser",
+   "fields": {
+    "no-account": "Files up to 10 min",
+    "free-account": "Files up to 10 min",
+    "pro-or-premium": "Files up to 10 min"
+   },
+   "sourceUrl": "https://tomidi.org/pricing"
+  },
+  {
+   "name": "Fast .mid export",
+   "fields": {
+    "no-account": "Full result; sign up to download",
+    "free-account": "Full result; downloads with any purchase",
+    "pro-or-premium": "Unlimited downloads, every format"
+   },
+   "sourceUrl": "https://tomidi.org/pricing"
+  },
+  {
+   "name": "Fast sheet music export",
+   "fields": {
+    "no-account": "Full result; sign up to download",
+    "free-account": "Full result; downloads with any purchase",
+    "pro-or-premium": "Unlimited clean PDF and MusicXML"
+   },
+   "sourceUrl": "https://tomidi.org/pricing"
+  },
+  {
+   "name": "Tabs from audio",
+   "fields": {
+    "no-account": "30-second preview",
+    "free-account": "30-second preview",
+    "pro-or-premium": "Full tabs, from 1 credit a minute"
+   },
+   "sourceUrl": "https://tomidi.org/pricing"
+  },
+  {
+   "name": "HQ transcription",
+   "fields": {
+    "no-account": "Not included",
+    "free-account": "Not included",
+    "pro-or-premium": "1 credit a minute"
+   },
+   "sourceUrl": "https://tomidi.org/pricing"
+  },
+  {
+   "name": "Stem separation, MIDI per instrument",
+   "fields": {
+    "no-account": "Not included",
+    "free-account": "Not included",
+    "pro-or-premium": "2 credits a minute; one multitrack file on Premium"
+   },
+   "sourceUrl": "https://tomidi.org/pricing"
+  },
+  {
+   "name": "Score scanning",
+   "fields": {
+    "no-account": "Not included",
+    "free-account": "Not included",
+    "pro-or-premium": "5 credits a page"
+   },
+   "sourceUrl": "https://tomidi.org/pricing"
+  },
+  {
+   "name": "YouTube links",
+   "fields": {
+    "no-account": "Not included",
+    "free-account": "Not included",
+    "pro-or-premium": "1 credit a minute"
+   },
+   "sourceUrl": "https://tomidi.org/pricing"
+  },
+  {
+   "name": "Longest file for HQ jobs",
+   "fields": {
+    "no-account": "Not included",
+    "free-account": "Not included",
+    "pro-or-premium": "Pro 30 min, Premium 30 min"
+   },
+   "sourceUrl": "https://tomidi.org/pricing"
+  },
+  {
+   "name": "Saved results",
+   "fields": {
+    "no-account": "On your device only",
+    "free-account": "7 days",
+    "pro-or-premium": "Pro 90 days, Premium 90 days"
+   },
+   "sourceUrl": "https://tomidi.org/pricing"
+  },
+  {
+   "name": "Billing",
+   "fields": {
+    "pro": "Monthly or yearly",
+    "studio": "Monthly or yearly",
+    "studio-pass": "One-time, 30 days"
+   },
+   "sourceUrl": "https://key-finder.net/pricing/"
+  },
+  {
+   "name": "Max batch files",
+   "fields": {
+    "pro": "50",
+    "studio": "200",
+    "studio-pass": "200"
+   },
+   "sourceUrl": "https://key-finder.net/pricing/"
+  },
+  {
+   "name": "Exports per month",
+   "fields": {
+    "pro": "200",
+    "studio": "1,000",
+    "studio-pass": "1,000"
+   },
+   "sourceUrl": "https://key-finder.net/pricing/"
+  },
+  {
+   "name": "Accuracy passes",
+   "fields": {
+    "pro": "2",
+    "studio": "4",
+    "studio-pass": "4"
+   },
+   "sourceUrl": "https://key-finder.net/pricing/"
+  },
+  {
+   "name": "Renews",
+   "fields": {
+    "pro": "Yes",
+    "studio": "Yes",
+    "studio-pass": "No"
+   },
+   "sourceUrl": "https://key-finder.net/pricing/"
+  }
+ ]
+}
