@@ -36,6 +36,7 @@
 
 import { createContext, useContext, useEffect, useId, useLayoutEffect, useReducer, useRef, useState } from "react";
 import type { CSSProperties, KeyboardEvent as ReactKeyboardEvent, ReactNode, RefObject } from "react";
+import { CHECKOUT_OPEN } from "@/lib/checkout-flag";
 
 export type PaywallMoment = "wait" | "limit" | "result" | "export" | "return";
 
@@ -218,6 +219,12 @@ function Title({ level, id, children }: { level: HeadingLevel; id: string; child
 }
 
 function Checkout({ moment, offer, marks }: { moment: PaywallMoment; offer: PaywallOffer; marks: Marks }) {
+  // Checkout is not open yet (lib/checkout-flag.ts): no checkout link, a coming-soon notice instead.
+  if (!CHECKOUT_OPEN) {
+    return (
+      <p style={look.terms}>Pro is coming soon — online checkout is not open yet, no charge until it opens.</p>
+    );
+  }
   return (
     <>
       <a href={offer.href} rel="nofollow" {...ctaMarks(moment, offer, marks)} style={look.button}>{offer.button}</a>

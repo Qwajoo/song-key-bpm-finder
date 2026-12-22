@@ -928,4 +928,7 @@ p.kb-readout {
 .kb-contact-status { margin: 0.2rem 0 0; min-height: 1.3em; font-size: 0.9375rem; }
 .kb-contact-status:empty { display: none; }
 a.ss-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0.65rem 1.3rem; text-decoration: none; font-weight: 600; }
+/* A plan action while checkout is closed (lib/checkout-flag.ts): same footprint as a.ss-primary, but quiet and
+   clearly not clickable — muted text, hairline border, no hover or pointer. */
+.kb-soon { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0.65rem 1.3rem; border: 1px solid var(--line); border-radius: var(--radius-control, var(--radius)); background: transparent; color: var(--muted); font-weight: 600; cursor: default; }
 @media (max-width: 640px) { .kb-contact-form .ss-primary { inline-size: 100%; } }

@@ -4,6 +4,7 @@ import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { AdSlot } from "@/components/site/AdSlot";
 import { KeyBpmFinder } from "@/components/native/KeyBpmFinder";
 import { uiStringsFor } from "@/lib/ui-strings";
+import { CHECKOUT_SOON_NOTE } from "@/lib/checkout-flag";
 import { pageLastUpdated } from "@/lib/content";
 import type { PageSection } from "@/lib/content";
 import type { NativeRouteProps } from "@/components/native/registry";
@@ -113,6 +114,7 @@ export function HomePage({ content, config }: NativeRouteProps) {
                 );
               })}
             </Plans>
+            <p className="kb-plan-more">{CHECKOUT_SOON_NOTE}</p>
             {side.items?.[3] ? (
               <p className="kb-plan-more">
                 <strong>{inline(side.items[3].title)}</strong> {inline(side.items[3].body)}

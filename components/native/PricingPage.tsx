@@ -1,17 +1,27 @@
 // Pricing: the conventional pricing page — plans side by side with the
 // monthly/yearly switch, the two contract tables with their check dates,
 // billing questions, and the close back to the free tool. Each paid tier's
-// call to action is its checkout link (/api/pay/checkout?plan=…): the Plans
-// switch only changes which billing set is visible, both stay in the HTML.
+// action is its checkout link (/api/pay/checkout?plan=…) only while
+// CHECKOUT_OPEN is true (lib/checkout-flag.ts); while checkout is closed it
+// is a muted coming-soon label and no /api/pay link renders on the page.
 import { Closing, Faq, PlanCard, Plans, Section } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import type { PageSection, PageTable } from "@/lib/content";
+import { CHECKOUT_OPEN, CHECKOUT_SOON_NOTE, checkoutSoonLabel } from "@/lib/checkout-flag";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { SampleExport } from "./SampleExport";
 import { linkedText } from "@/components/site/linked";
 import type { NativeRouteProps } from "./registry";
 
-function checkoutLink(tier: string, label: string) {
+function planAction(tier: string, plan: string, label: string) {
+  // Checkout is not open yet: a muted, non-clickable coming-soon label instead of a checkout link.
+  if (!CHECKOUT_OPEN) {
+    return (
+      <button type="button" disabled className="kb-soon">
+        {checkoutSoonLabel(plan)}
+      </button>
+    );
+  }
   return (
     <a
       className="ss-primary"
@@ -100,7 +110,7 @@ export function PricingPage({ content, config }: NativeRouteProps) {
                       period={ui.pricing.proPeriodMonth}
                       terms={ui.pricing.proTermsMonthly}
                       features={ui.pricing.proFeatures}
-                      action={checkoutLink("pro", "Get Pro — $3.99/month")}
+                      action={planAction("pro", "Get Pro", "Get Pro — $3.99/month")}
                     />
                     <PlanCard
                       featured
@@ -110,7 +120,7 @@ export function PricingPage({ content, config }: NativeRouteProps) {
                       period={ui.pricing.proPeriodMonth}
                       terms={ui.pricing.proTermsYearly}
                       features={ui.pricing.yearlyFeatures}
-                      action={checkoutLink("pro-annual", "Get Pro — $39/year")}
+                      action={planAction("pro-annual", "Get Pro", "Get Pro — $39/year")}
                     />
                     <PlanCard
                       name={section.items?.[3]?.title ?? "Pro Lifetime"}
@@ -118,19 +128,25 @@ export function PricingPage({ content, config }: NativeRouteProps) {
                       period={ui.pricing.periodOnce}
                       terms={ui.pricing.proTermsLifetime}
                       features={ui.pricing.lifetimeFeatures}
-                      action={checkoutLink("pro-lifetime", "Get Lifetime — $49 once")}
+                      action={planAction("pro-lifetime", "Get Lifetime", "Get Lifetime — $49 once")}
                     />
                   </Plans>
                   <p className="kb-plan-more" id="billing">
-                    Already on Pro?{" "}
-                    <a
-                      href="/api/pay/portal"
-                      data-shipsite-billing-portal
-                      data-shipsite-moment="page"
-                      rel="nofollow"
-                    >
-                      Manage billing — cancel or change your plan
-                    </a>
+                    {CHECKOUT_OPEN ? (
+                      <>
+                        Already on Pro?{" "}
+                        <a
+                          href="/api/pay/portal"
+                          data-shipsite-billing-portal
+                          data-shipsite-moment="page"
+                          rel="nofollow"
+                        >
+                          Manage billing — cancel or change your plan
+                        </a>
+                      </>
+                    ) : (
+                      CHECKOUT_SOON_NOTE
+                    )}
                   </p>
                   {section.table ? <DataTable table={section.table} checkedLabel={ui.doc.checked} /> : null}
                 </Section>

@@ -10,17 +10,17 @@
       "primary": true
     },
     {
-      "label": "Get Pro monthly",
+      "label": "See Pro plans — coming soon",
       "href": "/pricing/",
       "primary": false
     },
     {
-      "label": "Get Pro yearly",
+      "label": "See Pro yearly pricing — coming soon",
       "href": "/pricing/",
       "primary": false
     },
     {
-      "label": "Get Pro Lifetime",
+      "label": "See Pro Lifetime pricing — coming soon",
       "href": "/pricing/",
       "primary": false
     }
@@ -154,13 +154,13 @@
     {
       "id": "faq",
       "title": "Billing questions",
-      "body": "How billing, cancelling and refunds work, answered below the plans. If a result from the tool looks wrong or a feature you need is missing, that is a message for the contact page, not billing."
+      "body": "How billing, cancelling and refunds will work once online checkout opens, answered below the plans. Online checkout is not open yet — nothing is charged. If a result from the tool looks wrong or a feature you need is missing, that is a message for the contact page, not billing."
     }
   ],
   "faq": [
     {
       "question": "Can I cancel Pro?",
-      "answer": "Yes. Use the Manage billing link on this page — it opens your billing portal at our payment provider, where you can cancel or change your plan. You keep Pro until the end of the period you have already paid for. Pro Lifetime never renews, so there is nothing to cancel."
+      "answer": "Online checkout is not open yet, so there is nothing to cancel today — no plan can be charged. Once checkout opens: yes, use the Manage billing link on this page — it opens your billing portal at our payment provider, where you can cancel or change your plan. You keep Pro until the end of the period you have already paid for. Pro Lifetime never renews, so there is nothing to cancel."
     },
     {
       "question": "Do you offer refunds?",
@@ -168,7 +168,7 @@
     },
     {
       "question": "Which payment methods can I use?",
-      "answer": "Checkout runs through our payment provider's secure hosted page, so you can pay with the major credit and debit cards it supports in your country."
+      "answer": "Once online checkout opens, it will run through our payment provider's secure hosted page, so you will be able to pay with the major credit and debit cards it supports in your country. Checkout is not open yet — nothing is charged."
     },
     {
       "question": "Does the free plan expire?",
