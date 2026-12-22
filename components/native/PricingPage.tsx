@@ -100,7 +100,7 @@ export function PricingPage({ content, config }: NativeRouteProps) {
                       period={ui.pricing.proPeriodMonth}
                       terms={ui.pricing.proTermsMonthly}
                       features={ui.pricing.proFeatures}
-                      action={checkoutLink("pro_monthly", "Get Pro — $3.99/month")}
+                      action={checkoutLink("pro", "Get Pro — $3.99/month")}
                     />
                     <PlanCard
                       featured
@@ -110,7 +110,7 @@ export function PricingPage({ content, config }: NativeRouteProps) {
                       period={ui.pricing.proPeriodMonth}
                       terms={ui.pricing.proTermsYearly}
                       features={ui.pricing.yearlyFeatures}
-                      action={checkoutLink("pro_yearly", "Get Pro — $39/year")}
+                      action={checkoutLink("pro-annual", "Get Pro — $39/year")}
                     />
                     <PlanCard
                       name={section.items?.[3]?.title ?? "Pro Lifetime"}
@@ -118,7 +118,7 @@ export function PricingPage({ content, config }: NativeRouteProps) {
                       period={ui.pricing.periodOnce}
                       terms={ui.pricing.proTermsLifetime}
                       features={ui.pricing.lifetimeFeatures}
-                      action={checkoutLink("pro_lifetime", "Get Lifetime — $49 once")}
+                      action={checkoutLink("pro-lifetime", "Get Lifetime — $49 once")}
                     />
                   </Plans>
                   {section.table ? <DataTable table={section.table} checkedLabel={ui.doc.checked} /> : null}

@@ -11,10 +11,28 @@ import { verifyWebhook } from "@waffo/pancake-ts";
 import { json, rateLimit, getIp, isCrawler, newId, nowIso } from "./util.mjs";
 import { sessionUser } from "./auth.mjs";
 
-const PAID_PLANS = new Set(["pro_monthly", "pro_yearly", "pro_lifetime"]);
+const PAID_PLANS = new Set(["pro", "pro-annual", "pro-lifetime"]);
 const WAFFO_API = "https://api.waffo.ai";
 const PROJECT_TAG = "shipsite_project_id";
 const TIER_TAG = "shipsite_tier_id";
+
+/** Waffo's GraphQL returns metadata as a JSON string; REST answers and webhook events carry objects. */
+function parseTags(metadata) {
+  if (!metadata) return {};
+  if (typeof metadata === "string") {
+    try {
+      return JSON.parse(metadata) || {};
+    } catch {
+      return {};
+    }
+  }
+  return metadata;
+}
+
+/** The USD price of a product, in the shape GraphQL answers (prices[].priceInfo.amount). */
+function usdPrice(product) {
+  return (product?.prices || []).find((p) => String(p?.currency || "").toUpperCase() === "USD") || null;
+}
 
 // Limits per the backend contract's response_schema: batch / dj_exports /
 // wav_export are booleans, mp3_cap_minutes a number (0 = no cap, i.e. WAV
@@ -117,12 +135,12 @@ async function productsForProject(env) {
     env,
     `query($id: String!) {
       subscriptionProducts(storeId: $id, limit: 50) {
-        id name status metadata
-        prices { id amount currency period }
+        id name status billingPeriod metadata
+        prices { currency priceInfo { amount taxCategory } }
       }
       onetimeProducts(storeId: $id, limit: 50) {
         id name status metadata
-        prices { id amount currency }
+        prices { currency priceInfo { amount taxCategory } }
       }
     }`,
     { id: storeId }
@@ -130,7 +148,7 @@ async function productsForProject(env) {
   if (!data) return cached ? cached.map : {};
   const map = {};
   for (const product of [...(data.subscriptionProducts || []), ...(data.onetimeProducts || [])]) {
-    const tags = product?.metadata || {};
+    const tags = parseTags(product?.metadata);
     if (tags[PROJECT_TAG] !== env.SHIPSITE_PROJECT_ID) continue;
     const tier = tags[TIER_TAG];
     if (typeof tier === "string" && PAID_PLANS.has(tier)) map[tier] = product;
@@ -139,31 +157,35 @@ async function productsForProject(env) {
   return map;
 }
 
-/** Server-side read-back of the original checkout: session (or order) plus its bindings. */
-async function retrieveCheckout(env, sessionId, providerOrderId) {
-  if (sessionId) {
-    const session = await graphql(
-      env,
-      `query($id: String!) { checkoutSession(id: $id) { id status orderId metadata orderMetadata } }`,
-      { id: sessionId }
-    );
-    if (session?.checkoutSession?.id === sessionId) return session.checkoutSession;
-  }
-  if (providerOrderId) {
-    const order = await graphql(
-      env,
-      `query($id: String!) { order(id: $id) { id status metadata orderMetadata currency amount sessionId } }`,
-      { id: providerOrderId }
-    );
-    if (order?.order?.id === providerOrderId) return order.order;
-  }
-  return null;
+/**
+ * Server-side read-back of the original checkout: the provider order this
+ * store holds under the orderMerchantExternalId the checkout was created
+ * with (our ord_ id), subscription or one-time, with its metadata bindings.
+ * Waffo's GraphQL has no checkout-session object; the order is the record.
+ */
+async function retrieveCheckout(env, sessionId, orderId) {
+  const ext = orderId || sessionId;
+  if (!ext) return null;
+  const data = await graphql(
+    env,
+    `query($store: String!) {
+      sub: subscriptionOrders(storeId: $store, limit: 25) {
+        id status currency testMode orderMerchantExternalId metadata buyerEmail
+      }
+      one: onetimeOrders(storeId: $store, limit: 25) {
+        id status currency testMode orderMerchantExternalId metadata buyerEmail
+      }
+    }`,
+    { store: env.WAFFO_STORE_ID || "" }
+  );
+  const orders = [...(data?.sub || []), ...(data?.one || [])];
+  return orders.find((order) => String(order?.orderMerchantExternalId || "") === ext) || null;
 }
 
-/** Settled when the provider reports a paid/completed state (never a URL or email alone). */
+/** Settled when the provider reports a paid/active state (never a URL or email alone). */
 function checkoutSettled(session) {
   const status = String(session?.status || "").toLowerCase();
-  return ["completed", "complete", "paid", "succeeded", "success"].includes(status);
+  return ["completed", "complete", "paid", "succeeded", "success", "active", "trialing"].includes(status);
 }
 
 /**
@@ -227,8 +249,14 @@ export async function handlePay(request, env, url, path) {
       try {
         const map = await productsForProject(env);
         for (const [tier, product] of Object.entries(map || {})) {
-          const price = (product.prices || [])[0];
-          products[tier] = { productId: product.id, priceId: price?.id || null };
+          const price = usdPrice(product);
+          products[tier] = {
+            productId: product.id,
+            priceId: null,
+            amount: price?.priceInfo?.amount ?? null,
+            billingPeriod: product.billingPeriod || "once",
+            status: product.status,
+          };
         }
       } catch {
         /* status answers with what it can read */
@@ -261,18 +289,33 @@ export async function handlePay(request, env, url, path) {
     const catalog = await productsForProject(env);
     const product = catalog?.[plan];
     if (!product?.id) return json({ error: "payment_not_connected" }, 503);
-    const price = (product.prices || [])[0];
-    const amountCents = Number(price?.amount);
-    const currency = String(price?.currency || "USD").toUpperCase();
+    // The catalog price must match the page's price (dollars or cents, as the
+    // API answers it) and the product's period must match the tier before
+    // anything charges.
+    const price = usdPrice(product);
+    const raw = Number(price?.priceInfo?.amount);
     const periodRow = await db
       .prepare("SELECT price_cents, billing_period FROM plans WHERE plan_id = ?")
       .bind(plan)
       .first();
-    if (!periodRow || !Number.isFinite(amountCents) || amountCents !== periodRow.price_cents) {
-      // The catalog price must match the page's price before anything charges.
-      console.error("waffo price mismatch", plan, amountCents, periodRow?.price_cents);
+    const catalogCents =
+      Number.isFinite(raw) && periodRow
+        ? Math.round(raw * 100) === periodRow.price_cents
+          ? Math.round(raw * 100)
+          : raw
+        : NaN;
+    if (!periodRow || catalogCents !== periodRow.price_cents) {
+      console.error("waffo price mismatch", plan, raw, periodRow?.price_cents);
       return json({ error: "payment_not_connected" }, 503);
     }
+    const wantPeriod = plan === "pro" ? "month" : plan === "pro-annual" ? "year" : null;
+    const productPeriod = String(product.billingPeriod || "").toLowerCase();
+    if (wantPeriod ? !productPeriod.startsWith(wantPeriod) : productPeriod !== "") {
+      console.error("waffo period mismatch", plan, product.billingPeriod);
+      return json({ error: "payment_not_connected" }, 503);
+    }
+    const amountCents = periodRow.price_cents;
+    const currency = "USD";
     const order = { id: newId("ord_"), userId: user.userId, plan };
     const metadata = {
       [PROJECT_TAG]: env.SHIPSITE_PROJECT_ID,
@@ -309,7 +352,7 @@ export async function handlePay(request, env, url, path) {
       return json({ error: created.error || "provider_error" }, created.status || 502);
     }
     const period =
-      plan === "pro_monthly" ? "month" : plan === "pro_yearly" ? "year" : "once";
+      plan === "pro" ? "month" : plan === "pro-annual" ? "year" : "once";
     await db
       .prepare(
         "INSERT INTO orders (id, user_id, plan_id, provider_ref, status, amount_cents, created_at) VALUES (?, ?, ?, ?, 'pending', ?, ?)"
@@ -348,15 +391,16 @@ export async function handlePay(request, env, url, path) {
     }
     let status = row.status === "active" ? "success" : "pending_webhook";
     if (row.status === "pending") {
-      const session = await retrieveCheckout(env, row.provider_ref, url.searchParams.get("order_ref"));
+      const session = await retrieveCheckout(env, row.provider_ref, row.id);
       if (session && checkoutSettled(session)) {
-        const tags = session.orderMetadata || session.metadata || {};
+        const tags = parseTags(session.metadata);
         const settled =
           tags[PROJECT_TAG] === env.SHIPSITE_PROJECT_ID &&
           tags[TIER_TAG] === row.plan_id &&
           String(tags.shipsite_store_id || "") === String(env.WAFFO_STORE_ID || "") &&
           Number(tags.shipsite_amount_cents) === row.amount_cents &&
-          String(tags.shipsite_currency || "USD") === "USD";
+          String(tags.shipsite_currency || "USD") === "USD" &&
+          String(session.testMode ? "test" : "live") === keys.mode;
         if (settled && (await grantOrder(db, row.id))) {
           status = "success";
         } else if (!settled) {

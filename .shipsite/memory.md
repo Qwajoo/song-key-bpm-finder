@@ -18,6 +18,7 @@ _(none yet)_
 - 2026-12-21 · Song Key & BPM Finder 首版功能划分（owner 2026-12-22 确认）：免费版=单曲识别本地检测 Key/BPM（每次限1首）、Tap Tempo 手动测速、在线变速变调导出 MP3（单文件上限10分钟）、基础展示广告位（AdSense 审核通过前不渲染不占空间）；Pro（$5.99/月 · $39/年 · $49 买断）=全站无广告、批量分析（多首/整文件夹）、导出 CSV 及 Rekordbox/Sera — why: Owner 拟定的首版免费/Pro 功能划分与范围边界，规划、实现和质检都以此为依据。 (from dijiang:turn_50421362105a42da8b94)
 
 ## Open issues
+- 2026-12-22 · Payments selling switch is coded and the build check passes (SiteChrome sign-in + PricingPage checkout links for pro_monthly/pro_yearly/pro_lifetime, backend/pay.mjs Waffo checkout/return/webhook/portal/status), but the  — why: check_site_setup 2026-12-22 finding "Preview reports an empty Waffo product map"; run ended before product creation. Next run: create this project's tagged products (shipsite_project_id=prj_978db84f-a9b, shipsite_tier_id=<tier>) at page prices — monthly $3.99, (from run_050e8028-17c)
 - 2026-12-21 · Home first-screen render could not run: owner Cloudflare browser daily allowance spent (owner_browser_unavailable). The kept / draft (h1 "Song Key & BPM Finder") passed self_check_draft but was never visually rendered —  — why: render_draft returned owner_browser_unavailable:daily_allowance_spent twice (turns 1 and 2); static check only, no screenshot evidence. (from run_97a1f751-b6c-design)
 
 ## Lessons
