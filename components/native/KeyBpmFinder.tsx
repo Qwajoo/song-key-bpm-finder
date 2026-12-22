@@ -164,6 +164,7 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
         </Dropzone>
       </div>
       <PrimaryAction
+        data-jtbd-action="run-analysis"
         aria-disabled={!file || state === "working"}
         aria-busy={state === "working" ? true : undefined}
         onClick={() => {
