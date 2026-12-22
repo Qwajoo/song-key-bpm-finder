@@ -8,7 +8,7 @@ One line per entry: `- date · what — why: reason (from where)`.
 An owner decision that relays your words reads `- date · intent — owner's words: "…" — examples, not rules: … — why: …`: your words kept verbatim, the intent in one sentence, and what you named only as an example.
 
 ## Owner decisions
-_(none yet)_
+- 2026-12-22 · Do not push for the Waffo live payment key until the site officially launches — the owner cannot get one before launch. — owner's words: "现在的站还没有正式上线，waffo无法提供live key" — examples, not rules: 站点未正式上线时收款保持测试模式，不要求业主提供 Waffo live key (from dijiang:turn_98bcb46c1fa34757a4cd)
 
 ## Never do
 _(none yet)_
