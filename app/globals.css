@@ -257,15 +257,11 @@ a:hover {
   color: var(--text);
   text-decoration: underline;
 }
-.kb-footer-note,
-.kb-footer-fine {
+.kb-footer-note {
   margin: 0;
   color: var(--text-muted);
   font-size: 0.85rem;
   line-height: 1.55;
-}
-.kb-footer-fine {
-  font-size: 0.8rem;
 }
 
 /* ---------------------------------------------------------------- controls */
