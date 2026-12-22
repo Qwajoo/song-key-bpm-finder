@@ -292,7 +292,12 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
       );
 
   return (
-    <div data-capability="key-bpm-analyzer" data-operation="file-transform">
+    <div
+      data-capability="key-bpm-analyzer"
+      data-operation="file-transform"
+      data-state={state}
+      data-error={state === "error" ? errorCode ?? undefined : undefined}
+    >
       <ToolFrame
         id="tool"
         label={ui.finder.label}
