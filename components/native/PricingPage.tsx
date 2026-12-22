@@ -8,6 +8,7 @@ import { Closing, Faq, PlanCard, Plans, Section } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import type { PageSection, PageTable } from "@/lib/content";
 import { uiStringsFor } from "@/lib/ui-strings";
+import { SampleExport } from "./SampleExport";
 import { linkedText } from "@/components/site/linked";
 import type { NativeRouteProps } from "./registry";
 
@@ -62,6 +63,7 @@ export function PricingPage({ content, config }: NativeRouteProps) {
             <h1>{content.h1}</h1>
             <p className="kb-page-lede">{linkedText(content.heroText)}</p>
           </header>
+        </div>
           {content.sections.map((section: PageSection) => {
             if (section.id === "plans") {
               return (
@@ -117,6 +119,13 @@ export function PricingPage({ content, config }: NativeRouteProps) {
                 </Section>
               );
             }
+            if (section.id === "example") {
+              return (
+                <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
+                  <SampleExport note={ui.pricing.sampleNote} downloadLabel={ui.pricing.sampleDownload} />
+                </Section>
+              );
+            }
             if (section.id === "faq") {
               return (
                 <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
@@ -133,7 +142,6 @@ export function PricingPage({ content, config }: NativeRouteProps) {
             title={ui.pricing.closingTitle}
             action={<a className="ss-primary" href="/">{ui.pricing.closing}</a>}
           />
-        </div>
       </main>
       <SiteFooter config={config} />
     </>

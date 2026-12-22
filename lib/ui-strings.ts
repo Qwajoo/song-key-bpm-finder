@@ -184,6 +184,8 @@ const en = {
     ctaLifetime: "Get Pro Lifetime",
     closingTitle: "Start with a free check",
     closing: "Detect a key and BPM free",
+    sampleNote: "Sample data, produced in your browser — nothing is uploaded.",
+    sampleDownload: "Download this sample CSV",
   },
   contact: {
     email: "Your email",

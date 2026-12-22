@@ -1,4 +1,4 @@
-import { HeroTool, Section, Points, Faq, Closing } from "@/components/Layout";
+import { HeroTool, Section, Points, Faq, Closing, Plans, PlanCard, inline } from "@/components/Layout";
 import { siteConfig } from "@/lib/site-config";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { AdSlot } from "@/components/site/AdSlot";
@@ -9,7 +9,28 @@ import type { NativeRouteProps } from "@/components/native/registry";
 
 // / — the finder is the page: H1 + tool first, the short answer under it, then
 // how the reading works, a worked example and the formats in the main column,
-// the free/Pro line in a sticky aside, the FAQ below, and one way back to the tool.
+// the free/Pro plans as a full-width card grid, the FAQ below, and one way back to the tool.
+/** One plan feature per bullet: the section's body split at its commas, keeping every word. */
+function featureList(body: string): string[] {
+  const guarded = body.replace("CSV, Rekordbox and Serato", "CSV@Rekordbox@Serato");
+  return guarded
+    .split(/,\s*/)
+    .map((part) => {
+      const sentence = part.replace(/^and\s+/, "").replace(/\.$/, "").trim();
+      return sentence.replace("CSV@Rekordbox@Serato", "CSV, Rekordbox and Serato").replace(/^./, (ch) => ch.toUpperCase());
+    })
+    .filter(Boolean);
+}
+
+/** A plan card's price: the amount prominent, the billing words smaller beside it ("$3.99" + "a month or $39 a year"). */
+function priceParts(title: string): { name: string; price: string; period?: string } {
+  const at = title.lastIndexOf(", ");
+  if (at < 0) return { name: title, price: "$0" };
+  const name = title.slice(0, at);
+  const match = title.slice(at + 2).match(/^(\$\d[\d.]*)\s+(.*)$/);
+  return match ? { name, price: match[1], period: match[2] } : { name, price: title.slice(at + 2) };
+}
+
 function sectionPart(section: PageSection) {
   const items = (section.steps ?? section.items)?.map((item) => ({ title: item.title, text: item.body }));
   return (
@@ -61,20 +82,33 @@ export function HomePage({ content, config }: NativeRouteProps) {
         <HeroTool id="tool" title={content.h1} intro={content.heroText}>
           <KeyBpmFinder ui={ui} />
         </HeroTool>
-        <div className="ss-container kb-cols">
-          <div className="kb-main">{main.map(sectionPart)}</div>
-          {side ? (
-            <aside className="kb-side">
-              <div className="kb-sticky">
-                <Section id={side.id} title={side.title} lead={side.body || undefined} className="kb-side-card">
-                  {side.items ? (
-                    <Points items={side.items.map((item) => ({ title: item.title, text: item.body }))} />
-                  ) : null}
-                </Section>
-              </div>
-            </aside>
-          ) : null}
+        <div className="ss-container">
+          {main.map(sectionPart)}
         </div>
+        {side ? (
+          <Section id={side.id} title={side.title} lead={side.body || undefined}>
+            <Plans>
+              {side.items?.slice(0, 3).map((item) => {
+                const { name, price, period } = priceParts(item.title);
+                return (
+                  <PlanCard
+                    key={item.title}
+                    name={name}
+                    price={price}
+                    period={period}
+                    features={featureList(item.body)}
+                    featured={name === "Pro"}
+                  />
+                );
+              })}
+            </Plans>
+            {side.items?.[3] ? (
+              <p className="kb-plan-more">
+                <strong>{inline(side.items[3].title)}</strong> {inline(side.items[3].body)}
+              </p>
+            ) : null}
+          </Section>
+        ) : null}
         {faq.length ? (
           <Section id="faq" title="Frequently asked questions">
             <Faq items={faq.map((entry) => ({ question: entry.question, answer: entry.answer }))} />
