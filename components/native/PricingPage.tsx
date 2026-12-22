@@ -95,7 +95,7 @@ export function PricingPage({ content, config }: NativeRouteProps) {
                       period={ui.pricing.proPeriodMonth}
                       terms={ui.pricing.proTermsYearly}
                       features={ui.pricing.yearlyFeatures}
-                      action={soonNote(ui.pricing.proLive)}
+                      action={soonNote(ui.pricing.proYearlyNote)}
                     />
                     <PlanCard
                       name={section.items?.[3]?.title ?? "Pro Lifetime"}
@@ -103,7 +103,7 @@ export function PricingPage({ content, config }: NativeRouteProps) {
                       period={ui.pricing.periodOnce}
                       terms={ui.pricing.proTermsLifetime}
                       features={ui.pricing.lifetimeFeatures}
-                      action={soonNote(ui.pricing.proLive)}
+                      action={soonNote(ui.pricing.proLifetimeNote)}
                     />
                   </Plans>
                   {section.table ? <DataTable table={section.table} checkedLabel={ui.doc.checked} /> : null}
