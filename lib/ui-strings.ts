@@ -160,7 +160,7 @@ const en = {
     proYearlyNote: "Cancel any time — Pro runs until the paid year ends.",
     proLifetimeNote: "Every Pro feature already runs in your browser — try it free before you decide.",
     proTermsMonthly: "Billed monthly. Cancel anytime.",
-    proTermsYearly: "Billed $39 yearly — save 19% against monthly.",
+    proTermsYearly: "Billed $39 yearly — save 18% against the regular monthly price ($3.99/mo).",
     proTermsLifetime: "Pay once, keep Pro for good. No renewal, ever.",
     freeFeatures: [
       "1 key and BPM detection per session",
