@@ -18,12 +18,22 @@
     {
       "id": "subscriptions",
       "title": "Subscriptions and payment",
-      "body": "Pro plans bill through Stripe at the prices shown on the [pricing page](/pricing/). You can cancel anytime and keep access to the end of the paid period; refunds follow the [refund policy](/refund/). Pro Lifetime is a one-time purchase and never renews."
+      "body": "Paid plans are offered at the prices shown on the [pricing page](/pricing/). Online checkout is being prepared and will open shortly; until it opens, no payment is taken and no paid account is provisioned. When checkout opens you can cancel anytime and keep access to the end of the paid period; refunds follow the [refund policy](/refund/). Pro Lifetime is a one-time purchase and never renews."
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use and account suspension",
+      "body": "You agree to use the service lawfully and only for analysing music you have the right to use. You must not attempt to disrupt, overload, reverse-engineer for attack purposes, or circumvent the limits of the service, and must not resell access. If you breach these terms, the operator may warn you, suspend, or terminate your account. On termination for breach, no refund of fees already paid is owed; accounts may be terminated at any time for conduct that puts the service or other users at risk."
     },
     {
       "id": "liability",
       "title": "Liability",
       "body": "The service is provided as is. The owner is not liable for losses from wrong detections or exports, and is not affiliated with Rekordbox, Serato or any brand named on the site; those names describe export formats the tool supports."
+    },
+    {
+      "id": "governing-law",
+      "title": "Governing law and disputes",
+      "body": "These terms are governed by the laws of the jurisdiction where the site operator is established, without regard to conflict-of-law rules. Disputes will first be raised through the contact options on this site so the parties can try to resolve them directly; if unresolved, disputes are subject to the exclusive jurisdiction of the competent courts of that jurisdiction."
     }
   ],
   "schema": {
