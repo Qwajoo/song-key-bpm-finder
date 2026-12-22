@@ -25,7 +25,7 @@ export function TapTempoPage({ content, config }: NativeRouteProps) {
   const aside = content.sections.find((section) => section.id === "faq");
   return (
     <>
-      <SiteHeader config={config} />
+      <SiteHeader />
       <main id="main">
         <HeroTool id="tap-tool" title={content.h1} intro={content.heroText}>
           <TapTempo ui={ui} />
@@ -34,7 +34,7 @@ export function TapTempoPage({ content, config }: NativeRouteProps) {
           <div className="kb-main">{main.map(sectionPart)}</div>
           <aside className="kb-side">
             <div className="kb-sticky">
-              <Section id="faq" title={aside?.title ?? "Frequently asked questions"} lead={aside?.body || undefined} className="kb-side-card">
+              <Section id="faq" title="Frequently asked questions" className="kb-side-card">
                 <Faq items={faq.map((entry) => ({ question: entry.question, answer: entry.answer }))} />
               </Section>
             </div>
@@ -48,7 +48,7 @@ export function TapTempoPage({ content, config }: NativeRouteProps) {
           action={<a className="kb-action-link" href="#tap-tool">Tap a tempo now</a>}
         />
       </main>
-      <SiteFooter config={config} />
+      <SiteFooter />
     </>
   );
 }

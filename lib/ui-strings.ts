@@ -7,7 +7,6 @@ const en = {
     skip: "Skip to content",
     main: "Main content",
     menu: "Menu",
-    builtWith: "Free tool by ShipSite",
   },
   finder: {
     label: "Song key and BPM analyzer",

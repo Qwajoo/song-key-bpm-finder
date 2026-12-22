@@ -97,38 +97,11 @@ body {
   color: var(--text);
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1, h2, h3, h4, h5, h6,
+.ss-head,
+.ss-footer-head {
   font-family: var(--font-display);
   letter-spacing: -0.02em;
-}
-
-/* Prose reads in the body face: the leads sit inside .ss-head, so they would
-   otherwise inherit the display face and its negative tracking. */
-:where(.ss-lead, .ss-hero-lead, .ss-hero-intro) {
-  font-family: var(--font-body);
-  letter-spacing: normal;
-}
-
-/* A bare container under main already sits on the feature line; the kit's own
-   escape (.ss-lines > .ss-container) drops the extra shrink-and-centre, and so
-   does this one — otherwise a page-level column (kb-cols) indents twice.
-   kb-doc keeps its own centred measure (the legal pages' reading column). */
-main > .ss-container:not(.kb-doc) {
-  inline-size: auto;
-  margin-inline: 0;
-}
-
-/* Reading sections inside a page column keep their prose on the column's left
-   edge, capped at the measure: the section's own grid would otherwise centre
-   80ch in whatever width the column gives it, ragging every edge against the
-   tool above. */
-.kb-cols .ss-section > .ss-container {
-  grid-column: full;
-  inline-size: auto;
-  margin-inline: 0;
-}
-.kb-cols .ss-section[data-reading] > .ss-container {
-  max-inline-size: 80ch;
 }
 
 a {

@@ -11,7 +11,7 @@ export function ContactPage({ content, config }: NativeRouteProps) {
   const ui = uiStringsFor(config.language);
   return (
     <>
-      <SiteHeader config={config} />
+      <SiteHeader language={config.language} />
       <main id="main">
         <div className="ss-container">
           <header className="kb-page-head">
@@ -28,7 +28,7 @@ export function ContactPage({ content, config }: NativeRouteProps) {
           ))}
         </div>
       </main>
-      <SiteFooter config={config} />
+      <SiteFooter language={config.language} />
     </>
   );
 }

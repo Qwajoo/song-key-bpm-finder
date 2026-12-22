@@ -269,10 +269,15 @@
   }
 ],
   "nav": [
-    { "label": "Tap Tempo", "href": "/tap-tempo/" },
-    { "label": "Pitch & BPM Changer", "href": "/pitch-bpm-changer/" },
-    { "label": "Pricing", "href": "/pricing/" }
-  ],
+  {
+    "label": "Key & BPM Finder",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
   "navGroups": [
   {
     "label": "Guides",

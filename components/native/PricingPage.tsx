@@ -55,9 +55,10 @@ export function PricingPage({ content, config }: NativeRouteProps) {
   const faq = (content.faq ?? []).map((entry) => ({ question: entry.question, answer: entry.answer }));
   return (
     <>
-      <SiteHeader config={config} />
+      <SiteHeader language={config.language} />
       <main id="main">
-        <header className="kb-page-head">
+        <div className="ss-container">
+          <header className="kb-page-head">
             <h1>{content.h1}</h1>
             <p className="kb-page-lede">{linkedText(content.heroText)}</p>
           </header>
@@ -134,7 +135,7 @@ export function PricingPage({ content, config }: NativeRouteProps) {
           />
         </div>
       </main>
-      <SiteFooter config={config} />
+      <SiteFooter language={config.language} />
     </>
   );
 }
