@@ -291,13 +291,15 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
       );
 
   return (
-    <ToolFrame
-      id="tool"
-      label={ui.finder.label}
-      input={input}
-      result={resultBlock}
-      state={state}
-      error={errorCode ?? undefined}
-    />
+    <div data-capability="key-bpm-analyzer" data-operation="file-transform">
+      <ToolFrame
+        id="tool"
+        label={ui.finder.label}
+        input={input}
+        result={resultBlock}
+        state={state}
+        error={errorCode ?? undefined}
+      />
+    </div>
   );
 }
