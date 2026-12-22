@@ -947,9 +947,9 @@
       "Change the key and tempo of an uploaded audio track in the browser and export the result as MP3 up to 10 minutes free, or as WAV without a length cap on Pro"
     ],
     "requiresAuth": true,
-    "requiresBilling": false
+    "requiresBilling": true
   },
-  "publicSalesAllowed": false,
+  "publicSalesAllowed": true,
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -1175,14 +1175,6 @@
   "footerNote": "Song Key BPM Finder is an independent site run by its owner, not affiliated with any DJ software or streaming brand. Detection runs in your browser; your audio never reaches a server.",
   "attribution": false,
   "contactEmail": "hello@songkeyandbpmfinder.com",
-  "freeFirstLaunch": {
-    "reason": "no_domain",
-    "deferred": [
-      "own_domain",
-      "google_sign_in",
-      "live_payment_keys"
-    ]
-  },
   "analyticsTags": {
     "ga4": "G-XGR8V5Y22E",
     "clarity": "zwz8wmfb2d",

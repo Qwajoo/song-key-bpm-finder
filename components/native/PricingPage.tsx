@@ -1,9 +1,8 @@
 // Pricing: the conventional pricing page — plans side by side with the
 // monthly/yearly switch, the two contract tables with their check dates,
-// billing questions, and the close back to the free tool. The site launches
-// free first (owner-accounts): while sign-in and payments are not connected
-// the paid tiers note their features are live in-browser but billing opens
-// later — no checkout control anywhere on the site.
+// billing questions, and the close back to the free tool. Each paid tier's
+// call to action is its checkout link (/api/pay/checkout?plan=…): the Plans
+// switch only changes which billing set is visible, both stay in the HTML.
 import { Closing, Faq, PlanCard, Plans, Section } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import type { PageSection, PageTable } from "@/lib/content";
@@ -12,8 +11,20 @@ import { SampleExport } from "./SampleExport";
 import { linkedText } from "@/components/site/linked";
 import type { NativeRouteProps } from "./registry";
 
-function soonNote(label: string) {
-  return <span className="ss-soon">{label}</span>;
+function checkoutLink(tier: string, label: string) {
+  return (
+    <a
+      className="ss-primary"
+      href={`/api/pay/checkout?plan=${tier}`}
+      data-shipsite-checkout
+      data-product={tier}
+      data-shipsite-cta
+      data-shipsite-moment="page"
+      rel="nofollow"
+    >
+      {label}
+    </a>
+  );
 }
 
 
@@ -89,7 +100,7 @@ export function PricingPage({ content, config }: NativeRouteProps) {
                       period={ui.pricing.proPeriodMonth}
                       terms={ui.pricing.proTermsMonthly}
                       features={ui.pricing.proFeatures}
-                      action={soonNote(ui.pricing.proLive)}
+                      action={checkoutLink("pro_monthly", "Get Pro — $3.99/month")}
                     />
                     <PlanCard
                       featured
@@ -99,7 +110,7 @@ export function PricingPage({ content, config }: NativeRouteProps) {
                       period={ui.pricing.proPeriodMonth}
                       terms={ui.pricing.proTermsYearly}
                       features={ui.pricing.yearlyFeatures}
-                      action={soonNote(ui.pricing.proYearlyNote)}
+                      action={checkoutLink("pro_yearly", "Get Pro — $39/year")}
                     />
                     <PlanCard
                       name={section.items?.[3]?.title ?? "Pro Lifetime"}
@@ -107,7 +118,7 @@ export function PricingPage({ content, config }: NativeRouteProps) {
                       period={ui.pricing.periodOnce}
                       terms={ui.pricing.proTermsLifetime}
                       features={ui.pricing.lifetimeFeatures}
-                      action={soonNote(ui.pricing.proLifetimeNote)}
+                      action={checkoutLink("pro_lifetime", "Get Lifetime — $49 once")}
                     />
                   </Plans>
                   {section.table ? <DataTable table={section.table} checkedLabel={ui.doc.checked} /> : null}

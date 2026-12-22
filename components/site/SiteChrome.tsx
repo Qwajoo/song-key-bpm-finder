@@ -6,6 +6,7 @@
 // derived from the router here so no page has to pass it.
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { AccountArea } from "@/components/AccountArea";
 import { Brand, Header, Footer } from "@/components/Layout";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { SiteConfig } from "@/lib/site-config";
@@ -64,6 +65,7 @@ export function SiteHeader({
           </>
         }
         menuLabel={ui.chrome.menu}
+        actions={<AccountArea />}
       />
     </header>
   );
