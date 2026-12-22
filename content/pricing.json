@@ -10,25 +10,9 @@
       "primary": true
     },
     {
-      "label": "Get Pro monthly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro"
-    },
-    {
-      "label": "Get Pro yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro-yearly"
-    },
-    {
-      "label": "Get Pro Lifetime",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro-lifetime"
+      "label": "See what Pro adds",
+      "href": "/pricing/#plans",
+      "primary": false
     }
   ],
   "sections": [

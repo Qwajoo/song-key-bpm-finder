@@ -50,12 +50,13 @@ function sectionPart(section: PageSection) {
 
 export function HomePage({ content, config }: NativeRouteProps) {
   const ui = uiStringsFor(config.language);
-  const main = content.sections.filter((section) => section.id !== "free-vs-pro");
+  const main = content.sections.filter((section) => section.id !== "free-vs-pro" && section.id !== "faq");
   const side = content.sections.find((section) => section.id === "free-vs-pro");
+  const faqSection = content.sections.find((section) => section.id === "faq");
   const faq = content.faq ?? [];
   return (
     <>
-      <SiteHeader />
+      <SiteHeader config={config} />
       <main id="main">
         <HeroTool id="tool" title={content.h1} intro={content.heroText}>
           <KeyBpmFinder ui={ui} />
@@ -75,7 +76,7 @@ export function HomePage({ content, config }: NativeRouteProps) {
           ) : null}
         </div>
         {faq.length ? (
-          <Section id="faq" title="Frequently asked questions">
+          <Section id="faq" title={faqSection?.title ?? "Frequently asked questions"} lead={faqSection?.body || undefined}>
             <Faq items={faq.map((entry) => ({ question: entry.question, answer: entry.answer }))} />
           </Section>
         ) : null}
@@ -87,7 +88,7 @@ export function HomePage({ content, config }: NativeRouteProps) {
           action={<a className="kb-action-link" href="#tool">Analyse a track now</a>}
         />
       </main>
-      <SiteFooter />
+      <SiteFooter config={config} />
     </>
   );
 }

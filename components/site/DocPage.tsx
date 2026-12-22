@@ -31,7 +31,7 @@ export function DocPage({ content, config }: { content: PageContent; config: Sit
   const updated = typeof schema.dateModified === "string" ? schema.dateModified : undefined;
   return (
     <>
-      <SiteHeader language={config.language} />
+      <SiteHeader config={config} />
       <main id="main">
         <div className="ss-container kb-doc">
           <header className="kb-page-head">
@@ -57,7 +57,7 @@ export function DocPage({ content, config }: { content: PageContent; config: Sit
           ) : null}
         </div>
       </main>
-      <SiteFooter language={config.language} />
+      <SiteFooter config={config} />
     </>
   );
 }

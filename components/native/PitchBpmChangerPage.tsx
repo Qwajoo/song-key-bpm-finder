@@ -55,7 +55,7 @@ export function PitchBpmChangerPage({ content, config }: NativeRouteProps) {
   const aside = content.sections.find((section) => section.id === "faq");
   return (
     <>
-      <SiteHeader />
+      <SiteHeader config={config} />
       <main id="main">
         <HeroTool id="pitch-tool" title={content.h1} intro={content.heroText}>
           <PitchChanger ui={ui} />
@@ -64,7 +64,7 @@ export function PitchBpmChangerPage({ content, config }: NativeRouteProps) {
           <div className="kb-main">{main.map(sectionPart)}</div>
           <aside className="kb-side">
             <div className="kb-sticky">
-              <Section id="faq" title="Frequently asked questions" className="kb-side-card">
+              <Section id="faq" title={aside?.title ?? "Frequently asked questions"} lead={aside?.body || undefined} className="kb-side-card">
                 <Faq items={faq.map((entry) => ({ question: entry.question, answer: entry.answer }))} />
               </Section>
             </div>
@@ -78,7 +78,7 @@ export function PitchBpmChangerPage({ content, config }: NativeRouteProps) {
           action={<a className="kb-action-link" href="#pitch-tool">Change pitch and tempo now</a>}
         />
       </main>
-      <SiteFooter />
+      <SiteFooter config={config} />
     </>
   );
 }
