@@ -910,7 +910,7 @@ p.kb-readout {
 }
 
 /* --- Inner pages: pricing, contact, legal --- */
-.kb-page-head h1 { margin: 0; font-size: var(--text-display); }
+.kb-page-head h1 { margin: 0; font-size: var(--text-title); }
 .kb-page-lede { margin: 0.5rem 0 0; color: var(--muted); max-inline-size: 62ch; }
 .kb-doc { max-inline-size: 46rem; margin-inline: auto; }
 .kb-checkline { margin: 0.5rem 0 0; color: var(--muted); font-size: 0.875rem; }
