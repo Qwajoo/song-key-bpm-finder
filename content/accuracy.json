@@ -161,7 +161,25 @@
     {
       "id": "full-track",
       "title": "Full track, not a 90-second sample",
-      "body": "This analyzer reads the entire file — every minute of it, from intro to outro — because a key or tempo read is only as useful as the amount of music behind it. A full-track chroma match sees the sections where the key is clearest, instead of being frozen with whatever happened in the first minute and a half. That matters for the DJ job directly: the track you mix is the whole track, so the read should come from the same music you play. Nothing is uploaded and no sign-up stands in the way — the file never leaves your browser. For a whole crate at once, the batch analyzer runs the same full-track read across many files and exports them into your DJ software."
+      "body": "This analyzer reads the entire file — every minute of it, from intro to outro — because a key or tempo read is only as useful as the amount of music behind it.",
+      "items": [
+        {
+          "title": "",
+          "body": "A full-track chroma match sees the sections where the key is clearest, instead of being frozen with whatever happened in the first minute and a half."
+        },
+        {
+          "title": "",
+          "body": "That matters for the DJ job directly: the track you mix is the whole track, so the read should come from the same music you play."
+        },
+        {
+          "title": "",
+          "body": "Nothing is uploaded and no sign-up stands in the way — the file never leaves your browser."
+        },
+        {
+          "title": "",
+          "body": "For a whole crate at once, the batch analyzer runs the same full-track read across many files and exports them into your DJ software."
+        }
+      ]
     },
     {
       "id": "candidate-keys",
