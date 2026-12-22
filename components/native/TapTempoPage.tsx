@@ -1,4 +1,5 @@
 import { HeroTool, Section, Points, Faq, Closing } from "@/components/Layout";
+import { siteConfig } from "@/lib/site-config";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { AdSlot } from "@/components/site/AdSlot";
 import { TapTempo } from "@/components/native/TapTempo";
@@ -25,7 +26,7 @@ export function TapTempoPage({ content, config }: NativeRouteProps) {
   const aside = content.sections.find((section) => section.id === "faq");
   return (
     <>
-      <SiteHeader />
+      <SiteHeader config={siteConfig} />
       <main id="main">
         <HeroTool id="tap-tool" title={content.h1} intro={content.heroText}>
           <TapTempo ui={ui} />
@@ -48,7 +49,7 @@ export function TapTempoPage({ content, config }: NativeRouteProps) {
           action={<a className="kb-action-link" href="#tap-tool">Tap a tempo now</a>}
         />
       </main>
-      <SiteFooter />
+      <SiteFooter config={siteConfig} />
     </>
   );
 }

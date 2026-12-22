@@ -1,4 +1,5 @@
 import { HeroTool, Section, Points, Faq, Closing } from "@/components/Layout";
+import { siteConfig } from "@/lib/site-config";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { AdSlot } from "@/components/site/AdSlot";
 import PitchChanger from "@/components/native/PitchChanger";
@@ -55,7 +56,7 @@ export function PitchBpmChangerPage({ content, config }: NativeRouteProps) {
   const aside = content.sections.find((section) => section.id === "faq");
   return (
     <>
-      <SiteHeader />
+      <SiteHeader config={siteConfig} />
       <main id="main">
         <HeroTool id="pitch-tool" title={content.h1} intro={content.heroText}>
           <PitchChanger ui={ui} />
@@ -78,7 +79,7 @@ export function PitchBpmChangerPage({ content, config }: NativeRouteProps) {
           action={<a className="kb-action-link" href="#pitch-tool">Change pitch and tempo now</a>}
         />
       </main>
-      <SiteFooter />
+      <SiteFooter config={siteConfig} />
     </>
   );
 }

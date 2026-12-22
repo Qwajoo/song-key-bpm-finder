@@ -1,4 +1,5 @@
 import { HeroTool, Section, Points, Faq, Closing } from "@/components/Layout";
+import { siteConfig } from "@/lib/site-config";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { AdSlot } from "@/components/site/AdSlot";
 import { KeyBpmFinder } from "@/components/native/KeyBpmFinder";
@@ -55,7 +56,7 @@ export function HomePage({ content, config }: NativeRouteProps) {
   const faq = content.faq ?? [];
   return (
     <>
-      <SiteHeader />
+      <SiteHeader config={siteConfig} />
       <main id="main">
         <HeroTool id="tool" title={content.h1} intro={content.heroText}>
           <KeyBpmFinder ui={ui} />
@@ -87,7 +88,7 @@ export function HomePage({ content, config }: NativeRouteProps) {
           action={<a className="kb-action-link" href="#tool">Analyse a track now</a>}
         />
       </main>
-      <SiteFooter />
+      <SiteFooter config={siteConfig} />
     </>
   );
 }

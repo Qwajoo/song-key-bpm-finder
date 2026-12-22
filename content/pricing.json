@@ -12,23 +12,17 @@
     {
       "label": "Get Pro monthly",
       "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro"
+      "primary": false, "href": "/pricing/"
     },
     {
       "label": "Get Pro yearly",
       "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro-yearly"
+      "primary": false, "href": "/pricing/"
     },
     {
       "label": "Get Pro Lifetime",
       "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro-lifetime"
+      "primary": false, "href": "/pricing/"
     }
   ],
   "sections": [
