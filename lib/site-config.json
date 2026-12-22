@@ -1161,5 +1161,10 @@
       "google_sign_in",
       "live_payment_keys"
     ]
-  }
+  },
+  "attribution": false,
+  "analyticsTags": {
+    "ga4": "G-XGR8V5Y22E"
+  },
+  "googleSiteVerification": "I5QRQXVAPL7K2nC9O6yO0F016b5QSndCw1PGcF5Ig0A"
 }
