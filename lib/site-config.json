@@ -1184,7 +1184,13 @@
     ]
   },
   "analyticsTags": {
-    "ga4": "G-XGR8V5Y22E"
+    "ga4": "G-XGR8V5Y22E",
+    "clarity": "zwz8wmfb2d",
+    "gtm": "GTM-P4ZDSRQF",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "songkeyandbpmfinder.com"
+    }
   },
   "googleSiteVerification": "I5QRQXVAPL7K2nC9O6yO0F016b5QSndCw1PGcF5Ig0A"
 }
