@@ -206,6 +206,24 @@ export function contentFromRoute(route?: Route): PageContent {
   };
 }
 
+/** The page's own last-updated date (schema.dateModified), for the marker line
+ *  shown under the tool (HomePage, TapTempoPage) or in the page head (DocPage). */
+export function pageLastUpdated(content: PageContent): string | null {
+  const nodes: Array<Record<string, unknown>> = [];
+  const walk = (value: unknown): void => {
+    if (Array.isArray(value)) { value.forEach(walk); return; }
+    if (value && typeof value === "object") {
+      nodes.push(value as Record<string, unknown>);
+      Object.values(value).forEach(walk);
+    }
+  };
+  walk(content.schema);
+  for (const node of nodes) {
+    if (typeof node.dateModified === "string") return node.dateModified;
+  }
+  return null;
+}
+
 export function resolveHref(href: string, routes: Route[]): string {
   if (href.startsWith("/")) return href;
   const route = routes.find((r) => r.contentKey === href || r.path === href);

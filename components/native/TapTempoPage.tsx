@@ -4,6 +4,7 @@ import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { AdSlot } from "@/components/site/AdSlot";
 import { TapTempo } from "@/components/native/TapTempo";
 import { uiStringsFor } from "@/lib/ui-strings";
+import { pageLastUpdated } from "@/lib/content";
 import type { PageSection } from "@/lib/content";
 import type { NativeRouteProps } from "@/components/native/registry";
 
@@ -31,6 +32,12 @@ export function TapTempoPage({ content, config }: NativeRouteProps) {
         <HeroTool id="tap-tool" title={content.h1} intro={content.heroText}>
           <TapTempo ui={ui} />
         </HeroTool>
+        {pageLastUpdated(content) ? (
+          <p className="kb-checked">
+            {ui.doc.updated}{" "}
+            <time dateTime={pageLastUpdated(content)!}>{pageLastUpdated(content)}</time>
+          </p>
+        ) : null}
         <div className="ss-container kb-cols">
           <div className="kb-main">{main.map(sectionPart)}</div>
           <aside className="kb-side">

@@ -90,6 +90,7 @@
         "name": "Song Key BPM Finder – Tap Tempo",
         "applicationCategory": "MultimediaApplication",
         "operatingSystem": "Web",
+        "dateModified": "2026-12-22",
         "description": "Free online tap tempo: tap along to a beat and read the tempo in BPM, with tap history, in your browser."
       }
     ]

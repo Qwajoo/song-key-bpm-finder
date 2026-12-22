@@ -4,6 +4,7 @@ import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { AdSlot } from "@/components/site/AdSlot";
 import { KeyBpmFinder } from "@/components/native/KeyBpmFinder";
 import { uiStringsFor } from "@/lib/ui-strings";
+import { pageLastUpdated } from "@/lib/content";
 import type { PageSection } from "@/lib/content";
 import type { NativeRouteProps } from "@/components/native/registry";
 
@@ -32,21 +33,7 @@ function priceParts(title: string): { name: string; price: string; period?: stri
 }
 
 /** The page's own last-updated date (schema.dateModified), shown as a marker line under the tool. */
-function lastUpdated(content: NativeRouteProps["content"]): string | null {
-  const nodes: Array<Record<string, unknown>> = [];
-  const walk = (value: unknown): void => {
-    if (Array.isArray(value)) { value.forEach(walk); return; }
-    if (value && typeof value === "object") {
-      nodes.push(value as Record<string, unknown>);
-      Object.values(value).forEach(walk);
-    }
-  };
-  walk((content as { schema?: unknown }).schema);
-  for (const node of nodes) {
-    if (typeof node.dateModified === "string") return node.dateModified;
-  }
-  return null;
-}
+const lastUpdated = pageLastUpdated;
 
 function sectionPart(section: PageSection) {
   const items = (section.steps ?? section.items)?.map((item) => ({ title: item.title, text: item.body }));
