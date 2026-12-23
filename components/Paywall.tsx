@@ -36,7 +36,7 @@
 
 import { createContext, useContext, useEffect, useId, useLayoutEffect, useReducer, useRef, useState } from "react";
 import type { CSSProperties, KeyboardEvent as ReactKeyboardEvent, ReactNode, RefObject } from "react";
-import { CHECKOUT_OPEN } from "@/lib/checkout-flag";
+import { CHECKOUT_OPEN, CHECKOUT_SOON_NOTE } from "@/lib/checkout-flag";
 
 export type PaywallMoment = "wait" | "limit" | "result" | "export" | "return";
 
@@ -318,7 +318,9 @@ export function WaitCompare({ offer: source, title, freeSeconds, paidSeconds, fr
     return (
       <p id={titleId} {...cardMarks("wait", offer, marks)} style={look.line}>
         <span>{title} · {freeLabel} {say(free)} · {paidLabel} {say(paid)}</span>
-        <a href={offer.href} rel="nofollow" {...ctaMarks("wait", offer, marks)} style={look.link}>{offer.button}</a>
+        {CHECKOUT_OPEN
+          ? <a href={offer.href} rel="nofollow" {...ctaMarks("wait", offer, marks)} style={look.link}>{offer.button}</a>
+          : <span style={look.link}>{CHECKOUT_SOON_NOTE}</span>}
         {offer.terms ? <span>{offer.terms}</span> : null}
         {dismissLabel ? <button type="button" style={look.close} aria-label={dismissLabel} onClick={hide}>×</button> : null}
       </p>

@@ -21,7 +21,7 @@
         },
         {
           "title": "Payments",
-          "body": "Buying a Pro plan may set the payment provider's own cookies during checkout to process the payment securely and detect fraud. We do not control those cookies; they follow the provider's own policy."
+          "body": "Online checkout is not open yet. When it opens, buying a Pro plan may set the payment provider's own cookies during checkout to process the payment securely and detect fraud. We do not control those cookies; they follow the provider's own policy."
         }
       ]
     },
@@ -33,7 +33,7 @@
     {
       "id": "control",
       "title": "Controlling cookies",
-      "body": "You can block or delete cookies in your browser settings at any time. The free tools (key and BPM analysis, tap tempo, the pitch and BPM changer) keep working without any cookie; only checkout needs the payment provider's cookies to complete."
+      "body": "You can block or delete cookies in your browser settings at any time. The free tools (key and BPM analysis, tap tempo, the pitch and BPM changer) keep working without any cookie; only checkout (once it opens) will need the payment provider's cookies to complete."
     },
     {
       "id": "questions",
