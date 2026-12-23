@@ -18,13 +18,13 @@
     {
       "id": "subscriptions",
       "title": "Subscriptions and payment",
-      "body": "Paid plans are bought on the [pricing page](/pricing/) at the prices shown there, and checkout runs through our payment provider's secure hosted page.",
+      "body": "Paid plans are listed on the [pricing page](/pricing/) at the prices shown there. Online checkout is being prepared and is not open yet: nothing is charged and no payment is taken until it opens.",
       "table": {
         "caption": "How paid plans work",
         "columns": ["Stage", "What happens"],
         "rows": [
-          { "cells": ["Buy", "Checkout runs on our payment provider's secure hosted page: your card details go to the provider and never to this site."] },
-          { "cells": ["Manage or cancel", "The billing row on the pricing page opens your billing portal at the provider, where you can cancel or change your plan at any time."] },
+          { "cells": ["Buy", "When online checkout opens, it will run on our payment provider's secure hosted page: your card details will go to the provider and never to this site. Until then nothing is charged."] },
+          { "cells": ["Manage or cancel", "Billing management opens at the provider once online checkout opens; until then there is no billing portal, because no plan can be bought yet."] },
           { "cells": ["After cancelling", "You keep access to the end of the paid period, and refunds follow the [refund policy](/refund/)."] },
           { "cells": ["Pro Lifetime", "A one-time purchase that never renews."] }
         ]

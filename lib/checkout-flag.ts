@@ -2,7 +2,7 @@
 // OPEN: Waffo live payments are active on production (live keys bound, this
 // site's own tagged products, live webhook). Flip to false only if the owner
 // pauses sales again.
-export const CHECKOUT_OPEN = true;
+export const CHECKOUT_OPEN = false;
 
 /** The one coming-soon line shown under the plans while checkout is closed. */
 export const CHECKOUT_SOON_NOTE =

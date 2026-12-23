@@ -160,7 +160,7 @@
   "faq": [
     {
       "question": "Can I cancel Pro?",
-      "answer": "Yes. The billing row on this page opens your billing portal at our payment provider, where you can cancel or change your plan at any time; you keep Pro until the end of the period you have already paid for. Pro Lifetime never renews, so there is nothing to cancel."
+      "answer": "Billing management opens at our payment provider once online checkout opens; while checkout is closed (its current state) nothing can be bought, nothing is charged, and there is no billing portal yet. When it opens, you will be able to cancel or change your plan there at any time and keep Pro until the end of the period you have already paid for. Pro Lifetime never renews, so there is nothing to cancel."
     },
     {
       "question": "Do you offer refunds?",
