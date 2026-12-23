@@ -19,29 +19,31 @@
       "id": "subscriptions",
       "title": "Subscriptions and payment",
       "body": "Paid plans are bought on the [pricing page](/pricing/) at the prices shown there.",
-      "steps": [
-        {
-          "title": "Buy",
-          "body": "Checkout runs through our payment provider's secure hosted page: your card details go to the provider and never to this site."
-        },
-        {
-          "title": "Manage or cancel",
-          "body": "The Manage billing link on the pricing page opens your billing portal at the provider, where you can cancel or change your plan at any time."
-        },
-        {
-          "title": "After cancelling",
-          "body": "You keep access to the end of the paid period, and refunds follow the [refund policy](/refund/)."
-        },
-        {
-          "title": "Pro Lifetime",
-          "body": "A one-time purchase that never renews."
-        }
-      ]
+      "table": {
+        "caption": "How paid plans work",
+        "columns": ["Stage", "What happens"],
+        "rows": [
+          { "cells": ["Buy", "Checkout runs through our payment provider's secure hosted page: your card details go to the provider and never to this site."] },
+          { "cells": ["Manage or cancel", "The Manage billing link on the pricing page opens your billing portal at the provider, where you can cancel or change your plan at any time."] },
+          { "cells": ["After cancelling", "You keep access to the end of the paid period, and refunds follow the [refund policy](/refund/)."] },
+          { "cells": ["Pro Lifetime", "A one-time purchase that never renews."] }
+        ]
+      }
     },
     {
       "id": "acceptable-use",
       "title": "Acceptable use and account suspension",
-      "body": "You agree to use the service lawfully and only for analysing music you have the right to use. You must not attempt to disrupt, overload, reverse-engineer for attack purposes, or circumvent the limits of the service, and must not resell access. If you breach these terms, the operator may warn you, suspend, or terminate your account. On termination for breach, no refund of fees already paid is owed; accounts may be terminated at any time for conduct that puts the service or other users at risk."
+      "body": "You agree to use the service lawfully and only for analysing music you have the right to use.",
+      "table": {
+        "caption": "Acceptable use at a glance",
+        "columns": ["Rule", "What follows if it is broken"],
+        "rows": [
+          { "cells": ["Do not attempt to disrupt, overload, reverse-engineer for attack purposes, or circumvent the limits of the service.", "The operator may warn you, suspend, or terminate your account."] },
+          { "cells": ["Do not resell access.", "The operator may warn you, suspend, or terminate your account."] },
+          { "cells": ["Termination for breach", "No refund of fees already paid is owed."] },
+          { "cells": ["Conduct that puts the service or other users at risk", "Accounts may be terminated at any time."] }
+        ]
+      }
     },
     {
       "id": "liability",

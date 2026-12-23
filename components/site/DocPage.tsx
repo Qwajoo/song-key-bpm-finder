@@ -50,6 +50,32 @@ export function DocPage({ content, config }: { content: PageContent; config: Sit
               {section.steps?.length ? (
                 <Points items={section.steps.map((step) => ({ title: step.title, text: step.body }))} ordered />
               ) : null}
+              {section.table ? (
+                <figure className="kb-table">
+                  <div className="ss-scroll">
+                    <table>
+                      {section.table.caption ? <caption>{section.table.caption}</caption> : null}
+                      <thead>
+                        <tr>
+                          {section.table.columns.map((column) => (
+                            <th key={column} scope="col">{column}</th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {section.table.rows.map((row, index) => (
+                          <tr key={row.recordKey ?? index}>
+                            <th scope="row">{linked(row.cells[0])}</th>
+                            {row.cells.slice(1).map((cell, cellIndex) => (
+                              <td key={cellIndex}>{linked(cell)}</td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </figure>
+              ) : null}
             </Section>
           ))}
           {content.faq?.length ? (
