@@ -160,7 +160,7 @@
   "faq": [
     {
       "question": "Can I cancel Pro?",
-      "answer": "Yes. Once you have a paid plan, the Manage billing link on this page opens your billing portal at our payment provider, where you can cancel or change your plan; you keep Pro until the end of the period you have already paid for, and Pro Lifetime never renews, so there is nothing to cancel. Online checkout is not open yet, so no plan can be bought or cancelled at the moment."
+      "answer": "Yes. The Manage billing link on this page opens your billing portal at our payment provider, where you can cancel or change your plan; you keep Pro until the end of the period you have already paid for. Pro Lifetime never renews, so there is nothing to cancel."
     },
     {
       "question": "Do you offer refunds?",
@@ -168,7 +168,7 @@
     },
     {
       "question": "Which payment methods can I use?",
-      "body": "Once online checkout opens, it will run through our payment provider's secure hosted page, so you will pay with the major credit and debit cards it supports in your country. This site never sees or stores your card details. Online checkout is not open yet, so nothing can be paid at the moment."
+      "answer": "Checkout runs through our payment provider's secure hosted page, so you pay with the major credit and debit cards it supports in your country. This site never sees or stores your card details."
     },
     {
       "question": "Does the free plan expire?",

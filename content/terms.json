@@ -18,7 +18,13 @@
     {
       "id": "subscriptions",
       "title": "Subscriptions and payment",
-      "body": "Pro is planned and coming soon: online checkout is not open yet, so no paid plan can be bought at the moment and nothing is charged. The prices shown on the [pricing page](/pricing/) describe what the plans will cost once checkout opens. When it opens, checkout will run through our payment provider's secure hosted page, your card details will go to the provider and never to this site, and the Manage billing link on the pricing page will open your billing portal there to cancel or change your plan. You will keep access to the end of the paid period, refunds will follow the [refund policy](/refund/), and Pro Lifetime will be a one-time purchase that never renews."
+      "body": "Paid plans are bought on the [pricing page](/pricing/) at the prices shown there.",
+      "steps": [
+        "Buy: checkout runs through our payment provider's secure hosted page — your card details go to the provider and never to this site.",
+        "Manage or cancel: the Manage billing link on the pricing page opens your billing portal at the provider, where you can cancel or change your plan at any time.",
+        "After cancelling: you keep access to the end of the paid period, and refunds follow the [refund policy](/refund/).",
+        "Pro Lifetime is a one-time purchase that never renews."
+      ]
     },
     {
       "id": "acceptable-use",

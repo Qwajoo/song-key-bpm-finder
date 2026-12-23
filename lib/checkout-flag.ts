@@ -1,10 +1,11 @@
 // Single source of truth for whether online checkout is open.
-// Closed while Waffo reviews the store: the backend payment code, products
-// and webhook stay wired, and reopening checkout remains this one flag.
-// While it is false the pricing page's plan actions render muted
-// coming-soon labels, the checkout links and the billing-portal
-// "Manage billing" link are hidden, and the paywall shows a notice.
-export const CHECKOUT_OPEN = false;
+// Checkout is live: Waffo test and live keys are bound, the store products
+// (pro $3.99/mo, pro-annual $39/yr, pro-lifetime $49 once) exist and the
+// webhook is registered, so every tier's checkout link and the billing-portal
+// "Manage billing" link render. If the owner ever needs checkout closed
+// again (a store re-review, a sales pause), flipping this one flag back to
+// false re-hides the links and shows the coming-soon labels.
+export const CHECKOUT_OPEN = true;
 
 /** The one coming-soon line shown under the plans while checkout is closed. */
 export const CHECKOUT_SOON_NOTE =
