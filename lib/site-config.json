@@ -289,6 +289,17 @@
       "navLabel": "Accuracy",
       "lastModified": "2026-12-22",
       "canonical": "/accuracy/"
+    },
+    {
+      "path": "/ableton-auto-detect-bpm/",
+      "contentKey": "ableton-auto-detect-bpm",
+      "role": "tool_adjacent",
+      "title": "Does Ableton Auto Detect BPM? How Live Tempo Detection Works",
+      "description": "Live does auto detect BPM when you import audio. How Live's tempo detection works, why it can read halved or doubled, and how to cross-check a clip's BPM and key.",
+      "index": true,
+      "navLabel": "Ableton BPM detection",
+      "lastModified": "2026-12-23",
+      "canonical": "/ableton-auto-detect-bpm/"
     }
   ],
   "nav": [
@@ -328,6 +339,10 @@
         {
           "label": "Accuracy",
           "href": "/accuracy/"
+        },
+        {
+          "label": "Ableton BPM detection",
+          "href": "/ableton-auto-detect-bpm/"
         }
       ]
     }

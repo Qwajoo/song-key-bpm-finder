@@ -4,6 +4,7 @@ import type { Route, SiteConfig } from "../../lib/site-config";
 
 import type { PageContent } from "../../lib/content";
 
+import { AbletonAutoDetectBpmPage } from "./AbletonAutoDetectBpmPage";
 import { AccuracyPage } from "./AccuracyPage";
 import { BatchAnalyzerPage } from "./BatchAnalyzerPage";
 import { HomePage } from "./HomePage";
@@ -28,6 +29,7 @@ export type NativeRouteProps = {
 
 export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/": HomePage,
+  "/ableton-auto-detect-bpm/": AbletonAutoDetectBpmPage,
   "/accuracy/": AccuracyPage,
   "/batch-analyzer/": BatchAnalyzerPage,
   "/contact/": ContactPage,
