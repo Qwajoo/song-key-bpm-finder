@@ -22,11 +22,11 @@
       "steps": [
         {
           "title": "Buy",
-          "body": "Online checkout is not open yet — nothing is charged. Once it opens, checkout runs through our payment provider's secure hosted page: your card details go to the provider and never to this site."
+          "body": "Checkout runs through our payment provider's secure hosted page: your card details go to the provider and never to this site."
         },
         {
           "title": "Manage or cancel",
-          "body": "Once online checkout opens, the Manage billing link on the pricing page opens your billing portal at the provider, where you can cancel or change your plan at any time."
+          "body": "The Manage billing link on the pricing page opens your billing portal at the provider, where you can cancel or change your plan at any time."
         },
         {
           "title": "After cancelling",

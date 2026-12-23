@@ -13,9 +13,10 @@ import type { SiteConfig } from "@/lib/site-config";
 
 function isActive(current: string, href: string): boolean {
   const trim = (path: string) => (path.length > 1 && path.endsWith("/") ? path.slice(0, -1) : path);
-  const here = trim(current || "/");
-  const target = trim(href);
-  if (target === "" || target === "/") return here === "";
+  const norm = (p: string) => (p === "/" || p === "" ? "" : trim(p));
+  const here = norm(current || "/");
+  const target = norm(href);
+  if (target === "") return here === "";
   return here === target;
 }
 
