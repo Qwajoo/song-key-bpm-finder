@@ -8,6 +8,7 @@ One line per entry: `- date · what — why: reason (from where)`.
 An owner decision that relays your words reads `- date · intent — owner's words: "…" — examples, not rules: … — why: …`: your words kept verbatim, the intent in one sentence, and what you named only as an example.
 
 ## Owner decisions
+- 2026-12-23 · 结账保持关闭（CHECKOUT_OPEN=false，全站「即将推出」表述）直到 Waffo 店铺审核通过、网站切正式收款后才能重新打开 — owner's words: "优先执行这项，等着waffo切正式" — why: Waffo 审核两次要求全站不得把 Pro 在线结账描述为已开放；owner 明确要求优先整改并等 Waffo 切正式 (from dijiang:turn_66184c229be643299480)
 - 2026-12-22 · Do not push for the Waffo live payment key until the site officially launches — the owner cannot get one before launch. — owner's words: "现在的站还没有正式上线，waffo无法提供live key" — examples, not rules: 站点未正式上线时收款保持测试模式，不要求业主提供 Waffo live key (from dijiang:turn_98bcb46c1fa34757a4cd)
 
 ## Never do

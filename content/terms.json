@@ -20,10 +20,22 @@
       "title": "Subscriptions and payment",
       "body": "Paid plans are bought on the [pricing page](/pricing/) at the prices shown there.",
       "steps": [
-        "Buy: checkout runs through our payment provider's secure hosted page — your card details go to the provider and never to this site.",
-        "Manage or cancel: the Manage billing link on the pricing page opens your billing portal at the provider, where you can cancel or change your plan at any time.",
-        "After cancelling: you keep access to the end of the paid period, and refunds follow the [refund policy](/refund/).",
-        "Pro Lifetime is a one-time purchase that never renews."
+        {
+          "title": "Buy",
+          "body": "Online checkout is not open yet — nothing is charged. Once it opens, checkout runs through our payment provider's secure hosted page: your card details go to the provider and never to this site."
+        },
+        {
+          "title": "Manage or cancel",
+          "body": "Once online checkout opens, the Manage billing link on the pricing page opens your billing portal at the provider, where you can cancel or change your plan at any time."
+        },
+        {
+          "title": "After cancelling",
+          "body": "You keep access to the end of the paid period, and refunds follow the [refund policy](/refund/)."
+        },
+        {
+          "title": "Pro Lifetime",
+          "body": "A one-time purchase that never renews."
+        }
       ]
     },
     {

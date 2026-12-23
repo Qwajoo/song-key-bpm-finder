@@ -23,6 +23,7 @@
 // marker), so signing out never leaves a raw {"ok":true} page on screen; a fetch keeps the JSON answer.
 
 import { useCallback, useEffect, useId, useRef, useState, useSyncExternalStore, type CSSProperties } from "react";
+import { CHECKOUT_OPEN } from "@/lib/checkout-flag";
 
 export type AccountUser = { email: string; name: string | null; picture: string | null };
 export type Account =
@@ -313,7 +314,7 @@ export function AccountAreaView({ account, layout = "menu", labels, planName, pr
   const items = (
     <>
       <p style={look.meta}>{user.email}<br />{words.plan(shownPlan)}</p>
-      {subscription
+      {subscription && CHECKOUT_OPEN
         ? <a href={portalHref} data-shipsite-billing-portal="true" style={look.item}>{words.manage}</a>
         : plan === "free" ? <a href={pricingHref} style={look.item}>{words.upgrade}</a> : null}
       <button type="button" data-shipsite-sign-out="true" onClick={leave} style={look.item}>{words.signOut}</button>

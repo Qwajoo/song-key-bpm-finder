@@ -7,6 +7,7 @@
 import { Closing, Faq, PlanCard, Plans, Section } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { planAction } from "@/components/PlanCheckoutAction";
+import { BillingSwitchFeedback } from "@/components/native/BillingSwitchFeedback";
 import type { PageSection, PageTable } from "@/lib/content";
 import { CHECKOUT_OPEN, CHECKOUT_SOON_NOTE } from "@/lib/checkout-flag";
 import { uiStringsFor } from "@/lib/ui-strings";
@@ -107,6 +108,7 @@ export function PricingPage({ content, config }: NativeRouteProps) {
                       action={planAction("pro-lifetime", "Get Lifetime", "Get Lifetime — $49 once")}
                     />
                   </Plans>
+                  <BillingSwitchFeedback month={ui.pricing.feedbackMonth} year={ui.pricing.feedbackYear} />
                   <p className="kb-plan-more" id="billing">
                     {CHECKOUT_OPEN ? (
                       <>
