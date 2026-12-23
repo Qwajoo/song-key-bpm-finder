@@ -42,7 +42,21 @@
     {
       "id": "not-refundable",
       "title": "What is not refundable",
-      "body": "Free-tier use costs nothing, so there is nothing to refund there. A plan that worked as described — analyses, exports and limits all functioning — is not refundable for change of mind after the first period has substantially run, though we judge each request fairly. Anything unclear, ask before buying on the pricing page or via contact. If you are still weighing the plan, the [Ableton BPM detection guide](/ableton-auto-detect-bpm/) runs its whole cross-check workflow on the free tools, so no purchase is needed to try it."
+      "body": "In these cases a refund does not apply:",
+      "items": [
+        {
+          "title": "Free tier",
+          "body": "Free-tier use costs nothing, so there is nothing to refund there."
+        },
+        {
+          "title": "Change of mind",
+          "body": "A plan that worked as described — analyses, exports and limits all functioning — is not refundable for change of mind after the first period has substantially run, though we judge each request fairly."
+        },
+        {
+          "title": "Unsure before buying",
+          "body": "Anything unclear, ask before buying on the pricing page or via contact. If you are still weighing the plan, the [Ableton BPM detection guide](/ableton-auto-detect-bpm/) runs its whole cross-check workflow on the free tools, so no purchase is needed to try it."
+        }
+      ]
     }
   ],
   "faq": [

@@ -46,7 +46,9 @@ export function DocPage({ content, config }: { content: PageContent; config: Sit
           {content.sections.map((section) => (
             <Section key={section.id} id={section.id} title={section.title}>
               {section.body ? <p>{linked(section.body)}</p> : null}
-              {section.items?.length ? <Points items={section.items} /> : null}
+              {section.items?.length ? (
+                <Points items={section.items.map((item) => ({ title: item.title, text: item.body }))} />
+              ) : null}
               {section.steps?.length ? (
                 <Points items={section.steps.map((step) => ({ title: step.title, text: step.body }))} ordered />
               ) : null}
