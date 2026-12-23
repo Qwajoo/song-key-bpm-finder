@@ -1,8 +1,8 @@
 // Single source of truth for whether online checkout is open.
-// CLOSED: Waffo review requires every Pro/checkout mention site-wide to read
-// "planned / coming soon" until online checkout actually opens. Flip this one
-// flag to true (and restore nothing else) when checkout goes live.
-export const CHECKOUT_OPEN = false;
+// OPEN: Waffo live payments are active on production (live keys bound, this
+// site's own tagged products, live webhook). Flip to false only if the owner
+// pauses sales again.
+export const CHECKOUT_OPEN = true;
 
 /** The one coming-soon line shown under the plans while checkout is closed. */
 export const CHECKOUT_SOON_NOTE =

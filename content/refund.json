@@ -32,12 +32,12 @@
     {
       "id": "how-to-ask",
       "title": "How to ask for a refund",
-      "body": "Online checkout is not open yet, so nothing has been charged and there is nothing to refund. Once checkout opens, write through the form on the contact page within 30 days of the charge. Include the email used at checkout, the date and amount charged, and what went wrong (for a wrong result: the file and the key or BPM you expected). We reply within a few business days and process approved refunds back to the original payment method."
+      "body": "Write through the form on the contact page within 30 days of the charge. Include the email used at checkout, the date and amount charged, and what went wrong (for a wrong result: the file and the key or BPM you expected). We reply within a few business days and process approved refunds back to the original payment method."
     },
     {
       "id": "cancelling",
       "title": "Cancelling a subscription",
-      "body": "Online checkout is not open yet, so there is no paid plan to cancel — nothing can be bought or charged before it opens. Once checkout opens, the billing row on the pricing page opens your billing portal at our payment provider, where you can cancel the monthly or yearly plan at any time. Cancelling stops the next charge and keeps your Pro access until the end of the period you already paid for. The lifetime plan is a single payment, so there is nothing to cancel; it is covered by the same refund cases above."
+      "body": "The billing row on the pricing page opens your billing portal at our payment provider, where you can cancel the monthly or yearly plan at any time. Cancelling stops the next charge and keeps your Pro access until the end of the period you already paid for. The lifetime plan is a single payment, so there is nothing to cancel; it is covered by the same refund cases above."
     },
     {
       "id": "not-refundable",
