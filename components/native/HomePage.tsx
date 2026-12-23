@@ -1,4 +1,5 @@
 import { HeroTool, Section, Points, Faq, Closing, Plans, PlanCard, inline } from "@/components/Layout";
+import { planAction } from "@/components/PlanCheckoutAction";
 import { siteConfig } from "@/lib/site-config";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { AdSlot } from "@/components/site/AdSlot";
@@ -101,6 +102,8 @@ export function HomePage({ content, config }: NativeRouteProps) {
             <Plans>
               {side.items?.slice(0, 3).map((item) => {
                 const { name, price, period } = priceParts(item.title);
+                // Each paid plan's one action is its checkout link (the same helper the pricing page uses).
+                const tier = name === "Pro" ? "pro" : name === "Pro Lifetime" ? "pro-lifetime" : null;
                 return (
                   <PlanCard
                     key={item.title}
@@ -109,6 +112,11 @@ export function HomePage({ content, config }: NativeRouteProps) {
                     period={period}
                     features={featureList(item.body)}
                     featured={name === "Pro"}
+                    action={tier === "pro"
+                      ? planAction("pro", "Get Pro", "Get Pro — $3.99/month")
+                      : tier === "pro-lifetime"
+                        ? planAction("pro-lifetime", "Get Lifetime", "Get Lifetime — $49 once")
+                        : undefined}
                   />
                 );
               })}

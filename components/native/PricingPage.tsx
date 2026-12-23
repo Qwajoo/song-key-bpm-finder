@@ -6,37 +6,13 @@
 // is a muted coming-soon label and no /api/pay link renders on the page.
 import { Closing, Faq, PlanCard, Plans, Section } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
+import { planAction } from "@/components/PlanCheckoutAction";
 import type { PageSection, PageTable } from "@/lib/content";
-import { CHECKOUT_OPEN, CHECKOUT_SOON_NOTE, checkoutSoonLabel } from "@/lib/checkout-flag";
+import { CHECKOUT_OPEN, CHECKOUT_SOON_NOTE } from "@/lib/checkout-flag";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { SampleExport } from "./SampleExport";
 import { linkedText } from "@/components/site/linked";
 import type { NativeRouteProps } from "./registry";
-
-function planAction(tier: string, plan: string, label: string) {
-  // Checkout is not open yet: a muted, non-clickable coming-soon label instead of a checkout link.
-  if (!CHECKOUT_OPEN) {
-    return (
-      <button type="button" disabled className="kb-soon">
-        {checkoutSoonLabel(plan)}
-      </button>
-    );
-  }
-  return (
-    <a
-      className="ss-primary"
-      href={`/api/pay/checkout?plan=${tier}`}
-      data-shipsite-checkout
-      data-product={tier}
-      data-shipsite-cta
-      data-shipsite-moment="page"
-      rel="nofollow"
-    >
-      {label}
-    </a>
-  );
-}
-
 
 function DataTable({ table, checkedLabel }: { table: PageTable; checkedLabel: string }) {
   return (
