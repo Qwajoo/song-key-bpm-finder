@@ -932,3 +932,28 @@ a.ss-primary { display: inline-flex; align-items: center; justify-content: cente
    clearly not clickable — muted text, hairline border, no hover or pointer. */
 .kb-soon { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0.65rem 1.3rem; border: 1px solid var(--line); border-radius: var(--radius-control, var(--radius)); background: transparent; color: var(--muted); font-weight: 600; cursor: default; }
 @media (max-width: 640px) { .kb-contact-form .ss-primary { inline-size: 100%; } }
+
+/* --- Pricing billing toggle: visible feedback everywhere ---
+   frame.css's :has() rules stay the primary mechanism for the monthly/yearly
+   switch. Where :has() is missing they never fire, so a Yearly click moved
+   nothing and highlighted nothing (Clarity dead-click, chg_ux_85fa308e02ca0144).
+   The page's own inline enhancer (components/native/PricingPage.tsx) keeps
+   .ss-plans-wrap[data-period] on the checked radio; these attribute selectors
+   mirror the :has() card show/hide and the checked pill exactly, and the label
+   always animates its background so every click answers visibly. The Free and
+   Lifetime cards carry no data-billing and stay visible under both periods. */
+.ss-plan-periods > label { transition: background-color 160ms ease, color 160ms ease; }
+@supports not selector(:has(*)) {
+  .ss-plans-wrap[data-period="month"] .ss-plan[data-billing="year"],
+  .ss-plans-wrap[data-period="year"] .ss-plan[data-billing="month"] { display: none; }
+  .ss-plans-wrap[data-period="month"] .ss-plan-periods > label:first-child,
+  .ss-plans-wrap[data-period="year"] .ss-plan-periods > label:last-child {
+    background: var(--accent, #0b7a5f);
+    color: var(--on-accent, var(--accent-ink, #ffffff));
+    font-weight: 700;
+  }
+  @media (forced-colors: active) {
+    .ss-plans-wrap[data-period="month"] .ss-plan-periods > label:first-child,
+    .ss-plans-wrap[data-period="year"] .ss-plan-periods > label:last-child { text-decoration: underline; }
+  }
+}

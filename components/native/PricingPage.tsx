@@ -107,6 +107,15 @@ export function PricingPage({ content, config }: NativeRouteProps) {
                       action={planAction("pro-lifetime", "Get Lifetime", "Get Lifetime — $49 once")}
                     />
                   </Plans>
+                  {/* Billing toggle feedback for browsers without :has(): keeps the wrap's
+                      data-period on the checked radio (globals.css attribute fallbacks key on
+                      it) and names the switch as a radiogroup. Inline so it answers the click
+                      before hydration; the platform's radios stay the only state. */}
+                  <script
+                    dangerouslySetInnerHTML={{
+                      __html: "(function(){for(var ws=document.querySelectorAll('.ss-plans-wrap'),i=0;i<ws.length;i++)(function(w){var f=w.querySelector('.ss-plan-periods');if(!f||w.dataset.periodBound)return;w.dataset.periodBound='1';f.setAttribute('role','radiogroup');var s=function(){var c=w.querySelector('input[name=ss-billing]:checked');if(c)w.dataset.period=c.value;};s();w.addEventListener('change',function(e){if(e.target&&e.target.name==='ss-billing')w.dataset.period=e.target.value;});w.addEventListener('click',function(){s();});})(ws[i]);})();",
+                    }}
+                  />
                   <p className="kb-plan-more" id="billing">
                     {CHECKOUT_OPEN ? (
                       <>
