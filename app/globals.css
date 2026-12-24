@@ -104,6 +104,11 @@ h1, h2, h3, h4, h5, h6,
   letter-spacing: -0.02em;
 }
 
+/* Reading text never carries the display face's tracking. */
+.ss-head :where(p, li, dd, blockquote, td, th, figcaption) {
+  letter-spacing: normal;
+}
+
 a {
   color: var(--accent);
 }
@@ -120,7 +125,7 @@ a:hover {
 /* skip link (the site's own) */
 .ss-skip {
   position: absolute;
-  left: 16px;
+  left: max(var(--ss-gutter, 16px), calc((100vw - 1200px) / 2));
   top: -48px;
   z-index: 60;
   background: var(--surface);
@@ -347,6 +352,12 @@ summary.ss-more::marker,
 
 /* ---------------------------------------------------------------- pages */
 
+main > .ss-container.kb-cols {
+  grid-column: full;
+  justify-self: center;
+  inline-size: min(var(--ss-feature), 100% - 2 * var(--ss-gutter));
+  margin-inline: 0;
+}
 .kb-cols {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 320px;
