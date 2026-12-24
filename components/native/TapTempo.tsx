@@ -4,9 +4,11 @@
 // keyboard) in time with the music playing around them. The pad keeps the last
 // WINDOW taps, the readout settles once four are in, and the median interval
 // steadies the number against one stray tap. Everything stays on the page.
+// The pad is also a text field: a pasted BPM (40–300) or a list of inter-tap
+// intervals in ms (50–2000 each) reads into the same readout.
 
 import { useCallback, useRef, useState } from "react";
-import { ToolFrame } from "@/components/Layout";
+import { ToolFrame, PrimaryAction } from "@/components/Layout";
 import type { UiStrings } from "@/lib/ui-strings";
 
 const WINDOW = 8; // taps the pad keeps
@@ -25,17 +27,49 @@ function readingOf(taps: number[]): { bpm: number; interval: number } | null {
   return { bpm: 60000 / mid, interval: mid };
 }
 
+type TextReading = { bpm: number; interval: number; count: number };
+
+/** Typed or loaded text: numbers come out of whatever surrounds them, so a pasted
+ * note like "four taps at a steady 120" reads the same as a bare "120". One number
+ * 40–300 is a BPM; two or more 50–2000 are inter-tap intervals in ms. */
+function parseText(raw: string): TextReading | null {
+  const nums = (raw.match(/\d+(?:\.\d+)?/g) ?? []).map(Number);
+  if (!nums.length || nums.some((n) => !Number.isFinite(n) || n < 0)) return null;
+  if (nums.length === 1) {
+    const [bpm] = nums;
+    if (bpm < 40 || bpm > 300) return null;
+    return { bpm, interval: 60000 / bpm, count: 1 };
+  }
+  if (nums.length < 2) return null;
+  const valid = nums.filter((n) => n >= 50 && n <= 2000);
+  if (valid.length !== nums.length) return null;
+  const sorted = [...valid].sort((a, b) => a - b);
+  const mid = sorted[Math.floor(sorted.length / 2)];
+  return { bpm: 60000 / mid, interval: mid, count: valid.length };
+}
+
 export function TapTempo({ ui }: { ui: UiStrings }) {
   const [taps, setTaps] = useState<number[]>([]);
+  const [text, setText] = useState("");
   const padRef = useRef<HTMLInputElement>(null);
-  const reading = readingOf(taps);
-
+  const fromText = parseText(text);
+  const fromTaps = readingOf(taps);
+  const reading = fromText
+    ? { bpm: fromText.bpm, interval: fromText.interval }
+    : fromTaps;
+  const tapCount = fromText ? fromText.count : taps.length;
   const tap = useCallback(() => {
     setTaps((prev) => {
       const last = prev[prev.length - 1];
       const base = last !== undefined && performance.now() - last > GAP_MS ? [] : prev;
       return [...base, performance.now()].slice(-WINDOW);
     });
+  }, []);
+
+  // The primary action never greys out (P17): with nothing to analyse yet the
+  // click lands on the result area, which already carries the empty hint.
+  const analyse = useCallback(() => {
+    padRef.current?.blur();
   }, []);
 
   return (
@@ -51,9 +85,9 @@ export function TapTempo({ ui }: { ui: UiStrings }) {
             type="text"
             aria-label={ui.tap.pad}
             placeholder={ui.tap.pad}
-            data-tool-input="tap"
-            value=""
-            onChange={() => {}}
+            data-tool-input="tappad"
+            value={text}
+            onChange={(event) => setText(event.currentTarget.value)}
             onPointerDown={(event) => {
               event.preventDefault();
               event.currentTarget.focus({ preventScroll: true });
@@ -67,6 +101,7 @@ export function TapTempo({ ui }: { ui: UiStrings }) {
             }}
           />
           <p className="ss-hint">{ui.tap.padHint}</p>
+          <PrimaryAction onClick={analyse}>{ui.tap.analyse}</PrimaryAction>
         </div>
       }
       result={
@@ -80,7 +115,7 @@ export function TapTempo({ ui }: { ui: UiStrings }) {
               <dl className="kb-meta">
                 <div>
                   <dt>{ui.tap.taps}</dt>
-                  <dd>{taps.length}</dd>
+                  <dd>{tapCount}</dd>
                 </div>
                 <div>
                   <dt>{ui.tap.interval}</dt>
@@ -94,8 +129,11 @@ export function TapTempo({ ui }: { ui: UiStrings }) {
           <button
             type="button"
             className="kb-quiet"
-            onClick={() => setTaps([])}
-            disabled={taps.length === 0}
+            onClick={() => {
+              setTaps([]);
+              setText("");
+            }}
+            disabled={taps.length === 0 && text.length === 0}
           >
             {ui.tap.reset}
           </button>

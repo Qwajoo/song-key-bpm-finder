@@ -144,6 +144,12 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
           setOver(false);
           pick(event.dataTransfer.files);
         }}
+        // A click anywhere in the drop area opens the picker, not just the Choose button.
+        onClick={(event) => {
+          const target = event.target as HTMLElement;
+          if (target.closest("label, a, button, input")) return;
+          fileRef.current?.click();
+        }}
       >
         <Dropzone
           over={over}
@@ -152,6 +158,7 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
             <input
               ref={fileRef}
               type="file"
+              id="kb-file"
               data-tool-input="file"
               accept="audio/*,.mp3,.wav,.m4a,.flac,.ogg,.aac"
               className="ss-file-input"
@@ -159,8 +166,12 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
             />
           }
         >
-          <p className="kb-drop-line">{file ? file.name : ui.finder.drop}</p>
-          <p className="kb-drop-formats">{ui.finder.formats}</p>
+          {/* The drop text itself is a native label for the file input: any click
+              on it opens the picker even before React hydrates. */}
+          <label className="kb-drop-line" htmlFor="kb-file">
+            {file ? file.name : ui.finder.drop}
+            <span className="kb-drop-formats">{ui.finder.formats}</span>
+          </label>
         </Dropzone>
       </div>
       <PrimaryAction

@@ -123,7 +123,8 @@ export function HomePage({ content, config }: NativeRouteProps) {
             </Plans>
             {side.items?.[3] ? (
               <p className="kb-plan-more">
-                <strong>{inline(side.items[3].title)}</strong> {inline(side.items[3].body)}
+                {/* "See the plans" is the link itself — it must not read as a dead button. */}
+                <a href="/pricing/">{side.items[3].title}</a> {inline(side.items[3].body)}
               </p>
             ) : null}
           </Section>

@@ -50,6 +50,7 @@ const en = {
     bpm: "BPM",
     interval: "Average interval",
     reset: "Reset taps",
+    analyse: "Analyse the track",
     empty: "No taps yet — tap the pad and the BPM appears here.",
     log: "Tap log",
   },
