@@ -1,0 +1,203 @@
+{
+  "title": "Camelot Wheel – All 24 Codes & Harmonic Mixing Chart",
+  "description": "Every Camelot code 1A–12B with its key, which neighbours mix smoothly and the +3 energy jump. Check a real track with our free browser finder — nothing uploads.",
+  "h1": "The Camelot Wheel: All 24 Codes for Harmonic Mixing",
+  "heroText": "The Camelot wheel turns the circle of fifths into codes a DJ can read at a glance: twelve numbers, each with an A for minor and a B for major — 24 keys in total, from 1A to 12B. Below is the whole wheel, the rules for which codes mix, and a worked example. When you want a code for a track in your own crate, drop it into the finder on the home page and its Camelot ring highlights your detected code live.",
+  "ctas": [
+    {
+      "label": "Find the Camelot code of your track",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Change a track's key to match",
+      "href": "/pitch-bpm-changer/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-is",
+      "title": "What the Camelot wheel is",
+      "body": "The wheel is the circle of fifths with each of its twelve positions given a number, and each position split into its relative major and minor: A means minor, B means major. So 8B is C major and 8A is A minor — two keys that share every note, so they always mix. Because the mapping is visual, you can judge compatibility with a glance instead of music theory: close codes on the wheel are close keys.",
+      "items": [
+        {
+          "title": "Numbers are positions, letters are modes",
+          "body": "The number 1–12 says where on the circle of fifths the key sits. The letter A or B says whether it is the minor or major key of that position."
+        },
+        {
+          "title": "Built for the booth",
+          "body": "The code fits in a playlist column or a tag, so you can sort your crate and pick the next record in seconds."
+        }
+      ]
+    },
+    {
+      "id": "wheel-chart",
+      "title": "The wheel, code by code",
+      "body": "All 24 codes on one ring. Click any code to copy it — in Camelot notation and in the Open Key notation that Rekordbox and Serato Compatible Key also display (a 1d/1m style label). Neighbours on the wheel are your safe mixing moves.",
+      "items": [
+        {
+          "title": "1 — click to copy: 1A · 1B (1d · 1m)",
+          "body": "1A is G♯/A♭ minor, 1B is B major. Neighbours: 12 and 2."
+        },
+        {
+          "title": "2 — click to copy: 2A · 2B (2d · 2m)",
+          "body": "2A is D♯/E♭ minor, 2B is F♯ major. Neighbours: 1 and 3."
+        },
+        {
+          "title": "3 — click to copy: 3A · 3B (3d · 3m)",
+          "body": "3A is A♯/B♭ minor, 3B is D♭/C♯ major. Neighbours: 2 and 4."
+        },
+        {
+          "title": "4 — click to copy: 4A · 4B (4d · 4m)",
+          "body": "4A is F minor, 4B is G♯/A♭ major. Neighbours: 3 and 5."
+        },
+        {
+          "title": "5 — click to copy: 5A · 5B (5d · 5m)",
+          "body": "5A is C minor, 5B is D♯/E♭ major. Neighbours: 4 and 6."
+        },
+        {
+          "title": "6 — click to copy: 6A · 6B (6d · 6m)",
+          "body": "6A is G minor, 6B is A♯/B♭ major. Neighbours: 5 and 7."
+        },
+        {
+          "title": "7 — click to copy: 7A · 7B (7d · 7m)",
+          "body": "7A is D minor, 7B is F major. Neighbours: 6 and 8."
+        },
+        {
+          "title": "8 — click to copy: 8A · 8B (8d · 8m)",
+          "body": "8A is A minor, 8B is C major. Neighbours: 7 and 9."
+        },
+        {
+          "title": "9 — click to copy: 9A · 9B (9d · 9m)",
+          "body": "9A is E minor, 9B is G major. Neighbours: 8 and 10."
+        },
+        {
+          "title": "10 — click to copy: 10A · 10B (10d · 10m)",
+          "body": "10A is B minor, 10B is D major. Neighbours: 9 and 11."
+        },
+        {
+          "title": "11 — click to copy: 11A · 11B (11d · 11m)",
+          "body": "11A is F♯ major-relative minor, 11B is A major. Neighbours: 10 and 12."
+        },
+        {
+          "title": "12 — click to copy: 12A · 12B (12d · 12m)",
+          "body": "12A is C♯/D♭ minor, 12B is E major. Neighbours: 11 and 1 — the wheel closes."
+        }
+      ]
+    },
+    {
+      "id": "code-table",
+      "title": "Complete code table: every key, major and minor",
+      "body": "Each row pairs the major and minor key of one position — the relative keys that share the same code number and always mix with each other.",
+      "items": [
+        {
+          "title": "1B = B major · 1A = G♯ minor",
+          "body": "Relative pair at position 1."
+        },
+        {
+          "title": "2B = F♯ major · 2A = E♭ minor",
+          "body": "Relative pair at position 2."
+        },
+        {
+          "title": "3B = C♯ major · 3A = B♭ minor",
+          "body": "Relative pair at position 3."
+        },
+        {
+          "title": "4B = A♭ major · 4A = F minor",
+          "body": "Relative pair at position 4."
+        },
+        {
+          "title": "5B = E♭ major · 5A = C minor",
+          "body": "Relative pair at position 5."
+        },
+        {
+          "title": "6B = B♭ major · 6A = G minor",
+          "body": "Relative pair at position 6."
+        },
+        {
+          "title": "7B = F major · 7A = D minor",
+          "body": "Relative pair at position 7."
+        },
+        {
+          "title": "8B = C major · 8A = A minor",
+          "body": "Relative pair at position 8 — the pair our finder's demo read uses."
+        },
+        {
+          "title": "9B = G major · 9A = E minor",
+          "body": "Relative pair at position 9."
+        },
+        {
+          "title": "10B = D major · 10A = B minor",
+          "body": "Relative pair at position 10."
+        },
+        {
+          "title": "11B = A major · 11A = F♯ minor",
+          "body": "Relative pair at position 11."
+        },
+        {
+          "title": "12B = E major · 12A = D♭ minor",
+          "body": "Relative pair at position 12."
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "Harmonic mixing rules",
+      "body": "Three moves on the wheel cover almost every smooth transition. Everything else is a risk you take deliberately.",
+      "items": [
+        {
+          "title": "Move ±1 on the same letter",
+          "body": "From 8B go to 7B or 9B. One step along the circle of fifths shares most of its notes, so the blend sounds natural."
+        },
+        {
+          "title": "Same code always works",
+          "body": "8B into 8B is the same key; 8B into 8A is the relative key sharing every note. Both are the safest moves on the wheel."
+        },
+        {
+          "title": "+3 on the same letter is the energy jump",
+          "body": "From 8B to 11B lifts the mood without clashing — it lands on a key a third away that feels like a push. Use it to lift a set, not on every transition."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked example: starting from 8B",
+      "body": "Our home finder's demo track reads 8B — C major. Applying the rules, your compatible next tracks are 7B (F major) and 9B (G major) for smooth moves, 8A (A minor) as the same-code relative key, and 11B (A major) if you want the energy jump instead. That is how the whole page collapses into one decision at the booth: read the code, pick a neighbour.",
+      "items": [
+        {
+          "title": "Check a code before you tag it",
+          "body": "Detection can land between neighbours on ambiguous tracks. See how our key detection performs and what its confidence score means on the accuracy page [/accuracy/](/accuracy/)."
+        }
+      ]
+    },
+    {
+      "id": "use-the-finder",
+      "title": "Get the code for your own track",
+      "body": "Drop a track into the finder on the home page and the Camelot ring highlights your detected code live, with a confidence score beside it. It runs entirely in your browser — no upload, no sign-up — so unreleased and AI-generated files work exactly like released ones. Once the code reads cleanly, tag the file and sort your crate by it.",
+      "items": [
+        {
+          "title": "If the key is close but not right",
+          "body": "You can nudge a track into its neighbour key instead of skipping it: the pitch/BPM changer [/pitch-bpm-changer/](/pitch-bpm-changer/) shifts key and tempo with a free export."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What do A and B mean in Camelot notation?",
+      "answer": "A is the minor key of a position, B is its major key. The number places the pair on the wheel; the letter picks which of the two relative keys you have."
+    },
+    {
+      "question": "Do 8B and 8A mix together?",
+      "answer": "Yes, perfectly — they are the relative pair. C major and A minor use the same seven notes, so any 8B track mixes cleanly into any 8A track, and the reverse too."
+    },
+    {
+      "question": "What does the +3 jump actually sound like?",
+      "answer": "It is a lift, not a clash: the new key sits a third away, so the blend stays consonant while the mood brightens noticeably. DJs use it to kick off a peak-time section after a stretch of ±1 moves — try 8B into 11B and the push is obvious."
+    },
+    {
+      "question": "How do I set Camelot notation in my DJ software?",
+      "answer": "In Rekordbox, open Preferences → View and set Key Display Notation to Camelot; in Serato DJ Pro, open Setup → Library + Display and choose Simple under Key Notation. Both then show codes like 8B next to each track, matching the wheel on this page and the notation our finder reports."
+    }
+  ]
+}

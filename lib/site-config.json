@@ -300,6 +300,17 @@
       "navLabel": "Ableton BPM detection",
       "lastModified": "2026-12-23",
       "canonical": "/ableton-auto-detect-bpm/"
+    },
+    {
+      "path": "/camelot-wheel/",
+      "contentKey": "camelot-wheel",
+      "role": "directory",
+      "title": "Camelot Wheel – All 24 Codes & Harmonic Mixing Chart",
+      "description": "Every Camelot code 1A–12B with its key, which neighbours mix smoothly and the +3 energy jump. Check a real track with our free browser finder — nothing uploads.",
+      "index": true,
+      "navLabel": "Camelot Wheel",
+      "lastModified": "2026-12-24",
+      "canonical": "/camelot-wheel/"
     }
   ],
   "nav": [
@@ -339,6 +350,10 @@
         {
           "label": "Accuracy",
           "href": "/accuracy/"
+        },
+        {
+          "label": "Camelot Wheel",
+          "href": "/camelot-wheel/"
         },
         {
           "label": "Ableton BPM detection",
@@ -962,9 +977,9 @@
       "Change the key and tempo of an uploaded audio track in the browser and export the result as MP3 up to 10 minutes free, or as WAV without a length cap on Pro"
     ],
     "requiresAuth": true,
-    "requiresBilling": true
+    "requiresBilling": false
   },
-  "publicSalesAllowed": true,
+  "publicSalesAllowed": false,
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false

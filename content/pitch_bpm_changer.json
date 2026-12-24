@@ -68,7 +68,7 @@
     {
       "id": "limits",
       "title": "What the tool does and does not do",
-      "body": "It is a straight key and tempo shifter with a clear boundary.",
+      "body": "It is a straight key and tempo shifter with a clear boundary. Not sure which key to shift to? The [Camelot wheel](/camelot-wheel/) lists all 24 codes and which pairs are compatible.",
       "items": [
         {
           "title": "Free export cap",
