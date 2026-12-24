@@ -104,6 +104,9 @@ export function AccuracyPage({ content, config }: NativeRouteProps) {
               <a className="kb-action-link" href="#tool">
                 Check a track now
               </a>
+              <a className="kb-action-link" href="/how-to-find-the-key-of-a-song/">
+                How to find a song&apos;s key
+              </a>
               {cta ? (
                 <a className="kb-action-link" href={cta.href}>
                   {cta.label}

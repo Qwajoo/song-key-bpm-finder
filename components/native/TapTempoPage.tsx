@@ -86,7 +86,12 @@ export function TapTempoPage({ content, config }: NativeRouteProps) {
           id="closing"
           title="No file, no upload — just the beat"
           line="Tap along with any playing song and read its tempo as you go."
-          action={<a className="kb-action-link" href="#tap-tool">Tap a tempo now</a>}
+          action={
+            <>
+              <a className="kb-action-link" href="#tap-tool">Tap a tempo now</a>
+              <a className="kb-action-link" href="/how-to-find-the-key-of-a-song/">Find a song's key</a>
+            </>
+          }
         />
       </main>
       <SiteFooter config={siteConfig} />

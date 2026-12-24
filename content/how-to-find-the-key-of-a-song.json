@@ -1,0 +1,108 @@
+{
+  "title": "How to Find the Key of a Song (Step-by-Step Guide)",
+  "description": "A step-by-step guide to finding any song's key in your browser: drop the file in, read the key, Camelot code and confidence, then verify the result by ear.",
+  "h1": "How to Find the Key of a Song",
+  "heroText": "Finding a song's key comes down to three steps: analyze the audio file, read the result with its confidence score, and confirm it by ear. This guide walks through each step using the key finder on this site — a browser tool that reads the whole track, uploads nothing, and asks for no signup. By the end you will be able to key any track, including unreleased and AI-generated files no database has ever heard of, and trust the answer you get.",
+  "ctas": [
+    {
+      "label": "Find the key of a song now",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Check how accurate the reads are",
+      "href": "/accuracy/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "step-1-drop-the-file",
+      "title": "Step 1: Drop the file into the finder",
+      "body": "Open the [key and BPM finder](/) and drag your audio file onto it — MP3, WAV, AIFF or whatever format the track lives in. The analysis runs entirely in your browser: the full track is read from the waveform itself, nothing uploads to a server, and no account is needed. That matters twice over. It means unreleased and AI-generated tracks work exactly like released ones, because nothing is being looked up in a database — the audio is being measured. And it means you can key a demo or a collaboration file without sending it anywhere. Wait for the analysis to finish; the tool reads the whole track, not a trimmed sample, so the key reflects the song from start to finish rather than whatever happened in the first minute."
+    },
+    {
+      "id": "step-2-read-the-result",
+      "title": "Step 2: Read the result block",
+      "body": "When the read completes, the result block gives you everything you need in one place. Here is a worked example, of the kind you will see on your own files:",
+      "items": [
+        {
+          "title": "Key: F minor",
+          "body": "The main answer, written the way musicians say it. This is the key you would name if someone asked what the song is in."
+        },
+        {
+          "title": "Camelot code: 4A",
+          "body": "The same key in the notation DJ software and mixing tools speak. 4A is the wheel's name for F minor — the code you use to find compatible tracks. The [Camelot wheel page](/camelot-wheel/) explains how the numbering works."
+        },
+        {
+          "title": "Relative key: A♭ major",
+          "body": "The major key that shares F minor's notes. Two names, one set of pitches — the tool lists it so you can think in whichever one fits the track."
+        },
+        {
+          "title": "BPM: 124",
+          "body": "The tempo read from the same analysis, so one pass gives you both numbers for tagging."
+        },
+        {
+          "title": "Confidence: 87%",
+          "body": "How sure the tool is. High confidence means the read matched a key clearly across the track. Lower confidence is a flag to verify by ear — not a flaw, but honest reporting."
+        },
+        {
+          "title": "Runner-up keys: D♭ major, B♭ minor",
+          "body": "The alternative candidates that scored close behind. If the primary read sounds wrong when you check it, these are the next guesses to try — the tool shows its second thoughts so you can judge between them."
+        }
+      ]
+    },
+    {
+      "id": "step-3-verify-by-ear",
+      "title": "Step 3: Verify the read by ear",
+      "body": "A key detection is a measurement, and every measurement deserves one check. Start by building trust on a track whose key you already know for certain — a well-known song you have played in the right key a hundred times. Drop it in, read the result, and confirm it matches what you know. Once you have seen a few known tracks come back correct, you know how the tool sounds when it is right. Then apply the same habit to unknown tracks: the ear check takes under a minute and turns a guess into a fact.",
+      "items": [
+        {
+          "title": "Hum the tonic",
+          "body": "The tonic is the note the song comes home to. Play the track, hum the key the tool named (F, in our example), and hold it against the music. If it sits comfortably under the whole song — if the melody keeps resolving back to it — you have the right key."
+        },
+        {
+          "title": "Then try the relative key",
+          "body": "Hum the relative major instead (A♭ here). Because it shares the same notes, it will also fit — that is expected, not a problem. The question is which one feels like home. The darker, tenser center is the minor tonic; the brighter, settled one is the relative major. Whichever your ear settles on is the key to tag, and the two share a Camelot number's letter anyway."
+        },
+        {
+          "title": "Cross-check the tempo while you are there",
+          "body": "Confidence in one number should extend to the other, so spot-check the BPM by tapping along on the [tap tempo page](/tap-tempo/). If your taps agree with the tool's read, both numbers are safe to tag. If the tempo needs adjusting rather than confirming — a track that drifts, or a read that sits between two values — hand the file to the [pitch and BPM changer](/pitch-bpm-changer/) to correct it before it goes in the crate."
+        }
+      ]
+    },
+    {
+      "id": "low-confidence-fallbacks",
+      "title": "When the confidence is low: manual fallbacks",
+      "body": "Some tracks resist detection, and the result block tells you when: a low confidence score and crowded runner-up keys mean the tool is less certain. Sparse arrangements give it little harmonic material to read, and heavy remixes can bury the key under processing and borrowed chords. When that happens, do not tag a low-confidence read blindly — fall back to your ear with these two methods:",
+      "items": [
+        {
+          "title": "Hum the tonic yourself",
+          "body": "Forget the tool's answer for a moment. Play the track and find the note that feels like the song's resting place — the note you would naturally sing last. Hold that note and compare it against each candidate key the result block listed. The one it matches is your key, and if it matches a runner-up rather than the primary read, tag the runner-up."
+        },
+        {
+          "title": "Test chord stabs against the candidates",
+          "body": "Play a simple chord — a piano or synth stab — in each candidate key over the track. The right key's chord will lock in and sound like part of the song; the wrong ones will clash immediately. This settles it even when humming feels too subjective, and it works on any keyboard, app or DAW you have open."
+        }
+      ]
+    },
+    {
+      "id": "use-the-key-for-mixing",
+      "title": "Turn the key into mixes: the Camelot wheel",
+      "body": "A key on its own is trivia; a Camelot code is a set of instructions. The wheel assigns every key a number and a letter — the letter is the mode (A for minor, B for major), the number is its position among compatible keys. To find what mixes with your track, look at its code and read its neighbors. From our worked example, 8B mixes with 7B, 8A and 9B: the same key one step around the wheel, the parallel-minor move, and the same key one step the other way. Energy shifts of two on the number also work for bolder transitions. That is the whole system — once the finder gives you a code, the [Camelot wheel](/camelot-wheel/) gives you every track you can mix into it, and if you want to move a track into a compatible key rather than pick a compatible track, the [pitch and BPM changer](/pitch-bpm-changer/) does the shifting."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the file I drop in leave my computer?",
+      "answer": "No. The analysis runs in your browser on the audio data itself; nothing uploads to a server and no signup is required. Your track stays where it is while the tool reads it."
+    },
+    {
+      "question": "Why is my read missing or doubled on the Camelot letter?",
+      "answer": "If the primary and relative keys seem to swap between plays, you are seeing the relative pair, not an error — F minor and A♭ major share every note and share the analysis. Tag whichever one your ear hears as home; for mixing purposes they behave identically on the wheel."
+    },
+    {
+      "question": "What confidence score is low enough to double-check?",
+      "answer": "Treat any read you plan to publish, play out or tag in bulk as worth the ear check from Step 3 — but the lower the score and the closer the runner-up keys sit behind the primary, the more the check matters. Sparse arrangements and heavy remixes are the usual causes, and the manual fallbacks above settle them."
+    }
+  ]
+}

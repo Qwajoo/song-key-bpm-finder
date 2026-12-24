@@ -311,6 +311,17 @@
       "navLabel": "Camelot Wheel",
       "lastModified": "2026-12-24",
       "canonical": "/camelot-wheel/"
+    },
+    {
+      "path": "/how-to-find-the-key-of-a-song/",
+      "contentKey": "how-to-find-the-key-of-a-song",
+      "role": "guide",
+      "title": "How to Find the Key of a Song (Step-by-Step Guide)",
+      "description": "A step-by-step guide to finding any song's key in your browser: drop the file in, read the key, Camelot code and confidence, then verify the result by ear.",
+      "index": true,
+      "navLabel": "Find a Song's Key",
+      "lastModified": "2026-12-24",
+      "canonical": "/how-to-find-the-key-of-a-song/"
     }
   ],
   "nav": [
@@ -354,6 +365,10 @@
         {
           "label": "Camelot Wheel",
           "href": "/camelot-wheel/"
+        },
+        {
+          "label": "Find a Song's Key",
+          "href": "/how-to-find-the-key-of-a-song/"
         },
         {
           "label": "Ableton BPM detection",

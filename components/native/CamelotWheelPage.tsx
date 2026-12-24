@@ -93,6 +93,9 @@ export function CamelotWheelPage({ content }: NativeRouteProps) {
               <a className="kb-action-link" href="/tap-tempo/">
                 Tap out a tempo
               </a>
+              <a className="kb-action-link" href="/how-to-find-the-key-of-a-song/">
+                How to find a song&apos;s key
+              </a>
             </>
           }
         />
