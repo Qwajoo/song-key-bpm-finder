@@ -425,6 +425,7 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
       </div>
 
       <PrimaryAction
+        data-jtbd-action="run-pitch-shift"
         onClick={() => {
           if (!file) {
             fileInputRef.current?.focus();

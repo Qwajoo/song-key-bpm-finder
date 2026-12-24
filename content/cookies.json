@@ -1,30 +1,54 @@
 {
-  "title": "Cookie Policy — Song Key BPM Finder",
-  "description": "Cookie Policy for Song Key BPM Finder: data practices, commitments, and how to reach the operator.",
+  "title": "Cookie Policy – Song Key BPM Finder",
+  "description": "How Song Key BPM Finder uses cookies: analytics, preference and payment cookies. Key and BPM detection runs in your browser, so your audio never reaches a server.",
   "h1": "Cookie Policy",
-  "heroText": "This page states the cookie policy for Song Key BPM Finder. Practices change only after this page is updated.",
+  "heroText": "",
   "ctas": [],
   "sections": [
     {
-      "id": "cookies",
-      "title": "Cookies",
-      "body": "The site's tools run in your browser and set no cookies of their own. The site measures usage with Google Analytics 4, which sets `_ga` and `_ga_*` cookies to tell repeat visits apart, and Microsoft Clarity, which sets `_clck` and `_clsk` cookies to measure sessions. Google and Microsoft receive that analytics data as the site's third-party processors. Your audio files and tool results are never uploaded, so no cookie or analytics record contains anything you play or analyse."
+      "id": "what-we-store",
+      "title": "What this site stores",
+      "body": "Song Key BPM Finder keeps cookies to a minimum. Your audio is analysed entirely in your browser, so a key detection or BPM detection run creates no server activity and sets no cookie. Only the items below are ever stored."
     },
     {
-      "id": "opt-out",
-      "title": "Blocking and opting out",
-      "body": "Every browser lets you block or delete cookies in its settings, and blocking them here does not break the tools — the key and BPM reading works entirely on your device. You can also opt out of Google Analytics with [Google's opt-out browser add-on](https://tools.google.com/dlpage/gaoptout), and Microsoft offers an opt-out for Clarity sessions ([clarity.ms](https://clarity.ms)). Blocking analytics cookies means the site simply sees no visit from you."
+      "id": "types",
+      "title": "The cookies this site uses",
+      "body": "Three small groups, all optional for using the tools:",
+      "items": [
+        {
+          "title": "Analytics",
+          "body": "Google Tag Manager loads Google Analytics 4, which may set the _ga cookie, and Microsoft Clarity, which may set the _clck and _clsk session cookies, to count page views and record how visitors move through the tools. Google and Microsoft receive this analytics data as third-party processors. These cookies are set by scripts on the page, never by a key or BPM detection run."
+        },
+        {
+          "title": "Preferences",
+          "body": "Your free-tier limits view and interface choices are kept in your browser's local storage so the tool looks the same next visit. Clearing your browser data removes them."
+        },
+        {
+          "title": "Payments",
+          "body": "Buying a Pro plan may set the payment provider's own cookies during checkout to process the payment securely and detect fraud. We do not control those cookies; they follow the provider's own policy."
+        }
+      ]
     },
     {
-      "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "id": "no-tracking",
+      "title": "No advertising cookies",
+      "body": "No ad slots are rendered on this site, so no advertising networks place cookies here, and we sell no data. The analytics cookies listed above are used to see how the site is used, not to follow you across other sites or to build advertising profiles. Your audio files are analysed locally in your browser and never uploaded, so there is no file record for a cookie to follow."
+    },
+    {
+      "id": "control",
+      "title": "Controlling cookies and opting out",
+      "body": "You can block or delete cookies in your browser settings at any time. To opt out of analytics specifically, you can use Google's Analytics opt-out browser add-on or Microsoft's Clarity opt-out, or browse with analytics cookies blocked. The free tools (key and BPM analysis, tap tempo, the pitch and BPM changer) keep working without any cookie at all."
+    },
+    {
+      "id": "questions",
+      "title": "Questions",
+      "body": "If anything here is unclear, or you want to confirm exactly what your browser stored, write to us through the form on the contact page. See also the privacy policy for how data is handled and the terms of service for the site's rules."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Cookie Policy",
-    "dateModified": "2026-12-24"
+    "name": "Cookie Policy – Song Key BPM Finder",
+    "url": "https://site.example/cookies/"
   }
 }
