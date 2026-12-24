@@ -203,7 +203,7 @@
     {
       "id": "check-yours",
       "title": "Check your own read",
-      "body": "The only answer to how accurate key detection is on your music comes from your music. Scroll back to the analyzer at the top of the page, drop in a track, and read its confidence, candidates and tempo — then confirm what you need to confirm by ear. When you have checked a read this way once, you know exactly how much to trust every read after it."
+      "body": "The only answer to how accurate key detection is on your music comes from your music. Scroll back to the analyzer at the top of the page, drop in a track, and read its confidence, candidates and tempo — then confirm what you need to confirm by ear. When you have checked a read this way once, you know exactly how much to trust every read after it. When you have checked a read this way once, you know a key well enough to trust the next one. The [Camelot wheel](/camelot-wheel/) page lists all 24 codes and which ones mix smoothly."
     }
   ],
   "faq": [

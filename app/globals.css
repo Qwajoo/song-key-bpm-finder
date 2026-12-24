@@ -909,6 +909,32 @@ p.kb-readout {
 .kb-page-head h1 { margin: 0; font-size: var(--text-title); }
 .kb-page-lede { margin: 0.5rem 0 0; color: var(--muted); max-inline-size: 62ch; }
 .kb-doc { max-inline-size: 46rem; margin-inline: auto; }
+
+/* /camelot-wheel/ — the 24-code galleries and their copy buttons. */
+.kb-page-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0 0; padding: 0; }
+.kb-code-card { display: flex; flex-direction: column; gap: 10px; height: 100%; }
+.kb-code-card > span { color: var(--text-muted, #51666f); font-size: 0.875rem; line-height: 1.55; }
+.kb-code-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 4px; }
+.kb-code-copy {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-block-size: 44px;
+  min-inline-size: 44px;
+  padding: 6px 12px;
+  border: 1px solid var(--line, #d5dde1);
+  border-radius: 999px;
+  background: var(--surface, #fff);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: inherit;
+  cursor: pointer;
+}
+.kb-code-copy:hover, .kb-code-copy:focus-visible { border-color: var(--accent, #F2A93B); color: var(--accent, #F2A93B); }
+.kb-code-copy[data-copied] { border-color: var(--accent, #F2A93B); background: var(--accent-soft, #FDF3E2); }
+.kb-code-copy-state { font-size: 0.75rem; font-weight: 600; }
 .kb-checkline { margin: 0.5rem 0 0; color: var(--muted); font-size: 0.875rem; }
 .kb-checkline time { font-variant-numeric: tabular-nums; }
 .kb-table { margin: 1.4rem 0 0; }
