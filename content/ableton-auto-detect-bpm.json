@@ -1,118 +1,110 @@
 {
-  "title": "Does Ableton Auto Detect BPM? How Live Tempo Detection Works",
-  "description": "Live does auto detect BPM when you import audio. How Live's tempo detection works, why it can read halved or doubled, and how to cross-check a clip's BPM and key.",
-  "h1": "Does Ableton Auto Detect BPM? How Live's Tempo Detection Works",
-  "heroText": "Yes. Ableton Live analyzes an imported audio clip automatically, assigns it a tempo and warps it into your set — no menu digging required. The catch is that the read can land on a half-time or double-time grid, and Live never tells you a clip's musical key. This page explains how the detection works, when to distrust it, and how to cross-check a clip's BPM and key in a couple of minutes.",
+  "title": "Ableton Auto Detect BPM — How It Works & Fixes | Song Key BPM Finder",
+  "description": "How Ableton's Auto-Warp guesses a clip's BPM, why it lands half or double, and the fixes. Check any track's BPM free in your browser first, no upload.",
+  "h1": "Ableton Auto Detect BPM: How It Works and Fixes",
+  "heroText": "Ableton Live guesses a clip's tempo the moment you drop it in. Most of the time the guess in the Seg. BPM field is right; on loops with a soft first hit or swing, it lands on half or double the real tempo. This page explains how the detection works and the quickest fixes.",
   "ctas": [
     {
-      "label": "Tap the tempo by hand",
-      "href": "/tap-tempo/"
+      "label": "Check a BPM in your browser first",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Tap out a tempo",
+      "href": "/tap-tempo/",
+      "primary": false
     }
   ],
   "sections": [
     {
-      "id": "how-live-detects-bpm",
-      "title": "How Live's tempo detection works",
-      "body": "When a file lands in Live, the analysis happens during import, before you touch anything. Knowing what Live actually measures makes it obvious why the number is usually right — and why it sometimes isn't.",
+      "id": "how-it-works",
+      "title": "How Auto-Warp reads a tempo",
+      "body": "When a long sample is loaded, Live's Auto-Warp Long Samples setting analyses the audio, finds its transients — the peaks where notes or beats begin — and places warp markers, one per bar, at the beats it finds. From that grid it writes its tempo guess into the clip's Seg. BPM field.",
       "items": [
         {
-          "title": "It reads transient spacing",
-          "body": "Live scans the clip for transients — the sharp attacks of drums, plucks and vocal hits — and measures how far apart they sit. From that spacing it estimates the tempo the clip was played at."
+          "title": "Short samples",
+          "body": "The Loop/Warp Short Samples setting decides whether a short clip is warped, looped, or left alone; Auto picks per sample and is the default."
         },
         {
-          "title": "It writes warp markers",
-          "body": "The analysis pins warp markers onto the transients it found, building a grid it believes matches the clip's own beat."
-        },
-        {
-          "title": "It stretches the audio to the set",
-          "body": "Once warped, the clip stretches or compresses so it follows the session tempo. Change the set's BPM and the warped clip moves with it — that is the whole point of the detection."
+          "title": "The analysis file",
+          "body": "Live analyses each file once, on import, before it can be played or edited — the guess comes from that pass."
         }
       ]
     },
     {
-      "id": "halved-doubled-reads",
-      "title": "When Live reads the tempo wrong",
-      "body": "Transient spacing supports more than one grid. A clip's kicks may sit twice as far apart as its hats, so Live can lock onto the half-time or double-time reading of the same music — a 140 BPM track displayed at 70, or a 90 BPM beat displayed at 180. Both numbers describe the same audio; only one is the tempo you would mix at.",
-      "items": [
+      "id": "wrong-bpm",
+      "title": "When the guess is half or double",
+      "body": "A wrong reading almost always doubles or halves the true tempo: a 174 BPM drum and bass loop reported as 87, a house loop at 60. The tell is simple — play the clip with the metronome on and hear which grid the clicks actually land on.",
+      "steps": [
         {
-          "title": "Spot it",
-          "body": "Play the clip against Live's metronome at the assigned tempo. If the metronome clicks on every other beat — or twice per beat — the read is off by a factor of two."
+          "title": "Open the clip and find Seg. BPM",
+          "body": "Double-click the clip; the field sits in Clip View next to the Warp switch. It shows Live's guess of the clip's tempo."
         },
         {
-          "title": "Fix it in the clip",
-          "body": "Open the clip's warp settings, halve or double the Seg. BPM, and Live rebuilds its warp markers on the other grid. If the warp still sounds smeared, switch the warp mode to Beats for rhythmic material and re-check."
+          "title": "Halve or double it",
+          "body": "Use the ×2 and ÷2 tempo buttons beside Seg. BPM when the reading is off by a factor of two. The warp grid re-flows to match."
         },
         {
-          "title": "Trust your ears over the number",
-          "body": "The corrected figure that lets you nod along with the metronome is the true one, even if it differs from what the analysis first wrote."
+          "title": "Nudge the first marker",
+          "body": "For swing or a soft first hit, drag the first warp marker onto the actual downbeat, then use Warp From Here so the rest of the grid follows."
+        },
+        {
+          "title": "Re-check with the metronome",
+          "body": "Play four bars against the click. If the clicks and the beats agree bar after bar, the grid is right — stop there."
         }
       ]
     },
     {
-      "id": "cross-check-by-ear",
-      "title": "The 30-second cross-check: tap along",
-      "body": "Before touching warp settings, put a number on what you hear. Play the clip and tap the [tap tempo tool](/tap-tempo/) in time with the beat you feel. Four to eight steady taps give a reading you can hold against the tempo Live assigned: if the two agree, Live's analysis is fine; if one is twice the other, you know exactly which way to adjust the Seg. BPM. Tapping costs nothing and works on anything playing — including the clip still sitting in your session."
+      "id": "tap-first",
+      "title": "Set the tempo by tapping first",
+      "body": "Live's own manual suggests another route: tap the tempo in first, then warp from there. The Tap Tempo button in the Control Bar follows your clicks, and Live reports that the more you tap, the closer the reading gets. [Ableton Live 12 manual](https://www.ableton.com/en/manual/audio-clips-tempo-and-warping/). A browser [tap tempo page](/tap-tempo/) does the same job before you even open Live."
     },
     {
-      "id": "cross-check-in-browser",
-      "title": "The full cross-check: analyze the exported clip",
-      "body": "A tap tells you the tempo you feel; a file analysis measures the waveform itself across the entire clip, start to finish. Export the clip or stem from Live — any standard audio export works — then drop the file into the analyzer below. It reads the BPM and the musical key together over the whole file and shows a confidence score, so you can see how sure the reading is. That whole-file read with a stated confidence is the check Live's own import analysis cannot give you.",
-      "items": [
-        {
-          "title": "Export from Live",
-          "body": "Select the clip or stem, use Live's export, and keep the range to the clip itself so the analysis reads one piece of music."
-        },
-        {
-          "title": "Drop it in the analyzer",
-          "body": "Drag the file into the analyzer on this page. Nothing is uploaded — the analysis runs in your browser and returns the tempo and key with a confidence score and the runner-up readings behind it."
-        },
-        {
-          "title": "Compare the two readings",
-          "body": "If the analyzer's BPM matches Live's corrected figure, the clip is trusted. If they sit a factor of two apart, the grid question from above is the answer."
-        }
-      ]
+      "id": "before-import",
+      "title": "Check before you import",
+      "body": "You can settle a track's BPM in your browser instead of fixing it inside Live afterwards. The site's free finder reads a whole file in your browser — no upload — and shows the BPM with a confidence rating, so a suspect reading is obvious before it reaches your project. For a tempo change rather than a measurement, the [pitch and BPM changer](/pitch-bpm-changer/) renders the adjusted audio for download."
     },
     {
-      "id": "key-detection-limit",
-      "title": "The thing Live will not tell you: the key",
-      "body": "Live's automatic analysis reads tempo only. There is no key detection anywhere in the clip analysis, so a clip's musical key stays unknown inside the software — you would need to work it out by ear or by hunting through a piano roll. The browser finder supplies the missing half: alongside its own independent BPM reading, it names the key and its Camelot code, so the same drag that verifies the tempo tells you which other tracks this one mixes with."
-    },
-    {
-      "id": "workflow",
-      "title": "The full workflow, end to end",
-      "body": "Put the three checks in order and a clip goes from imported to mix-ready in a few minutes. Detect in Live, sanity-check the read with tap tempo, then make one drag into the finder to confirm the BPM and pick up the key — and from there, the [harmonic mixing guide on the home page](/) shows how the Camelot codes turn those keys into compatible pairings. The reading itself is free and needs no account; if you later take Pro for batch analysis and library exports and decide it isn't for you, the [refund policy](/refund/) sets out when your payment comes back.",
-      "items": [
-        {
-          "title": "Let Live detect",
-          "body": "Import the clip, let the automatic analysis run, and correct a halved or doubled Seg. BPM against the metronome."
-        },
-        {
-          "title": "Sanity-check by tapping",
-          "body": "Tap along with the [tap tempo tool](/tap-tempo/) while the clip plays and confirm the two numbers agree."
-        },
-        {
-          "title": "Confirm BPM and get the key",
-          "body": "Export the clip once and drag it into the analyzer for a whole-file BPM reading with confidence, plus the key and Camelot code Live cannot give you."
-        }
-      ]
+      "id": "close",
+      "title": "Get the number right first",
+      "body": "Confirm the true tempo free in your browser, then let Live's grid work from a number you trust."
     }
   ],
   "faq": [
     {
-      "question": "Does analyzing a clip in the finder cost anything?",
-      "answer": "No. The reading is free, with no sign-up, and nothing leaves your browser — the file is analyzed on your own machine."
+      "question": "Why does Ableton detect the wrong BPM on my loop?",
+      "answer": "Most often the loop has swing or a soft first hit, so Live's transient search locks onto the wrong beat and lands half or double the true tempo. Halve or double Seg. BPM and align the first warp marker on the real downbeat."
     },
     {
-      "question": "Live and the finder disagree on the BPM. Which number should I use?",
-      "answer": "Both readings describe the same audio, so a disagreement by a factor of two is the familiar halved/doubled grid, not an error on either side. Use whichever lands in the range you mix in — house around 120–130, drum and bass around 170–175 — and let the metronome test decide if you are unsure."
+      "question": "Where is the detected BPM shown in Live?",
+      "answer": "In the Seg. BPM field in Clip View, next to the Warp switch. It holds Live's guess of the clip's own tempo, not the Set tempo in the Control Bar."
     },
     {
-      "question": "What kind of file should I export from Live for the analyzer?",
-      "answer": "Any standard audio export of the clip or stem works. Keep the export limited to the clip itself, rather than the full arrangement, so the analysis reads one piece of music and the confidence score reflects it."
+      "question": "Does warping change the pitch?",
+      "answer": "No. In the default Warp Modes, time-stretching changes only timing; pitch stays as recorded. Tone mode keeps longer material sounding natural through bigger stretches."
     },
     {
-      "question": "Does Live's tempo detection work on tracks with no drums?",
-      "answer": "It can, but the read is less dependable, because sparse or sustained material gives the transient analysis little spacing to measure. Expect to correct the grid by hand more often on ambient pads and field recordings than on drum-led material — and lean on the tap and file cross-checks for anything without a clear beat."
+      "question": "Can I stop Live from warping samples automatically?",
+      "answer": "Yes. In Record, Warp & Launch settings, switch off Auto-Warp Long Samples, or set Loop/Warp Short Samples to Off — it offers On, Off and Auto, and Off is what makes new short imports keep their original (unwarped) timing."
     }
-  ]
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Ableton Auto Detect BPM: How It Works and Fixes",
+        "author": {
+          "@type": "Organization",
+          "name": "Song Key BPM Finder"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Song Key BPM Finder"
+        },
+        "url": "https://songkeyandbpmfinder.com/ableton-auto-detect-bpm/",
+        "mainEntityOfPage": "https://songkeyandbpmfinder.com/ableton-auto-detect-bpm/"
+      }
+    ]
+  }
 }

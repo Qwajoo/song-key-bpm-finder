@@ -1,38 +1,62 @@
 {
-  "title": "Contact Song Key BPM Finder",
-  "description": "Write to the site's owner about a wrong result, a missing feature, a billing question or a privacy request. Every message is read.",
-  "h1": "Contact Song Key BPM Finder",
-  "heroText": "The message form below reaches the site's owner directly. Tell me what you were doing and what went wrong, and I will answer by email.",
-  "ctas": [],
+  "title": "Contact — Song Key BPM Finder",
+  "description": "Write to the owner of Song Key BPM Finder about a result that looks wrong, a missing feature or a privacy question about your audio.",
+  "h1": "Contact",
+  "heroText": "The message form below reaches the site's owner directly. A reply usually needs one thing from you: the details of what the tool showed you.",
+  "ctas": [
+    {
+      "label": "Use the key and BPM finder",
+      "href": "/",
+      "primary": true
+    }
+  ],
   "sections": [
     {
       "id": "what-to-write",
       "title": "What to write about",
-      "body": "Every message about this site is welcome. A few kinds come up often:",
+      "body": "The form on this page is the way in for everything. Whatever the reason, include what you were doing and what you expected.",
       "items": [
         {
           "title": "A result that looks wrong",
-          "body": "Include the file's name, the key and BPM the tool reported, and what you expected. I re-run the file and fix the detection where I can."
+          "body": "Say the file type, the key, Camelot code and BPM the tool reported, the confidence rating, and what your ear told you. Because your audio never leaves your browser, the owner cannot replay your file — the numbers are the only way to reproduce the reading."
         },
         {
-          "title": "A missing feature or a paid plan question",
-          "body": "Say what you were trying to do. Questions about [Pro plans](/pricing/) and billing come straight to me."
+          "title": "A missing feature or an idea",
+          "body": "Say what you tried to do and where you got stuck. Requests for a longer export than the free ten-minute MP3 cap are read like any other."
         },
         {
-          "title": "Privacy and data requests",
-          "body": "Ask for deletion or a copy of anything stored. The [privacy policy](/privacy/) explains what the site keeps, which is very little."
+          "title": "A privacy or deletion question",
+          "body": "Say what you want removed and where you shared it. Only contact-form messages are ever stored; the [privacy policy](/privacy/) covers what that means."
         }
       ]
     },
     {
       "id": "what-we-cannot-help",
       "title": "What this site cannot help with",
-      "body": "I cannot identify a song from a recording, remove vocals, or give music copyright advice. The site analyses keys and tempos; that is the whole job."
+      "body": "",
+      "items": [
+        {
+          "title": "Recovering your files",
+          "body": "Audio is processed in your browser and never uploaded, so nothing is stored that could be recovered. If you cleared the page before downloading, the render is gone and the only fix is to run the file again."
+        },
+        {
+          "title": "Song identification from memory",
+          "body": "The tools read files you provide. There is no search service here that can name a track from a melody you hum or a lyric you remember."
+        }
+      ]
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Contact Song Key BPM Finder"
+    "headline": "Contact",
+    "author": {
+      "@type": "Organization",
+      "name": "Song Key BPM Finder"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Song Key BPM Finder"
+    }
   }
 }

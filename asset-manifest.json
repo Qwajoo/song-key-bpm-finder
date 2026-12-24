@@ -1,13 +1,17 @@
 {
   "available": [
-    "/images/entities/pro-monthly.svg",
-    "/images/entities/pro-yearly.svg",
-    "/images/entities/pro-lifetime.svg",
-    "/images/entities/cmp-batch.svg",
-    "/images/entities/cmp-export.svg",
-    "/images/entities/cmp-camelot.svg",
-    "/images/entities/cmp-wav.svg",
-    "/images/entities/cmp-ads.svg"
+    "/images/entities/fmt-mp3.svg",
+    "/images/entities/fmt-wav.svg",
+    "/images/entities/fmt-flac.svg",
+    "/images/entities/fmt-m4a.svg",
+    "/images/entities/fmt-ogg.svg",
+    "/images/entities/ba-free-price.svg",
+    "/images/entities/ba-runs-local.svg",
+    "/images/entities/ba-one-file.svg",
+    "/images/entities/ba-formats.svg",
+    "/images/entities/pricing-analyzer-free.svg",
+    "/images/entities/pricing-tap-tempo-free.svg",
+    "/images/entities/pricing-changer-free.svg"
   ],
   "missing": []
 }

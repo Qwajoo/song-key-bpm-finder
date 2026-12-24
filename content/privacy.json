@@ -1,77 +1,69 @@
 {
   "title": "Privacy Policy — Song Key BPM Finder",
-  "description": "Privacy Policy for Song Key BPM Finder: data practices, commitments, and how to reach the operator.",
+  "description": "How Song Key BPM Finder handles your audio and your messages: files are processed in your browser and never uploaded.",
   "h1": "Privacy Policy",
-  "heroText": "This page states the privacy policy for Song Key BPM Finder. Practices change only after this page is updated.",
-  "ctas": [],
+  "heroText": "This policy covers the whole site. The short version: your audio never leaves your device, and the only data the site keeps is the message you choose to send.",
+  "ctas": [
+    {
+      "label": "Back to the key and BPM finder",
+      "href": "/",
+      "primary": true
+    }
+  ],
   "sections": [
     {
-      "id": "data-categories",
-      "title": "Data Categories",
-      "body": "This site processes the following categories of data:",
+      "id": "your-audio",
+      "title": "Your audio files",
+      "body": "",
       "items": [
         {
-          "title": "What a visitor gives the tool (files, text, settings)",
-          "body": "Source: the visitor. Purpose: to do the job the visitor asked for. Retention: only for the request — not kept after it unless the visitor saves it. Processor: the visitor's own browser. Legal basis: contract."
+          "title": "Processed on your device",
+          "body": "The key and BPM finder and the pitch and BPM changer read and process your files entirely in your browser. No copy of your audio is sent to, stored on, or seen by any server."
         },
         {
-          "title": "Account email",
-          "body": "Source: the visitor, at sign-in. Purpose: sign-in, purchases and the receipts and notices that go with them. Retention: while the account is open, then deleted on request. Processor: the site's sign-in provider. Legal basis: contract."
-        },
-        {
-          "title": "Payment details",
-          "body": "Source: the visitor, at checkout. Purpose: to take payment. Retention: held by the payment provider, never by this site. Processor: the hosted payment provider. Legal basis: contract."
-        },
-        {
-          "title": "Aggregate page counts",
-          "body": "To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted. No personal data beyond the categories listed here is collected."
+          "title": "No uploads, no retained copies",
+          "body": "Because nothing is uploaded, there is nothing for the site to retain, delete on request, or leak. Closing or reloading the page ends the processing."
         }
       ]
     },
     {
-      "id": "processors",
-      "title": "Processors",
-      "body": "Who processes this data: the visitor's own browser handles What a visitor gives the tool (files, text, settings); the site's sign-in provider handles Account email; once online checkout opens, the hosted payment provider will handle Payment details. No other party receives it."
-    },
-    {
-      "id": "retention",
-      "title": "Retention",
-      "body": "How long each kind of data is kept: when each period below ends, the data is deleted.",
+      "id": "messages-you-send",
+      "title": "Messages you send",
+      "body": "The contact form delivers your message to the site's owner, who keeps it only as long as needed to read and answer it. Include only the details you are comfortable sharing; the [contact page](/contact/) lists what makes a reply possible.",
       "items": [
         {
-          "title": "What a visitor gives the tool (files, text, settings)",
-          "body": "Only for the request; not kept after it unless the visitor saves it."
-        },
-        {
-          "title": "Account email",
-          "body": "While the account is open, then deleted on request."
-        },
-        {
-          "title": "Payment details",
-          "body": "Held by the payment provider, never by this site."
+          "title": "What is collected",
+          "body": "What you type: your return address if you give one, and the contents of your message. No account exists on this site, so no profile is attached to it."
         }
       ]
-    },
-    {
-      "id": "rights-contact",
-      "title": "Rights/Contact",
-      "body": "You may ask what data relates to you, request corrections, or request deletion. Use the contact options available on this site; the operator responds within a reasonable time."
-    },
-    {
-      "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     },
     {
       "id": "your-files",
       "title": "Your Files",
       "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    },
+    {
+      "id": "analytics",
+      "title": "Analytics",
+      "body": "The site measures usage with Google Analytics 4 and Microsoft Clarity, and Google and Microsoft receive that analytics data as the site's third-party processors. They set their own cookies (`_ga`, `_clck`, `_clsk`); the [cookie policy](/cookies/) lists them and how to block or opt out of each."
+    },
+    {
+      "id": "changes",
+      "title": "Changes to this policy",
+      "body": "Any change will be published on this page with its date. Questions about it go through the contact form, and the [terms of service](/terms/) sit alongside this policy."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Privacy Policy",
-    "dateModified": "2026-12-21"
+    "@type": "Article",
+    "headline": "Privacy Policy",
+    "author": {
+      "@type": "Organization",
+      "name": "Song Key BPM Finder"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Song Key BPM Finder"
+    }
   }
 }

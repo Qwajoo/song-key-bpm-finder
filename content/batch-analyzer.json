@@ -1,0 +1,161 @@
+{
+  "title": "Batch Key & BPM Analyzer — Free, Runs in Your Browser",
+  "description": "Work through a whole library with a free batch key and BPM analyzer. Key, Camelot code and BPM for every track, right in your browser. No upload.",
+  "h1": "Batch Key & BPM Analyzer",
+  "heroText": "A free analyzer for a whole library. Drop a track in and it shows the key, Camelot code, BPM, a confidence rating and the closest alternative readings — in your browser, with nothing uploaded. It reads one file at a time, so you work through your collection track by track and end with a clean, tagged library.",
+  "ctas": [
+    {
+      "label": "Analyze a track now",
+      "href": "/batch-analyzer/",
+      "primary": true
+    },
+    {
+      "label": "How key detection works",
+      "href": "/accuracy/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "workflow",
+      "title": "Working through a library",
+      "body": "A library job is the same small step repeated. Four stages take you from an untagged folder to a playlist you can mix from.",
+      "steps": [
+        {
+          "title": "Drop the first track",
+          "body": "Use an MP3, WAV, FLAC, M4A or OGG file. The reading appears in seconds and stays on your device."
+        },
+        {
+          "title": "Note the result",
+          "body": "Write down the key and BPM beside the file name, or paste them into your DJ software's tag fields as you go."
+        },
+        {
+          "title": "Flag the uncertain ones",
+          "body": "A low confidence reading or a narrow gap between the top two keys means the track deserves an ear check before a live set."
+        },
+        {
+          "title": "Plan sets from the results",
+          "body": "Once every track has its code, compatible keys and tempos fall out of the list — build harmonic blocks before you open the software."
+        }
+      ]
+    },
+    {
+      "id": "rekordbox",
+      "title": "Getting results into Rekordbox",
+      "body": "Rekordbox stores key and BPM in each track's tag info, and it can also read them from a Rekordbox XML export. Paste each track's key and BPM into its Info tag inside Rekordbox, or edit the XML file for a batch of entries and import it back. Rekordbox then colours compatible keys in the browsing pane.",
+      "items": [
+        {
+          "title": "Match the code format",
+          "body": "Rekordbox can show keys as Camelot codes or as musical names. Pick the one you think in, and use it everywhere so your library stays consistent."
+        },
+        {
+          "title": "Let the software sort",
+          "body": "With codes in the tags, Rekordbox can sort and filter by key. The colours it shows follow the Camelot wheel's neighbour rule: codes one step apart mix smoothly."
+        }
+      ]
+    },
+    {
+      "id": "harmonic-blocks",
+      "title": "Planning harmonic sets",
+      "body": "A finished pass through your library is more than tidy tags. Each track's code tells you which neighbours to reach for next.",
+      "items": [
+        {
+          "title": "Compatible keys",
+          "body": "A track mixes smoothly into another whose code sits next to it on the wheel, or into its relative key — the major/minor pair that shares the same seven notes, such as C major (8B) and A minor (8A)."
+        },
+        {
+          "title": "Tempo windows",
+          "body": "Keep tempo jumps inside about 6% per blend. Anything wider needs a pitch ride or a mid-track re-cue."
+        }
+      ]
+    },
+    {
+      "id": "free-use",
+      "title": "Free, and what it costs",
+      "body": "Nothing. The analyzer here is the site's free tool: no account, no sign-up, no per-file charge. Your audio never leaves your device — the key and BPM are worked out in your browser.",
+      "table": {
+        "caption": "The free analyzer at a glance",
+        "columns": [
+          "What",
+          "Detail"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Price",
+              "Free, no account needed"
+            ],
+            "status": "working",
+            "recordKey": "ba-free-price",
+            "observedAt": "2026-12-21"
+          },
+          {
+            "cells": [
+              "Where it runs",
+              "Entirely in your browser, no upload"
+            ],
+            "status": "working",
+            "recordKey": "ba-runs-local",
+            "observedAt": "2026-12-21"
+          },
+          {
+            "cells": [
+              "Per pass",
+              "One file at a time"
+            ],
+            "status": "working",
+            "recordKey": "ba-one-file",
+            "observedAt": "2026-12-21"
+          },
+          {
+            "cells": [
+              "Formats",
+              "MP3, WAV, FLAC, M4A, OGG"
+            ],
+            "status": "working",
+            "recordKey": "ba-formats",
+            "observedAt": "2026-12-21"
+          }
+        ],
+        "lastCheckedAt": "2026-12-21"
+      }
+    },
+    {
+      "id": "close",
+      "title": "Start your library pass",
+      "body": "Pick the first track, drop it in, and let the readings do the sorting."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the batch analyzer handle several files at once?",
+      "answer": "No. It reads one file at a time and shows the result instantly, so a library pass means dropping tracks in one by one. For a few hundred files that is a sitting's work; each reading takes seconds."
+    },
+    {
+      "question": "Do I need an account or a paid plan?",
+      "answer": "No. The analyzer is free with no sign-up, and your files never leave your device."
+    },
+    {
+      "question": "How do I get the results into Rekordbox?",
+      "answer": "Paste each track's key and BPM into its Info tag, or edit a Rekordbox XML export and import it back. Rekordbox then filters and colour-codes by key."
+    },
+    {
+      "question": "What if two tracks have the same key but clash?",
+      "answer": "Same code does not guarantee a clean blend — check energy and tempo too. The wheel narrows choices; your ears pick the final pair."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "Batch Key & BPM Analyzer",
+        "url": "https://songkeyandbpmfinder.com/batch-analyzer/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Song Key BPM Finder"
+        }
+      }
+    ]
+  }
+}

@@ -1,223 +1,130 @@
 {
-  "title": "Key Detection Accuracy – Check Any Read on Your Own File",
-  "description": "Check how accurate a key or BPM read is on your own file: confidence score, candidate keys, a tap-tempo check and full-track analysis, all in your browser.",
-  "h1": "How Accurate Is Key Detection? Check It on Your Own Track",
-  "heroText": "Any key finder can hand you a letter and a number — the question is whether you can trust the read on the track in front of you. This page puts the site's full analyzer at the top so you can drop in your own file and judge for yourself: a confidence score tells you how settled the read is, candidate keys show the runners-up, and a built-in tap-tempo check covers the tempo. Everything runs in your browser, nothing is uploaded, and no sign-up is asked for.",
+  "title": "Key Detection Accuracy — How It Works & When It's Wrong",
+  "description": "How key detection works, what a confidence score means, and the six cases where song key detection gets it wrong. Check any track free in your browser, no upload.",
+  "h1": "How accurate is key detection?",
+  "heroText": "Short answer: key detection is reliable on full tracks with clear chords, and least reliable on drums-only recordings, modal music and songs that change key mid-track. Song Key BPM Finder reads your whole file in the browser and shows a confidence rating plus the top alternative readings, so you can judge each result instead of trusting one number. It is free, with no upload and no sign-up.",
   "ctas": [
     {
-      "label": "Fix a tempo by tapping",
-      "href": "/tap-tempo/"
+      "label": "Find a song's key now",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Cross-check the tempo by tapping",
+      "href": "/tap-tempo/",
+      "primary": false
     }
   ],
   "sections": [
     {
-      "id": "tool",
-      "title": "Check any read on your own file",
-      "body": "The analyzer below is the same one on the home page, set up here for checking a read: it runs a full-track chroma match, lists candidate keys with the winner, shows a confidence score, and pairs the key with a tap-tempo check for the tempo. Drop your file in and read the result — everything is answered in the sections below."
-    },
-    {
-      "id": "three-steps",
-      "title": "Check a read in three steps",
-      "body": "The way to verify a song key is not to trust or distrust the tool in the abstract — it is to run one file and put its read to work. Three steps do it.",
-      "items": [
+      "id": "method",
+      "title": "How key detection works",
+      "body": "Every key detector, including the one on this site's home page, works from the same raw material: the distribution of pitch energy across the recording, usually called a chroma profile.",
+      "steps": [
         {
-          "title": "Drop the track in",
-          "body": "Load the file into the analyzer above. It reads the audio in your browser — the whole track, not a snippet — and returns a key, a Camelot code, a BPM and a confidence score."
+          "title": "The file is split into short frames",
+          "body": "The audio is divided into slices a fraction of a second long. For each slice, the detector measures how much energy sits on each of the twelve pitch classes — C through B — ignoring which octave a note is in."
         },
         {
-          "title": "Read the confidence and the candidates",
-          "body": "The confidence score tells you how settled the read is, and the candidate keys show which other keys the chroma match considered. Both together answer how accurate this key detection is on this track — which is the question that matters, not a general figure."
+          "title": "Frames become one profile",
+          "body": "The twelve pitch-class energies are summed over the whole track. A song in C major will pile energy on C, E and G and their neighbours; a song in A minor piles it elsewhere. This summary is what BPM detection and key detection both read from."
         },
         {
-          "title": "Confirm by ear",
-          "body": "Play a few seconds of the track against the read: does a pad or a lead in the suggested key sit comfortably on top? Then confirm the tempo the same way — tap along, or use the dedicated tap tempo tool to settle it. A read you have confirmed once is one you can mix on."
+          "title": "The profile is matched against key templates",
+          "body": "The summed profile is compared with the note pattern of all 24 keys (12 major, 12 minor). The closest match wins and is reported as the song's key, and how close the runner-up matches decides the confidence score."
+        },
+        {
+          "title": "The result is translated to a Camelot code",
+          "body": "Each key also carries a Camelot code such as 8B for C major, the number DJs use for harmonic mixing. The [Key-Finder key guide](https://key-finder.net/) and the [TOMIDI key finder](https://tomidi.org/key-finder) document this code system; this site's [Camelot wheel](/camelot-wheel/) hub lists all 24 codes with their compatible neighbours."
         }
       ]
     },
     {
-      "id": "confidence-score",
-      "title": "Read the confidence score",
-      "body": "Every result carries a confidence score — the analyzer's own measure of how much the chroma evidence agrees on one key. It is not a promise; it is an instruction for what to do next.",
+      "id": "test-set",
+      "title": "How to test a result yourself",
+      "body": "A confidence rating tells you how strongly the chords point one way. These three checks settle the borderline cases in about two minutes.",
       "items": [
         {
-          "title": "High confidence",
-          "body": "The read is settled: one key stands clearly above the candidates. You can take it straight to the mix. If the track is precious to you, a quick listen still costs only seconds."
+          "title": "Check the relative key first",
+          "body": "C major and A minor use the same seven notes, so detectors can report either. If the tool says A minor but the song resolves on a C chord, read it as C major. Both readings are usable for mixing once you know the pair — the relative-key pairs are listed on the [Camelot wheel](/camelot-wheel/)."
         },
         {
-          "title": "Mid confidence",
-          "body": "The read points somewhere, but a runner-up is close behind. Check by ear for a few seconds — play the track against a known-key reference and hear which key fits. This band is where the candidate keys below earn their keep."
+          "title": "Tap the tempo as a second opinion",
+          "body": "Tempo and key are detected independently. [Tap Tempo](/tap-tempo/) gives you a beats-per-minute reading from your own taps with a stability score; if the tool's BPM and your taps agree, the analysis locked onto the beat properly."
         },
         {
-          "title": "Low confidence",
-          "body": "Low is normal, not a malfunction. Sparse arrangements, percussion-only passages and heavy remixes give a chroma read little to work with. Treat the key as a starting guess, lean on your ear, and re-read a busier section of the same track."
-        }
-      ],
-      "table": {
-        "caption": "What each confidence band asks of you",
-        "columns": [
-          "Band",
-          "What it means and what to do"
-        ],
-        "rows": [
-          {
-            "recordKey": "high",
-            "cells": [
-              "High",
-              "One key stands clearly above the candidates; take it straight to the mix."
-            ]
-          },
-          {
-            "recordKey": "mid",
-            "cells": [
-              "Mid",
-              "A runner-up sits close behind; check by ear against a known-key reference."
-            ]
-          },
-          {
-            "recordKey": "low",
-            "cells": [
-              "Low",
-              "Sparse or heavily remixed material; treat the read as a starting guess."
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "why-wrong",
-      "title": "Why key reads go wrong",
-      "body": "Key detection reads chroma — which notes are present in the sound — and infers the key from that. Four situations hide or distort the chroma picture, and each one leaves a fingerprint you can spot in the result itself.",
-      "items": [
-        {
-          "title": "Modulations",
-          "body": "A track that changes key mid-song gives the analyzer two honest answers where you wanted one. The fingerprint: confidence sits in the middle band and a runner-up appears that is a plausible key of its own. Read the winner as the key of the section the match weighted most, and mix across the change by ear."
-        },
-        {
-          "title": "Sparse or percussion-only passages",
-          "body": "Few or no pitched notes means little chroma to read. The fingerprint: low confidence on the whole file. Skip to a chorus or a breakdown in your head — the sections with melody — and judge the read against those."
-        },
-        {
-          "title": "Heavy remixes",
-          "body": "Heavy processing, pitch-shifted samples and saturated effects smear the note content. The fingerprint: mid confidence with candidates clustered around the winner. Any of the cluster may be usable for harmonic mixing; your ear picks among them."
-        },
-        {
-          "title": "Very short samples",
-          "body": "A one-bar loop may genuinely live in two keys. The fingerprint: the winner and a candidate sit nearly level. For loops, either answer will mix compatibly — pick the one whose Camelot code matches more of your crate."
-        }
-      ],
-      "table": {
-        "caption": "Four situations, and the fingerprint each leaves on a read",
-        "columns": [
-          "Situation",
-          "Fingerprint in the read"
-        ],
-        "rows": [
-          {
-            "recordKey": "modulations",
-            "cells": [
-              "Modulations",
-              "Mid confidence, with a runner-up appearing behind the winner."
-            ]
-          },
-          {
-            "recordKey": "sparse",
-            "cells": [
-              "Sparse or percussion-only passages",
-              "Low confidence on the whole file."
-            ]
-          },
-          {
-            "recordKey": "remixes",
-            "cells": [
-              "Heavy remixes",
-              "Mid confidence with candidates clustered around the winner."
-            ]
-          },
-          {
-            "recordKey": "loops",
-            "cells": [
-              "Very short samples",
-              "The winner and a candidate sit nearly level."
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "tempo-check",
-      "title": "Half or double tempo: fix by ear",
-      "body": "The most common BPM detection accuracy problem is not a wrong number — it is an octave error. Beat patterns repeat at twice and half their speed, so a read of 86 and a read of 172 can both describe the same track. The analyzer picks the level the beat structure favors, but the level a DJ wants is a matter of convention: most house lives near 120, most hip-hop near 90, and a read far outside the genre's usual range is probably the octave twin.",
-      "items": [
-        {
-          "title": "The check",
-          "body": "Tap along with the beat you actually feel, and compare your taps to the analyzer's read. If yours sits at the double or the half, trust the taps — [the tap tempo tool](/tap-tempo/) gives you that number in a few seconds, with a tap history so you can see how steady you were."
-        },
-        {
-          "title": "Then tag it",
-          "body": "Once you have settled the level, keep the reading that matches how you mix. If the key or tempo needs shifting rather than just re-reading, the pitch and BPM changer can move the track into range before you export it."
+          "title": "Run one known-key reference track",
+          "body": "Load a track whose key you already know (a simple piano piece works best). If the tool reports it correctly, you can trust the same pipeline on your real file. A full guide to reading results is in [how to find the key of a song](/how-to-find-the-key-of-a-song/)."
         }
       ]
     },
     {
-      "id": "full-track",
-      "title": "Full track, not a 90-second sample",
-      "body": "This analyzer reads the entire file — every minute of it, from intro to outro — because a key or tempo read is only as useful as the amount of music behind it.",
+      "id": "limitations",
+      "title": "Where detection gets it wrong",
+      "body": "Six situations account for nearly every wrong key reading. Knowing them turns a surprising result into an explained one.",
       "items": [
         {
-          "title": "",
-          "body": "A full-track chroma match sees the sections where the key is clearest, instead of being frozen with whatever happened in the first minute and a half."
+          "title": "Drums-only or percussion-heavy files",
+          "body": "Drums carry no pitch. A file with no sustained chords leaves the detector guessing, which shows up as a low confidence score. Add even a short harmonic section and the reading sharpens."
         },
         {
-          "title": "",
-          "body": "That matters for the DJ job directly: the track you mix is the whole track, so the read should come from the same music you play."
+          "title": "Modal music",
+          "body": "A song in D Dorian or A Mixolydian uses the notes of a major or minor key without being one. The tool reports the nearest of the 24 keys, which is the right answer for mixing but not a modal analysis."
         },
         {
-          "title": "",
-          "body": "Nothing is uploaded and no sign-up stands in the way — the file never leaves your browser."
+          "title": "Key changes mid-track",
+          "body": "The profile is summed over the whole file, so a song that modulates gets one blended reading. Compare the reported key against the section you actually mix."
         },
         {
-          "title": "",
-          "body": "For a whole crate at once, the batch analyzer runs the same full-track read across many files and exports them into your DJ software."
+          "title": "Sparse harmony",
+          "body": "A solo melody or a two-chord loop gives the matcher little evidence. The result comes back with close alternatives listed — read them before discarding the top one."
+        },
+        {
+          "title": "Lean-on-the-wrong-note songs",
+          "body": "Recordings where the bass leans on one note can be reported a step away from what your ear hears. The dataset behind this site's [key pages](/camelot-wheel/) documents the A minor case: a song that leans on A is reported as A minor even though its chords belong to C major."
+        },
+        {
+          "title": "Tuned-down or detuned recordings",
+          "body": "A track recorded a quarter-tone off concert pitch shifts every chroma bin and can flip a borderline match. The site's [pitch changer](/pitch-bpm-changer/) moves keys by whole semitones, so it cannot correct a half-semitone detune — nudge the file back to pitch with a pitch tool that works in cents, then re-run the scan."
         }
       ]
     },
     {
-      "id": "candidate-keys",
-      "title": "What candidate keys mean",
-      "body": "Under the winning key, the analyzer lists the keys it considered next: the runner-up keys from the chroma match. They are not noise — they are the alternative answers, and knowing them is what lets you check a mid-confidence read in seconds.",
-      "items": [
-        {
-          "title": "Relative key",
-          "body": "The relative key shares every note with the winner — C major and A minor, for example. When it appears as a candidate, the read is often right about the notes and only about the center is uncertain. For mixing purposes the two are interchangeable."
-        },
-        {
-          "title": "Compatible keys on the Camelot wheel",
-          "body": "Candidates often include the keys adjacent on the Camelot wheel — same number, next letter, or next number, same letter. These are the keys that mix smoothly into the winner anyway, so a candidate from this group still gives you a usable transition, whichever of the two is the true key."
-        },
-        {
-          "title": "When a candidate is the better answer",
-          "body": "If the track opens in one key and settles into another, the candidate may be the key of the part you will actually mix into. Confirm it by playing the track against a known-key reference: pull up a track whose key you trust, set them against each other, and hear which pairing locks in. Your ear settles what the chroma match left open."
-        }
-      ]
-    },
-    {
-      "id": "check-yours",
-      "title": "Check your own read",
-      "body": "The only answer to how accurate key detection is on your music comes from your music. Scroll back to the analyzer at the top of the page, drop in a track, and read its confidence, candidates and tempo — then confirm what you need to confirm by ear. When you have checked a read this way once, you know exactly how much to trust every read after it."
+      "id": "closing",
+      "title": "Check a result now",
+      "body": "Load a file on the home page and read the confidence rating with these limits in mind."
     }
   ],
   "faq": [
     {
-      "question": "How accurate is this key finder?",
-      "answer": "We do not publish an accuracy percentage, because a single figure hides what actually happens: most reads are settled, and the rest are the sparse, remixed or modulated cases described above. Instead, every result shows its own confidence score and candidate keys, so you can see how strong the evidence is for your specific track — and confirm it by ear in seconds when the score asks you to."
+      "question": "What is a good confidence score for a key reading?",
+      "answer": "Treat a high rating as confirmation and a low one as a signal to check the alternatives. High confidence means the chord profile clearly matched one key template; low confidence usually means the track is percussion-heavy, modal or changes key. The reading always lists the closest competing keys, and on a low score the second reading is often the one your ear confirms."
     },
     {
-      "question": "How can I tell if a BPM reading is trustworthy?",
-      "answer": "Two checks settle it. First, the range test: if the number sits far outside the usual tempo of the genre, it is probably the half or double of the true BPM. Second, the tap test: tap along with the beat and see whether your tapping agrees with the read. When the analyzer and your own tapping land on the same level, the BPM is one you can tag and mix on."
+      "question": "Why does the tool give several keys for one song?",
+      "answer": "Because keys that share notes are genuinely hard to tell apart from audio alone. Each major key shares all seven notes with its relative minor, so a detector must decide which note the song resolves on. Showing the top alternative readings lets you settle it by ear instead of hiding the ambiguity behind a single answer."
     },
     {
-      "question": "Why does the same track sometimes read differently after an edit?",
-      "answer": "The read comes from the audio itself, so an edit changes the evidence. Trimming the intro can remove the sparse passage that dragged confidence down, and a version with heavier processing can shift the balance between the winner and a candidate. Re-run the edited file and compare the confidence scores — the higher-confidence read is the one backed by more of the music you will actually play."
+      "question": "Can key detection be wrong on MP3 files?",
+      "answer": "No more than on lossless files. Compression removes detail the detector never needed: it reads pitch-class energy, not fine waveform detail. A 128 kbps MP3 of a full-band song detects just as well as the same song as WAV. What hurts accuracy is what was removed before encoding — a drums-only stem or a heavily detuned recording."
+    },
+    {
+      "question": "Does tempo affect which key is detected?",
+      "answer": "Tempo and key are read from different features and detected independently, so slowing a track down does not change its key. Speeding it up or slowing it down does change the pitch of a plain speed change, which is why recordings that were sped up after recording can drift a semitone — the [pitch and BPM changer](/pitch-bpm-changer/) separates the two so you can correct one without moving the other."
     }
-  ]
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How accurate is key detection?",
+    "author": {
+      "@type": "Organization",
+      "name": "Song Key BPM Finder"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Song Key BPM Finder"
+    },
+    "url": "https://songkeyandbpmfinder.com/accuracy/"
+  }
 }
