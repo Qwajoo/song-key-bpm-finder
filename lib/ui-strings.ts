@@ -36,8 +36,6 @@ const en = {
     silentNote: "this file opened but carries no audible audio, so there is no key, BPM or confidence to report yet. Choose a track you can hear.",
     copy: "Copy result",
     copied: "Copied",
-    sample: "Try a sample track",
-    sampleNote: "A short demo beat at 120 BPM in A minor, analysed on your device by the same engine.",
     ringCaption: "Your key on the Camelot wheel: one number either side, and the key across the ring, mix smoothly.",
     errDecode: "This file could not be decoded in your browser. Try a standard MP3, WAV, M4A, FLAC or OGG file.",
     errGeneric: "Something went wrong while reading this file. Your file is still here — try again.",

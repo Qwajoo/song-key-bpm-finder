@@ -67,41 +67,6 @@ export function CamelotRing({ camelot, neighbours }: { camelot: string; neighbou
 
 /* ---------------------------------------------------------------- the tool */
 
-// A small demo beat rendered in the page: 10 s, 120 BPM clicks over an A minor
-// chord. The real engine analyses it like any visitor file; nothing is uploaded.
-function makeSampleFile(): File {
-  const rate = 22050;
-  const seconds = 10;
-  const n = rate * seconds;
-  const pcm = new Int16Array(n);
-  const chord = [220, 261.63, 329.63, 110]; // A3 C4 E4 A2
-  for (let i = 0; i < n; i++) {
-    const t = i / rate;
-    let v = 0;
-    for (const f of chord) v += Math.sin(2 * Math.PI * f * t) * (0.5 + 0.5 * Math.sin(2 * Math.PI * 2 * t));
-    v *= 0.12;
-    const beat = (t * 2) % 1; // 120 BPM
-    if (beat < 0.004) v += 0.9 * (1 - beat / 0.004);
-    else if (((t * 2 + 0.5) % 1) < 0.002) v += 0.4;
-    const env = Math.min(1, t * 4, (seconds - t) * 2);
-    pcm[i] = Math.round(Math.max(-1, Math.min(1, v * env)) * 32000);
-  }
-  const header = Buffer.alloc(44);
-  header.write("RIFF", 0);
-  header.writeUInt32LE(36 + n * 2, 4);
-  header.write("WAVEfmt ", 8);
-  header.writeUInt32LE(16, 16);
-  header.writeUInt16LE(1, 20);
-  header.writeUInt16LE(1, 22);
-  header.writeUInt32LE(rate, 24);
-  header.writeUInt32LE(rate * 2, 28);
-  header.writeUInt16LE(2, 32);
-  header.writeUInt16LE(16, 34);
-  header.write("data", 36);
-  header.writeUInt32LE(n * 2, 40);
-  return new File([header, pcm], "sample-120bpm-a-minor.wav", { type: "audio/wav" });
-}
-
 export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
   const [file, setFile] = useState<File | null>(null);
   const [state, setState] = useState<RunState>("idle");
@@ -124,8 +89,8 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
     setCopied(false);
   };
 
-  const run = useCallback(async (override?: File) => {
-    const target = override ?? lastFile.current;
+  const run = useCallback(async () => {
+    const target = lastFile.current;
     if (!target) {
       fileRef.current?.focus();
       return;
@@ -213,23 +178,6 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
       >
         {state === "working" ? ui.finder.running : ui.finder.run}
       </PrimaryAction>
-      <button
-        type="button"
-        className="kb-quiet kb-sample"
-        data-shipsite-example="run-sample"
-        data-shipsite-example-credit="0"
-        disabled={state === "working"}
-        onClick={() => {
-          const sample = makeSampleFile();
-          lastFile.current = sample;
-          setFile(sample);
-          setErrorCode(null);
-          void run(sample);
-        }}
-      >
-        {ui.finder.sample}
-      </button>
-      <p className="ss-hint">{ui.finder.sampleNote}</p>
       {state === "working" ? (
         <>
           <div className="kb-progressline">
@@ -345,7 +293,7 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
 
   return (
     <div
-      data-capability="analyzer-tool"
+      data-capability="key-bpm-analyzer"
       data-operation="file-transform"
       data-state={state}
       data-error={state === "error" ? errorCode ?? undefined : undefined}

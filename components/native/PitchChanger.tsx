@@ -520,20 +520,13 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
   const state = phase === "working" ? "working" : phase === "error" ? "error" : result ? "result" : "idle";
 
   return (
-    <div
-      data-capability="pitch-changer-tool"
-      data-operation="audio-transform"
-      data-state={state}
-      data-error={state === "error" ? errorKind ?? undefined : undefined}
-    >
-      <ToolFrame
-        id="pitch-bpm-changer"
-        label={ui.pitch.label}
-        input={input}
-        result={resultBlock}
-        state={state}
-        error={errorKind ?? undefined}
-      />
-    </div>
+    <ToolFrame
+      id="pitch-bpm-changer"
+      label={ui.pitch.label}
+      input={input}
+      result={resultBlock}
+      state={state}
+      error={errorKind ?? undefined}
+    />
   );
 }

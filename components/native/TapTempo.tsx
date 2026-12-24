@@ -39,16 +39,11 @@ export function TapTempo({ ui }: { ui: UiStrings }) {
   }, []);
 
   return (
-    <div
-      data-capability="tap-tempo-tool"
-      data-operation="tap-tempo"
-      data-state={reading ? "result" : "idle"}
-    >
-      <ToolFrame
-        id="tap-tool"
-        label={ui.tap.label}
-        state={reading ? "result" : "idle"}
-        input={
+    <ToolFrame
+      id="tap-tool"
+      label={ui.tap.label}
+      state={reading ? "result" : "idle"}
+      input={
         <div className="kb-tap-in">
           <input
             ref={padRef}
@@ -107,6 +102,5 @@ export function TapTempo({ ui }: { ui: UiStrings }) {
         </div>
       }
     />
-    </div>
   );
 }
