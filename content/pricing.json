@@ -1,6 +1,6 @@
 {
   "title": "Song Key and BPM Finder Pricing – Free & Pro Plans",
-  "description": "Free key and BPM detection, tap tempo and a pitch changer with MP3 export. Pro adds batch analysis, DJ exports and WAV export with no length cap from $3.99 a month.",
+  "description": "Free key and BPM detection, tap tempo and a pitch changer with MP3 export. Pro adds batch analysis, DJ exports and WAV export with no length cap from $5.99 a month.",
   "h1": "Pricing: Free and Pro plans",
   "heroText": "Song Key BPM Finder is for DJs, producers and cover writers who need a track's key and tempo before they play or record. Use the tools free, or take Pro when you work through whole folders of music.",
   "ctas": [
@@ -37,7 +37,7 @@
         },
         {
           "title": "Pro monthly",
-          "body": "For working DJs who want the whole workflow. $3.99 a month. Everything in Free, plus batch analysis of up to 50 files per run, CSV, Rekordbox and Serato export with ID3 tag writing, Camelot wheel sorting with next-track suggestions, WAV export with no length cap, and no ads."
+          "body": "For working DJs who want the whole workflow. $5.99 a month. Everything in Free, plus batch analysis of up to 50 files per run, CSV, Rekordbox and Serato export with ID3 tag writing, Camelot wheel sorting with next-track suggestions, WAV export with no length cap, and no ads."
         },
         {
           "title": "Pro yearly",
@@ -59,8 +59,8 @@
           {
             "cells": [
               "Monthly",
-              "$3.99 /month",
-              "$3.99 today, renews monthly"
+              "$5.99 /month",
+              "$5.99 today, renews monthly"
             ],
             "status": "working",
             "recordKey": "pro-monthly"
@@ -186,7 +186,7 @@
           {
             "@type": "Offer",
             "name": "Pro monthly",
-            "price": "3.99",
+            "price": "5.99",
             "priceCurrency": "USD"
           },
           {

@@ -1,8 +1,9 @@
 // Single source of truth for whether online checkout is open.
-// OPEN: Waffo live payments are active on production (live keys bound, this
-// site's own tagged products, live webhook). Flip to false only if the owner
-// pauses sales again.
-export const CHECKOUT_OPEN = true;
+// CLOSED: Waffo store review is still pending (owner decision 2026-12-24, P26).
+// While false, every paid CTA renders a muted "coming soon" state and legal
+// copy says checkout is in preparation. Flip to true ONLY when the owner says
+// the Waffo review has passed and live keys/webhook are verified.
+export const CHECKOUT_OPEN = false;
 
 /** The one coming-soon line shown under the plans while checkout is closed. */
 export const CHECKOUT_SOON_NOTE =

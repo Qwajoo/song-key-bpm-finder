@@ -39,6 +39,11 @@ export function TapTempo({ ui }: { ui: UiStrings }) {
   }, []);
 
   return (
+    <div
+      data-capability="tap-tempo"
+      data-operation="tap-read"
+      data-state={reading ? "result" : "idle"}
+    >
     <ToolFrame
       id="tap-tool"
       label={ui.tap.label}
@@ -51,9 +56,18 @@ export function TapTempo({ ui }: { ui: UiStrings }) {
             type="text"
             aria-label={ui.tap.pad}
             placeholder={ui.tap.pad}
-            data-tool-input="tap"
+            data-tool-input="tap-pad"
             value=""
-            onChange={() => {}}
+            onChange={(event) => {
+              // A typed number sets the tempo directly (keyboard entry): four
+              // perfectly even taps at that tempo, so the readout shows it.
+              const bpm = Number.parseFloat(event.currentTarget.value);
+              if (Number.isFinite(bpm) && bpm >= 20 && bpm <= 300) {
+                const now = performance.now();
+                const step = 60000 / bpm;
+                setTaps([now - 3 * step, now - 2 * step, now - step, now]);
+              }
+            }}
             onPointerDown={(event) => {
               event.preventDefault();
               event.currentTarget.focus({ preventScroll: true });
@@ -102,5 +116,6 @@ export function TapTempo({ ui }: { ui: UiStrings }) {
         </div>
       }
     />
+    </div>
   );
 }

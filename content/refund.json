@@ -1,68 +1,35 @@
 {
-  "title": "Refund Policy – Song Key BPM Finder",
-  "description": "Refund and cancellation policy for Song Key BPM Finder Pro plans: when a refund applies, how to ask for one, and how cancelling works.",
-  "h1": "Refund Policy",
-  "heroText": "",
+  "title": "Refund & Cancellation Policy — Song Key BPM Finder",
+  "description": "How refunds and cancellations work at Song Key BPM Finder. Write through the contact form with your payment email and charge date; no email address needed.",
+  "h1": "Refund and Cancellation Policy",
+  "heroText": "The tools on Song Key BPM Finder are free to use, so most visitors never pay anything here. If you did buy a plan and want your money back or want to stop a renewal, this page explains how to ask and what happens next.",
   "ctas": [],
   "sections": [
     {
-      "id": "plans",
-      "title": "What a purchase is",
-      "body": "Pro is the paid plan of Song Key BPM Finder. It costs $3.99 a month or $39 a year, and $49 once for lifetime access. It removes ads, adds batch analysis of up to 50 files per run, CSV and Rekordbox XML export with ID3 key tags written, Camelot sorting for building a harmonic mixing set, and lossless WAV export with no length cap."
-    },
-    {
-      "id": "when-refund",
-      "title": "When a refund applies",
-      "body": "We refund a Pro purchase in full in these cases:",
-      "items": [
-        {
-          "title": "The plan does not work for you",
-          "body": "A key detection or export fails repeatedly on files you can analyse in the free tools, or batch analysis or the Rekordbox XML export cannot process your library, and we cannot fix it."
-        },
-        {
-          "title": "Wrong result, wrong purchase",
-          "body": "You were charged twice, charged the wrong amount, or bought the plan without intending to."
-        },
-        {
-          "title": "Result that looks wrong",
-          "body": "A detected key or Camelot code that contradicts the circle of fifths compatibility you hear in your own tracks — send the file details and we will check it and refund if the tool is at fault."
-        }
-      ]
-    },
-    {
       "id": "how-to-ask",
-      "title": "How to ask for a refund",
-      "body": "Write through the form on the contact page within 30 days of the charge. Include the email used at checkout, the date and amount charged, and what went wrong (for a wrong result: the file and the key or BPM you expected). We reply within a few business days and process approved refunds back to the original payment method."
+      "title": "How to request a refund",
+      "body": "Write through the form on the [contact page](/contact/). Include the email you paid with, the date of the charge and what you bought, so the request can be matched to the payment."
     },
     {
       "id": "cancelling",
       "title": "Cancelling a subscription",
-      "body": "The billing row on the pricing page opens your billing portal at our payment provider, where you can cancel the monthly or yearly plan at any time. Cancelling stops the next charge and keeps your Pro access until the end of the period you already paid for. The lifetime plan is a single payment, so there is nothing to cancel; it is covered by the same refund cases above."
+      "body": "Cancelling stops the next charge only; access stays open to the end of the period you already paid for. No charge happens after a cancellation."
     },
     {
-      "id": "not-refundable",
-      "title": "What is not refundable",
-      "body": "Free-tier use costs nothing, so there is nothing to refund there. A plan that worked as described — analyses, exports and limits all functioning — is not refundable for change of mind after the first period has substantially run, though we judge each request fairly. Anything unclear, ask before buying on the pricing page or via contact. If you are still weighing the plan, the [Ableton BPM detection guide](/ableton-auto-detect-bpm/) runs its whole cross-check workflow on the free tools, so no purchase is needed to try it."
-    }
-  ],
-  "faq": [
-    {
-      "question": "Can I get a refund after cancelling?",
-      "answer": "Yes. Cancelling stops future charges only. If you already paid and the plan failed you in one of the refund cases above, you can still ask for that charge back within 30 days of it."
+      "id": "scope",
+      "title": "What refunds cover",
+      "body": "A refund returns money you actually paid here. Files you processed stay on your own device — the tools work in your browser and nothing is stored on a server, so there is no data to delete on request."
     },
     {
-      "question": "How long does a refund take?",
-      "answer": "Approved refunds are returned to the original payment method. The payment provider usually posts them within a few business days; we cannot shorten that part."
-    },
-    {
-      "question": "Do I keep my exports if I refund?",
-      "answer": "Files you already exported during your Pro period, including WAV renders and Rekordbox XML files, are yours and stay on your device. A refund only ends future Pro access."
+      "id": "related",
+      "title": "Related pages",
+      "body": "The [terms of service](/terms/) and [privacy policy](/privacy/) cover the rest of the small print."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Refund Policy – Song Key BPM Finder",
-    "url": "https://site.example/refund/"
+    "name": "Refund and Cancellation Policy",
+    "url": "https://songkeyandbpmfinder.com/refund/"
   }
 }

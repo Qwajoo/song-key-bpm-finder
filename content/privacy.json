@@ -12,15 +12,15 @@
       "items": [
         {
           "title": "What a visitor gives the tool (files, text, settings)",
-          "body": "Source: the visitor. Purpose: to do the job the visitor asked for. Retention: only for the request — not kept after it unless the visitor saves it. Processor: the visitor's own browser. Legal basis: contract."
+          "body": "Source: the visitor. Purpose: to do the job the visitor asked for. Processor: the visitor's own browser. Legal basis: contract."
         },
         {
           "title": "Account email",
-          "body": "Source: the visitor, at sign-in. Purpose: sign-in, purchases and the receipts and notices that go with them. Retention: while the account is open, then deleted on request. Processor: the site's sign-in provider. Legal basis: contract."
+          "body": "Source: the visitor, at sign-in. Purpose: sign-in, purchases and the receipts and notices that go with them. Processor: the site's sign-in provider. Legal basis: contract."
         },
         {
           "title": "Payment details",
-          "body": "Source: the visitor, at checkout. Purpose: to take payment. Retention: held by the payment provider, never by this site. Processor: the hosted payment provider. Legal basis: contract."
+          "body": "Source: the visitor, at checkout. Purpose: to take payment. Processor: the hosted payment provider. Legal basis: contract. Retention for each category is in the Retention section below."
         },
         {
           "title": "Aggregate page counts",
@@ -39,8 +39,8 @@
       "body": "How long each kind of data is kept: when each period below ends, the data is deleted.",
       "items": [
         {
-          "title": "What a visitor gives the tool (files, text, settings)",
-          "body": "Only for the request; not kept after it unless the visitor saves it."
+          "title": "Files, text and settings given to the tool",
+    "body": "Only for the request; not kept after it unless the visitor saves it."
         },
         {
           "title": "Account email",

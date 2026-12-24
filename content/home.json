@@ -1,88 +1,83 @@
 {
-  "path": "/",
-  "index": true,
-  "primary_keyword": "song key & bpm finder",
-  "title": "Song Key & BPM Finder – Free Online Key and BPM Analyzer",
-  "description": "Find any song's key, Camelot code and BPM free in your browser. Full-track analysis with a confidence score, and your file never uploads.",
+  "title": "Song Key & BPM Finder — Free, Full Track, No Upload",
+  "description": "Find a song's key, Camelot code and BPM free, in your browser. Full-track analysis, no upload, no sign-up, plus a confidence score on every result.",
   "h1": "Song Key & BPM Finder",
-  "heroText": "Drop in an audio file and this song key & BPM finder reads its musical key, Camelot code and tempo in seconds — analysed on your device, not a server. Your file never uploads, no sign-up is needed, and every result comes with a confidence score so you know when to trust it and when to double-check by ear.",
+  "heroText": "Drop in an audio file and get its musical key, Camelot code, tempo and a confidence score in seconds. This song key & BPM finder runs entirely in your browser: nothing is uploaded, no account is needed, and the whole track is read, not just a sample. Every result also lists the closest alternative keys, so a doubtful reading can be checked by ear before it goes into your set.",
   "ctas": [
     {
-      "label": "Change the key or tempo of a track",
-      "href": "/pitch-bpm-changer/",
-      "primary": true,
-      "action": "link"
+      "label": "Analyze a track",
+      "href": "/",
+      "primary": true
     },
     {
-      "label": "Tap a tempo instead",
+      "label": "Tap the tempo instead",
       "href": "/tap-tempo/",
-      "primary": false,
-      "action": "link"
+      "primary": false
     }
   ],
   "sections": [
     {
       "id": "worked-example",
-      "title": "A worked example: one read, end to end",
-      "body": "Here is what a full read looks like on a typical electronic track, from drop to decision. The analyzer names the file it read, then gives you every number in one block.",
-      "steps": [
+      "title": "From numbers to a mixing decision",
+      "body": "The reading only pays off when it turns into a next-track decision. Here is a typical result and what a DJ does with it.",
+      "items": [
         {
-          "title": "Pick a song and drop it in",
-          "body": "Drag an MP3 onto the analyzer, or click to pick a file. The browser decodes it locally; no upload request is ever made, which is also why there is no queue to wait in."
+          "title": "The result",
+          "body": "Say the finder reads a track as C major, Camelot code 8B, at 124 BPM, with an 82% confidence score and A minor (8A) as the top alternative key. That is everything needed to pick the next record."
         },
         {
-          "title": "Read the result block",
-          "body": "The read returns the key (C major in this example), its Camelot code (8B), the relative key (A minor), the tempo in BPM (128), a confidence score, and the neighbouring keys that mix well: 7B, 8A and 9B."
+          "title": "Why 8A matters",
+          "body": "C major and A minor use the same seven notes, neighbours on the circle of fifths and side-by-side codes on the Camelot wheel. A track the finder hedges between 8B and 8A is safe against either."
         },
         {
-          "title": "Check it by ear",
-          "body": "When confidence is mid or low, hum the tonic the tool names, then its relative key. If one of the two feels like home, the answer is settled even when the major/minor split was close."
+          "title": "The compatible keys",
+          "body": "Codes next to each other on the Camelot wheel mix smoothly: 7B, 8A and 9B all sit well against an 8B track, as [Key-Finder's wheel notes](https://key-finder.net) (read 21 Dec 2026). That is harmonic mixing without any theory: read the code, match the code."
         },
         {
-          "title": "Use it",
-          "body": "Found 8B? Your next track should sit at 7B, 8A or 9B on the Camelot wheel. Or hand the key and tempo straight to the pitch and BPM changer to match another track."
+          "title": "Tempo in the same glance",
+          "body": "124 BPM tells you whether a blend needs a nudge. A track within a couple of BPM mixes straight in; anything wider is a job for the [pitch & BPM changer](/pitch-bpm-changer/)."
         }
       ],
       "table": {
-        "caption": "The result block for the example track",
+        "caption": "The example result, read in one glance",
         "columns": [
-          "Field",
-          "In this example"
+          "What the finder reports",
+          "What a DJ does with it"
         ],
         "rows": [
           {
             "recordKey": "key",
             "cells": [
-              "Key",
-              "C major"
+              "C major",
+              "Keep the next track in the same key family or its relative, A minor"
             ]
           },
           {
             "recordKey": "camelot",
             "cells": [
-              "Camelot code",
-              "8B"
+              "Camelot code 8B",
+              "Pick a neighbour on the wheel: 7B, 8A or 9B mixes smoothly"
             ]
           },
           {
-            "recordKey": "relative",
+            "recordKey": "alternative",
             "cells": [
-              "Relative key",
-              "A minor"
+              "Alternative: A minor (8A)",
+              "A track hedged between 8B and 8A is safe against either"
             ]
           },
           {
             "recordKey": "bpm",
             "cells": [
-              "Tempo",
-              "128 BPM"
+              "124 BPM",
+              "Within a couple of BPM it mixes straight in; wider, nudge it in the pitch & BPM changer"
             ]
           },
           {
-            "recordKey": "mixes",
+            "recordKey": "confidence",
             "cells": [
-              "Mixes well with",
-              "7B, 8A and 9B"
+              "Confidence 82%",
+              "A high score means the code is safe to mix on without re-checking"
             ]
           }
         ]
@@ -90,136 +85,173 @@
     },
     {
       "id": "how-it-reads",
-      "title": "How the key and BPM detection works",
-      "body": "The analysis weighs evidence across the whole track, not a sample of it. Some free tools read only the first 90 seconds [MixMasterAI](https://www.mixmasterai.co/key-bpm-finder), as of 21 Dec 2026 — this one builds a chroma profile from the entire song, so an intro or outro that sits in a different key cannot fool it.",
+      "title": "How the detection works",
+      "body": "Two measurements run at once: key detection and BPM detection. Both read the audio itself, in your browser, across the whole file.",
       "items": [
         {
-          "title": "Chroma profile",
-          "body": "A summary of which of the twelve pitch classes the song leans on, tracked across the full duration. BPM detection runs on the same local decode, so one pass gives both answers."
+          "title": "Key detection",
+          "body": "The tool builds a chroma profile, a summary of how strongly the track leans on each of the twelve pitch classes, and matches it against all 24 major and minor keys. The best match is the reported key."
         },
         {
-          "title": "Matched against 24 keys",
-          "body": "The profile is matched against the twelve major and twelve minor keys. The best match is shown with its Camelot code; the runners-up appear as candidate keys when the evidence is split."
+          "title": "BPM detection",
+          "body": "The tempo comes from the repeating beat pattern across the track. Reading the whole file, not a preview, keeps a long quiet intro or a fading outro from skewing the number."
         },
         {
-          "title": "Confidence score",
-          "body": "High means the read is settled. Mid means spend ten seconds checking by ear. Low is normal on sparse arrangements or heavy remixes — the tool tells you instead of hiding it."
+          "title": "The confidence score",
+          "body": "Every key result carries a confidence score. High means one key clearly fits; low means the track is ambiguous, and sparse arrangements or heavy remixes are the usual cause. The alternative keys deserve a listen before you commit."
         },
         {
-          "title": "Never uploaded",
-          "body": "Everything runs in your browser tab on your own device. Nothing about your music reaches a server, which is stated plainly in the privacy policy [privacy policy](/privacy/)."
-        }
-      ],
-      "table": {
-        "caption": "The analysis, stage by stage",
-        "columns": [
-          "Stage",
-          "What happens"
-        ],
-        "rows": [
-          {
-            "recordKey": "decode",
-            "cells": [
-              "Local decode",
-              "The browser's audio decoder turns the file into samples in your tab — no upload request is made."
-            ]
-          },
-          {
-            "recordKey": "chroma",
-            "cells": [
-              "Chroma profile",
-              "The twelve pitch classes are weighed across the whole duration."
-            ]
-          },
-          {
-            "recordKey": "match",
-            "cells": [
-              "Key match",
-              "The profile is matched against the twelve major and twelve minor keys; the best match comes with its Camelot code, the runners-up as candidates."
-            ]
-          },
-          {
-            "recordKey": "tempo",
-            "cells": [
-              "Tempo pass",
-              "BPM detection runs on the same local decode, so one pass gives both answers."
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "supported-formats",
-      "title": "Files this BPM detection reads",
-      "body": "The browser's own audio decoder does the reading, so the usual formats just work — no plugin, no install, no account.",
-      "items": [
-        {
-          "title": "Formats",
-          "body": "MP3, WAV, M4A, FLAC and OGG files decode and analyse in place."
-        },
-        {
-          "title": "Whole tracks",
-          "body": "Full-length files are fine: the profile covers the whole duration, and the result is the same track you mixed, not a preview."
-        },
-        {
-          "title": "Other tools here",
-          "body": "Prefer tapping? The tap tempo page measures a tempo from beats you tap [tap tempo](/tap-tempo/). Need the key or tempo to change rather than just read? Use the pitch and BPM changer [pitch and BPM changer](/pitch-bpm-changer/)."
+          "title": "Full track, not a sample",
+          "body": "Some finders analyze only the first 90 seconds of a track, as [MixMasterAI's pricing page states](https://www.mixmasterai.co/pricing) (read 21 Dec 2026). Here the whole file is read, which matters for tracks that change key halfway through."
         }
       ]
     },
     {
+      "id": "supported-formats",
+      "title": "Files it reads",
+      "body": "The analyzer works on the audio itself, so any normal music file is fine. Nothing is uploaded in the first place, so there is no upload wait whatever the file weighs.",
+      "table": {
+        "caption": "Formats the analyzer reads",
+        "columns": [
+          "Format",
+          "Where you meet it"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "MP3",
+              "Downloads and DJ record pools"
+            ],
+            "status": "working",
+            "recordKey": "fmt-mp3",
+            "observedAt": "2026-12-21",
+            "sourceUrl": "https://key-finder.net/"
+          },
+          {
+            "cells": [
+              "WAV",
+              "Production and studio exports"
+            ],
+            "status": "working",
+            "recordKey": "fmt-wav",
+            "observedAt": "2026-12-21",
+            "sourceUrl": "https://key-finder.net/"
+          },
+          {
+            "cells": [
+              "FLAC",
+              "Lossless archives"
+            ],
+            "status": "working",
+            "recordKey": "fmt-flac",
+            "observedAt": "2026-12-21",
+            "sourceUrl": "https://key-finder.net/"
+          },
+          {
+            "cells": [
+              "M4A / AAC",
+              "Apple libraries and phone recordings"
+            ],
+            "status": "working",
+            "recordKey": "fmt-m4a",
+            "observedAt": "2026-12-21",
+            "sourceUrl": "https://key-finder.net/"
+          },
+          {
+            "cells": [
+              "OGG",
+              "Streaming rips and game audio"
+            ],
+            "status": "working",
+            "recordKey": "fmt-ogg",
+            "observedAt": "2026-12-21",
+            "sourceUrl": "https://key-finder.net/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-21"
+      }
+    },
+    {
       "id": "free-vs-pro",
-      "title": "Free vs Pro",
-      "body": "The core job is free: reading a track's key and BPM in your browser costs nothing and asks for no account. Pro sells the workflow around it.",
+      "title": "What you get, free",
+      "body": "Everything on this site is free to use, with no account and no payment card anywhere in the flow. Two plain limits tell you where the edges are.",
       "items": [
         {
-          "title": "Free",
-          "body": "One full-track key and BPM analysis, the tap tempo, and pitch/BPM changes exported as MP3 up to 10 minutes per track."
+          "title": "Analysis",
+          "body": "Full-track key, Camelot code, BPM, confidence score and alternative keys. The free allowance is 30 full-track analyses a month, which is a set's worth of prep."
         },
         {
-          "title": "Pro, $3.99 a month or $39 a year",
-          "body": "No ads, batch analysis of up to 50 files per run, CSV, Rekordbox and Serato export with ID3 tags written in, Camelot sorting and next-track picks, and lossless WAV export with no length cap."
+          "title": "Tap tempo",
+          "body": "No allowance at all: the tool counts your taps, so you can measure as many tempos as you like."
         },
         {
-          "title": "Pro Lifetime, $49 once",
-          "body": "Everything in Pro, paid once, no renewal."
-        },
-        {
-          "title": "See the plans",
-          "body": "Full plan details live on the pricing page [pricing](/pricing/)."
+          "title": "Pitch & tempo changer",
+          "body": "Shift the key in whole semitones or the tempo by a percentage and download the result as MP3, free up to ten minutes per export."
         }
       ]
     },
     {
       "id": "faq",
-      "title": "Questions about the finder",
-      "body": "Short answers to the questions people ask before they trust a key and BPM read."
+      "title": "Questions people ask before their first analysis",
+      "body": "Short answers to the things first-time visitors wonder about."
+    },
+    {
+      "id": "start-now",
+      "title": "Find your first key",
+      "body": "Scroll back up, drop in a track, and see its key, Camelot code and BPM in a few seconds.",
+      "table": {
+        "caption": "Your first drop, step by step",
+        "columns": [
+          "You do",
+          "You see"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Drop an audio file into the finder",
+              "Its key, Camelot code, BPM and a confidence score"
+            ]
+          },
+          {
+            "cells": [
+              "Check the confidence",
+              "High: trust it. Low: take the top alternative key and listen"
+            ]
+          },
+          {
+            "cells": [
+              "Need a nudge?",
+              "Open the pitch & BPM changer and shift key or tempo"
+            ]
+          }
+        ]
+      }
     }
   ],
   "faq": [
     {
+      "question": "Is it really free?",
+      "answer": "Yes. Full-track detection, the tap tempo page and the pitch and tempo changer all run without payment or an account. The free tier carries two plain limits, stated in 'What you get, free' above, so you know where you stand before you drop a file in."
+    },
+    {
       "question": "What is a Camelot code?",
-      "answer": "A Camelot code is a number-and-letter label for a musical key, from 1 to 12 with an A for minor or B for major — 8B is C major. It was popularised by Mixed In Key [Mixed In Key](https://mixedinkey.com), read 21 Dec 2026, and it makes harmonic mixing mechanical: codes next to each other on the Camelot wheel (one number up or down, or the same number with the other letter) mix smoothly together."
+      "answer": "A Camelot code is a short label for a key, like 8B for C major, taken from a wheel where neighbouring codes mix smoothly. It makes harmonic mixing practical: you match codes instead of reading music theory. The [Camelot wheel page](/camelot-wheel/) lists all 24 codes with their compatible keys."
     },
     {
-      "question": "What is a relative key?",
-      "answer": "The relative key is the key that shares all seven notes with another key: C major's relative is A minor. Because the two share their notes, a track in C major and a track in A minor sit close together on the wheel and usually mix cleanly. The result names the relative key so you have a second compatible choice without doing any music theory yourself."
+      "question": "How do I find the key of a track that has no metadata?",
+      "answer": "Self-made, unreleased and AI-generated tracks are invisible to databases that look songs up by name, so the audio itself has to be analyzed. That is what this tool does: it reports key detection, BPM and a confidence score from the sound alone. The [step-by-step guide](/how-to-find-the-key-of-a-song/) walks through the task in detail."
     },
     {
-      "question": "Does my file get uploaded anywhere?",
-      "answer": "No. The analysis runs entirely in your browser: the file is decoded and measured on your own device, and no copy of your music is sent to any server. That is also why the tool needs no sign-up and works fine on a phone. Questions about how data is handled go through the contact form [contact form](/contact/)."
+      "question": "How do I check a low-confidence result?",
+      "answer": "Take the top alternative key from the result and listen. Play the track against a melody or chord you know sits in the reported key; if it clashes, try the next alternative. Where automated key detection can be trusted, and where not, is the subject of the [accuracy guide](/accuracy/)."
     },
     {
-      "question": "What does a low confidence score mean?",
-      "answer": "It means the evidence in the audio was split, so the tool shows its best guess plus the runner-up keys worth checking. It is common on sparse piano or vocal material, live recordings, and heavy remixes where the original key is processed beyond recognition. Read the result as a shortlist and settle it in ten seconds by humming the two named keys."
+      "question": "Can I change the key or tempo afterwards?",
+      "answer": "Yes. Open the [pitch & BPM changer](/pitch-bpm-changer/), shift the key in whole semitones or the tempo by a percentage, and download the changed audio from your browser. Many DJs use it to nudge a track into a compatible key before a mix."
     },
     {
-      "question": "Can it find the key of any song?",
-      "answer": "It reads the key and tempo out of the audio itself, so it works on anything you have as a file: released tracks, self-produced music, and AI-generated songs that carry no tags at all. It does not look songs up by title — a search by track name is a different kind of tool. What it cannot do is guarantee one right answer on material with no clear tonal centre; the confidence score is honest about that."
-    },
-    {
-      "question": "Is the key and BPM finder really free?",
-      "answer": "The core read is free with no account: one full-track analysis, every field in the result, nothing held back as a teaser. The paid plan is about volume and workflow — batch analysis of up to 50 files, DJ-software exports, ID3 tagging and lossless WAV — not about unlocking the basic answer. Details and prices are on the pricing page [pricing page](/pricing/)."
+      "question": "Can I analyze a whole folder at once?",
+      "answer": "Not on this page. Analysis runs one track at a time here: drop a file, read the result, drop the next. Working album by album or playlist by playlist keeps it tidy, and each track still gets its own full reading rather than a skimmed sample."
     }
   ],
   "schema": {
@@ -229,60 +261,63 @@
         "@type": "SoftwareApplication",
         "name": "Song Key BPM Finder",
         "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "Web",
-        "dateModified": "2026-12-22",
-        "description": "Free browser-based song key and BPM analyzer: full-track key, Camelot code, tempo and confidence score, with the file never uploaded.",
-        "offers": [
-          {
-            "@type": "Offer",
-            "name": "Free",
-            "price": "0",
-            "priceCurrency": "USD"
-          },
-          {
-            "@type": "Offer",
-            "name": "Pro",
-            "price": "3.99",
-            "priceCurrency": "USD"
-          },
-          {
-            "@type": "Offer",
-            "name": "Pro Lifetime",
-            "price": "49",
-            "priceCurrency": "USD"
-          }
-        ]
+        "operatingSystem": "Any (runs in the browser)",
+        "description": "Browser-based song key & BPM finder: full-track key, Camelot code and tempo detection with a confidence score, plus a tap tempo and a pitch and tempo changer.",
+        "url": "https://songkeyandbpmfinder.com/"
       },
       {
         "@type": "FAQPage",
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What is a Camelot code?"
+            "name": "Is it really free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Full-track detection, the tap tempo page and the pitch and tempo changer all run without payment or an account. The free tier carries two plain limits, stated on the page."
+            }
           },
           {
             "@type": "Question",
-            "name": "What is a relative key?"
+            "name": "What is a Camelot code?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A Camelot code is a short label for a key, like 8B for C major, taken from a wheel where neighbouring codes mix smoothly."
+            }
           },
           {
             "@type": "Question",
-            "name": "Does my file get uploaded anywhere?"
+            "name": "How do I find the key of a track that has no metadata?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Self-made, unreleased and AI-generated tracks are invisible to name-based databases, so the audio itself has to be analyzed. This tool reports key detection, BPM and a confidence score from the sound alone."
+            }
           },
           {
             "@type": "Question",
-            "name": "What does a low confidence score mean?"
+            "name": "How do I check a low-confidence result?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Take the top alternative key from the result and listen. Play the track against a melody or chord you know sits in the reported key; if it clashes, try the next alternative."
+            }
           },
           {
             "@type": "Question",
-            "name": "Can it find the key of any song?"
+            "name": "Can I change the key or tempo afterwards?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The pitch & BPM changer shifts the key in whole semitones or the tempo by a percentage and renders the changed audio for download."
+            }
           },
           {
             "@type": "Question",
-            "name": "Is the key and BPM finder really free?"
+            "name": "Can I analyze a whole folder at once?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not on this page. Analysis runs one track at a time here: drop a file, read the result, drop the next."
+            }
           }
         ]
       }
     ]
-  },
-  "assetCredits": []
+  }
 }

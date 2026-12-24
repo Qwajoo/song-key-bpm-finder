@@ -188,6 +188,7 @@ function Player({ name, label, src, solo, onActivate, ui }: {
 
 export default function PitchChanger({ ui }: { ui: UiStrings }) {
   const [file, setFile] = useState<File | null>(null);
+  const [autoRun, setAutoRun] = useState(false);
   const [pitchVal, setPitchVal] = useState(0);
   const [tempoVal, setTempoVal] = useState(100);
   const [over, setOver] = useState(false);
@@ -211,6 +212,25 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
     setErrorKind(null);
     setPhase("input");
     setActive(null);
+  }, []);
+
+  const [exampleState, setExampleState] = useState<"idle" | "loading" | "failed">("idle");
+  const loadExample = async () => {
+    setExampleState("loading");
+    try {
+      const { exampleFile } = await import("@/lib/example");
+      pick([await exampleFile("/sample/key-bpm-demo.wav", "night-loop-120bpm.wav")]);
+      setExampleState("idle");
+      setAutoRun(true);
+    } catch {
+      setExampleState("failed");
+    }
+  };
+
+  // Show the sample's own result on load, so the tool answers before the
+  // visitor touches anything.
+  useEffect(() => {
+    void loadExample();
   }, []);
 
   useEffect(() => {
@@ -305,6 +325,15 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
     }
   }, [file, phase, pitchVal, tempoVal]);
 
+  // The sample control loads the demo file and immediately runs the analysis,
+  // so the result a visitor is asked to verify is visible beside the button.
+  useEffect(() => {
+    if (autoRun && file) {
+      setAutoRun(false);
+      void run();
+    }
+  }, [autoRun, file, run]);
+
   const st = clampPitch(pitchVal);
   const tp = clampTempo(tempoVal);
   const t = tp / 100;
@@ -363,6 +392,20 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
         <span className="kb-hint">{file ? formatBytes(file.size) : ui.pitch.formats}</span>
       </Dropzone>
 
+      <div className="kb-example">
+        <button
+          type="button"
+          className="ss-secondary"
+          data-shipsite-example
+          aria-busy={exampleState === "loading" || undefined}
+          onClick={() => void loadExample()}
+        >
+          {exampleState === "loading" ? ui.pitch.exampleLoading : ui.pitch.example}
+        </button>
+        <span className="kb-example-credit" data-shipsite-example-credit>{ui.pitch.exampleCredit}</span>
+        {exampleState === "failed" ? <p className="kb-note" role="alert">{ui.pitch.exampleFailed}</p> : null}
+      </div>
+
       {readoutNote}
 
       <div className="kb-fields">
@@ -378,7 +421,7 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
             value={pitchVal}
             onChange={(e) => setPitchVal(Number(e.target.value))}
             aria-label={`${ui.pitch.pitch} (${ui.pitch.pitchUnit})`}
-            data-tool-input="pitch"
+            data-tool-input="key-shift"
           />
         </label>
         <label className="kb-field">
@@ -393,12 +436,13 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
             value={tempoVal}
             onChange={(e) => setTempoVal(Number(e.target.value))}
             aria-label={`${ui.pitch.tempo} (${ui.pitch.tempoUnit})`}
-            data-tool-input="tempo"
+            data-tool-input="tempo-change"
           />
         </label>
       </div>
 
       <PrimaryAction
+        data-jtbd-action="run-pitch-shift"
         onClick={() => {
           if (!file) {
             fileInputRef.current?.focus();
@@ -520,6 +564,12 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
   const state = phase === "working" ? "working" : phase === "error" ? "error" : result ? "result" : "idle";
 
   return (
+    <div
+      data-capability="pitch-bpm-changer"
+      data-operation="pitch-shift"
+      data-state={state}
+      data-error={state === "error" ? errorKind ?? undefined : undefined}
+    >
     <ToolFrame
       id="pitch-bpm-changer"
       label={ui.pitch.label}
@@ -528,5 +578,6 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
       state={state}
       error={errorKind ?? undefined}
     />
+    </div>
   );
 }

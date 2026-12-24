@@ -1,0 +1,104 @@
+{
+  "title": "Song Key Changer — Pitch & BPM Changer Online | Song Key BPM Finder",
+  "description": "Change a song's key by whole semitones and its tempo by a percentage in your browser. Free, no upload, and the result downloads as an MP3 up to 10 minutes.",
+  "h1": "Song Key Changer",
+  "heroText": "This pitch and BPM changer shifts a song's key in whole semitones, changes its tempo by a percentage, and renders the changed audio for download as an MP3. It all runs in your browser with no upload, and the free export is capped at ten minutes.",
+  "ctas": [
+    {
+      "label": "Change key and tempo now",
+      "href": "/pitch-bpm-changer/",
+      "primary": true
+    },
+    {
+      "label": "Tap the tempo instead",
+      "href": "/tap-tempo/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-to",
+      "title": "How to change a song's key and tempo",
+      "body": "Three steps, and the changed file downloads straight from your browser.",
+      "steps": [
+        {
+          "title": "Drop in the track",
+          "body": "Pick an MP3, WAV, FLAC, M4A or OGG file from your device. Decoding happens locally, so the audio is never uploaded and works the same offline once the page has loaded."
+        },
+        {
+          "title": "Set the shift",
+          "body": "Choose how many whole semitones to move the key, and a percentage for the tempo. The numbers are exact: a 120 BPM track at plus ten percent plays at 132 BPM, and a plus two semitone shift lifts the key a whole tone."
+        },
+        {
+          "title": "Render and download",
+          "body": "Your browser renders the changed audio and hands you an MP3. The free export is capped at ten minutes, which covers a full single or a DJ edit; nothing is stored on any server after the download."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What the changer does and does not do",
+      "body": "",
+      "items": [
+        {
+          "title": "Whole semitones only",
+          "body": "The key moves in whole semitone steps. There is no fine detune, so a shift is always a clean musical interval you can read off the Camelot wheel."
+        },
+        {
+          "title": "Pitch and tempo are separate",
+          "body": "The tempo percentage keeps the pitch where it was, and the semitone shift keeps the tempo. Use both together only when you want both to move."
+        },
+        {
+          "title": "MP3 export, ten-minute cap",
+          "body": "The free download is one MP3 of up to ten minutes. Longer sources can be analysed, but they cannot be exported whole in this free tool."
+        },
+        {
+          "title": "Needs a current browser",
+          "body": "Rendering runs on your device's processor, so a five-minute track takes seconds on a recent laptop and noticeably longer on an older one."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Key changer questions",
+      "body": "Short answers to what people ask before their first export."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Song Key Changer — Pitch & BPM Changer",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I find the key before changing it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Run the track through the key and BPM finder first. Its key detection reports the key with a confidence rating, so you know how many semitones to shift."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does changing the tempo change the key?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The tempo percentage stretches time without moving pitch. Only the semitone setting changes the key."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

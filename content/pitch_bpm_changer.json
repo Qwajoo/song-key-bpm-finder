@@ -82,7 +82,34 @@
           "title": "No stems, no vocal removal",
           "body": "This tool shifts the whole mix. It does not split stems or remove vocals, so the drums shift with the vocal. Pro adds batch processing, not stem separation."
         }
-      ]
+      ],
+      "table": {
+        "caption": "The boundary at a glance",
+        "columns": [
+          "Inside the boundary",
+          "Outside it"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Whole-mix key and tempo shift",
+              "Stem splitting or vocal removal"
+            ]
+          },
+          {
+            "cells": [
+              "MP3 export, free, to the stated length cap",
+              "Longer exports — Pro's uncapped WAV covers them"
+            ]
+          },
+          {
+            "cells": [
+              "Everything in your browser, nothing uploaded",
+              "Batch processing — Pro's job, not this page's"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "faq",

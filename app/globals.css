@@ -7,30 +7,37 @@
    carry a hairline edge. */
 
 :root {
-  --background: #eef1ef;
-  --surface: #ffffff;
-  --surface-alt: #e6ece9;
-  --surface-deep: #dde5e1;
-  --text: #14201c;
-  --text-muted: #52615a;
-  --line: #d3ddd8;
-  --line-strong: #b9c8c1;
+  /* night booth console: petrol ground, dark tool card, amber accent (approved design). */
+  --background: #0E2530;
+  --surface: #17333F;
+  --surface-alt: #1E3D4A;
+  --surface-deep: #0B1C24;
+  --text: #E9F1F1;
+  --text-muted: #A9C0C4;
+  --line: #3C5A64;
+  --line-strong: #587880;
 
-  --accent: #0b7a5f;
-  --accent-ink: #085d49;
+  --accent: #F2A93B;
+  --accent-ink: #F2A93B;
 
   /* real values */
-  --accent-hover: #085d49;
-  --accent-active: #06493a;
-  --on-accent: #ffffff;
-  --accent-soft: #d9ebe4;
-  --accent-line: #9ccabb;
+  --accent-hover: #D08C18;
+  --accent-active: #A97012;
+  --on-accent: #2A1B02;
+  --accent-deep: #7A4E00;
+  --accent-soft: #F7E8C8;
+  --accent-line: #E3C489;
 
-  --secondary: #8a5a00;
-  --secondary-hover: #6e4700;
+  /* link ink follows the ground it sits on (amber on petrol, deep amber on light) */
+  --link: #F2A93B;
+  --link-hover: #FFBE5C;
+
+  --secondary: #45B8AC;
+  --secondary-hover: #2F9A8F;
   --on-secondary: #ffffff;
-  --secondary-soft: #f1e6cd;
-  --secondary-line: #d9c193;
+  --secondary-soft: #D8F0EC;
+  --secondary-line: #9AD3CB;
+  --secondary-ink: #45B8AC;
 
   --ok: #0b7a5f;
   --ok-soft: #d9ebe4;
@@ -47,10 +54,11 @@
 
   --radius: 10px;
   --radius-control: 6px;
-
   --font-display: "Onest", "Inter", system-ui, sans-serif;
   --font-body: "Inter", system-ui, -apple-system, sans-serif;
 }
+
+
 @theme inline {
   --color-background: var(--background);
   --color-surface: var(--surface);
@@ -105,16 +113,21 @@ h1, h2, h3, h4, h5, h6,
 }
 
 a {
-  color: var(--accent);
+  color: var(--link);
 }
 
 a:hover {
-  color: var(--accent-hover);
+  color: var(--link-hover);
 }
 
 :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
+}
+
+/* reading text keeps normal tracking even inside a display heading block */
+.lead, .ss-lead, .ss-lead p {
+  letter-spacing: normal;
 }
 
 /* skip link (the site's own) */
@@ -352,9 +365,21 @@ summary.ss-more::marker,
   grid-template-columns: minmax(0, 1fr) 320px;
   gap: 48px;
   align-items: start;
+  inline-size: 100%;
 }
 .kb-main {
   min-width: 0;
+}
+/* The article column never reaches the kit's 56rem three-column switch,
+   so a three-item list there takes the kit's single-column row pattern
+   (full-width items, divided) instead of 2 columns + an orphan. */
+.kb-main .ss-points[data-columns="3"] {
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-s);
+}
+.kb-main .ss-points[data-columns="3"] > li + li {
+  padding-block-start: var(--space-s);
+  border-block-start: 1px solid var(--line, color-mix(in srgb, currentColor 16%, transparent));
 }
 .kb-side {
   min-width: 0;
@@ -961,3 +986,19 @@ a.ss-primary { display: inline-flex; align-items: center; justify-content: cente
 .kb-billing-status { margin: 0.5rem 0 0; min-height: 1.3em; font-size: 0.9375rem; font-weight: 600; color: var(--text); }
 .kb-billing-status:empty { display: none; }
 @media (max-width: 640px) { .kb-contact-form .ss-primary { inline-size: 100%; } }
+
+/* Sample-track control: a quiet secondary action with its credit. */
+.kb-example {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin-top: 12px;
+}
+.kb-example .ss-secondary {
+  min-height: 40px;
+}
+.kb-example-credit {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}

@@ -100,7 +100,34 @@
           "title": "Workouts and choreography",
           "body": "Build a playlist around one tempo band, or check a routine's counting speed before you commit to it."
         }
-      ]
+      ],
+      "table": {
+        "caption": "Where the tapped number goes",
+        "columns": [
+          "The job",
+          "What the number decides"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Matching and beatmatching",
+              "How far to bend the next track to mix into it"
+            ]
+          },
+          {
+            "cells": [
+              "Practice and rehearsal",
+              "A metronome or drum machine set to the real speed"
+            ]
+          },
+          {
+            "cells": [
+              "Workouts and choreography",
+              "A playlist around one tempo band, or a routine's counting speed"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "faq",
