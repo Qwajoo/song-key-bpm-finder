@@ -8,6 +8,7 @@ import { AbletonAutoDetectBpmPage } from "./AbletonAutoDetectBpmPage";
 import { AccuracyPage } from "./AccuracyPage";
 import { BatchAnalyzerPage } from "./BatchAnalyzerPage";
 import { CamelotWheelPage } from "./CamelotWheelPage";
+import { HowToFindTheKeyPage } from "./HowToFindTheKeyPage";
 import { HomePage } from "./HomePage";
 import { ContactPage } from "./ContactPage";
 import { CookiesPage } from "./CookiesPage";
@@ -35,6 +36,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/batch-analyzer/": BatchAnalyzerPage,
   "/camelot-wheel/": CamelotWheelPage,
   "/contact/": ContactPage,
+  "/how-to-find-the-key-of-a-song/": HowToFindTheKeyPage,
   "/cookies/": CookiesPage,
   "/pitch-bpm-changer/": PitchBpmChangerPage,
   "/pricing/": PricingPage,

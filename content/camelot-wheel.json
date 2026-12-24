@@ -173,7 +173,7 @@
     {
       "id": "use-the-finder",
       "title": "Get the code for your own track",
-      "body": "Drop a track into the finder on the home page and the Camelot ring highlights your detected code live, with a confidence score beside it. It runs entirely in your browser — no upload, no sign-up — so unreleased and AI-generated files work exactly like released ones. Once the code reads cleanly, tag the file and sort your crate by it.",
+      "body": "Drop a track into the finder on the home page and the Camelot ring highlights your detected code live, with a confidence score beside it. It runs entirely in your browser — no upload, no sign-up — so unreleased and AI-generated files work exactly like released ones. Once the code reads cleanly, tag the file and sort your crate by it. Not sure which code your track should get? The guide to [how to find the key of a song](/how-to-find-the-key-of-a-song/) walks through it step by step.",
       "items": [
         {
           "title": "If the key is close but not right",
