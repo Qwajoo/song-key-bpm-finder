@@ -104,6 +104,11 @@ h1, h2, h3, h4, h5, h6,
   letter-spacing: -0.02em;
 }
 
+/* Reading text never carries the display face's tracking. */
+.ss-head :where(p, li, dd, blockquote, td, th, figcaption) {
+  letter-spacing: normal;
+}
+
 a {
   color: var(--accent);
 }
@@ -120,7 +125,7 @@ a:hover {
 /* skip link (the site's own) */
 .ss-skip {
   position: absolute;
-  left: 16px;
+  left: max(var(--ss-gutter, 16px), calc((100vw - 1200px) / 2));
   top: -48px;
   z-index: 60;
   background: var(--surface);
@@ -347,6 +352,23 @@ summary.ss-more::marker,
 
 /* ---------------------------------------------------------------- pages */
 
+main > .ss-container.kb-cols {
+  grid-column: content-start / feature-end;
+  justify-self: stretch;
+  inline-size: 100%;
+  margin-inline: 0;
+}
+/* Reading columns read from the page's shared content edge: the frame centres
+   a measure-limited container, which leaves section titles 36–88px right of the
+   edge the header, tool and footer share. Left-align, keep the measure width. */
+main section.ss-section > .ss-container,
+main section.ss-section[data-reading]:not([data-brief]) > .ss-container,
+.kb-main .ss-container {
+  margin-inline: 0 !important;
+  grid-column: feature;
+  justify-self: start;
+  align-self: flex-start;
+}
 .kb-cols {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 320px;
@@ -355,6 +377,16 @@ summary.ss-more::marker,
 }
 .kb-main {
   min-width: 0;
+}
+/* The frame centres a measure-limited .ss-head (margin-inline auto); inside the
+   reading column that pulls section titles 36px right of the shared edge. */
+.kb-main .ss-lines {
+  display: block;
+}
+.kb-main .ss-lines > .ss-container {
+  grid-column: auto;
+  inline-size: 100%;
+  margin-inline: 0;
 }
 .kb-side {
   min-width: 0;

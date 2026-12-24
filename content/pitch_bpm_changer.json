@@ -1,5 +1,5 @@
 {
-  "title": "Pitch & BPM Changer – Song Key Changer and Tempo Shifter Online",
+  "title": "Pitch & BPM Changer – Online Key and Tempo Shifter",
   "description": "Change a song's key and tempo in your browser and export the result. MP3 export up to 10 minutes free, nothing uploaded, no sign-up to start.",
   "h1": "Pitch & BPM Changer",
   "heroText": "Drop in a track, move its key and tempo, and export the result as MP3 up to 10 minutes free. This pitch changer reads the file in your browser, so nothing is uploaded and no sign-up is needed to start.",
@@ -23,7 +23,7 @@
       "steps": [
         {
           "title": "Upload the track",
-          "body": "Pick any of the formats listed above the tool. The pitch changer analyses it on your device; the audio never leaves your browser. No file at hand? Measure a tempo by beats with [tap tempo](/tap-tempo/)."
+          "body": "Pick an MP3, WAV, M4A, FLAC or OGG file. The pitch changer analyses it on your device; the audio never leaves your browser. No file at hand? Measure a tempo by beats with [tap tempo](/tap-tempo/)."
         },
         {
           "title": "Set the new key and tempo",
@@ -31,39 +31,9 @@
         },
         {
           "title": "Export the result",
-          "body": "Export as MP3 on the free plan. On [Pro plans](/pricing/) the same export runs as WAV with no length cap, which is what you want for a DAW session."
+          "body": "Export as MP3, up to 10 minutes on the free plan. On [Pro plans](/pricing/) the same export runs as WAV with no length cap, which is what you want for a DAW session."
         }
-      ],
-      "table": {
-        "caption": "The controls you set, and what each one changes",
-        "columns": [
-          "Control",
-          "What it does"
-        ],
-        "rows": [
-          {
-            "recordKey": "key",
-            "cells": [
-              "Key (semitones)",
-              "Moves the track up or down in single semitone steps from its detected key."
-            ]
-          },
-          {
-            "recordKey": "tempo",
-            "cells": [
-              "Tempo (%)",
-              "Speeds the track up or slows it down by a percentage of the detected BPM."
-            ]
-          },
-          {
-            "recordKey": "export",
-            "cells": [
-              "Export",
-              "MP3 on the free plan; WAV with no length cap on Pro."
-            ]
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "limits",
@@ -72,7 +42,7 @@
       "items": [
         {
           "title": "Free export cap",
-          "body": "MP3 export stops at the length cap stated at the top of this page. Longer tracks need Pro's uncapped WAV export."
+          "body": "MP3 export up to 10 minutes per track on the free plan. Longer tracks need Pro's uncapped WAV export."
         },
         {
           "title": "Runs on your device",
@@ -101,7 +71,7 @@
     },
     {
       "question": "Why does the tool show a confidence score?",
-      "answer": "Key detection is a judgement. The tool compares the track's chroma profile, a summary of which notes sound strongest, against known key patterns and reports how well they match. High confidence means the key is solid; low confidence means check the runner-up keys it lists before you plan a set around it. [How accurate is key detection?](/accuracy/) shows how to run that check on your own file."
+      "answer": "Key detection is a judgement. The tool compares the track's chroma profile, a summary of which notes sound strongest, against known key patterns and reports how well they match. High confidence means the key is solid; low confidence means check the runner-up keys it lists before you plan a set around it."
     },
     {
       "question": "Is the export good enough for release?",

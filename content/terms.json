@@ -1,6 +1,6 @@
 {
-  "title": "Terms of Service – Song Key BPM Finder",
-  "description": "The terms for using Song Key BPM Finder: what the service provides, what it does not promise, and how subscriptions and refunds work.",
+  "title": "Terms of Service — Song Key BPM Finder",
+  "description": "The terms for using Song Key BPM Finder: what the service provides, acceptable use, how paid plans work once online checkout opens, and how disputes are handled.",
   "h1": "Terms of Service",
   "heroText": "Plain terms for a simple service.",
   "ctas": [],
@@ -18,17 +18,7 @@
     {
       "id": "subscriptions",
       "title": "Subscriptions and payment",
-      "body": "Paid plans are bought on the [pricing page](/pricing/) at the prices shown there, and checkout runs through our payment provider's secure hosted page.",
-      "table": {
-        "caption": "How paid plans work",
-        "columns": ["Stage", "What happens"],
-        "rows": [
-          { "cells": ["Buy", "Checkout runs on our payment provider's secure hosted page: your card details go to the provider and never to this site."] },
-          { "cells": ["Manage or cancel", "The billing row on the pricing page opens your billing portal at the provider, where you can cancel or change your plan at any time."] },
-          { "cells": ["After cancelling", "You keep access to the end of the paid period, and refunds follow the [refund policy](/refund/)."] },
-          { "cells": ["Pro Lifetime", "A one-time purchase that never renews."] }
-        ]
-      }
+      "body": "Paid plans are described on the [pricing page](/pricing/) at the prices shown there. Online checkout is being prepared and is not open yet: no order can be placed and **no charge occurs before checkout opens**. When it opens, checkout will run on our payment provider's secure hosted page — your card details will go to the provider and never to this site — and you will be able to cancel anytime and keep access to the end of the paid period; refunds will follow the [refund policy](/refund/). Pro Lifetime will be a one-time purchase that never renews."
     },
     {
       "id": "acceptable-use",
@@ -38,10 +28,10 @@
         "caption": "Acceptable use at a glance",
         "columns": ["Rule", "What follows if it is broken"],
         "rows": [
-          { "cells": ["Do not attempt to disrupt, overload, reverse-engineer for attack purposes, or circumvent the limits of the service.", "The operator may warn you, suspend, or terminate your account."] },
-          { "cells": ["Do not resell access.", "The operator may warn you, suspend, or terminate your account."] },
-          { "cells": ["Termination for breach", "No refund of fees already paid is owed."] },
-          { "cells": ["Conduct that puts the service or other users at risk", "Accounts may be terminated at any time."] }
+          { "recordKey": "no-disruption", "cells": ["Do not attempt to disrupt, overload, reverse-engineer for attack purposes, or circumvent the limits of the service.", "The operator may warn you, suspend, or terminate your account."] },
+          { "recordKey": "no-reselling", "cells": ["Do not resell access.", "The operator may warn you, suspend, or terminate your account."] },
+          { "recordKey": "termination-breach", "cells": ["Termination for breach", "No refund of fees already paid is owed."] },
+          { "recordKey": "risk-conduct", "cells": ["Conduct that puts the service or other users at risk", "Accounts may be terminated at any time."] }
         ]
       }
     },
@@ -58,7 +48,8 @@
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Terms of Service"
+    "@type": "WebPage",
+    "name": "Terms of Service",
+    "dateModified": "2026-12-24"
   }
 }
