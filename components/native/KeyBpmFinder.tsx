@@ -4,7 +4,7 @@
 // neighbours), BPM and a confidence band out — decoded and read entirely in the
 // visitor's browser. No sample ever leaves the page.
 
-import { useCallback, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { ToolFrame, Dropzone, PrimaryAction } from "@/components/Layout";
 import { WaitOffer } from "@/components/site/WaitOffer";
 import { runAnalysis, DecodeError } from "@/lib/audio/analyzer";
@@ -101,8 +101,18 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
       setExampleState("idle");
     } catch {
       setExampleState("failed");
+      return;
     }
+    void runRef.current?.();
   };
+
+  // Show the sample's own result on load, so the first screen answers with
+  // what the tool does before the visitor touches anything.
+  useEffect(() => {
+    void loadExample();
+  }, []);
+
+  const runRef = useRef<(() => void) | null>(null);
 
   const run = useCallback(async () => {
     const target = lastFile.current;
@@ -124,6 +134,7 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
       setState("error");
     }
   }, []);
+  runRef.current = run;
 
   const copy = async () => {
     if (!result?.key || !result.tempo) return;

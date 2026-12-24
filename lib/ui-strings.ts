@@ -173,7 +173,7 @@ const en = {
     proLifetimeNote: "Every Pro feature already runs in your browser — try it free before you decide.",
     proTermsMonthly: "Billed monthly. Cancel anytime.",
     proTermsYearly: "Billed $39 yearly — save 19% against monthly.",
-    feedbackMonth: "Monthly billing selected — Pro monthly is $3.99 a month.",
+    feedbackMonth: "Monthly billing selected — Pro monthly is $5.99 a month.",
     feedbackYear: "Yearly billing selected — Pro yearly is $3.25/mo, billed $39 a year.",
     proTermsLifetime: "Pay once, keep Pro for good. No renewal, ever.",
     freeFeatures: [

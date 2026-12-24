@@ -8,7 +8,7 @@
 // export CSV / Rekordbox XML / Serato CSV or write the key and BPM into an
 // MP3 copy's ID3 tags. Entitlements come from the site's own /api/pay/plan.
 
-import { useCallback, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 import { Dropzone, PrimaryAction, ToolFrame } from "@/components/Layout";
 import { runAnalysis, type Stage } from "@/lib/audio/analyzer";
@@ -72,6 +72,7 @@ export default function BatchAnalyzer({ ui }: { ui: UiStrings }) {
   const [running, setRunning] = useState(false);
   const [proNote, setProNote] = useState(false);
   const [sorted, setSorted] = useState(false);
+  const [autoRun, setAutoRun] = useState(false);
   const [id3Note, setId3Note] = useState<string | null>(null);
   const fileRef = useRef<HTMLInputElement>(null);
   const folderRef = useRef<HTMLInputElement>(null);
@@ -112,10 +113,17 @@ export default function BatchAnalyzer({ ui }: { ui: UiStrings }) {
       const { exampleFile } = await import("@/lib/example");
       pick([await exampleFile("/sample/key-bpm-demo.wav", "night-loop-120bpm.wav")]);
       setExampleState("idle");
+      setAutoRun(true);
     } catch {
       setExampleState("failed");
     }
   }, [pick]);
+
+  // Show the sample's own result on load, so the tool answers before the
+  // visitor touches anything.
+  useEffect(() => {
+    void loadExample();
+  }, []);
 
   const run = useCallback(async () => {
     setRunning(true);
@@ -139,6 +147,15 @@ export default function BatchAnalyzer({ ui }: { ui: UiStrings }) {
     }
     setRunning(false);
   }, [patch, rows]);
+
+  // The sample control loads the demo file and immediately runs the batch,
+  // so the rows a visitor is asked to verify are visible beside the button.
+  useEffect(() => {
+    if (autoRun && rows.some((row) => row.status === "queued")) {
+      setAutoRun(false);
+      void run();
+    }
+  }, [autoRun, rows, run]);
 
   const readRows = useMemo(() => rows.filter((row) => row.status === "done" && row.result), [rows]);
 

@@ -37,7 +37,51 @@
           "title": "Tempo in the same glance",
           "body": "124 BPM tells you whether a blend needs a nudge. A track within a couple of BPM mixes straight in; anything wider is a job for the [pitch & BPM changer](/pitch-bpm-changer/)."
         }
-      ]
+      ],
+      "table": {
+        "caption": "The example result, read in one glance",
+        "columns": [
+          "What the finder reports",
+          "What a DJ does with it"
+        ],
+        "rows": [
+          {
+            "recordKey": "key",
+            "cells": [
+              "C major",
+              "Keep the next track in the same key family or its relative, A minor"
+            ]
+          },
+          {
+            "recordKey": "camelot",
+            "cells": [
+              "Camelot code 8B",
+              "Pick a neighbour on the wheel: 7B, 8A or 9B mixes smoothly"
+            ]
+          },
+          {
+            "recordKey": "alternative",
+            "cells": [
+              "Alternative: A minor (8A)",
+              "A track hedged between 8B and 8A is safe against either"
+            ]
+          },
+          {
+            "recordKey": "bpm",
+            "cells": [
+              "124 BPM",
+              "Within a couple of BPM it mixes straight in; wider, nudge it in the pitch & BPM changer"
+            ]
+          },
+          {
+            "recordKey": "confidence",
+            "cells": [
+              "Confidence 82%",
+              "A high score means the code is safe to mix on without re-checking"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "how-it-reads",
@@ -154,7 +198,34 @@
     {
       "id": "start-now",
       "title": "Find your first key",
-      "body": "Scroll back up, drop in a track, and see its key, Camelot code and BPM in a few seconds."
+      "body": "Scroll back up, drop in a track, and see its key, Camelot code and BPM in a few seconds.",
+      "table": {
+        "caption": "Your first drop, step by step",
+        "columns": [
+          "You do",
+          "You see"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Drop an audio file into the finder",
+              "Its key, Camelot code, BPM and a confidence score"
+            ]
+          },
+          {
+            "cells": [
+              "Check the confidence",
+              "High: trust it. Low: take the top alternative key and listen"
+            ]
+          },
+          {
+            "cells": [
+              "Need a nudge?",
+              "Open the pitch & BPM changer and shift key or tempo"
+            ]
+          }
+        ]
+      }
     }
   ],
   "faq": [

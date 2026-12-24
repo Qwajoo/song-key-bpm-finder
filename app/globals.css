@@ -370,6 +370,17 @@ summary.ss-more::marker,
 .kb-main {
   min-width: 0;
 }
+/* The article column never reaches the kit's 56rem three-column switch,
+   so a three-item list there takes the kit's single-column row pattern
+   (full-width items, divided) instead of 2 columns + an orphan. */
+.kb-main .ss-points[data-columns="3"] {
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-s);
+}
+.kb-main .ss-points[data-columns="3"] > li + li {
+  padding-block-start: var(--space-s);
+  border-block-start: 1px solid var(--line, color-mix(in srgb, currentColor 16%, transparent));
+}
 .kb-side {
   min-width: 0;
 }

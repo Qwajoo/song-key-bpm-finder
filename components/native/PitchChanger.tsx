@@ -188,6 +188,7 @@ function Player({ name, label, src, solo, onActivate, ui }: {
 
 export default function PitchChanger({ ui }: { ui: UiStrings }) {
   const [file, setFile] = useState<File | null>(null);
+  const [autoRun, setAutoRun] = useState(false);
   const [pitchVal, setPitchVal] = useState(0);
   const [tempoVal, setTempoVal] = useState(100);
   const [over, setOver] = useState(false);
@@ -220,10 +221,17 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
       const { exampleFile } = await import("@/lib/example");
       pick([await exampleFile("/sample/key-bpm-demo.wav", "night-loop-120bpm.wav")]);
       setExampleState("idle");
+      setAutoRun(true);
     } catch {
       setExampleState("failed");
     }
   };
+
+  // Show the sample's own result on load, so the tool answers before the
+  // visitor touches anything.
+  useEffect(() => {
+    void loadExample();
+  }, []);
 
   useEffect(() => {
     if (!file) {
@@ -316,6 +324,15 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
       setPhase("error");
     }
   }, [file, phase, pitchVal, tempoVal]);
+
+  // The sample control loads the demo file and immediately runs the analysis,
+  // so the result a visitor is asked to verify is visible beside the button.
+  useEffect(() => {
+    if (autoRun && file) {
+      setAutoRun(false);
+      void run();
+    }
+  }, [autoRun, file, run]);
 
   const st = clampPitch(pitchVal);
   const tp = clampTempo(tempoVal);
