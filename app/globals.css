@@ -353,9 +353,9 @@ summary.ss-more::marker,
 /* ---------------------------------------------------------------- pages */
 
 main > .ss-container.kb-cols {
-  grid-column: full;
-  justify-self: center;
-  inline-size: min(var(--ss-feature), 100% - 2 * var(--ss-gutter));
+  grid-column: content-start / feature-end;
+  justify-self: stretch;
+  inline-size: 100%;
   margin-inline: 0;
 }
 /* Reading columns read from the page's shared content edge: the frame centres
