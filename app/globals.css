@@ -987,16 +987,28 @@ a.ss-primary { display: inline-flex; align-items: center; justify-content: cente
 .kb-billing-status:empty { display: none; }
 @media (max-width: 640px) { .kb-contact-form .ss-primary { inline-size: 100%; } }
 
-/* Sample-track control: a quiet secondary action with its credit. */
+/* Sample-track control: a quiet row of underlined text links with its credit — no fill or border, so it never
+   reads as a second button beside the tool's primary path (inputs, then the primary). */
 .kb-example {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 10px 14px;
-  margin-top: 12px;
+  gap: 4px 14px;
+  margin-top: 6px;
 }
 .kb-example .ss-secondary {
-  min-height: 40px;
+  appearance: none;
+  display: inline-block;
+  min-height: 24px;
+  padding: 6px 2px;
+  border: 0;
+  background: none;
+  color: var(--accent-ink);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
 }
 .kb-example-credit {
   color: var(--text-muted);
