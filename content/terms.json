@@ -34,6 +34,16 @@
       ]
     },
     {
+      "id": "acceptable-use",
+      "title": "Acceptable Use, Breach & Suspension",
+      "body": "You must not upload or process content you have no right to use, abuse or attempt to disrupt the service, or misuse the tools. The owner may suspend or terminate access for breach of these terms, without prejudice to any other remedy available to the owner."
+    },
+    {
+      "id": "governing-law",
+      "title": "Governing Law & Jurisdiction",
+      "body": "These terms are governed by the laws of the owner's place of establishment, and any dispute arising from them is subject to the exclusive jurisdiction of its competent courts."
+    },
+    {
       "id": "liability",
       "title": "Liability",
       "body": "Use of the site is at your own risk. The owner is not liable for lost files, missed deadlines or any damage arising from the output of the tools. Questions go through the [contact form](/contact/), and the [privacy policy](/privacy/) covers your data."
