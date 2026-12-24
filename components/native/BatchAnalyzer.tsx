@@ -215,6 +215,12 @@ export default function BatchAnalyzer({ ui }: { ui: UiStrings }) {
   const input = (
     <div
       className="kb-input"
+      style={{ cursor: "pointer" }}
+      onClick={(e) => {
+        const target = e.target as HTMLElement;
+        if (target.closest("label, button, input, a")) return;
+        fileRef.current?.click();
+      }}
       onDragOver={(e) => {
         e.preventDefault();
         setOver(true);

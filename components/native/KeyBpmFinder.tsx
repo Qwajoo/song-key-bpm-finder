@@ -160,6 +160,12 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
   const input = (
     <div className="kb-input">
       <div
+        style={{ cursor: "pointer" }}
+        onClick={(event) => {
+          const target = event.target as HTMLElement;
+          if (target.closest("label, button, input, a")) return;
+          fileRef.current?.click();
+        }}
         onDragOver={(event) => {
           event.preventDefault();
           setOver(true);
