@@ -4,6 +4,7 @@
   "h1": "Cookie Policy",
   "heroText": "",
   "ctas": [],
+  "schema": { "dateModified": "2026-12-24" },
   "sections": [
     {
       "id": "what-we-store",
