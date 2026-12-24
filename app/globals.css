@@ -365,9 +365,7 @@ summary.ss-more::marker,
   grid-template-columns: minmax(0, 1fr) 320px;
   gap: 48px;
   align-items: start;
-  grid-column: 1 / -1;
-  justify-self: center;
-  inline-size: min(1200px, 100% - 2 * var(--ss-gutter));
+  inline-size: 100%;
 }
 .kb-main {
   min-width: 0;
