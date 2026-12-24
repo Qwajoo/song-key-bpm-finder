@@ -378,6 +378,16 @@ main section.ss-section[data-reading]:not([data-brief]) > .ss-container,
 .kb-main {
   min-width: 0;
 }
+/* The frame centres a measure-limited .ss-head (margin-inline auto); inside the
+   reading column that pulls section titles 36px right of the shared edge. */
+.kb-main .ss-lines {
+  display: block;
+}
+.kb-main .ss-lines > .ss-container {
+  grid-column: auto;
+  inline-size: 100%;
+  margin-inline: 0;
+}
 .kb-side {
   min-width: 0;
 }
