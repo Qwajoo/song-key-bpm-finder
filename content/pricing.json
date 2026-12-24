@@ -1,5 +1,5 @@
 {
-  "title": "Song Key and BPM Finder Pricing – Free & Pro Plans",
+  "title": "Pricing – Song Key BPM Finder Free & Pro Plans",
   "description": "Free key and BPM detection, tap tempo and a pitch changer with MP3 export. Pro adds batch analysis, DJ exports and WAV export with no length cap from $3.99 a month.",
   "h1": "Pricing: Free and Pro plans",
   "heroText": "Song Key BPM Finder is for DJs, producers and cover writers who need a track's key and tempo before they play or record. Use the tools free, or take Pro when you work through whole folders of music.",
@@ -10,19 +10,25 @@
       "primary": true
     },
     {
-      "label": "See Pro plans",
+      "label": "Get Pro monthly",
       "href": "/pricing/",
-      "primary": false
+      "primary": false,
+      "action": "checkout",
+      "product": "pro"
     },
     {
-      "label": "See Pro yearly pricing",
+      "label": "Get Pro yearly",
       "href": "/pricing/",
-      "primary": false
+      "primary": false,
+      "action": "checkout",
+      "product": "pro-yearly"
     },
     {
-      "label": "See Pro Lifetime pricing",
+      "label": "Get Pro Lifetime",
       "href": "/pricing/",
-      "primary": false
+      "primary": false,
+      "action": "checkout",
+      "product": "pro-lifetime"
     }
   ],
   "sections": [
@@ -41,7 +47,7 @@
         },
         {
           "title": "Pro yearly",
-          "body": "Same Pro workflow for regulars who bill once a year. $3.25 a month — save 19% against monthly. Includes everything in Pro monthly."
+          "body": "Same Pro workflow for regulars who bill once a year. $3.25 a month, save 19%, billed $39 yearly. Includes everything in Pro monthly."
         },
         {
           "title": "Pro Lifetime",
@@ -63,16 +69,18 @@
               "$3.99 today, renews monthly"
             ],
             "status": "working",
-            "recordKey": "pro-monthly"
+            "recordKey": "pro-monthly",
+            "observedAt": "2026-12-21"
           },
           {
             "cells": [
               "Yearly",
               "$3.25 /month",
-              "$3.25 × 12 months, renews yearly"
+              "$39 today, renews yearly — save 19% against monthly"
             ],
             "status": "working",
-            "recordKey": "pro-yearly"
+            "recordKey": "pro-yearly",
+            "observedAt": "2026-12-21"
           },
           {
             "cells": [
@@ -81,9 +89,11 @@
               "$49 today, never renews"
             ],
             "status": "working",
-            "recordKey": "pro-lifetime"
+            "recordKey": "pro-lifetime",
+            "observedAt": "2026-12-21"
           }
-        ]
+        ],
+        "lastCheckedAt": "2026-12-21"
       }
     },
     {
@@ -105,7 +115,8 @@
               "Up to 50 files per run"
             ],
             "status": "working",
-            "recordKey": "cmp-batch"
+            "recordKey": "cmp-batch",
+            "observedAt": "2026-12-21"
           },
           {
             "cells": [
@@ -114,7 +125,8 @@
               "CSV, Rekordbox and Serato, with ID3 tag writing"
             ],
             "status": "working",
-            "recordKey": "cmp-export"
+            "recordKey": "cmp-export",
+            "observedAt": "2026-12-21"
           },
           {
             "cells": [
@@ -123,7 +135,8 @@
               "Camelot wheel sorting with next-track suggestions"
             ],
             "status": "working",
-            "recordKey": "cmp-camelot"
+            "recordKey": "cmp-camelot",
+            "observedAt": "2026-12-21"
           },
           {
             "cells": [
@@ -132,7 +145,8 @@
               "WAV with no length cap"
             ],
             "status": "working",
-            "recordKey": "cmp-wav"
+            "recordKey": "cmp-wav",
+            "observedAt": "2026-12-21"
           },
           {
             "cells": [
@@ -141,15 +155,12 @@
               "None"
             ],
             "status": "working",
-            "recordKey": "cmp-ads"
+            "recordKey": "cmp-ads",
+            "observedAt": "2026-12-21"
           }
-        ]
+        ],
+        "lastCheckedAt": "2026-12-21"
       }
-    },
-    {
-      "id": "example",
-      "title": "A Pro export, worked on sample tracks",
-      "body": "Pro's batch analysis and DJ exports produce a spreadsheet you can open anywhere. This one was produced on four labelled sample tracks, right here on the page — no account, nothing uploaded. Download the CSV the same export writer produces and check it in your own spreadsheet app."
     },
     {
       "id": "faq",
@@ -160,7 +171,7 @@
   "faq": [
     {
       "question": "Can I cancel Pro?",
-      "answer": "Yes. The billing row on this page opens your billing portal at our payment provider, where you can cancel or change your plan at any time; you keep Pro until the end of the period you have already paid for. Pro Lifetime never renews, so there is nothing to cancel."
+      "answer": "Yes. Cancel from your account at any time and you keep Pro until the end of the period you have already paid for. Pro Lifetime never renews, so there is nothing to cancel."
     },
     {
       "question": "Do you offer refunds?",
@@ -168,7 +179,7 @@
     },
     {
       "question": "Which payment methods can I use?",
-      "answer": "When online checkout opens, it will run through our payment provider's secure hosted page, so you pay with the major credit and debit cards it supports in your country. This site never sees or stores your card details. Until then, nothing is charged."
+      "answer": "Checkout runs through Stripe, so you can pay with the major credit and debit cards it supports in your country."
     },
     {
       "question": "Does the free plan expire?",

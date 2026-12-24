@@ -1,7 +1,4 @@
 {
-  "path": "/",
-  "index": true,
-  "primary_keyword": "song key & bpm finder",
   "title": "Song Key & BPM Finder – Free Online Key and BPM Analyzer",
   "description": "Find any song's key, Camelot code and BPM free in your browser. Full-track analysis with a confidence score, and your file never uploads.",
   "h1": "Song Key & BPM Finder",
@@ -10,14 +7,12 @@
     {
       "label": "Change the key or tempo of a track",
       "href": "/pitch-bpm-changer/",
-      "primary": true,
-      "action": "link"
+      "primary": true
     },
     {
       "label": "Tap a tempo instead",
       "href": "/tap-tempo/",
-      "primary": false,
-      "action": "link"
+      "primary": false
     }
   ],
   "sections": [
@@ -42,51 +37,7 @@
           "title": "Use it",
           "body": "Found 8B? Your next track should sit at 7B, 8A or 9B on the Camelot wheel. Or hand the key and tempo straight to the pitch and BPM changer to match another track."
         }
-      ],
-      "table": {
-        "caption": "The result block for the example track",
-        "columns": [
-          "Field",
-          "In this example"
-        ],
-        "rows": [
-          {
-            "recordKey": "key",
-            "cells": [
-              "Key",
-              "C major"
-            ]
-          },
-          {
-            "recordKey": "camelot",
-            "cells": [
-              "Camelot code",
-              "8B"
-            ]
-          },
-          {
-            "recordKey": "relative",
-            "cells": [
-              "Relative key",
-              "A minor"
-            ]
-          },
-          {
-            "recordKey": "bpm",
-            "cells": [
-              "Tempo",
-              "128 BPM"
-            ]
-          },
-          {
-            "recordKey": "mixes",
-            "cells": [
-              "Mixes well with",
-              "7B, 8A and 9B"
-            ]
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "how-it-reads",
@@ -109,44 +60,7 @@
           "title": "Never uploaded",
           "body": "Everything runs in your browser tab on your own device. Nothing about your music reaches a server, which is stated plainly in the privacy policy [privacy policy](/privacy/)."
         }
-      ],
-      "table": {
-        "caption": "The analysis, stage by stage",
-        "columns": [
-          "Stage",
-          "What happens"
-        ],
-        "rows": [
-          {
-            "recordKey": "decode",
-            "cells": [
-              "Local decode",
-              "The browser's audio decoder turns the file into samples in your tab — no upload request is made."
-            ]
-          },
-          {
-            "recordKey": "chroma",
-            "cells": [
-              "Chroma profile",
-              "The twelve pitch classes are weighed across the whole duration."
-            ]
-          },
-          {
-            "recordKey": "match",
-            "cells": [
-              "Key match",
-              "The profile is matched against the twelve major and twelve minor keys; the best match comes with its Camelot code, the runners-up as candidates."
-            ]
-          },
-          {
-            "recordKey": "tempo",
-            "cells": [
-              "Tempo pass",
-              "BPM detection runs on the same local decode, so one pass gives both answers."
-            ]
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "supported-formats",
@@ -230,7 +144,6 @@
         "name": "Song Key BPM Finder",
         "applicationCategory": "MultimediaApplication",
         "operatingSystem": "Web",
-        "dateModified": "2026-12-22",
         "description": "Free browser-based song key and BPM analyzer: full-track key, Camelot code, tempo and confidence score, with the file never uploaded.",
         "offers": [
           {
@@ -283,6 +196,5 @@
         ]
       }
     ]
-  },
-  "assetCredits": []
+  }
 }

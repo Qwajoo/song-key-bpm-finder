@@ -1,77 +1,29 @@
 {
-  "title": "Privacy Policy — Song Key BPM Finder",
-  "description": "Privacy Policy for Song Key BPM Finder: data practices, commitments, and how to reach the operator.",
+  "title": "Privacy Policy – Song Key BPM Finder",
+  "description": "How Song Key BPM Finder handles your data: audio files never leave your browser, the site stores no music, and requests go through the contact form.",
   "h1": "Privacy Policy",
-  "heroText": "This page states the privacy policy for Song Key BPM Finder. Practices change only after this page is updated.",
+  "heroText": "This site is built so your music stays on your device.",
   "ctas": [],
   "sections": [
     {
-      "id": "data-categories",
-      "title": "Data Categories",
-      "body": "This site processes the following categories of data:",
-      "items": [
-        {
-          "title": "What a visitor gives the tool (files, text, settings)",
-          "body": "Source: the visitor. Purpose: to do the job the visitor asked for. Retention: only for the request — not kept after it unless the visitor saves it. Processor: the visitor's own browser. Legal basis: contract."
-        },
-        {
-          "title": "Account email",
-          "body": "Source: the visitor, at sign-in. Purpose: sign-in, purchases and the receipts and notices that go with them. Retention: while the account is open, then deleted on request. Processor: the site's sign-in provider. Legal basis: contract."
-        },
-        {
-          "title": "Payment details",
-          "body": "Source: the visitor, at checkout. Purpose: to take payment. Retention: held by the payment provider, never by this site. Processor: the hosted payment provider. Legal basis: contract."
-        },
-        {
-          "title": "Aggregate page counts",
-          "body": "To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted. No personal data beyond the categories listed here is collected."
-        }
-      ]
+      "id": "audio",
+      "title": "Your audio files",
+      "body": "Key detection, tap tempo and the pitch changer all run in your browser. Your audio files are never uploaded to this site or anyone else's. When you close the tab, the file is gone."
     },
     {
-      "id": "processors",
-      "title": "Processors",
-      "body": "Who processes this data: the visitor's own browser handles What a visitor gives the tool (files, text, settings); the site's sign-in provider handles Account email; once online checkout opens, the hosted payment provider will handle Payment details. No other party receives it."
+      "id": "account-data",
+      "title": "Account and payment data",
+      "body": "If you sign in, Google handles the sign-in and shares only your email address with the site. Payments run through Stripe; the site sees your email and subscription status, never your card details. Export files you generate are downloaded straight to your device."
     },
     {
-      "id": "retention",
-      "title": "Retention",
-      "body": "How long each kind of data is kept: when each period below ends, the data is deleted.",
-      "items": [
-        {
-          "title": "What a visitor gives the tool (files, text, settings)",
-          "body": "Only for the request; not kept after it unless the visitor saves it."
-        },
-        {
-          "title": "Account email",
-          "body": "While the account is open, then deleted on request."
-        },
-        {
-          "title": "Payment details",
-          "body": "Held by the payment provider, never by this site."
-        }
-      ]
-    },
-    {
-      "id": "rights-contact",
-      "title": "Rights/Contact",
-      "body": "You may ask what data relates to you, request corrections, or request deletion. Use the contact options available on this site; the operator responds within a reasonable time."
-    },
-    {
-      "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
-    },
-    {
-      "id": "your-files",
-      "title": "Your Files",
-      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+      "id": "requests",
+      "title": "Requests and questions",
+      "body": "Write through the [contact form](/contact/) to ask what is stored or to have it deleted, and it will be. The [terms of service](/terms/) cover the legal side of using the site."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Privacy Policy",
-    "dateModified": "2026-12-21"
+    "@type": "Article",
+    "headline": "Privacy Policy"
   }
 }
