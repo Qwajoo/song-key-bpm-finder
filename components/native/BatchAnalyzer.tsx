@@ -105,6 +105,18 @@ export default function BatchAnalyzer({ ui }: { ui: UiStrings }) {
     [maxFiles, rows.length],
   );
 
+  const [exampleState, setExampleState] = useState<"idle" | "loading" | "failed">("idle");
+  const loadExample = useCallback(async () => {
+    setExampleState("loading");
+    try {
+      const { exampleFile } = await import("@/lib/example");
+      pick([await exampleFile("/sample/key-bpm-demo.wav", "night-loop-120bpm.wav")]);
+      setExampleState("idle");
+    } catch {
+      setExampleState("failed");
+    }
+  }, [pick]);
+
   const run = useCallback(async () => {
     setRunning(true);
     setProNote(false);
@@ -235,6 +247,15 @@ export default function BatchAnalyzer({ ui }: { ui: UiStrings }) {
       </Dropzone>
 
       <div className="kb-fields">
+        <button
+          type="button"
+          className="ss-secondary"
+          data-shipsite-example
+          aria-busy={exampleState === "loading" || undefined}
+          onClick={() => void loadExample()}
+        >
+          {exampleState === "loading" ? ui.batch.exampleLoading : ui.batch.example}
+        </button>
         <button type="button" className="ss-secondary" onClick={() => folderRef.current?.click()}>
           {ui.batch.folder}
         </button>
@@ -382,6 +403,12 @@ export default function BatchAnalyzer({ ui }: { ui: UiStrings }) {
   ) : undefined;
 
   return (
-    <ToolFrame id="batch-analyzer" label={ui.batch.title} input={input} result={resultBlock} state={state} />
+    <div
+      data-capability="batch-analyzer"
+      data-operation="batch-analysis"
+      data-state={state}
+    >
+      <ToolFrame id="batch-analyzer" label={ui.batch.title} input={input} result={resultBlock} state={state} />
+    </div>
   );
 }

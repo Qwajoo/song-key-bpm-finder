@@ -79,14 +79,29 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
   const fileRef = useRef<HTMLInputElement>(null);
   const lastFile = useRef<File | null>(null);
 
-  const pick = (files: FileList | null) => {
-    const next = files && files.length > 0 ? files[0] : null;
+  function applyFile(next: File | null) {
     lastFile.current = next;
     setFile(next);
     setResult(null);
     setErrorCode(null);
     setState("idle");
     setCopied(false);
+  }
+
+  const pick = (files: FileList | null) => {
+    applyFile(files && files.length > 0 ? files[0] : null);
+  };
+
+  const [exampleState, setExampleState] = useState<"idle" | "loading" | "failed">("idle");
+  const loadExample = async () => {
+    setExampleState("loading");
+    try {
+      const { exampleFile } = await import("@/lib/example");
+      applyFile(await exampleFile("/sample/key-bpm-demo.wav", "night-loop-120bpm.wav"));
+      setExampleState("idle");
+    } catch {
+      setExampleState("failed");
+    }
   };
 
   const run = useCallback(async () => {
@@ -162,6 +177,19 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
           <p className="kb-drop-line">{file ? file.name : ui.finder.drop}</p>
           <p className="kb-drop-formats">{ui.finder.formats}</p>
         </Dropzone>
+      </div>
+      <div className="kb-example">
+        <button
+          type="button"
+          className="ss-secondary"
+          data-shipsite-example
+          aria-busy={exampleState === "loading" || undefined}
+          onClick={() => void loadExample()}
+        >
+          {exampleState === "loading" ? ui.finder.exampleLoading : ui.finder.example}
+        </button>
+        <span className="kb-example-credit" data-shipsite-example-credit>{ui.finder.exampleCredit}</span>
+        {exampleState === "failed" ? <p className="kb-note" role="alert">{ui.finder.exampleFailed}</p> : null}
       </div>
       <PrimaryAction
         data-jtbd-action="run-analysis"
@@ -293,7 +321,7 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
 
   return (
     <div
-      data-capability="key-bpm-analyzer"
+      data-capability="key-bpm-finder"
       data-operation="file-transform"
       data-state={state}
       data-error={state === "error" ? errorCode ?? undefined : undefined}

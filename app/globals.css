@@ -949,3 +949,19 @@ a.ss-primary { display: inline-flex; align-items: center; justify-content: cente
 .kb-billing-status { margin: 0.5rem 0 0; min-height: 1.3em; font-size: 0.9375rem; font-weight: 600; color: var(--text); }
 .kb-billing-status:empty { display: none; }
 @media (max-width: 640px) { .kb-contact-form .ss-primary { inline-size: 100%; } }
+
+/* Sample-track control: a quiet secondary action with its credit. */
+.kb-example {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin-top: 12px;
+}
+.kb-example .ss-secondary {
+  min-height: 40px;
+}
+.kb-example-credit {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}

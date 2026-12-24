@@ -213,6 +213,18 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
     setActive(null);
   }, []);
 
+  const [exampleState, setExampleState] = useState<"idle" | "loading" | "failed">("idle");
+  const loadExample = async () => {
+    setExampleState("loading");
+    try {
+      const { exampleFile } = await import("@/lib/example");
+      pick([await exampleFile("/sample/key-bpm-demo.wav", "night-loop-120bpm.wav")]);
+      setExampleState("idle");
+    } catch {
+      setExampleState("failed");
+    }
+  };
+
   useEffect(() => {
     if (!file) {
       setOrigUrl(null);
@@ -363,6 +375,20 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
         <span className="kb-hint">{file ? formatBytes(file.size) : ui.pitch.formats}</span>
       </Dropzone>
 
+      <div className="kb-example">
+        <button
+          type="button"
+          className="ss-secondary"
+          data-shipsite-example
+          aria-busy={exampleState === "loading" || undefined}
+          onClick={() => void loadExample()}
+        >
+          {exampleState === "loading" ? ui.pitch.exampleLoading : ui.pitch.example}
+        </button>
+        <span className="kb-example-credit" data-shipsite-example-credit>{ui.pitch.exampleCredit}</span>
+        {exampleState === "failed" ? <p className="kb-note" role="alert">{ui.pitch.exampleFailed}</p> : null}
+      </div>
+
       {readoutNote}
 
       <div className="kb-fields">
@@ -378,7 +404,7 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
             value={pitchVal}
             onChange={(e) => setPitchVal(Number(e.target.value))}
             aria-label={`${ui.pitch.pitch} (${ui.pitch.pitchUnit})`}
-            data-tool-input="pitch"
+            data-tool-input="key-shift"
           />
         </label>
         <label className="kb-field">
@@ -393,7 +419,7 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
             value={tempoVal}
             onChange={(e) => setTempoVal(Number(e.target.value))}
             aria-label={`${ui.pitch.tempo} (${ui.pitch.tempoUnit})`}
-            data-tool-input="tempo"
+            data-tool-input="tempo-change"
           />
         </label>
       </div>
@@ -520,6 +546,12 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
   const state = phase === "working" ? "working" : phase === "error" ? "error" : result ? "result" : "idle";
 
   return (
+    <div
+      data-capability="pitch-bpm-changer"
+      data-operation="pitch-shift"
+      data-state={state}
+      data-error={state === "error" ? errorKind ?? undefined : undefined}
+    >
     <ToolFrame
       id="pitch-bpm-changer"
       label={ui.pitch.label}
@@ -528,5 +560,6 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
       state={state}
       error={errorKind ?? undefined}
     />
+    </div>
   );
 }
