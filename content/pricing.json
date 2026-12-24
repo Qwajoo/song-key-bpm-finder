@@ -168,7 +168,7 @@
     },
     {
       "question": "Which payment methods can I use?",
-      "answer": "When online checkout opens, it will run through our payment provider's secure hosted page, so you pay with the major credit and debit cards it supports in your country. This site never sees or stores your card details. Until then, nothing is charged."
+      "answer": "Checkout runs through our payment provider's secure hosted page, so you pay with the major credit and debit cards it supports in your country. This site never sees or stores your card details."
     },
     {
       "question": "Does the free plan expire?",
