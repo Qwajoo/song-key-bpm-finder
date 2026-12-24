@@ -162,7 +162,7 @@ const en = {
     proTermsMonthly: "Billed monthly. Cancel anytime.",
     proTermsYearly: "Billed $39 yearly — save 19% against monthly.",
     feedbackMonth: "Monthly billing selected — Pro monthly is $3.99 a month.",
-    feedbackYear: "Yearly billing selected — Pro yearly is $3.25/mo, billed $39 a year.",
+    feedbackYear: "Yearly billing selected — Pro yearly is $39 a year (about $3.25 a month).",
     proTermsLifetime: "Pay once, keep Pro for good. No renewal, ever.",
     freeFeatures: [
       "1 key and BPM detection per session",

@@ -41,7 +41,7 @@
         },
         {
           "title": "Pro yearly",
-          "body": "Same Pro workflow for regulars who bill once a year. $3.25 a month — save 19% against monthly. Includes everything in Pro monthly."
+          "body": "Same Pro workflow for regulars who bill once a year. $39 a year (about $3.25 a month — save 19% against monthly). Includes everything in Pro monthly."
         },
         {
           "title": "Pro Lifetime",
@@ -68,8 +68,8 @@
           {
             "cells": [
               "Yearly",
-              "$3.25 /month",
-              "$3.25 × 12 months, renews yearly"
+              "$39 /year",
+              "$39 today (about $3.25 a month), renews yearly"
             ],
             "status": "working",
             "recordKey": "pro-yearly"
@@ -160,7 +160,7 @@
   "faq": [
     {
       "question": "Can I cancel Pro?",
-      "answer": "Yes. The billing row on this page opens your billing portal at our payment provider, where you can cancel or change your plan at any time; you keep Pro until the end of the period you have already paid for. Pro Lifetime never renews, so there is nothing to cancel."
+      "answer": "Online checkout is being prepared and is not open yet, so there is nothing to cancel today and nothing is charged before it opens. Once it opens, the billing row on this page will open your billing portal at our payment provider, where you can cancel or change your plan at any time; you keep Pro until the end of the period you have already paid for. Pro Lifetime never renews, so there is nothing to cancel."
     },
     {
       "question": "Do you offer refunds?",

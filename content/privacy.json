@@ -20,7 +20,7 @@
         },
         {
           "title": "Payment details",
-          "body": "Source: the visitor, at checkout. Purpose: to take payment. Retention: held by the payment provider, never by this site. Processor: the hosted payment provider. Legal basis: contract."
+          "body": "Source: the visitor, at checkout once online checkout opens — it is being prepared and is not open yet, and nothing is charged before it opens. Purpose: to take payment. Retention: held by the payment provider, never by this site. Processor: the hosted payment provider. Legal basis: contract."
         },
         {
           "title": "Aggregate page counts",

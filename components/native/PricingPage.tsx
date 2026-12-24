@@ -93,8 +93,8 @@ export function PricingPage({ content, config }: NativeRouteProps) {
                       featured
                       billing="year"
                       name={section.items?.[2]?.title ?? "Pro yearly"}
-                      price="$3.25"
-                      period={ui.pricing.proPeriodMonth}
+                      price="$39"
+                      period="/year"
                       terms={ui.pricing.proTermsYearly}
                       features={ui.pricing.yearlyFeatures}
                       action={planAction("pro-annual", "Get Pro", "Get Pro — $39/year")}
