@@ -4,6 +4,7 @@ import { siteConfig } from "@/lib/site-config";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { AdSlot } from "@/components/site/AdSlot";
 import { KeyBpmFinder } from "@/components/native/KeyBpmFinder";
+import { TapTempo } from "@/components/native/TapTempo";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { pageLastUpdated } from "@/lib/content";
 import type { PageSection } from "@/lib/content";
@@ -90,6 +91,7 @@ export function HomePage({ content, config }: NativeRouteProps) {
       <main id="main">
         <HeroTool id="tool" title={content.h1} intro={content.heroText}>
           <KeyBpmFinder ui={ui} />
+          <TapTempo ui={ui} />
         </HeroTool>
         {updated ? (
           <p className="kb-checked">
