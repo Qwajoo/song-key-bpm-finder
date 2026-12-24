@@ -1,6 +1,6 @@
 {
-  "title": "Terms of Service – Song Key BPM Finder",
-  "description": "The terms for using Song Key BPM Finder: what the service provides, what it does not promise, and how subscriptions and refunds work.",
+  "title": "Terms of Service — Song Key BPM Finder",
+  "description": "The terms for using Song Key BPM Finder: what the service provides, acceptable use, how paid plans work once online checkout opens, and how disputes are handled.",
   "h1": "Terms of Service",
   "heroText": "Plain terms for a simple service.",
   "ctas": [],
@@ -18,17 +18,38 @@
     {
       "id": "subscriptions",
       "title": "Subscriptions and payment",
-      "body": "Pro plans bill through Stripe at the prices shown on the [pricing page](/pricing/). You can cancel anytime and keep access to the end of the paid period; refunds follow the [refund policy](/refund/). Pro Lifetime is a one-time purchase and never renews."
+      "body": "Paid plans are described on the [pricing page](/pricing/) at the prices shown there. Online checkout is being prepared and is not open yet: no order can be placed and **no charge occurs before checkout opens**. When it opens, checkout will run on our payment provider's secure hosted page — your card details will go to the provider and never to this site — and you will be able to cancel anytime and keep access to the end of the paid period; refunds will follow the [refund policy](/refund/). Pro Lifetime will be a one-time purchase that never renews."
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use and account suspension",
+      "body": "You agree to use the service lawfully and only for analysing music you have the right to use.",
+      "table": {
+        "caption": "Acceptable use at a glance",
+        "columns": ["Rule", "What follows if it is broken"],
+        "rows": [
+          { "recordKey": "no-disruption", "cells": ["Do not attempt to disrupt, overload, reverse-engineer for attack purposes, or circumvent the limits of the service.", "The operator may warn you, suspend, or terminate your account."] },
+          { "recordKey": "no-reselling", "cells": ["Do not resell access.", "The operator may warn you, suspend, or terminate your account."] },
+          { "recordKey": "termination-breach", "cells": ["Termination for breach", "No refund of fees already paid is owed."] },
+          { "recordKey": "risk-conduct", "cells": ["Conduct that puts the service or other users at risk", "Accounts may be terminated at any time."] }
+        ]
+      }
     },
     {
       "id": "liability",
       "title": "Liability",
       "body": "The service is provided as is. The owner is not liable for losses from wrong detections or exports, and is not affiliated with Rekordbox, Serato or any brand named on the site; those names describe export formats the tool supports."
+    },
+    {
+      "id": "governing-law",
+      "title": "Governing law and disputes",
+      "body": "These terms are governed by the laws of the jurisdiction where the site operator is established, without regard to conflict-of-law rules. Disputes will first be raised through the contact options on this site so the parties can try to resolve them directly; if unresolved, disputes are subject to the exclusive jurisdiction of the competent courts of that jurisdiction."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Terms of Service"
+    "@type": "WebPage",
+    "name": "Terms of Service",
+    "dateModified": "2026-12-24"
   }
 }
