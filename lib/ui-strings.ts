@@ -128,7 +128,7 @@ const en = {
     folder: "Choose a folder",
     drop: "Drop audio files or a folder here",
     formats: "MP3, WAV, M4A, FLAC or OGG",
-    freeNote: "1 track per session on free",
+    freeNote: "1 full-track analysis per session on the free plan",
     proNote: "Pro reads up to 50 files per run, whole folders included",
     queued: "{count} track in the batch",
     queuedPlural: "{count} tracks in the batch",
@@ -178,11 +178,10 @@ const en = {
     feedbackYear: "Yearly billing selected — Pro yearly is $3.25/mo, billed $39 a year.",
     proTermsLifetime: "Pay once, keep Pro for good. No renewal, ever.",
     freeFeatures: [
-      "1 key and BPM detection per session",
+      "1 full-track analysis per session on the free plan",
       "Tap tempo",
       "Pitch changer export as MP3, up to 10 minutes",
       "Runs in your browser — the file is never uploaded",
-      "Ad-supported",
     ],
     proFeatures: [
       "Everything in Free",

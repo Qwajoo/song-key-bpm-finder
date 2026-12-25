@@ -34,7 +34,7 @@
       "items": [
         {
           "title": "Free plan",
-          "body": "1 key and BPM detection per session, single file — the same read the home tool gives. Before you tag a whole batch from its reads, see [how accurate a key read is](/accuracy/) on one of your own tracks."
+          "body": "1 full-track analysis per session on the free plan, single file — the same read the home tool gives. Before you tag a whole batch from its reads, see [how accurate a key read is](/accuracy/) on one of your own tracks."
         },
         {
           "title": "Pro plan",
@@ -59,7 +59,7 @@
   "faq": [
     {
       "question": "Can I drop a whole folder in?",
-      "answer": "Yes — the folder picker queues every playable audio file inside it, up to the 50-file batch limit on Pro. The free plan reads one track per session."
+      "answer": "Yes — the folder picker queues every playable audio file inside it, up to the 50-file batch limit on Pro. The free allowance is 1 full-track analysis per session on the free plan."
     },
     {
       "question": "Where do my files go?",

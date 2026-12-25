@@ -33,7 +33,7 @@
       "items": [
         {
           "title": "Free",
-          "body": "For trying the tools. $0. Includes 1 key and BPM detection per session, tap tempo, and pitch changer export as MP3 up to 10 minutes. The analysis runs in your browser and the file is never uploaded."
+          "body": "For trying the tools. $0. Includes 1 full-track analysis per session on the free plan, tap tempo, and pitch changer export as MP3 up to 10 minutes. The analysis runs in your browser and the file is never uploaded."
         },
         {
           "title": "Pro monthly",
@@ -101,7 +101,7 @@
           {
             "cells": [
               "Batch analysis",
-              "1 file per session",
+              "1 full-track analysis per session on the free plan",
               "Up to 50 files per run"
             ],
             "status": "working",
@@ -137,7 +137,7 @@
           {
             "cells": [
               "Ads",
-              "Shown",
+              "None",
               "None"
             ],
             "status": "working",
@@ -172,7 +172,7 @@
     },
     {
       "question": "Does the free plan expire?",
-      "answer": "No. The free tools keep working: 1 key and BPM detection per session, tap tempo, and MP3 pitch changer exports up to 10 minutes. Pro adds capacity and exports, it does not switch the free tools off."
+      "answer": "No. The free tools keep working: 1 full-track analysis per session on the free plan, tap tempo, and MP3 pitch changer exports up to 10 minutes. Pro adds capacity and exports, it does not switch the free tools off."
     }
   ]
 }
