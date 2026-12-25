@@ -709,7 +709,7 @@ p.kb-readout {
   gap: 6px;
   width: 100%;
   min-height: 170px;
-  padding: 24px;
+  padding: 24px 12px;
   text-align: center;
   border: 2px solid var(--accent-line);
   border-radius: var(--radius);

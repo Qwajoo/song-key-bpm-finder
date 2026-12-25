@@ -76,7 +76,7 @@ export function BatchAnalyzerPage({ content, config }: NativeRouteProps) {
           id="closing"
           title="A whole folder, one pass"
           line="Batch reads every track's key and BPM on your device, then orders the set by the Camelot wheel."
-          action={<a className="kb-action-link" href="#batch-tool">Analyze a batch now</a>}
+          action={<a className="kb-action-link" href="#batch-tool">Choose audio files</a>}
         />
       </main>
       <SiteFooter config={siteConfig} />
