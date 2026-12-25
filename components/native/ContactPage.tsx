@@ -26,7 +26,7 @@ export function ContactPage({ content, config }: NativeRouteProps) {
         </div>
         {content.sections.map((section) => (
           <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
-            {section.items?.length ? <Points items={section.items} /> : null}
+            {section.items?.length ? <Points items={section.items.map((item) => ({ title: item.title, text: item.body }))} /> : null}
           </Section>
         ))}
       </main>

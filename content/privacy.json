@@ -66,6 +66,37 @@
       "id": "your-files",
       "title": "Your Files",
       "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    },
+    {
+      "id": "your-audio",
+      "title": "Your audio files",
+      "body": "",
+      "items": [
+        {
+          "title": "Processed on your device",
+          "body": "The key and BPM finder and the pitch and BPM changer read and process your files entirely in your browser. No copy of your audio is sent to, stored on, or seen by any server."
+        },
+        {
+          "title": "No uploads, no retained copies",
+          "body": "Because nothing is uploaded, there is nothing for the site to retain, delete on request, or leak. Closing or reloading the page ends the processing."
+        }
+      ]
+    },
+    {
+      "id": "messages-you-send",
+      "title": "Messages you send",
+      "body": "The contact form delivers your message to the site's owner, who keeps it only as long as needed to read and answer it. Include only the details you are comfortable sharing; the [contact page](/contact/) lists what makes a reply possible.",
+      "items": [
+        {
+          "title": "What is collected",
+          "body": "What you type: your return address if you give one, and the contents of your message. Nothing in a contact-form message is attached to a signed-in account or used for anything but the reply."
+        }
+      ]
+    },
+    {
+      "id": "changes",
+      "title": "Changes to this policy",
+      "body": "Any change will be published on this page with its date, and the dateModified field in this page's schema data moves with it. Questions about it go through the contact form, and the [terms of service](/terms/) sit alongside this policy."
     }
   ],
   "schema": {
