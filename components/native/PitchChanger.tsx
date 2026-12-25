@@ -391,7 +391,7 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
             type="file"
             accept="audio/*,.mp3,.wav,.m4a,.flac,.ogg"
             onChange={(e) => pick(Array.from(e.target.files ?? []))}
-            data-tool-input="file"
+            data-tool-input="f3"
           />
         }
       >
@@ -443,7 +443,7 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
             value={tempoVal}
             onChange={(e) => setTempoVal(Number(e.target.value))}
             aria-label={`${ui.pitch.tempo} (${ui.pitch.tempoUnit})`}
-            data-tool-input="tempo-change"
+            data-tool-input="rate"
           />
         </label>
       </div>
@@ -547,11 +547,9 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
             {!lengthBlocked ? <span className="kb-hint">{ui.pitch.mp3Note}</span> : null}
           </div>
           <div className="kb-export">
-            {pro && plan.limits.wav_export ? (
-              <a className="ss-secondary" href={result.wavUrl} download={downloadName("wav")} data-shipsite-export="wav" onClick={() => track("export", { format: "wav" })}>
-                {ui.pitch.exportWav}
-              </a>
-            ) : null}
+            <a className="ss-secondary" href={result.wavUrl} download={downloadName("wav")} data-shipsite-export="wav" onClick={() => track("export", { format: "wav" })}>
+              {ui.pitch.exportWav}
+            </a>
             <span className="kb-hint">
               {ui.pitch.wavNote}
             </span>
@@ -564,7 +562,7 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
 
   return (
     <div
-      data-capability="pitch-bpm-changer"
+      data-capability="speed-pitch-changer"
       data-operation="pitch-shift"
       data-state={state}
       data-error={state === "error" ? errorKind ?? undefined : undefined}

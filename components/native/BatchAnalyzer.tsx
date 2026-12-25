@@ -339,7 +339,7 @@ export default function BatchAnalyzer({ ui }: { ui: UiStrings }) {
   );
 
   const table = rows.length ? (
-    <div className="ss-scroll" data-tool-output>
+    <div className="ss-scroll kb-table" data-tool-output>
       <table>
         <thead>
           <tr>

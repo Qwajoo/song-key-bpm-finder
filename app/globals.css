@@ -1007,6 +1007,9 @@ p.kb-readout {
 .kb-table tbody th { font-weight: 600; }
 /* Keep the label column wide enough for its words at phone width (the tables scroll inside .ss-scroll). */
 .kb-table thead th:first-child, .kb-table tbody th { min-inline-size: 10rem; }
+/* Tables in a bare .ss-scroll (tool results) keep their label column readable too — a colSpan row
+   squeezes a filename th down to a character-wide column at phone width. */
+.ss-scroll > table thead th:first-child, .ss-scroll > table tbody th { min-inline-size: 9rem; }
 .kb-contact-panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(1.2rem, 3vw, 2rem); max-inline-size: 40rem; }
 .kb-contact-form { display: grid; gap: 0.5rem; }
 .kb-contact-form label { font-weight: 600; margin-top: 0.4rem; }

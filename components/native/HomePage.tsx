@@ -3,6 +3,9 @@ import { siteConfig } from "@/lib/site-config";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { AdSlot } from "@/components/site/AdSlot";
 import { KeyBpmFinder } from "@/components/native/KeyBpmFinder";
+import { TapTempo } from "@/components/native/TapTempo";
+import BatchAnalyzer from "@/components/native/BatchAnalyzer";
+import PitchChanger from "@/components/native/PitchChanger";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { pageLastUpdated } from "@/lib/content";
 import type { PageSection } from "@/lib/content";
@@ -79,6 +82,15 @@ export function HomePage({ content, config }: NativeRouteProps) {
             <Faq items={faq.map((entry) => ({ question: entry.question, answer: entry.answer }))} />
           </Section>
         ) : null}
+        <Section id="tap-tool" title="Tap the tempo yourself">
+          <TapTempo ui={ui} />
+        </Section>
+        <Section id="batch-tool" title="Analyse a whole batch">
+          <BatchAnalyzer ui={ui} />
+        </Section>
+        <Section id="pitch-tool" title="Change pitch and BPM">
+          <PitchChanger ui={ui} />
+        </Section>
         <AdSlot />
         <Closing
           id="closing"

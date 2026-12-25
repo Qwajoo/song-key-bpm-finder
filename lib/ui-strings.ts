@@ -56,6 +56,8 @@ const en = {
     reset: "Reset taps",
     empty: "No taps yet — tap the pad and the BPM appears here.",
     log: "Tap log",
+    example: "Play an example: 8 taps at 120 BPM",
+    exampleCredit: "Example taps: an even 120 BPM count generated on this page and released CC0 public domain — your own taps replace it the moment you touch the pad.",
   },
   pitch: {
     label: "Pitch and BPM changer",
@@ -90,7 +92,7 @@ const en = {
     exportMp3: "Download MP3",
     mp3Note: "free, up to 10 minutes",
     exportWav: "Download WAV (lossless)",
-    wavNote: "Pro adds lossless WAV export with no length cap.",
+    wavNote: "Lossless WAV — a WAV copies every sample, so files are large.",
     capNote: "This track runs {minutes} minutes. Free MP3 exports cover the first 10 minutes — trim it under 10, or go Pro for unlimited-length exports.",
     silentNote: "this file opened but carries no audible audio, so there is nothing to change or export yet. Choose a track you can hear.",
     errDecode: "This file could not be decoded in your browser. Try a standard MP3, WAV, M4A, FLAC or OGG file.",

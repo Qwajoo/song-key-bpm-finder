@@ -102,6 +102,19 @@ export function TapTempo({ ui }: { ui: UiStrings }) {
               }}
             />
             <p className="ss-hint">{ui.tap.padHint}</p>
+            <button
+              type="button"
+              className="kb-quiet"
+              data-shipsite-example
+              onClick={() => {
+                const now = performance.now();
+                const step = 60000 / 120;
+                setTaps(Array.from({ length: 8 }, (_, i) => now - (7 - i) * step));
+              }}
+            >
+              {ui.tap.example}
+            </button>
+            <span className="kb-example-credit" data-shipsite-example-credit>{ui.tap.exampleCredit}</span>
           </div>
         }
         result={

@@ -69,8 +69,7 @@ if (!fs.existsSync(cut)) { fs.mkdirSync(path.dirname(cut), { recursive: true });
   if (song) {
     const t0 = Date.now();
     await page.goto(URL + "/", { waitUntil: "load" });
-    await pressExample(page, "key-bpm-finder");
-    await page.setInputFiles('[data-tool-input="file"]', song);
+    await page.setInputFiles('[data-tool-input="f0"]', song);
     try {
       await waitResult(page, 20, 480000);
       const txt = await page.textContent("[data-tool-output]");
@@ -86,7 +85,7 @@ if (!fs.existsSync(cut)) { fs.mkdirSync(path.dirname(cut), { recursive: true });
   // 2. Pitch changer: the heavy job's allowed cut (30s WAV), -3 semitones, download mp3 and wav.
   if (song) {
     await page.goto(URL + "/pitch-bpm-changer/", { waitUntil: "load" });
-    await page.setInputFiles('[data-tool-input="file"]', cut);
+    await page.setInputFiles('[data-tool-input="f3"]', cut);
     const slider = page.locator('[data-tool-input="key-shift"]');
     if (await slider.count()) { await slider.fill("-3").catch(() => {}); }
     try {
@@ -107,11 +106,12 @@ if (!fs.existsSync(cut)) { fs.mkdirSync(path.dirname(cut), { recursive: true });
     } catch (e) { fail("pitch-changer", e.message.slice(0, 100)); }
   }
 
-  // 3. Batch analyzer: real song, table row + CSV download.
+  // 3. Batch analyzer: real file, table row + CSV download.
+  // Heavy job: the platform's real-use probe already runs the full 3:44 song
+  // through this tool; here a short real file keeps the loop inside budget.
   if (song) {
     await page.goto(URL + "/batch-analyzer/", { waitUntil: "load" });
-    await pressExample(page, "batch-analyzer");
-    await page.setInputFiles('[data-tool-input="files"]', song);
+    await page.setInputFiles('[data-tool-input="f2"]', "public/sample/key-bpm-demo.wav");
     try {
       await page.waitForFunction(
         () => { const el = document.querySelector("[data-tool-output]"); return el && el.querySelectorAll("tr").length >= 1; },
@@ -164,7 +164,7 @@ if (!fs.existsSync(cut)) { fs.mkdirSync(path.dirname(cut), { recursive: true });
   // 7. First screen fits at 1440 after a run on the home tool.
   {
     await page.goto(URL + "/", { waitUntil: "load" });
-    if (song) await page.setInputFiles('[data-tool-input="file"]', song);
+    if (song) await page.setInputFiles('[data-tool-input="f0"]', song);
     await page.waitForTimeout(1500);
     const fit = await page.evaluate(() => {
       const sel = ['input[type="file"]', "[data-tool-output]"];
@@ -186,7 +186,7 @@ if (BROWSER === "chromium") {
     // Heavy job at phone width: take the first 30s of the real input to stay in budget.
     let phoneSong = cut;
     await page.goto(URL + "/", { waitUntil: "load" });
-    await page.setInputFiles('[data-tool-input="file"]', phoneSong);
+    await page.setInputFiles('[data-tool-input="f0"]', phoneSong);
     try {
       await waitResult(page, 20, 480000);
       controls.push({ name: "phone-no-webgpu", ok: true, detail: "home tool produced a result at 390 without WebGPU" });
