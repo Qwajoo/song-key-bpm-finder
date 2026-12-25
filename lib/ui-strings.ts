@@ -48,7 +48,7 @@ const en = {
   },
   tap: {
     label: "Tap tempo",
-    pad: "Tap here for each beat",
+    pad: "Tap for each beat",
     padHint: "Tap the pad, or press T, in time with the beat — the readout settles after four taps.",
     taps: "Taps",
     bpm: "BPM",
