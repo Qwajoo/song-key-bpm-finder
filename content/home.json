@@ -171,25 +171,6 @@
       }
     },
     {
-      "id": "free-vs-pro",
-      "title": "What you get, free",
-      "body": "Everything on this site is free to use, with no account and no payment card anywhere in the flow. Two plain limits tell you where the edges are.",
-      "items": [
-        {
-          "title": "Analysis",
-          "body": "Full-track key, Camelot code, BPM, confidence score and alternative keys. The free allowance is 1 full-track analysis per session on the free plan, so save it for the track that matters."
-        },
-        {
-          "title": "Tap tempo",
-          "body": "No allowance at all: the tool counts your taps, so you can measure as many tempos as you like."
-        },
-        {
-          "title": "Pitch & tempo changer",
-          "body": "Shift the key in whole semitones or the tempo by a percentage and download the result as MP3, free up to ten minutes per export."
-        }
-      ]
-    },
-    {
       "id": "faq",
       "title": "Questions people ask before their first analysis",
       "body": "Short answers to the things first-time visitors wonder about."

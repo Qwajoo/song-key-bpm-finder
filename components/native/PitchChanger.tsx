@@ -9,7 +9,6 @@ import { decodeFile, DecodeError, runAnalysis, type AnalysisResult } from "@/lib
 import { encodeWav, toTransformBuffer, transformBuffer, type TransformBuffer } from "@/lib/audio/transform";
 import { keyShifted } from "@/lib/audio/keys";
 import { ToolFrame, Dropzone, PrimaryAction } from "@/components/Layout";
-import { WaitOffer } from "@/components/site/WaitOffer";
 import type { UiStrings } from "@/lib/ui-strings";
 import { isPro, usePlan } from "@/lib/plan";
 import { track } from "@/lib/shipsite-events";
@@ -476,15 +475,6 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
             <div className="kb-progress-fill" style={{ width: `${Math.round(progress)}%` }} />
           </div>
           <p className="kb-stage">{ui.pitch.stages[stageKey]}…</p>
-          <WaitOffer
-            running={phase === "working"}
-            attempt={attempt}
-            title={ui.paywall.waitPitchTitle}
-            facts={ui.paywall.waitPitchFacts}
-            note={ui.paywall.waitNote}
-            dismiss={ui.paywall.dismiss}
-            link={ui.paywall.link}
-          />
         </>
       ) : null}
 
@@ -561,7 +551,7 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
               </a>
             ) : null}
             <span className="kb-hint">
-              {pro && plan.limits.wav_export ? ui.pitch.wavProNote : ui.pitch.wavNote}
+              {ui.pitch.wavNote}
             </span>
           </div>
         </div>

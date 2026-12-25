@@ -6,7 +6,6 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ToolFrame, Dropzone, PrimaryAction } from "@/components/Layout";
-import { WaitOffer } from "@/components/site/WaitOffer";
 import { runAnalysis, DecodeError } from "@/lib/audio/analyzer";
 import type { AnalysisResult, Stage } from "@/lib/audio/analyzer";
 import type { UiStrings } from "@/lib/ui-strings";
@@ -233,15 +232,6 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
             </div>
             <p className="kb-stage">{ui.finder.stages[progress.stage]} · {pct}%</p>
           </div>
-          <WaitOffer
-            running={state === "working"}
-            attempt={attempt}
-            title={ui.paywall.waitFinderTitle}
-            facts={ui.paywall.waitFinderFacts}
-            note={ui.paywall.waitNote}
-            dismiss={ui.paywall.dismiss}
-            link={ui.paywall.link}
-          />
         </>
       ) : null}
       {state === "error" ? (

@@ -16,11 +16,7 @@
         },
         {
           "title": "Account email",
-          "body": "Source: the visitor, at sign-in. Purpose: sign-in, purchases and the receipts and notices that go with them. Processor: the site's sign-in provider. Legal basis: contract."
-        },
-        {
-          "title": "Payment details",
-          "body": "Source: the visitor, at checkout. Purpose: to take payment. Processor: the hosted payment provider. Legal basis: contract. Retention for each category is in the Retention section below."
+          "body": "Source: the visitor, at sign-in. Purpose: sign-in and the notices that go with it. Processor: the site's sign-in provider. Legal basis: contract."
         },
         {
           "title": "Aggregate page counts",
@@ -40,15 +36,11 @@
       "items": [
         {
           "title": "Files, text and settings given to the tool",
-    "body": "Only for the request; not kept after it unless the visitor saves it."
+          "body": "Only for the request; not kept after it unless the visitor saves it."
         },
         {
           "title": "Account email",
           "body": "While the account is open, then deleted on request."
-        },
-        {
-          "title": "Payment details",
-          "body": "Held by the payment provider, never by this site."
         }
       ]
     },

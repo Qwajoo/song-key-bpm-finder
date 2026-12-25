@@ -101,35 +101,6 @@
       "lastModified": "2026-12-21"
     },
     {
-      "path": "/pricing/",
-      "contentKey": "pricing",
-      "title": "Pricing – Song Key BPM Finder Free & Pro Plans",
-      "description": "Free key and BPM detection, tap tempo and a pitch changer with MP3 export. Pro adds batch analysis, DJ exports and WAV export with no length cap from $5.99 a month.",
-      "index": true,
-      "canonical": "/pricing/",
-      "navLabel": "Pricing",
-      "role": "pricing",
-      "routeArchetype": "pricing",
-      "indexPolicy": "index",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/pricing/",
-      "coverageMode": "direct_screen",
-      "representativeScreenId": null,
-      "designIrHash": "fbcbde9770c39fc83e005cedf58002600cb074d1df0fecefafa5f136e11d4d25",
-      "requiredStates": [
-        "plans_ready",
-        "checkout_unavailable_or_removed"
-      ],
-      "requiredActions": [
-        "inspect_plan_limits",
-        "select_plan_or_contact"
-      ],
-      "copyContractRef": "copy:cc24747ea7bc83caaa8c8d0c1008f70ff879628994619c72dfb895aeb12ab56c",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-21"
-    },
-    {
       "path": "/contact/",
       "contentKey": "contact",
       "title": "Contact Song Key BPM Finder",
@@ -241,33 +212,6 @@
       "lastModified": "2026-12-21"
     },
     {
-      "path": "/refund/",
-      "contentKey": "refund",
-      "title": "Refund Policy – Song Key BPM Finder",
-      "description": "Refund and cancellation policy for Song Key BPM Finder Pro plans: when a refund applies, how to ask for one, and how cancelling works.",
-      "index": true,
-      "canonical": "/refund/",
-      "navLabel": "Refund Policy – Song Key BPM Finder",
-      "routeArchetype": "legal",
-      "indexPolicy": "index",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": null,
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": null,
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_document",
-        "return_to_product"
-      ],
-      "copyContractRef": "copy:c47be82aecd3079dd8535ce9fdcda1e404ce9b1e7c3e0e90c179d89bad2cfb3b",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-21"
-    },
-    {
       "path": "/batch-analyzer/",
       "contentKey": "batch-analyzer",
       "title": "Batch Key & BPM Analyzer – Analyze Many Tracks at Once",
@@ -328,10 +272,6 @@
     {
       "label": "Key & BPM Finder",
       "href": "/"
-    },
-    {
-      "label": "Pricing",
-      "href": "/pricing/"
     }
   ],
   "navGroups": [
@@ -797,38 +737,6 @@
         ]
       }
     },
-    "/pricing/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "hero",
-            "variant": "one headline: everything here is free",
-            "emphasis": "lead"
-          },
-          {
-            "type": "cards",
-            "variant": "one free card, no checkout: the tool, the formats, the expor",
-            "source": "plans"
-          },
-          {
-            "type": "table",
-            "variant": "what each tool does, one row each, no locked cells",
-            "source": "comparison"
-          },
-          {
-            "type": "faq",
-            "source": "faq"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
     "/contact/": {
       "root": {
         "type": "shell",
@@ -847,39 +755,6 @@
           {
             "type": "prose",
             "source": "what-we-cannot-help"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
-    "/refund/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "hero",
-            "emphasis": "lead"
-          },
-          {
-            "type": "prose",
-            "source": "how-to-ask"
-          },
-          {
-            "type": "prose",
-            "source": "cancelling"
-          },
-          {
-            "type": "prose",
-            "source": "scope"
-          },
-          {
-            "type": "prose",
-            "source": "related"
           },
           {
             "type": "footer"
@@ -1550,16 +1425,8 @@
       "title": "Site",
       "links": [
         {
-          "label": "Pricing",
-          "href": "/pricing/"
-        },
-        {
           "label": "Contact",
           "href": "/contact/"
-        },
-        {
-          "label": "Refunds",
-          "href": "/refund/"
         }
       ]
     },

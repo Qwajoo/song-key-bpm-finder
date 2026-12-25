@@ -210,7 +210,7 @@ export default function BatchAnalyzer({ ui }: { ui: UiStrings }) {
   const percent = rows.length ? Math.round((finished / rows.length) * 100) : 0;
   const state = running ? "working" : rows.some((row) => row.status === "error") ? "error" : rows.length ? "result" : "idle";
 
-  const limitNote = maxFiles > 1 ? ui.batch.proNote : ui.batch.freeNote;
+  const limitNote = ui.batch.freeNote;
 
   const input = (
     <div
@@ -330,10 +330,7 @@ export default function BatchAnalyzer({ ui }: { ui: UiStrings }) {
 
       {proNote ? (
         <p className="kb-note" data-error="limit">
-          {maxFiles > 1
-            ? ui.batch.proNote
-            : `${ui.batch.freeNote} ${ui.batch.proPrompt}`}{" "}
-          <a href="/pricing/">{ui.batch.seePro}</a>
+          {ui.batch.freeNote}
         </p>
       ) : null}
     </div>
@@ -409,12 +406,7 @@ export default function BatchAnalyzer({ ui }: { ui: UiStrings }) {
         <span className="kb-hint">{id3Note ?? ui.batch.id3Note}</span>
         {sorted ? <span className="kb-hint">{ui.batch.sortHint}</span> : null}
       </div>
-    ) : (
-      <p className="kb-note">
-        {ui.batch.proPrompt}{" "}
-        <a href="/pricing/">{ui.batch.seePro}</a>
-      </p>
-    )
+    ) : null
   ) : null;
 
   const resultBlock = rows.length ? (
