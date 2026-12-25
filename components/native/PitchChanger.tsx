@@ -483,6 +483,7 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
             facts={ui.paywall.waitPitchFacts}
             note={ui.paywall.waitNote}
             dismiss={ui.paywall.dismiss}
+            link={ui.paywall.link}
           />
         </>
       ) : null}

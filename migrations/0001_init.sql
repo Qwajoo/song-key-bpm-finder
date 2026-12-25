@@ -64,6 +64,6 @@ CREATE INDEX IF NOT EXISTS idx_shipsite_events_occurred_at ON shipsite_events(oc
 -- until selling is enabled.
 INSERT OR IGNORE INTO plans (plan_id, name, price_cents, billing_period, entitlements_json) VALUES
   ('free', 'Free', 0, 'forever', '{"batch":1,"dj_exports":0,"wav_export":false,"mp3_cap_minutes":10}'),
-  ('pro_monthly', 'Pro Monthly', 399, 'month', '{"batch":50,"dj_exports":1,"wav_export":true,"mp3_cap_minutes":null}'),
+  ('pro_monthly', 'Pro Monthly', 599, 'month', '{"batch":50,"dj_exports":1,"wav_export":true,"mp3_cap_minutes":null}'),
   ('pro_yearly', 'Pro Yearly', 3900, 'year', '{"batch":50,"dj_exports":1,"wav_export":true,"mp3_cap_minutes":null}'),
   ('pro_lifetime', 'Pro Lifetime', 4900, 'once', '{"batch":50,"dj_exports":1,"wav_export":true,"mp3_cap_minutes":null}');

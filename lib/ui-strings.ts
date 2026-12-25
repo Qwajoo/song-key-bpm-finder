@@ -115,6 +115,7 @@ const en = {
       "CSV, Rekordbox and Serato exports",
     ],
     waitNote: "Your file keeps processing here — nothing to buy today.",
+    link: "See what Pro includes and what it costs",
     dismiss: "Not now",
   },
   batch: {

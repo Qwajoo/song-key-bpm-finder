@@ -15,6 +15,7 @@ export function WaitOffer({
   facts,
   note,
   dismiss,
+  link,
 }: {
   running: boolean;
   attempt: number;
@@ -22,6 +23,7 @@ export function WaitOffer({
   facts: readonly string[];
   note: string;
   dismiss: string;
+  link: string;
 }) {
   const [open, setOpen] = useState(false);
   const shownFor = useRef<number>(-1);
@@ -51,6 +53,7 @@ export function WaitOffer({
         ))}
       </ul>
       <p className="kb-wait-note">{note}</p>
+      <a className="kb-wait-link" href="/pricing/">{link}</a>
       <button
         type="button"
         className="kb-wait-dismiss"

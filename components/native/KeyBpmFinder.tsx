@@ -159,13 +159,8 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
   const pct = Math.round(progress.fraction * 100);
   const input = (
     <div className="kb-input">
-      <div
-        style={{ cursor: "pointer" }}
-        onClick={(event) => {
-          const target = event.target as HTMLElement;
-          if (target.closest("label, button, input, a")) return;
-          fileRef.current?.click();
-        }}
+      <label
+        style={{ cursor: "pointer", display: "contents" }}
         onDragOver={(event) => {
           event.preventDefault();
           setOver(true);
@@ -194,7 +189,7 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
           <p className="kb-drop-line">{file ? file.name : ui.finder.drop}</p>
           <p className="kb-drop-formats">{ui.finder.formats}</p>
         </Dropzone>
-      </div>
+      </label>
       <div className="kb-example">
         <button
           type="button"
@@ -245,6 +240,7 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
             facts={ui.paywall.waitFinderFacts}
             note={ui.paywall.waitNote}
             dismiss={ui.paywall.dismiss}
+            link={ui.paywall.link}
           />
         </>
       ) : null}
