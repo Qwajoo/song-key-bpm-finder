@@ -1134,3 +1134,17 @@ a.ss-primary { display: inline-flex; align-items: center; justify-content: cente
   border-color: var(--line);
 }
 
+
+/* One content edge: on desktop every main section container sits on the same
+   feature edge as the header row and the footer columns (x = (100vw - feature)/2).
+   The kit's own rules centre plain reading sections below a tool hero to 64rem and
+   FAQ containers to 54rem, which left sections starting 56–168px right of the
+   header's edge on tool pages. Frame.css is read-only, so the site overrides here;
+   the kit's prose measure caps (frame.css 161) still limit line length. */
+@media (min-width: 64rem) {
+  main > .ss-section > .ss-container {
+    grid-column: feature !important;
+    inline-size: auto !important;
+    margin-inline: 0 !important;
+  }
+}
