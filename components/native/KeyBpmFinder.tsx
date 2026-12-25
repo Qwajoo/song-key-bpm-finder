@@ -78,10 +78,10 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
   const fileRef = useRef<HTMLInputElement>(null);
   const lastFile = useRef<File | null>(null);
 
-  function applyFile(next: File | null) {
+  function applyFile(next: File | null, keepResult = false) {
     lastFile.current = next;
     setFile(next);
-    setResult(null);
+    if (!keepResult) setResult(null);
     setErrorCode(null);
     setState("idle");
     setCopied(false);
@@ -96,7 +96,7 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
     setExampleState("loading");
     try {
       const { exampleFile } = await import("@/lib/example");
-      applyFile(await exampleFile("/sample/key-bpm-demo.wav", "night-loop-120bpm.wav"));
+      applyFile(await exampleFile("/sample/key-bpm-demo.wav", "night-loop-120bpm.wav"), true);
       setExampleState("idle");
     } catch {
       setExampleState("failed");
@@ -121,7 +121,6 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
     }
     setState("working");
     setErrorCode(null);
-    setResult(null);
     setCopied(false);
     setAttempt((a) => a + 1);
     try {

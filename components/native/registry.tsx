@@ -14,6 +14,7 @@ import { ContactPage } from "./ContactPage";
 import { CookiesPage } from "./CookiesPage";
 import { PitchBpmChangerPage } from "./PitchBpmChangerPage";
 import { PrivacyPage } from "./PrivacyPage";
+import { RefundPage } from "./RefundPage";
 import { TapTempoPage } from "./TapTempoPage";
 import { TermsPage } from "./TermsPage";
 
@@ -38,6 +39,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/cookies/": CookiesPage,
   "/pitch-bpm-changer/": PitchBpmChangerPage,
   "/privacy/": PrivacyPage,
+  "/refund/": RefundPage,
   "/tap-tempo/": TapTempoPage,
   "/terms/": TermsPage,
 };

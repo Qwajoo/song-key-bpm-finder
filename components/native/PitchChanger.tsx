@@ -203,13 +203,15 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
   const fileInputRef = useRef<HTMLInputElement>(null);
   const runUrlsRef = useRef<string[]>([]);
 
-  const pick = useCallback((files: File[]) => {
+  const pick = useCallback((files: File[], keepResult = false) => {
     const next = files[0];
     if (!next) return;
     setFile(next);
-    setResult(null);
+    if (!keepResult) {
+      setResult(null);
+      setPhase("input");
+    }
     setErrorKind(null);
-    setPhase("input");
     setActive(null);
   }, []);
 
@@ -218,7 +220,7 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
     setExampleState("loading");
     try {
       const { exampleFile } = await import("@/lib/example");
-      pick([await exampleFile("/sample/key-bpm-demo.wav", "night-loop-120bpm.wav")]);
+      pick([await exampleFile("/sample/key-bpm-demo.wav", "night-loop-120bpm.wav")], true);
       setExampleState("idle");
       setAutoRun(true);
     } catch {
