@@ -133,6 +133,95 @@
       "id": "faq",
       "title": "Tap tempo questions",
       "body": "Short answers to the questions tappers ask about the number they get. Once the tempo is settled, the guide to [how to find the key of a song](/how-to-find-the-key-of-a-song/) takes you through the key step by step."
+    },
+    {
+      "id": "genre-ranges",
+      "title": "Tap tempo by genre: ranges to check your number",
+      "body": "Use this tap BPM table as a check on your tap tempo reading, not a verdict. Genres cluster around familiar tempos, so if a bpm tap tempo reading lands far outside the range for what is playing, you may have tapped the half or the double. A live band, a half-time beat or an unusually slow ballad can sit anywhere, though — your taps are the measurement, the ranges are the sanity check.",
+      "table": {
+        "caption": "Typical BPM ranges by genre — a check for your tapped number",
+        "columns": [
+          "Genre",
+          "Typical BPM range"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Hip-hop / boom bap",
+              "80–95 BPM"
+            ]
+          },
+          {
+            "cells": [
+              "Reggae / dub",
+              "65–85 BPM"
+            ]
+          },
+          {
+            "cells": [
+              "Pop",
+              "95–120 BPM"
+            ]
+          },
+          {
+            "cells": [
+              "House / disco",
+              "115–128 BPM"
+            ]
+          },
+          {
+            "cells": [
+              "Techno",
+              "130–145 BPM"
+            ]
+          },
+          {
+            "cells": [
+              "Trap / drill",
+              "140–150 BPM"
+            ]
+          },
+          {
+            "cells": [
+              "Drum & bass / jungle",
+              "160–180 BPM"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "half-double",
+      "title": "Half or double speed: the one-tap self-check",
+      "body": "The most common tap bpm mistake is tapping twice as fast, or half as fast, as the beat everyone else hears. When you set out to find BPM by tapping and the number looks wrong, this is the check that settles it, and it takes one extra tap run: read your number, halve it, double it, and decide which of the three describes the music the way you would count it out loud. If a tap tempo metronome set to your reading feels frantic while the record feels relaxed, your number was the double; if it drags, it was the half. This is how a bpm finder tap check catches a 2x misread in seconds: a house read of 76 is really 152, and a drum & bass read of 350 was really 175."
+    },
+    {
+      "id": "full-song-check",
+      "title": "Take the number further: a full-song key & BPM check",
+      "body": "Tapping is at its best on anything playing out loud, and it nails the tempo. When you have the actual file, the [free key and BPM finder](/) reads the whole recording — it reports the BPM with a confidence score, the key, and the Camelot code alongside it, so the number you found by tapping gets a second, independent witness. Run the file through it and compare: when the detector's BPM and your taps agree, the tempo is settled. If you still have the file afterwards and the tempo needs moving rather than measuring, the [pitch and BPM changer](/pitch-bpm-changer/) shifts it by a percentage without touching the key. To judge a key read before you tag it, [check key detection accuracy on your own file](/accuracy/)."
+    },
+    {
+      "id": "tap-faq",
+      "title": "More tap tempo questions",
+      "body": "A few more answers for anyone using a bpm finder tap to find BPM by tapping.",
+      "items": [
+        {
+          "title": "What does “tap tempo” mean?",
+          "body": "It means measuring tempo by tapping in time with the music: each tap marks one beat, and the tool converts your average interval between taps into BPM. No file, no analysis — just you and the beat."
+        },
+        {
+          "title": "Can I use a tap tempo metronome setting for practice?",
+          "body": "Yes. Tap the song, note the BPM, and set a metronome or drum machine to that number. Because your taps came from the real recording, the metronome plays at the speed you were hearing."
+        },
+        {
+          "title": "How do I find BPM by tapping on a phone?",
+          "body": "The same way: play the track, tap the pad with your thumb on every beat, and read the BPM. Give it at least four steady taps; the tap history shows if one landed early."
+        },
+        {
+          "title": "Why does my tapped BPM differ slightly between runs?",
+          "body": "Human taps vary by a few milliseconds, so two runs on the same passage often differ by a beat per minute or two. If the runs agree closely, trust the number; if they disagree by exactly a factor of two, you tapped a different level — use the half-or-double check above."
+        }
+      ]
     }
   ],
   "faq": [
@@ -146,11 +235,11 @@
     },
     {
       "question": "Is tapping as accurate as analyzing the audio file?",
-      "answer": "A steady hand gets within a beat per minute or so, which is fine for beatmatching and practice. A file analysis measures the waveform itself and also returns the key, the Camelot code and a confidence score, so for tagging a library the analyzer on the home page [the analyzer on the home page](/) is the stronger tool. Tapping wins when the sound is playing in the room. And to judge a key read before you tag it, [check key detection accuracy on your own file](/accuracy/)."
+      "answer": "A steady hand gets within a beat per minute or so, which is fine for beatmatching and practice. A file analysis measures the waveform itself and also returns the key, the Camelot code and a confidence score, so for tagging a library [the analyzer on the home page](/) is the stronger tool. Tapping wins when the sound is playing in the room. And to judge a key read before you tag it, [check key detection accuracy on your own file](/accuracy/)."
     },
     {
       "question": "Does the tap tempo cost anything?",
-      "answer": "No. It is free, with no sign-up and nothing uploaded — the taps never leave your browser. If you later want batch analysis of many files or lossless WAV exports, those are what the Pro plan sells [Pro plan](/pricing/), and problems or suggestions go through the contact form [contact form](/contact/)."
+      "answer": "No. It is free, with no sign-up and nothing uploaded — the taps never leave your browser. If you later want batch analysis of many files or lossless WAV exports, those are what the [Pro plan](/pricing/) sells, and problems or suggestions go through the [contact form](/contact/)."
     }
   ],
   "schema": {
