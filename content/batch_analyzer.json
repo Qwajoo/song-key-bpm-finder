@@ -5,7 +5,7 @@
   "heroText": "Drop in several tracks or a whole folder and read every song's key and BPM at once — analyzed on your device, never uploaded.",
   "ctas": [
     {
-      "label": "Analyze a batch",
+      "label": "Choose audio files",
       "href": "#batch-tool"
     }
   ],
