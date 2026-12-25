@@ -119,7 +119,8 @@
         "applicationCategory": "MultimediaApplication",
         "operatingSystem": "Any (runs in the browser)",
         "description": "Tap tempo tool: tap in time with the music and read the tempo in BPM with a stability reading, entirely in the browser.",
-        "url": "https://songkeyandbpmfinder.com/tap-tempo/"
+        "url": "https://songkeyandbpmfinder.com/tap-tempo/",
+        "dateModified": "2026-12-26"
       },
       {
         "@type": "FAQPage",

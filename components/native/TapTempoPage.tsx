@@ -71,7 +71,8 @@ export function TapTempoPage({ content, config }: NativeRouteProps) {
             <time dateTime={pageLastUpdated(content)!}>{pageLastUpdated(content)}</time>
           </p>
         ) : null}
-        <div className="ss-container kb-cols">
+        <div className="ss-container ss-full">
+          <div className="kb-cols">
           <div className="kb-main">{main.map(sectionPart)}</div>
           <aside className="kb-side">
             <div className="kb-sticky">
@@ -80,6 +81,7 @@ export function TapTempoPage({ content, config }: NativeRouteProps) {
               </Section>
             </div>
           </aside>
+          </div>
         </div>
         <AdSlot />
         <Closing

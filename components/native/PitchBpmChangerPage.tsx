@@ -61,7 +61,8 @@ export function PitchBpmChangerPage({ content, config }: NativeRouteProps) {
         <HeroTool id="pitch-tool" title={content.h1} intro={content.heroText}>
           <PitchChanger ui={ui} />
         </HeroTool>
-        <div className="ss-container kb-cols">
+        <div className="ss-container ss-full">
+          <div className="kb-cols">
           <div className="kb-main">{main.map(sectionPart)}</div>
           <aside className="kb-side">
             <div className="kb-sticky">
@@ -70,6 +71,7 @@ export function PitchBpmChangerPage({ content, config }: NativeRouteProps) {
               </Section>
             </div>
           </aside>
+          </div>
         </div>
         <AdSlot />
         <Closing
