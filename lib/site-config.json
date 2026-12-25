@@ -46,7 +46,7 @@
     },
     {
       "path": "/tap-tempo/",
-      "contentKey": "tap_tempo",
+      "contentKey": "tap-tempo",
       "title": "Tap Tempo – Find Any Song's BPM by Tapping, Free Online",
       "description": "Tap along to the beat and read the tempo in BPM instantly. Free online tap tempo with tap history, no sign-up, running entirely in your browser.",
       "index": true,
@@ -269,7 +269,7 @@
     },
     {
       "path": "/batch-analyzer/",
-      "contentKey": "batch_analyzer",
+      "contentKey": "batch-analyzer",
       "title": "Batch Key & BPM Analyzer – Analyze Many Tracks at Once",
       "description": "Drop in several tracks or a whole folder and read every song's key and BPM at once — analyzed in your browser, with Camelot sorting and DJ exports on Pro.",
       "index": true,

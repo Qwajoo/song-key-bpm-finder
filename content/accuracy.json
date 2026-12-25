@@ -16,6 +16,79 @@
       "body": "The analyzer below is the same one on the home page, set up here for checking a read: it runs a full-track chroma match, lists candidate keys with the winner, shows a confidence score, and pairs the key with a tap-tempo check for the tempo. Drop your file in and read the result — everything is answered in the sections below."
     },
     {
+      "id": "method",
+      "title": "How key detection works",
+      "body": "Every key detector, including the one on this site's home page, works from the same raw material: the distribution of pitch energy across the recording, usually called a chroma profile.",
+      "steps": [
+        {
+          "title": "The file is split into short frames",
+          "body": "The audio is divided into slices a fraction of a second long. For each slice, the detector measures how much energy sits on each of the twelve pitch classes — C through B — ignoring which octave a note is in."
+        },
+        {
+          "title": "Frames become one profile",
+          "body": "The twelve pitch-class energies are summed over the whole track. A song in C major will pile energy on C, E and G and their neighbours; a song in A minor piles it elsewhere. This summary is what BPM detection and key detection both read from."
+        },
+        {
+          "title": "The profile is matched against key templates",
+          "body": "The summed profile is compared with the note pattern of all 24 keys (12 major, 12 minor). The closest match wins and is reported as the song's key, and how close the runner-up matches decides the confidence score."
+        },
+        {
+          "title": "The result is translated to a Camelot code",
+          "body": "Each key also carries a Camelot code such as 8B for C major, the number DJs use for harmonic mixing. The [Key-Finder key guide](https://key-finder.net/) and the [TOMIDI key finder](https://tomidi.org/key-finder) document this code system; this site's [Camelot wheel](/camelot-wheel/) hub lists all 24 codes with their compatible neighbours."
+        }
+      ]
+    },
+    {
+      "id": "test-set",
+      "title": "How to test a result yourself",
+      "body": "A confidence rating tells you how strongly the chords point one way. These three checks settle the borderline cases in about two minutes.",
+      "items": [
+        {
+          "title": "Check the relative key first",
+          "body": "C major and A minor use the same seven notes, so detectors can report either. If the tool says A minor but the song resolves on a C chord, read it as C major. Both readings are usable for mixing once you know the pair — the relative-key pairs are listed on the [Camelot wheel](/camelot-wheel/)."
+        },
+        {
+          "title": "Tap the tempo as a second opinion",
+          "body": "Tempo and key are detected independently. [Tap Tempo](/tap-tempo/) gives you a beats-per-minute reading from your own taps with a stability score; if the tool's BPM and your taps agree, the analysis locked onto the beat properly."
+        },
+        {
+          "title": "Run one known-key reference track",
+          "body": "Load a track whose key you already know (a simple piano piece works best). If the tool reports it correctly, you can trust the same pipeline on your real file. A full guide to reading results is in [how to find the key of a song](/how-to-find-the-key-of-a-song/)."
+        }
+      ]
+    },
+    {
+      "id": "limitations",
+      "title": "Where detection gets it wrong",
+      "body": "Six situations account for nearly every wrong key reading. Knowing them turns a surprising result into an explained one.",
+      "items": [
+        {
+          "title": "Drums-only or percussion-heavy files",
+          "body": "Drums carry no pitch. A file with no sustained chords leaves the detector guessing, which shows up as a low confidence score. Add even a short harmonic section and the reading sharpens."
+        },
+        {
+          "title": "Modal music",
+          "body": "A song in D Dorian or A Mixolydian uses the notes of a major or minor key without being one. The tool reports the nearest of the 24 keys, which is the right answer for mixing but not a modal analysis."
+        },
+        {
+          "title": "Key changes mid-track",
+          "body": "The profile is summed over the whole file, so a song that modulates gets one blended reading. Compare the reported key against the section you actually mix."
+        },
+        {
+          "title": "Sparse harmony",
+          "body": "A solo melody or a two-chord loop gives the matcher little evidence. The result comes back with close alternatives listed — read them before discarding the top one."
+        },
+        {
+          "title": "Lean-on-the-wrong-note songs",
+          "body": "Recordings where the bass leans on one note can be reported a step away from what your ear hears. The dataset behind this site's [key pages](/camelot-wheel/) documents the A minor case: a song that leans on A is reported as A minor even though its chords belong to C major."
+        },
+        {
+          "title": "Tuned-down or detuned recordings",
+          "body": "A track recorded a quarter-tone off concert pitch shifts every chroma bin and can flip a borderline match. The site's [pitch changer](/pitch-bpm-changer/) moves keys by whole semitones, so it cannot correct a half-semitone detune — nudge the file back to pitch with a pitch tool that works in cents, then re-run the scan."
+        }
+      ]
+    },
+    {
       "id": "three-steps",
       "title": "Check a read in three steps",
       "body": "The way to verify a song key is not to trust or distrust the tool in the abstract — it is to run one file and put its read to work. Three steps do it.",

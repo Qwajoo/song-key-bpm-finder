@@ -31,7 +31,7 @@
         },
         {
           "title": "The compatible keys",
-          "body": "Codes next to each other on the Camelot wheel mix smoothly: 7B, 8A and 9B all sit well against an 8B track, as [Key-Finder's wheel notes](https://key-finder.net) (read 21 Dec 2026). That is harmonic mixing without any theory: read the code, match the code."
+          "body": "Codes next to each other on the Camelot wheel mix smoothly: 7B, 8A and 9B all sit well against an 8B track, as [Key-Finder's wheel notes](https://key-finder.net) (read 21 Dec 2026). To use it, read your current track's code, then pick the next track within one step of it on the wheel."
         },
         {
           "title": "Tempo in the same glance",
@@ -254,6 +254,7 @@
     }
   ],
   "schema": {
+    "dateModified": "2026-12-24",
     "@context": "https://schema.org",
     "@graph": [
       {

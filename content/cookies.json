@@ -4,7 +4,6 @@
   "h1": "Cookie Policy",
   "heroText": "",
   "ctas": [],
-  "schema": { "dateModified": "2026-12-24" },
   "sections": [
     {
       "id": "what-we-store",
@@ -50,6 +49,7 @@
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Cookie Policy – Song Key BPM Finder",
-    "url": "https://site.example/cookies/"
+    "url": "https://site.example/cookies/",
+    "dateModified": "2026-12-24"
   }
 }
