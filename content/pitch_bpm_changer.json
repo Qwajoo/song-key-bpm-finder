@@ -115,6 +115,59 @@
       "id": "faq",
       "title": "Pitch and key questions",
       "body": "Short answers to the questions visitors ask before shifting a track's key or tempo. What the detector itself reports, and how to read a result, are covered on the home page."
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked example: sample track, +2 semitones and 104% speed",
+      "body": "Every number here comes from the sample track bundled with this page: “Night Loop”, a synthesised 120 BPM demo in A minor, CC0 public domain — the same “Load the sample track” file the tool above plays. To change the bpm of a song in practice, this is what a shift looks like, step by step.",
+      "items": [
+        {
+          "title": "Source and inputs",
+          "body": "Night Loop loads into the tool and the detector reports 120 BPM in A minor (Camelot 8A) — the same reading the [free key and BPM finder](/) gives on the whole file."
+        },
+        {
+          "title": "Settings",
+          "body": "Set the key shift to +2 semitones and the tempo to 104%."
+        },
+        {
+          "title": "Observed result",
+          "body": "The key moves two semitones up, from A minor to B minor — two positions round the Camelot wheel, from 8A to 10A. The tempo reads 120 × 1.04 ≈ 124.8 BPM."
+        },
+        {
+          "title": "Independent check",
+          "body": "Drop the exported MP3 back into the detector and re-detect: it should read about 125 BPM and B minor, confirming the shift did exactly what the settings asked."
+        }
+      ]
+    },
+    {
+      "id": "tempo-only",
+      "title": "Change BPM without changing pitch",
+      "body": "To change tempo without changing pitch, leave the semitone control at 0 and move only the tempo percentage. The stretch resamples time, not notes: a 120 BPM track at 110% plays at 132 BPM with every note exactly where it was on the keyboard. That is what most beatmatching needs — a DJ edit or a remix speed-up where the key you mixed around has to stay put. The maths is plain: new BPM = original BPM × (percentage ÷ 100), so a bpm changer set to 96% takes 128 BPM down to 122.88."
+    },
+    {
+      "id": "key-only",
+      "title": "Change key without changing tempo",
+      "body": "To change key without changing tempo, leave the tempo at 100% and move only the semitone shift. This is the song key changer job: the track keeps its exact speed while its key moves in whole semitone steps — +2 lifts A minor to B minor, −1 drops E major to E♭ major (D♯ major). Use it to pull a track into a compatible key on the [Camelot wheel](/camelot-wheel/) without the pitch-fader wobble that resampling speed would give. Each whole semitone is one chromatic step, so the interval you dial is the interval you hear."
+    },
+    {
+      "id": "match-track",
+      "title": "Match another track: how far to shift",
+      "body": "A tempo shifter's most common practical question is “how many percent gets this track to that track's speed?”. The percent difference formula: shift % = (target BPM − source BPM) ÷ source BPM × 100. Worked pair: matching a 124 BPM track to a 128 BPM one gives (128 − 124) ÷ 124 × 100 ≈ +3.2%, so set the tempo to 103.2% and both tracks run at 128. Going the other way, slowing 128 to 124 is (124 − 128) ÷ 128 × 100 ≈ −3.1%. Keep shifts within a few percent; beyond about 6% the stretch starts to be audible on transients."
+    },
+    {
+      "id": "bpm-key-faq",
+      "title": "Does changing BPM change the key?",
+      "body": "It depends which kind of change you mean, and the two tools behind this page behave differently by design.",
+      "items": [
+        {
+          "title": "Plain time-stretch: no",
+          "body": "A plain time-stretch — the tempo percentage on this page — speeds the recording up or down without resampling the notes, so the key is untouched. A 120 BPM track in A minor taken to 126 BPM is still in A minor, just faster. This is how DJs beatmatch without breaking the harmony."
+        },
+        {
+          "title": "Pitch-locked speed change: yes",
+          "body": "The other kind, a pitch-locked speed change — the classic turntable or sampler approach where playback speed and pitch move together — raises the key by the same ratio as the tempo. Double the speed and the key jumps an octave. On this page that only happens if you deliberately pair the semitone shift with the tempo change; used alone, each control changes one thing only."
+        }
+      ]
     }
   ],
   "faq": [
