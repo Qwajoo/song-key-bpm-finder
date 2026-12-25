@@ -174,35 +174,5 @@
       "question": "Does the free plan expire?",
       "answer": "No. The free tools keep working: 1 key and BPM detection per session, tap tempo, and MP3 pitch changer exports up to 10 minutes. Pro adds capacity and exports, it does not switch the free tools off."
     }
-  ],
-  "schema": {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Product",
-        "name": "Song Key BPM Finder Pro",
-        "description": "Batch key and BPM analysis, DJ exports and WAV export with no length cap.",
-        "offers": [
-          {
-            "@type": "Offer",
-            "name": "Pro monthly",
-            "price": "5.99",
-            "priceCurrency": "USD"
-          },
-          {
-            "@type": "Offer",
-            "name": "Pro yearly",
-            "price": "39.00",
-            "priceCurrency": "USD"
-          },
-          {
-            "@type": "Offer",
-            "name": "Pro Lifetime",
-            "price": "49.00",
-            "priceCurrency": "USD"
-          }
-        ]
-      }
-    ]
-  }
+  ]
 }
