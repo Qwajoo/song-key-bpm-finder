@@ -83,18 +83,18 @@ export function PricingPage({ content, config }: NativeRouteProps) {
                       featured
                       billing="month"
                       name={section.items?.[1]?.title ?? "Pro monthly"}
-                      price="$5.99"
+                      price="$3.99"
                       period={ui.pricing.proPeriodMonth}
                       terms={ui.pricing.proTermsMonthly}
                       features={ui.pricing.proFeatures}
-                      action={planAction("pro", "Get Pro", "Get Pro — $5.99/month")}
+                      action={planAction("pro", "Get Pro", "Get Pro — $3.99/month")}
                     />
                     <PlanCard
                       featured
                       billing="year"
                       name={section.items?.[2]?.title ?? "Pro yearly"}
-                      price="$3.25"
-                      period={ui.pricing.proPeriodMonth}
+                      price="$39.00"
+                      period={ui.pricing.proPeriodYear}
                       terms={ui.pricing.proTermsYearly}
                       features={ui.pricing.yearlyFeatures}
                       action={planAction("pro-annual", "Get Pro", "Get Pro — $39/year")}

@@ -24,7 +24,7 @@ function featureList(body: string): string[] {
     .filter(Boolean);
 }
 
-/** A plan card's price: the amount prominent, the billing words smaller beside it ("$5.99" + "a month or $39 a year"). */
+/** A plan card's price: the amount prominent, the billing words smaller beside it ("$3.99" + "a month", "$39.00" + "a year"). */
 function priceParts(title: string): { name: string; price: string; period?: string } {
   const at = title.lastIndexOf(", ");
   if (at < 0) return { name: title, price: "$0" };
@@ -113,7 +113,7 @@ export function HomePage({ content, config }: NativeRouteProps) {
                     features={featureList(item.body)}
                     featured={name === "Pro"}
                     action={tier === "pro"
-                      ? planAction("pro", "Get Pro", "Get Pro — $5.99/month")
+                      ? planAction("pro", "Get Pro", "Get Pro — $3.99/month")
                       : tier === "pro-lifetime"
                         ? planAction("pro-lifetime", "Get Lifetime", "Get Lifetime — $49 once")
                         : undefined}

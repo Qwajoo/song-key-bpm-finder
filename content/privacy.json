@@ -24,7 +24,7 @@
         },
         {
           "title": "Aggregate page counts",
-          "body": "To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted. No personal data beyond the categories listed here is collected."
+          "body": "To learn which pages help visitors, this site counts page views and clicks in aggregate. This first-party counting sets no cookies and uses no visitor or session identifier; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted. Separately, the site loads third-party analytics — Google Analytics 4 (via Google Tag Manager, which may set the _ga cookie) and Microsoft Clarity (_clck, _clsk) — and those tools do set cookies, as disclosed in the Processors section below and on the cookies page; you can opt out through your browser settings, Google's Analytics opt-out add-on or Microsoft's Clarity opt-out. No personal data beyond the categories listed here is collected."
         }
       ]
     },
