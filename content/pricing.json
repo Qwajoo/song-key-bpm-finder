@@ -37,7 +37,7 @@
         },
         {
           "title": "Pro monthly",
-          "body": "For working DJs who want the whole workflow. $5.99 a month. Everything in Free, plus batch analysis of up to 50 files per run, CSV, Rekordbox and Serato export with ID3 tag writing, Camelot wheel sorting with next-track suggestions, WAV export with no length cap, and no ads."
+          "body": "For working DJs who want the whole workflow. $3.99 a month. Everything in Free, plus batch analysis of up to 50 files per run, CSV, Rekordbox and Serato export with ID3 tag writing, Camelot wheel sorting with next-track suggestions, WAV export with no length cap, and no ads."
         },
         {
           "title": "Pro yearly",
@@ -59,8 +59,8 @@
           {
             "cells": [
               "Monthly",
-              "$5.99 /month",
-              "$5.99 today, renews monthly"
+              "$3.99 /month",
+              "$3.99 today, renews monthly"
             ],
             "status": "working",
             "recordKey": "pro-monthly"
