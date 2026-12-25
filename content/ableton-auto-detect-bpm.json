@@ -38,7 +38,7 @@
       "steps": [
         {
           "title": "Open the clip and find Seg. BPM",
-          "body": "Double-click the clip; the field sits in Clip View next to the Warp switch. It shows Live's guess of the clip's tempo."
+          "body": "Double-click the clip to open it for editing. It shows Live's guess of the clip's tempo, and the value updates whenever the warp markers change."
         },
         {
           "title": "Halve or double it",

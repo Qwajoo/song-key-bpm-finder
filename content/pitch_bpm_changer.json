@@ -147,7 +147,7 @@
     {
       "id": "key-only",
       "title": "Change key without changing tempo",
-      "body": "To change key without changing tempo, leave the tempo at 100% and move only the semitone shift. This is the song key changer job: the track keeps its exact speed while its key moves in whole semitone steps — +2 lifts A minor to B minor, −1 drops E major to E♭ major (D♯ major). Use it to pull a track into a compatible key on the [Camelot wheel](/camelot-wheel/) without the pitch-fader wobble that resampling speed would give. Each whole semitone is one chromatic step, so the interval you dial is the interval you hear."
+      "body": "The reverse case works the same way, one control at a time: on the sample track, a +3 semitone shift with the tempo row untouched moves Night Loop from A minor to C minor while the export still plays at 120 BPM. This is the song key changer job: the track keeps its exact speed while its key moves in whole semitone steps — +2 lifts A minor to B minor, −1 drops E major to E♭ major (D♯ major). Use it to pull a track into a compatible key on the [Camelot wheel](/camelot-wheel/) without the pitch-fader wobble that resampling speed would give. Each whole semitone is one chromatic step, so the interval you dial is the interval you hear."
     },
     {
       "id": "match-track",

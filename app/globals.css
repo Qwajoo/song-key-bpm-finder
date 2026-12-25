@@ -7,6 +7,9 @@
    carry a hairline edge. */
 
 :root {
+  /* Reading measure: frame.css's 80ch measures about 95 characters a line at 1440px (advisory
+     A1, 2026-12-26). 72ch keeps every reading column inside the 45–90 character measure. */
+  --ss-measure: 72ch;
   /* night booth console: petrol ground, dark tool card, amber accent (approved design). */
   --background: #0E2530;
   --surface: #17333F;
@@ -282,6 +285,7 @@ a:hover {
   color: var(--text-muted);
   font-size: 0.85rem;
   line-height: 1.55;
+  max-inline-size: var(--ss-measure);
 }
 
 /* ---------------------------------------------------------------- controls */

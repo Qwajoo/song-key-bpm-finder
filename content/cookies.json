@@ -11,7 +11,7 @@
       "body": "Song Key BPM Finder keeps cookies to a minimum. Your audio is analysed entirely in your browser, so a key detection or BPM detection run creates no server activity and sets no cookie. Only the items below are ever stored."
     },
     {
-      "id": "types",
+      "id": "cookies",
       "title": "The cookies this site uses",
       "body": "Three small groups, all optional for using the tools:",
       "items": [
@@ -30,7 +30,7 @@
       ]
     },
     {
-      "id": "no-tracking",
+      "id": "non-affiliation",
       "title": "No advertising cookies",
       "body": "No ad slots are rendered on this site, so no advertising networks place cookies here, and we sell no data. The analytics cookies listed above are used to see how the site is used, not to follow you across other sites or to build advertising profiles. Your audio files are analysed locally in your browser and never uploaded, so there is no file record for a cookie to follow."
     },

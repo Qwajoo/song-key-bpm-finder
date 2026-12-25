@@ -92,51 +92,51 @@
       "items": [
         {
           "title": "1B = B major · 1A = G♯ minor",
-          "body": "Relative pair at position 1."
+          "body": "Five sharps — the sharpest corner of the wheel, five steps clockwise from C major at position 8."
         },
         {
           "title": "2B = F♯ major · 2A = E♭ minor",
-          "body": "Relative pair at position 2."
+          "body": "Six sharps. Tag the minor side as E♭ minor rather than D♯ minor — it reads faster in a crate."
         },
         {
           "title": "3B = C♯ major · 3A = B♭ minor",
-          "body": "Relative pair at position 3."
+          "body": "Seven sharps — as sharp as keys go. Many libraries spell 3B as D♭ major (five flats) instead; same keys, other notation."
         },
         {
           "title": "4B = A♭ major · 4A = F minor",
-          "body": "Relative pair at position 4."
+          "body": "Four flats. The wheel's flat half begins here and runs through position 7."
         },
         {
           "title": "5B = E♭ major · 5A = C minor",
-          "body": "Relative pair at position 5."
+          "body": "Three flats. Along with positions 4 and 6 this stretch holds many ballad and hip-hop keys."
         },
         {
           "title": "6B = B♭ major · 6A = G minor",
-          "body": "Relative pair at position 6."
+          "body": "Two flats. Jazz standards cluster here — B♭ and G minor are among the most tagged keys in vinyl crates."
         },
         {
           "title": "7B = F major · 7A = D minor",
-          "body": "Relative pair at position 7."
+          "body": "One flat — the flattest point of the wheel, halfway round from the sharpest key, C♯ major at position 3."
         },
         {
           "title": "8B = C major · 8A = A minor",
-          "body": "Relative pair at position 8 — the pair our finder's demo read uses."
+          "body": "No accidentals — the white-note middle of the wheel, halfway between F♯ (position 2) and F (position 7). Our finder's demo track reads this pair."
         },
         {
           "title": "9B = G major · 9A = E minor",
-          "body": "Relative pair at position 9."
+          "body": "One sharp. Together with position 7 this is the friendliest range for guitar-based material."
         },
         {
           "title": "10B = D major · 10A = B minor",
-          "body": "Relative pair at position 10."
+          "body": "Two sharps — D major and B minor, common keys for pop and folk masters."
         },
         {
           "title": "11B = A major · 11A = F♯ minor",
-          "body": "Relative pair at position 11."
+          "body": "Three sharps. From here the wheel climbs toward the sharp end it closes at position 3."
         },
         {
           "title": "12B = E major · 12A = D♭ minor",
-          "body": "Relative pair at position 12."
+          "body": "Four sharps — the last stop before the wheel closes back into position 1's five sharps."
         }
       ]
     },
