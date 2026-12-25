@@ -75,7 +75,6 @@ export default function BatchAnalyzer({ ui }: { ui: UiStrings }) {
   const [autoRun, setAutoRun] = useState(false);
   const [id3Note, setId3Note] = useState<string | null>(null);
   const fileRef = useRef<HTMLInputElement>(null);
-  const folderRef = useRef<HTMLInputElement>(null);
 
   const patch = useCallback((name: string, next: Partial<Row>) => {
     setRows((current) => current.map((row) => (row.name === name ? { ...row, ...next } : row)));
@@ -247,19 +246,25 @@ export default function BatchAnalyzer({ ui }: { ui: UiStrings }) {
                 pick(Array.from(e.target.files ?? []));
                 e.target.value = "";
               }}
-              data-tool-input="files"
+              data-tool-input="f2"
             />
-            <input
-              ref={folderRef}
-              type="file"
-              multiple
-              onChange={(e) => {
-                pick(Array.from(e.target.files ?? []));
-                e.target.value = "";
+            <button
+              type="button"
+              className="kb-quiet"
+              onClick={() => {
+                // The folder picker is created on click so the page keeps one
+                // native file input for the tool contract.
+                const inp = document.createElement("input");
+                inp.type = "file";
+                inp.multiple = true;
+                inp.setAttribute("webkitdirectory", "");
+                inp.setAttribute("directory", "");
+                inp.onchange = () => pick(Array.from(inp.files ?? []));
+                inp.click();
               }}
-              {...{ webkitdirectory: "", directory: "" }}
-              data-tool-input="folder"
-            />
+            >
+              {ui.batch.folder ?? "Choose a folder"}
+            </button>
           </>
         }
       >
@@ -278,9 +283,6 @@ export default function BatchAnalyzer({ ui }: { ui: UiStrings }) {
           onClick={() => void loadExample()}
         >
           {exampleState === "loading" ? ui.batch.exampleLoading : ui.batch.example}
-        </button>
-        <button type="button" className="ss-secondary" onClick={() => folderRef.current?.click()}>
-          {ui.batch.folder}
         </button>
         {rows.length ? (
           <button

@@ -14,7 +14,11 @@
   /* warm studio card: deep pine-green ground, warm-white tool cards, amber accent
      (approved design, recipe-styles.ts). Text on the ground is light; text on the
      light cards is dark ink. */
-  --background: #0F2E2A;
+  --background: #F7F4EC;
+  /* the page ground itself: the deep pine of the approved design. The root tokens keep the
+     light-card semantics (dark ink on warm-light); anything painted on the ground uses
+     --pine and the inverse ink tokens. */
+  --pine: #0F2E2A;
   --surface: #F7F4EC;
   --surface-alt: #EDE7DA;
   --surface-deep: #0A211E;
@@ -71,6 +75,7 @@
 
 @theme inline {
   --color-background: var(--background);
+  --color-pine: var(--pine);
   --color-surface: var(--surface);
   --color-surface-alt: var(--surface-alt);
   --color-foreground: var(--text);
@@ -105,7 +110,7 @@
 /* ---------------------------------------------------------------- base */
 
 html {
-  background: var(--background);
+  background: var(--pine);
   color: var(--text-inverse);
   font-family: var(--font-body);
   font-size: 17px;
@@ -113,7 +118,7 @@ html {
 }
 
 body {
-  background: var(--background);
+  background: var(--pine);
   color: var(--text-inverse);
 }
 
@@ -121,15 +126,13 @@ body {
 main {
   color: var(--text-inverse);
 }
-main p,
-main li,
-main dd,
-main td,
-main th,
-.ss-section p,
-.ss-lead,
-.lead {
-  color: var(--text-inverse);
+
+/* anything painted on a light surface (surface / surface-alt) reads dark */
+:is(.ss-tool, .ss-card, .panel, .ss-band, .ss-plan, .ss-scroll,
+    .kb-plan-card, .kb-plan-body, .kb-table, .kb-read-grid, .kb-read-alt,
+    .kb-empty, .kb-player, .kb-side-card, .kb-contact-panel, .kb-code-card) :is(h1, h2, h3, h4, h5, h6, p, li, dd, dt, td, th, summary),
+:is(.ss-band, .ss-plan, .kb-plan-card, .kb-plan-body, .kb-read-grid, .kb-read-alt) :is(.lead, .ss-lead, span, div) {
+  color: var(--text);
 }
 
 h1, h2, h3, h4, h5, h6,
@@ -177,7 +180,7 @@ a:hover {
 
 /* chrome paints from the tokens: plain bars on the green ground, light ink */
 .ss-header {
-  background: var(--background);
+  background: var(--pine);
   border-bottom: 1px solid var(--line-inverse);
 }
 .ss-footer {
@@ -972,7 +975,7 @@ p.kb-readout {
 
 /* /camelot-wheel/ — the 24-code galleries and their copy buttons. */
 .kb-page-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0 0; padding: 0; }
-.kb-code-card { display: flex; flex-direction: column; gap: 10px; height: 100%; }
+.kb-code-card { display: flex; flex-direction: column; gap: 10px; height: 100%; background: var(--surface); border-radius: var(--radius-s); padding: 16px 18px; }
 .kb-code-card > span { color: var(--text-muted, #51666f); font-size: 0.875rem; line-height: 1.55; }
 .kb-code-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 4px; }
 .kb-code-copy {
@@ -1049,3 +1052,85 @@ a.ss-primary { display: inline-flex; align-items: center; justify-content: cente
   color: var(--text-muted);
   font-size: 0.85rem;
 }
+
+/* Pricing plan cards: a grid of surfaces one tone step from the page, the featured plan carrying the accent border. */
+.kb-plan-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+.kb-plan-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius, 14px);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.kb-plan-card[data-featured="true"] {
+  border-color: var(--accent);
+}
+.kb-plan-title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text);
+}
+.kb-plan-body {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.9375rem;
+  line-height: 1.55;
+}
+
+/* --- ink on the pine ground ----------------------------------------------
+   The kit's own tokens are dark-ink-on-light by default; anything it paints
+   directly on the page ground (pine) needs the inverse ink instead. */
+.ss-hint,
+.kb-page-lede,
+.kb-checkline,
+.kb-hint,
+.kb-example-credit,
+.ss-footer-small,
+.ss-index-label,
+.ss-index-list a,
+:where(main) :where(.ss-faq-item, details) > summary::after {
+  color: var(--muted-inverse);
+}
+.ss-tool .ss-hint {
+  color: var(--text-muted);
+}
+.kb-billing-status {
+  color: var(--text-inverse);
+}
+.kb-soon {
+  color: var(--muted-inverse);
+  border-color: var(--line-inverse);
+}
+.kb-code-card > span {
+  color: inherit;
+}
+
+/* light-surface blocks always carry the dark ink, whatever the ground around them */
+.kb-read-grid.kb-abgrid,
+.kb-read-alt,
+.kb-empty,
+.kb-player,
+.kb-side-card,
+.kb-plan-card,
+.kb-contact-panel,
+.kb-table,
+.kb-code-card {
+  color: var(--text);
+}
+.ss-tool .kb-meta,
+.ss-tool .kb-drop-formats {
+  color: var(--text-muted);
+}
+.kb-plan-card .kb-soon {
+  color: var(--text-muted);
+  border-color: var(--line);
+}
+

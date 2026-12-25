@@ -1,0 +1,82 @@
+import { Section, Faq, Closing } from "@/components/Layout";
+import { copyLinks } from "./ToolVariantPage";
+import { siteConfig } from "@/lib/site-config";
+import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
+import { AdSlot } from "@/components/site/AdSlot";
+import type { NativeRouteProps } from "@/components/native/registry";
+
+// /pricing/ — the plans page. Free is live and open; the credit packs are in
+// preparation, so nothing here links to checkout: the paid card states the
+// coming-soon state the approved copy and the commerce flag give.
+
+export function PricingPage({ content }: NativeRouteProps) {
+  const faq = content.faq ?? [];
+  const plans = content.sections.find((section) => section.id === "plans");
+  const comparison = content.sections.find((section) => section.id === "comparison");
+  return (
+    <>
+      <SiteHeader config={siteConfig} />
+      <main id="main">
+        <Section id="tool" title={content.h1} lead={content.heroText ? <>{copyLinks(content.heroText, "hero")}</> : undefined} />
+        {plans ? (
+          <Section id={plans.id} title={plans.title} lead={plans.body ? <>{copyLinks(plans.body, plans.id)}</> : undefined}>
+            <div className="kb-plan-grid">
+              {plans.items?.map((item) => (
+                <article key={item.title} className="kb-plan-card">
+                  <h3 className="kb-plan-title">{item.title}</h3>
+                  <p className="kb-plan-body">{copyLinks(item.body, plans.id)}</p>
+                </article>
+              ))}
+            </div>
+          </Section>
+        ) : null}
+        {comparison?.table ? (
+          <Section id={comparison.id} title={comparison.title} lead={comparison.body ? <>{copyLinks(comparison.body, comparison.id)}</> : undefined}>
+            <figure className="kb-table">
+              <div className="ss-scroll">
+                <table>
+                  <caption>{comparison.table.caption}</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">What changes</th>
+                      {comparison.table.columns.map((column) => (
+                        <th key={column} scope="col">{column}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {comparison.table.rows.map((row) => (
+                      <tr key={row.recordKey}>
+                        <th scope="row">{row.cells[0]}</th>
+                        {row.cells.slice(1).map((cell, cellIndex) => (
+                          <td key={cellIndex}>{cell}</td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </figure>
+          </Section>
+        ) : null}
+        {faq.length ? (
+          <Section id="faq" title="Billing questions">
+            <Faq items={faq.map((entry) => ({ question: entry.question, answer: entry.answer }))} />
+          </Section>
+        ) : null}
+        <AdSlot />
+        <Closing
+          id="closing"
+          title="Every tool is free while checkout is in preparation"
+          line="Use the finder, the tap pad, the pitch changer and the batch analyzer today — nothing to buy, nothing to sign up for."
+          action={
+            <a className="kb-action-link" href="/">
+              Use the free finder
+            </a>
+          }
+        />
+      </main>
+      <SiteFooter config={siteConfig} />
+    </>
+  );
+}
