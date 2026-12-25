@@ -26,9 +26,18 @@ export const FREE_LIMITS: PlanLimits = {
   mp3_cap_minutes: 10,
 };
 
+// Sales are paused by the owner (site-config: publicSalesAllowed = false):
+// there is no billing backend, so every visitor is on the free tier and no
+// plan request is made at all. When sales resume, restore the fetch of
+// /api/pay/plan below.
+const SALES_PAUSED = true;
+
 let planPromise: Promise<PlanState> | null = null;
 
 function fetchPlan(): Promise<PlanState> {
+  if (SALES_PAUSED) {
+    return Promise.resolve({ tier: "free", limits: FREE_LIMITS, loaded: true });
+  }
   if (!planPromise) {
     planPromise = fetch("/api/pay/plan", { headers: { accept: "application/json" } })
       .then((res) => (res.ok ? res.json() : Promise.reject(new Error(`plan ${res.status}`))))

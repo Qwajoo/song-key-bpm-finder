@@ -2,7 +2,6 @@
 // before the static assets. Each module owns its routes; this file gives the
 // answers the contract's security floor and preview-noindex rules require.
 import { handleAuth } from "./auth.mjs";
-import { handlePay } from "./pay.mjs";
 import { handleContact } from "./contact.mjs";
 import { handleEvents } from "./events.mjs";
 import { json } from "./util.mjs";
@@ -15,7 +14,6 @@ export async function handleApi(request, env) {
     if (path === "/api/_site/contact") response = await handleContact(request, env);
     else if (path === "/api/_site/events") response = await handleEvents(request, env);
     else if (path.startsWith("/api/auth/")) response = await handleAuth(request, env, url, path);
-    else if (path.startsWith("/api/pay/")) response = await handlePay(request, env, url, path);
     else response = json({ error: "not_found" }, 404);
     // Response.redirect() (the OAuth start/callback redirects) returns a
     // response whose headers are immutable in the Workers runtime; setting on

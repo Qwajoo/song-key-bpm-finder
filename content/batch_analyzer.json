@@ -1,6 +1,6 @@
 {
   "title": "Batch Key & BPM Analyzer – Analyze Many Tracks at Once",
-  "description": "Drop in several tracks or a whole folder and read every song's key and BPM at once — analyzed in your browser, with Camelot sorting and DJ exports on Pro.",
+  "description": "Drop in several tracks or a whole folder and read every song's key and BPM at once — analyzed in your browser, nothing uploaded.",
   "h1": "Batch Key & BPM Analyzer",
   "heroText": "Drop in several tracks or a whole folder and read every song's key and BPM at once — analyzed on your device, never uploaded.",
   "ctas": [
@@ -16,7 +16,7 @@
       "steps": [
         {
           "title": "Drop in your tracks",
-          "body": "Pick several audio files, or point at a whole folder and every playable track in it is queued — up to 50 per run on Pro."
+          "body": "Pick an audio file and drop it in — the read starts at once. 1 full-track analysis per session on the free plan; point at a whole folder to keep the next file one click away."
         },
         {
           "title": "Read every file",
@@ -24,7 +24,7 @@
         },
         {
           "title": "Sort, suggest and export",
-          "body": "On Pro the results sort along the Camelot wheel with a next-track suggestion per song, export as CSV, rekordbox XML or Serato CSV, and write Key and BPM into an MP3's ID3 tags."
+          "body": "The results sort along the Camelot wheel with a next-track suggestion per song, export as CSV, rekordbox XML or Serato CSV, and write Key and BPM into an MP3's ID3 tags."
         }
       ]
     },
@@ -35,10 +35,6 @@
         {
           "title": "Free plan",
           "body": "1 full-track analysis per session on the free plan, single file — the same read the home tool gives. Before you tag a whole batch from its reads, see [how accurate a key read is](/accuracy/) on one of your own tracks."
-        },
-        {
-          "title": "Pro plan",
-          "body": "Up to 50 files per run, whole folders included, with Camelot sorting, next-track suggestions and the DJ exports."
         },
         {
           "title": "Formats",
@@ -59,7 +55,7 @@
   "faq": [
     {
       "question": "Can I drop a whole folder in?",
-      "answer": "Yes — the folder picker queues every playable audio file inside it, up to the 50-file batch limit on Pro. The free allowance is 1 full-track analysis per session on the free plan."
+      "answer": "Yes — the folder picker queues every playable audio file inside it. The free allowance is 1 full-track analysis per session on the free plan."
     },
     {
       "question": "Where do my files go?",
@@ -71,7 +67,7 @@
     },
     {
       "question": "How does the next-track suggestion work?",
-      "answer": "On Pro, tracks are placed on the Camelot wheel and each song suggests its smooth-mix neighbours — the same number one step away on the wheel, plus the relative key — so you can pick what to mix into it."
+      "answer": "Tracks are placed on the Camelot wheel and each song suggests its smooth-mix neighbours — the same number one step away on the wheel, plus the relative key — so you can pick what to mix into it."
     }
   ]
 }

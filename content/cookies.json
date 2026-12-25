@@ -1,6 +1,6 @@
 {
   "title": "Cookie Policy – Song Key BPM Finder",
-  "description": "How Song Key BPM Finder uses cookies: analytics, preference and payment cookies. Key and BPM detection runs in your browser, so your audio never reaches a server.",
+  "description": "How Song Key BPM Finder uses cookies: analytics and preference cookies. Key and BPM detection runs in your browser, so your audio never reaches a server.",
   "h1": "Cookie Policy",
   "heroText": "",
   "ctas": [],
@@ -22,10 +22,6 @@
         {
           "title": "Preferences",
           "body": "Your free-tier limits view and interface choices are kept in your browser's local storage so the tool looks the same next visit. Clearing your browser data removes them."
-        },
-        {
-          "title": "Payments",
-          "body": "Buying a Pro plan may set the payment provider's own cookies during checkout to process the payment securely and detect fraud. We do not control those cookies; they follow the provider's own policy."
         }
       ]
     },

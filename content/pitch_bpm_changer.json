@@ -31,7 +31,7 @@
         },
         {
           "title": "Export the result",
-          "body": "Export as MP3 on the free plan. On [Pro plans](/pricing/) the same export runs as WAV with no length cap, which is what you want for a DAW session."
+          "body": "Export as MP3, up to 10 minutes, right in your browser — the file never leaves your device."
         }
       ],
       "table": {
@@ -59,7 +59,7 @@
             "recordKey": "export",
             "cells": [
               "Export",
-              "MP3 on the free plan; WAV with no length cap on Pro."
+              "MP3, up to 10 minutes, right in your browser."
             ]
           }
         ]
@@ -72,7 +72,7 @@
       "items": [
         {
           "title": "Free export cap",
-          "body": "MP3 export stops at the length cap stated at the top of this page. Longer tracks need Pro's uncapped WAV export."
+          "body": "MP3, up to 10 minutes, right in your browser."
         },
         {
           "title": "Runs on your device",
@@ -185,7 +185,7 @@
     },
     {
       "question": "Is the export good enough for release?",
-      "answer": "Free exports are MP3, fine for practice, reference mixes and demos. For a release master or a DAW session, Pro exports WAV lossless with no length cap, so the rendered audio keeps full quality."
+      "answer": "MP3, up to 10 minutes, right in your browser."
     }
   ],
   "schema": {

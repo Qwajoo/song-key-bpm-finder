@@ -13,7 +13,6 @@ import { HomePage } from "./HomePage";
 import { ContactPage } from "./ContactPage";
 import { CookiesPage } from "./CookiesPage";
 import { PitchBpmChangerPage } from "./PitchBpmChangerPage";
-import { PricingPage } from "./PricingPage";
 import { PrivacyPage } from "./PrivacyPage";
 import { RefundPage } from "./RefundPage";
 import { TapTempoPage } from "./TapTempoPage";
@@ -39,7 +38,6 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/how-to-find-the-key-of-a-song/": HowToFindTheKeyPage,
   "/cookies/": CookiesPage,
   "/pitch-bpm-changer/": PitchBpmChangerPage,
-  "/pricing/": PricingPage,
   "/privacy/": PrivacyPage,
   "/refund/": RefundPage,
   "/tap-tempo/": TapTempoPage,

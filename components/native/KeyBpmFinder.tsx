@@ -6,7 +6,6 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ToolFrame, Dropzone, PrimaryAction } from "@/components/Layout";
-import { WaitOffer } from "@/components/site/WaitOffer";
 import { runAnalysis, DecodeError } from "@/lib/audio/analyzer";
 import type { AnalysisResult, Stage } from "@/lib/audio/analyzer";
 import type { UiStrings } from "@/lib/ui-strings";
@@ -79,10 +78,10 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
   const fileRef = useRef<HTMLInputElement>(null);
   const lastFile = useRef<File | null>(null);
 
-  function applyFile(next: File | null) {
+  function applyFile(next: File | null, keepResult = false) {
     lastFile.current = next;
     setFile(next);
-    setResult(null);
+    if (!keepResult) setResult(null);
     setErrorCode(null);
     setState("idle");
     setCopied(false);
@@ -97,7 +96,7 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
     setExampleState("loading");
     try {
       const { exampleFile } = await import("@/lib/example");
-      applyFile(await exampleFile("/sample/key-bpm-demo.wav", "night-loop-120bpm.wav"));
+      applyFile(await exampleFile("/sample/key-bpm-demo.wav", "night-loop-120bpm.wav"), true);
       setExampleState("idle");
     } catch {
       setExampleState("failed");
@@ -122,7 +121,6 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
     }
     setState("working");
     setErrorCode(null);
-    setResult(null);
     setCopied(false);
     setAttempt((a) => a + 1);
     try {
@@ -233,15 +231,6 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
             </div>
             <p className="kb-stage">{ui.finder.stages[progress.stage]} · {pct}%</p>
           </div>
-          <WaitOffer
-            running={state === "working"}
-            attempt={attempt}
-            title={ui.paywall.waitFinderTitle}
-            facts={ui.paywall.waitFinderFacts}
-            note={ui.paywall.waitNote}
-            dismiss={ui.paywall.dismiss}
-            link={ui.paywall.link}
-          />
         </>
       ) : null}
       {state === "error" ? (

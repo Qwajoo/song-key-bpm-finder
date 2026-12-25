@@ -1,35 +1,53 @@
 {
-  "title": "Refund & Cancellation Policy — Song Key BPM Finder",
-  "description": "How refunds and cancellations work at Song Key BPM Finder. Write through the contact form with your payment email and charge date; no email address needed.",
-  "h1": "Refund and Cancellation Policy",
-  "heroText": "The tools on Song Key BPM Finder are free to use, so most visitors never pay anything here. If you did buy a plan and want your money back or want to stop a renewal, this page explains how to ask and what happens next.",
-  "ctas": [],
+  "title": "Refund Policy — Song Key BPM Finder",
+  "description": "How refunds work on Song Key BPM Finder: cancelling a Pro plan, asking for a refund and how the request is handled.",
+  "h1": "Refund Policy",
+  "heroText": "This page explains how a Pro subscription can be cancelled and how a refund request is handled. It sits alongside the [terms of service](/terms/) and the [privacy policy](/privacy/).",
+  "ctas": [
+    {
+      "label": "Back to the key and BPM finder",
+      "href": "/",
+      "primary": true
+    }
+  ],
   "sections": [
     {
-      "id": "how-to-ask",
-      "title": "How to request a refund",
-      "body": "Write through the form on the [contact page](/contact/). Include the email you paid with, the date of the charge and what you bought, so the request can be matched to the payment."
+      "id": "who-this-covers",
+      "title": "Who this covers",
+      "body": "This policy covers paid Pro purchases made on this site: the monthly and yearly subscriptions and the one-time lifetime plan. The free tools need no account and take no payment, so there is nothing to refund for them.",
+      "items": [
+        {
+          "title": "Cancelling a subscription",
+          "body": "You can cancel a Pro subscription at any time from the billing portal reached through your account menu, or by writing to the owner through the [contact form](/contact/). Cancelling stops the next charge; access already paid for runs to the end of that billing period."
+        }
+      ]
     },
     {
-      "id": "cancelling",
-      "title": "Cancelling a subscription",
-      "body": "Cancelling stops the next charge only; access stays open to the end of the period you already paid for. No charge happens after a cancellation."
+      "id": "asking-for-a-refund",
+      "title": "Asking for a refund",
+      "body": "Send a refund request through the [contact form](/contact/) with the email address the purchase was made under and what went wrong. The owner reads every message and answers each one.",
+      "items": [
+        {
+          "title": "Wrong charge or technical failure",
+          "body": "If you were charged twice, charged after cancelling, or a paid feature does not work as described, say so in the request — these are the clearest cases for a full refund."
+        },
+        {
+          "title": "How a refund is issued",
+          "body": "Refunds, where granted, are issued on the payment platform to the original payment method. The time a refunded amount takes to appear depends on your bank or card issuer."
+        }
+      ]
     },
     {
-      "id": "scope",
-      "title": "What refunds cover",
-      "body": "A refund returns money you actually paid here. Files you processed stay on your own device — the tools work in your browser and nothing is stored on a server, so there is no data to delete on request."
-    },
-    {
-      "id": "related",
-      "title": "Related pages",
-      "body": "The [terms of service](/terms/) and [privacy policy](/privacy/) cover the rest of the small print."
+      "id": "provider-disputes",
+      "title": "Your payment provider's protections",
+      "body": "The rights this page describes are in addition to whatever dispute or chargeback protection your card issuer or payment provider gives you. Nothing here limits a right you hold under the law of your own place of residence."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Refund and Cancellation Policy",
-    "url": "https://songkeyandbpmfinder.com/refund/"
+    "@type": "Article",
+    "headline": "Refund Policy",
+    "author": { "@type": "Organization", "name": "Song Key BPM Finder" },
+    "publisher": { "@type": "Organization", "name": "Song Key BPM Finder" }
   }
 }

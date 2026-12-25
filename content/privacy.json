@@ -16,11 +16,7 @@
         },
         {
           "title": "Account email",
-          "body": "Source: the visitor, at sign-in. Purpose: sign-in, purchases and the receipts and notices that go with them. Processor: the site's sign-in provider. Legal basis: contract."
-        },
-        {
-          "title": "Payment details",
-          "body": "Source: the visitor, at checkout. Purpose: to take payment. Processor: the hosted payment provider. Legal basis: contract. Retention for each category is in the Retention section below."
+          "body": "Source: the visitor, at sign-in. Purpose: sign-in and the notices that go with it. Processor: the site's sign-in provider. Legal basis: contract."
         },
         {
           "title": "Aggregate page counts",
@@ -31,7 +27,25 @@
     {
       "id": "processors",
       "title": "Processors",
-      "body": "Who processes this data: the visitor's own browser handles What a visitor gives the tool (files, text, settings); the site's sign-in provider handles Account email; the hosted payment provider handles Payment details. Google and Microsoft also receive usage data as third-party processors: Google Analytics 4 (loaded through Google Tag Manager) may set the _ga cookie and Microsoft Clarity may set the _clck and _clsk cookies, to record page views and how the tools are used. These analytics cookies are never combined with your audio: your files are analysed in your browser and never uploaded, so they reach no processor. You can disable them in your browser settings, or with Google's Analytics opt-out add-on and Microsoft's Clarity opt-out (see the cookies page)."
+      "body": "Who processes this data, and what each one receives:",
+      "items": [
+        {
+          "title": "The visitor's own browser",
+          "body": "Handles what a visitor gives the tool (files, text, settings)."
+        },
+        {
+          "title": "The site's sign-in provider",
+          "body": "Handles the account email."
+        },
+        {
+          "title": "The hosted payment provider",
+          "body": "Handles payment details."
+        },
+        {
+          "title": "Third-party analytics: Google and Microsoft",
+          "body": "Google Analytics 4 (loaded through Google Tag Manager) may set the _ga cookie and Microsoft Clarity may set the _clck and _clsk cookies, to record page views and how the tools are used. These analytics cookies are never combined with your audio: your files are analysed in your browser and never uploaded, so they reach no processor. You can disable them in your browser settings, or with Google's Analytics opt-out add-on and Microsoft's Clarity opt-out (see the cookies page)."
+        }
+      ]
     },
     {
       "id": "retention",
@@ -40,15 +54,11 @@
       "items": [
         {
           "title": "Files, text and settings given to the tool",
-    "body": "Only for the request; not kept after it unless the visitor saves it."
+          "body": "Only for the request; not kept after it unless the visitor saves it."
         },
         {
           "title": "Account email",
           "body": "While the account is open, then deleted on request."
-        },
-        {
-          "title": "Payment details",
-          "body": "Held by the payment provider, never by this site."
         }
       ]
     },
