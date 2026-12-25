@@ -1,76 +1,24 @@
 {
-  "title": "Privacy Policy — Song Key BPM Finder",
-  "description": "Privacy Policy for Song Key BPM Finder: data practices, commitments, and how to reach the operator.",
+  "title": "Privacy Policy – Song Key BPM Finder",
+  "description": "How Song Key BPM Finder handles your data: audio files are analysed in your browser and never uploaded; the site stores only contact-form messages.",
   "h1": "Privacy Policy",
-  "heroText": "This page states the privacy policy for Song Key BPM Finder. Practices change only after this page is updated.",
+  "heroText": "",
   "ctas": [],
   "sections": [
     {
-      "id": "data-categories",
-      "title": "Data Categories",
-      "body": "This site processes the following categories of data:",
-      "items": [
-        {
-          "title": "What a visitor gives the tool (files, text, settings)",
-          "body": "Source: the visitor. Purpose: to do the job the visitor asked for. Processor: the visitor's own browser. Legal basis: contract."
-        },
-        {
-          "title": "Account email",
-          "body": "Source: the visitor, at sign-in. Purpose: sign-in and the notices that go with it. Processor: the site's sign-in provider. Legal basis: contract."
-        },
-        {
-          "title": "Aggregate page counts",
-          "body": "To learn which pages help visitors, this site counts page views and clicks itself, in aggregate. This first-party counting is its own thing, separate from the third-party analytics loaded on the site and described under Processors: it sets no cookies, uses no visitor or session identifier, stores nothing on your device, and its counts are never linked to you. Browsers that send Do Not Track or Global Privacy Control are not counted by it. The third-party analytics are a separate matter: Google Analytics 4 (loaded through Google Tag Manager) may set the _ga cookie and Microsoft Clarity may set the _clck and _clsk cookies, as disclosed under Processors. No personal data beyond the categories listed here is collected."
-        }
-      ]
+      "id": "what-we-store",
+      "title": "What we store",
+      "body": "We store two things: the messages you send through the [contact page](/contact/), so the owner can answer them, and the records needed to deliver anything you buy, such as a payment confirmation from our payment provider. Everything else about your use of the tools is not kept on our side."
     },
     {
-      "id": "processors",
-      "title": "Processors",
-      "body": "Who processes this data, and what each one receives:",
-      "items": [
-        {
-          "title": "The visitor's own browser",
-          "body": "Handles what a visitor gives the tool (files, text, settings)."
-        },
-        {
-          "title": "The site's sign-in provider",
-          "body": "Handles the account email."
-        },
-        {
-          "title": "The hosted payment provider",
-          "body": "Handles payment details."
-        },
-        {
-          "title": "Third-party analytics: Google and Microsoft",
-          "body": "Google Analytics 4 (loaded through Google Tag Manager) may set the _ga cookie and Microsoft Clarity may set the _clck and _clsk cookies, to record page views and how the tools are used. These analytics cookies are never combined with your audio: your files are analysed in your browser and never uploaded, so they reach no processor. You can disable them in your browser settings, or with Google's Analytics opt-out add-on and Microsoft's Clarity opt-out (see the cookies page)."
-        }
-      ]
+      "id": "your-audio",
+      "title": "Your audio files",
+      "body": "Every tool on this site analyses your audio in your own browser. Your files are never uploaded to us or to anyone else, and they are not copied anywhere when you check a key, tap a tempo, analyse a batch or export a changed file."
     },
     {
-      "id": "retention",
-      "title": "Retention",
-      "body": "How long each kind of data is kept: when each period below ends, the data is deleted.",
-      "items": [
-        {
-          "title": "Files, text and settings given to the tool",
-          "body": "Only for the request; not kept after it unless the visitor saves it."
-        },
-        {
-          "title": "Account email",
-          "body": "While the account is open, then deleted on request."
-        }
-      ]
-    },
-    {
-      "id": "rights-contact",
-      "title": "Rights/Contact",
-      "body": "You may ask what data relates to you, request corrections, or request deletion. Use the contact options available on this site; the operator responds within a reasonable time."
-    },
-    {
-      "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "id": "third-parties",
+      "title": "Third parties",
+      "body": "This site counts tool jobs with a first-party, aggregate counter: it sets no cookies and uses no visitor or session identifier, and it stores only an anonymous count per page and job type. This first-party counting is its own, separate from the third-party analytics the site loads: Google Analytics 4 (via Google Tag Manager, which sets the `_ga` cookie) and Microsoft Clarity (which sets `_clck` and `_clsk`). Those third-party analytics do set cookies, as disclosed on the [cookie policy](/cookies/). When you buy a credit pack, checkout is handled by our payment provider, which processes your payment details under its own privacy terms; we receive only what is needed to grant the credits and keep a receipt."
     },
     {
       "id": "your-files",
@@ -78,41 +26,33 @@
       "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
     },
     {
-      "id": "your-audio",
-      "title": "Your audio files",
-      "body": "",
-      "items": [
-        {
-          "title": "Processed on your device",
-          "body": "The key and BPM finder and the pitch and BPM changer read and process your files entirely in your browser. No copy of your audio is sent to, stored on, or seen by any server."
-        },
-        {
-          "title": "No uploads, no retained copies",
-          "body": "Because nothing is uploaded, there is nothing for the site to retain, delete on request, or leak. Closing or reloading the page ends the processing."
-        }
-      ]
+      "id": "your-rights",
+      "title": "Your choices",
+      "body": "You can ask us to delete a message you sent or a purchase record connected to your payment, and we will do it. Write to us through the [contact page](/contact/) with what you want removed and we will confirm once it is done."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need an account to use the tools?",
+      "answer": "No. The key, BPM and tempo tools run without any sign-in, so there is no account holding personal data. An email address is only involved if you choose to write to us."
     },
     {
-      "id": "messages-you-send",
-      "title": "Messages you send",
-      "body": "The contact form delivers your message to the site's owner, who keeps it only as long as needed to read and answer it. Include only the details you are comfortable sharing; the [contact page](/contact/) lists what makes a reply possible.",
-      "items": [
-        {
-          "title": "What is collected",
-          "body": "What you type: your return address if you give one, and the contents of your message. Nothing in a contact-form message is attached to a signed-in account or used for anything but the reply."
-        }
-      ]
-    },
-    {
-      "id": "changes",
-      "title": "Changes to this policy",
-      "body": "Any change will be published on this page with its date, and the dateModified field in this page's schema data moves with it. Questions about it go through the contact form, and the [terms of service](/terms/) sit alongside this policy."
+      "question": "Do you sell or share data?",
+      "answer": "No. There is no data to sell from the tools themselves, and we do not share contact messages or purchase records with advertisers."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Privacy Policy",
-    "dateModified": "2026-12-21"
+    "@type": "Article",
+    "headline": "Privacy Policy",
+    "url": "https://songkeyandbpmfinder.com/privacy/",
+    "author": {
+      "@type": "Organization",
+      "name": "Song Key BPM Finder"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Song Key BPM Finder"
+    }
   }
 }

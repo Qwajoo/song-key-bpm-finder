@@ -1,0 +1,148 @@
+{
+  "title": "Sample Key Finder – Find the Key of a Sample, Free",
+  "description": "Find the key of a sample in your browser: musical key, Camelot code and BPM from your own audio file. No upload, no sign-up, works with wav and mp3.",
+  "h1": "Sample Key Finder",
+  "heroText": "",
+  "ctas": [
+    {
+      "label": "Analyse my sample",
+      "href": "/sample-key-finder/",
+      "primary": true
+    },
+    {
+      "label": "Open the BPM finder",
+      "href": "/bpm-finder/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Key and BPM of your sample",
+      "body": "Drop a sample in and this page returns its musical key, Camelot code and BPM in seconds. The whole analysis runs in your browser: the audio file is never uploaded, and wav and mp3 files both work. Alongside the key you get half-time and double-time BPM readings and a confidence flag, so you know whether the reading is a guess or a lock. Detected-key chord playback and a click-on-beat let you check the result by ear before you chop anything."
+    },
+    {
+      "id": "sample-workflow",
+      "title": "How to find the key of a sample",
+      "body": "Producers work through the same few moves on every sample. Here is the loop, with the tools on this site that carry each step.",
+      "steps": [
+        {
+          "title": "1. Load the sample",
+          "body": "Open the sampler above and drop in your file. A four-bar loop, a full break or a whole verse all work; the analysis runs on your machine, so a long file costs no upload time."
+        },
+        {
+          "title": "2. Read the key and the Camelot code",
+          "body": "The tool shows the musical key in plain notation (for example F minor) and its Camelot code (4A), the number DJs use to sort compatible keys. The confidence flag tells you whether to trust it on a sparse or heavily processed loop."
+        },
+        {
+          "title": "3. Check it by ear",
+          "body": "Play the detected-key chords over your loop. If they sit under it, the reading is right; if they clash, your sample may be pitched or contain two competing keys. Adjust the loop's start point and run it again."
+        },
+        {
+          "title": "4. Match tempo before you chop",
+          "body": "Compare the sample's BPM with your project tempo, using the half-time and double-time readings to find the closest fit. If you need to nudge it, the [pitch and BPM changer](/pitch-bpm-changer/) shifts speed and pitch together in the browser and exports a wav."
+        },
+        {
+          "title": "5. Find neighbours for stacking",
+          "body": "Once you have the Camelot code, the [Camelot key finder](/camelot-key-finder/) lists the keys that mix or layer smoothly with it, so every sample you pull next fits the same idea."
+        },
+        {
+          "title": "6. Repeat across a whole folder",
+          "body": "Digging through a pack? The [batch analyzer](/batch-analyzer/) reads many files in one session and lists key, Camelot code and BPM per file, still with no upload. Crate-digging services that analyse clips on demand cap free use at a handful of files a day — [DigMyLoop](https://digmyloop.com/pricing) allows 5 analyses a day on its free plan (as of 25 Dec 2026) — while local analysis of your own files has no such cap."
+        }
+      ]
+    },
+    {
+      "id": "limitations",
+      "title": "What key detection gets wrong",
+      "body": "Automated key detection is strong on tonal material and honest about weak readings. Know these cases before you trust a flag.",
+      "items": [
+        {
+          "title": "Short, atonal loops",
+          "body": "A one-shot or a percussion loop with no clear pitch has no musical key to find. Expect a low-confidence result and pick the key by ear."
+        },
+        {
+          "title": "Pitch-shifted material",
+          "body": "A sample repitched in your sampler no longer sits in the key shown. Re-analyse the file at its original speed, then apply the shift."
+        },
+        {
+          "title": "Polytonal passages",
+          "body": "When a loop contains two instruments in different keys, the tool reports the dominant one. Listen to the chords against the part you actually want to use."
+        },
+        {
+          "title": "Reading the flag",
+          "body": "A high-confidence flag means the analysis agrees with itself across the file. It is a strong starting point, not a substitute for a two-second ear check with the chord playback."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the sample get uploaded anywhere?",
+      "answer": "No. The analysis runs entirely in your browser, on your device. Your audio file never leaves your computer, which also means there is no queue, no wait for a server and no limit on how many samples you check."
+    },
+    {
+      "question": "Which file formats can I use?",
+      "answer": "Wav and mp3 files both work, along with most common audio formats your browser can play. Large files are fine because the file stays local; only your browser's memory sets the practical size."
+    },
+    {
+      "question": "Why does the tool show two BPM numbers?",
+      "answer": "Alongside the main reading you see half-time and double-time values. Samples are often used at a multiple of their original tempo, and these two numbers make the closest fit to your project obvious at a glance."
+    },
+    {
+      "question": "What does the Camelot code mean for sampling?",
+      "answer": "It is a shorthand for the key, from 1A to 12B. Codes one step apart on the Camelot wheel are compatible, so once you know your sample is 4A, you can reach for material in 3A, 5A or 4B and it will sit together."
+    },
+    {
+      "question": "Is it free to find the key of a sample here?",
+      "answer": "Yes. Running the analysis costs nothing and needs no account. The site sells credit packs for deeper analysis on the pricing page, but the key, Camelot code and BPM reading on this page is free."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Sample Key Finder by Song Key BPM Finder",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any modern browser",
+        "url": "https://songkeyandbpmfinder.com/sample-key-finder/",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "Article",
+        "headline": "Sample Key Finder – Key & BPM of Any Sample",
+        "url": "https://songkeyandbpmfinder.com/sample-key-finder/",
+        "author": {
+          "@type": "Organization",
+          "name": "Song Key BPM Finder"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Song Key BPM Finder"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Song Key BPM Finder",
+            "item": "https://songkeyandbpmfinder.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Sample Key Finder",
+            "item": "https://songkeyandbpmfinder.com/sample-key-finder/"
+          }
+        ]
+      }
+    ]
+  }
+}

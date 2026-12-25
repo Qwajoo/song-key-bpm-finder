@@ -1,62 +1,53 @@
 {
-  "title": "Contact — Song Key BPM Finder",
-  "description": "Write to the owner of Song Key BPM Finder about a result that looks wrong, a missing feature or a privacy question about your audio.",
-  "h1": "Contact",
-  "heroText": "The message form below reaches the site's owner directly. A reply usually needs one thing from you: the details of what the tool showed you.",
+  "title": "Contact Song Key BPM Finder",
+  "description": "Write to Song Key BPM Finder about a reading that looks wrong, a missing feature or a privacy request. The message form reaches the site's owner directly.",
+  "h1": "Contact Song Key BPM Finder",
+  "heroText": "The owner reads every message sent through the form below. Tell us what you were working on and we will answer what we can.",
   "ctas": [
     {
-      "label": "Use the key and BPM finder",
-      "href": "/",
+      "label": "Send a message",
+      "href": "#form",
       "primary": true
     }
   ],
   "sections": [
     {
       "id": "what-to-write",
-      "title": "What to write about",
-      "body": "The form on this page is the way in for everything. Whatever the reason, include what you were doing and what you expected.",
+      "title": "What to include",
+      "body": "The more of the file's story your message carries, the faster it can be acted on.",
       "items": [
         {
-          "title": "A result that looks wrong",
-          "body": "Say the file type, the key, Camelot code and BPM the tool reported, the confidence rating, and what your ear told you. Because your audio never leaves your browser, the owner cannot replay your file — the numbers are the only way to reproduce the reading."
+          "title": "A reading that looks wrong",
+          "body": "Name the file's title, the key or BPM the tool gave you, and what you expected to hear. A sixty-second clip of the audio helps most."
         },
         {
-          "title": "A missing feature or an idea",
-          "body": "Say what you tried to do and where you got stuck. Requests for a longer export than the free ten-minute MP3 cap are read like any other."
+          "title": "A missing feature or a paid-plan question",
+          "body": "Say what you tried to do and where you got stuck. Credit-pack and billing questions get answers straight from the current policy."
         },
         {
-          "title": "A privacy or deletion question",
-          "body": "Say what you want removed and where you shared it. Only contact-form messages are ever stored; the [privacy policy](/privacy/) covers what that means."
+          "title": "A privacy or deletion request",
+          "body": "Name the request and the address to reply to. See the [privacy policy](/privacy/) for what the site does and does not hold."
         }
       ]
     },
     {
-      "id": "what-we-cannot-help",
-      "title": "What this site cannot help with",
-      "body": "",
-      "items": [
-        {
-          "title": "Recovering your files",
-          "body": "Audio is processed in your browser and never uploaded, so nothing is stored that could be recovered. If you cleared the page before downloading, the render is gone and the only fix is to run the file again."
-        },
-        {
-          "title": "Song identification from memory",
-          "body": "The tools read files you provide. There is no search service here that can name a track from a melody you hum or a lyric you remember."
-        }
-      ]
+      "id": "not-covered",
+      "title": "What we cannot help with",
+      "body": "This site analyses audio files you choose; it does not clear copyright, supply stems or songs, or support other sites' software. Questions about whether a reading makes musical sense are best checked against the [accuracy method](/accuracy/) page, and purchases are covered by the [refund policy](/refund/) once checkout opens. Use the form above for everything else; it is the fastest route in and the only one this site offers."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Contact",
+    "headline": "Contact Song Key BPM Finder",
     "author": {
       "@type": "Organization",
       "name": "Song Key BPM Finder"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "Song Key BPM Finder"
+      "name": "Song Key BPM Finder",
+      "url": "https://songkeyandbpmfinder.com/"
     }
   }
 }

@@ -1,44 +1,48 @@
 {
-  "path": "/refund/",
-  "index": false,
-  "primary_keyword": "refund and cancellation policy",
-  "title": "Refund & Cancellation Policy — Song Key BPM Finder",
-  "description": "How refunds and cancellations work at Song Key BPM Finder. Write through the contact form with your payment email and charge date; no email address needed.",
-  "h1": "Refund and Cancellation Policy",
-  "heroText": "The tools on Song Key BPM Finder are free to use, so most visitors never pay anything here. If you did buy a plan and want your money back or want to stop a renewal, this page explains how to ask and what happens next.",
+  "title": "Refund & Cancellation Policy – Song Key BPM Finder",
+  "description": "Credit packs are one-time purchases that never expire. Refunds within 14 days of purchase, requested through the contact form — here is exactly how it works.",
+  "h1": "Refund & Cancellation Policy",
+  "heroText": "Credit packs on this site are one-time purchases, not subscriptions, and the credits they contain never expire. If a pack is not right for you, you can request a refund within 14 days of buying it.",
   "ctas": [],
   "sections": [
     {
-      "id": "how-to-ask",
-      "title": "How to request a refund",
-      "body": "Write through the form on the [contact page](/contact/). Include the email you paid with, the date of the charge and what you bought, so the request can be matched to the payment.",
-      "items": []
+      "id": "refunds",
+      "title": "Refunds",
+      "body": "Any credit pack can be refunded in full within 14 days of purchase, whether unused or partially used. If the tool fails to deliver a result you paid for — a pack that will not apply, a batch that errors out — request the refund regardless of when you bought it, and it will be honoured.",
+      "steps": [
+        {
+          "title": "Send the request",
+          "body": "Use the [contact form](/contact/) and include the payment reference from your receipt, so the right purchase can be found."
+        },
+        {
+          "title": "Processing",
+          "body": "Approved refunds go back through the original payment method. Your bank decides how long the money takes to appear."
+        },
+        {
+          "title": "What happens to unused credits",
+          "body": "On a refund, the credits from that pack are removed from the account it was bought on."
+        }
+      ]
     },
     {
-      "id": "cancelling",
-      "title": "Cancelling a subscription",
-      "body": "Cancelling stops the next charge only; access stays open to the end of the period you already paid for. No charge happens after a cancellation.",
-      "items": []
+      "id": "cancellation",
+      "title": "Cancellation",
+      "body": "There is no subscription to cancel: a pack is bought once, and nothing renews and nothing charges again after the purchase. If you bought a pack by mistake and have not used any credits from it, the same 14-day refund covers it."
     },
     {
       "id": "scope",
-      "title": "What refunds cover",
-      "body": "A refund returns money you actually paid here. Files you processed stay on your own device — the tools work in your browser and nothing is stored on a server, so there is no data to delete on request.",
-      "items": []
-    },
-    {
-      "id": "related",
-      "title": "Related pages",
-      "body": "The [terms of service](/terms/) and [privacy policy](/privacy/) cover the rest of the small print.",
-      "items": []
+      "title": "What this policy covers",
+      "body": "This policy covers purchases made on this site. Questions about a purchase, a receipt or an unintended charge go through the [contact form](/contact/) as well, and the [terms](/terms/) govern the rest of the agreement."
     }
   ],
-  "faq": [],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Refund and Cancellation Policy",
-    "url": "https://songkeyandbpmfinder.com/refund/"
-  },
-  "assetCredits": []
+    "name": "Refund & Cancellation Policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Song Key BPM Finder",
+      "url": "https://songkeyandbpmfinder.com/"
+    }
+  }
 }

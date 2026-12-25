@@ -1,11 +1,11 @@
 {
   "name": "Song Key BPM Finder",
   "short_name": "Song Key BPM Finder",
-  "description": "Drop an audio file and get its key, Camelot code, BPM and a confidence rating in seconds. Analysed in your browser — nothing is uploaded. Free, no sign-up.",
+  "description": "Drop a song and get its key, Camelot code and BPM in seconds — analyzed entirely in your browser. No upload, no sign-up, full file, free.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#0e2530",
-  "theme_color": "#0e2530",
+  "background_color": "#0f2e2a",
+  "theme_color": "#0f2e2a",
   "icons": [
     {
       "src": "/favicon.svg",

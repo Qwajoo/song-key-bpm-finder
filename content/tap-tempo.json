@@ -1,8 +1,8 @@
 {
-  "title": "Tap Tempo — Find BPM by Tapping | Free, Online",
-  "description": "Tap along to a track and get its tempo in BPM with a stability reading. Free, instant, nothing to install — the quickest way to find BPM by ear.",
-  "h1": "Tap Tempo — Find BPM by Tapping",
-  "heroText": "Tap the button in time with the music and this tap tempo tool shows the tempo in BPM with a stability reading. It runs in your browser and works with anything you can listen to: a record, a stream, a video, a live set. No file is needed and nothing is uploaded.",
+  "title": "Tap Tempo – Find BPM by Tapping",
+  "description": "Tap along to a song and get its BPM live. A free tap tempo calculator in your browser with a running average, tap history and reset. No upload, no sign-up.",
+  "h1": "Tap Tempo",
+  "heroText": "Tap a key in time with the music and this tap tempo tool shows a live average BPM that sharpens with every tap. It keeps your tap history and a reset, runs free in your browser, and never asks for a file or an upload. For a full file analysis, use the [BPM Finder](/bpm-finder/) instead.",
   "ctas": [
     {
       "label": "Start tapping",
@@ -10,144 +10,116 @@
       "primary": true
     },
     {
-      "label": "Analyze a file instead",
-      "href": "/",
+      "label": "Analyse a file instead",
+      "href": "/bpm-finder/",
       "primary": false
     }
   ],
   "sections": [
     {
-      "id": "how-to",
-      "title": "How to tap out a tempo",
-      "body": "Tapping needs a steady hand and a clear idea of what one beat is. Four steps get a reading you can trust.",
+      "id": "tool",
+      "title": "Tap out the beat",
+      "body": "Tap any key or click the pad in time with the beat. The average updates live after every tap, so you can stop as soon as the number settles."
+    },
+    {
+      "id": "how-it-works",
+      "title": "How tapping finds a tempo",
+      "body": "BPM is just beats per minute, and your taps mark the beats. The tool records when each tap lands, measures the gaps between them, and averages the gaps into one number.",
       "steps": [
         {
-          "title": "Start the track playing",
-          "body": "Play the music from anywhere: a speaker, headphones, a video. The tool never touches the audio, so the source does not matter."
+          "title": "Start the track",
+          "body": "Play the song anywhere: your phone, a speaker, your DAW. The tool does not need the audio itself."
         },
         {
-          "title": "Tap the button on every beat",
-          "body": "Hit it on the pulse you would nod your head to. On a slow ballad, tap every second beat so the number lands in a normal tempo range."
+          "title": "Tap on the beat",
+          "body": "Tap in time with the kick or snare, not the melody. Ten to twenty taps give a steady average."
         },
         {
-          "title": "Keep tapping for eight to twelve taps",
-          "body": "The BPM settles as your taps average out. If the number keeps moving, your beat is inconsistent: restart and re-tap."
-        },
-        {
-          "title": "Read the BPM and its stability",
-          "body": "The result shows the tempo plus a stability reading. High stability means your taps agreed; low stability asks for a second run before you trust it."
+          "title": "Read and reset",
+          "body": "The average settles after a few taps. Start a new song with reset, and check your tap history to see how the number converged."
         }
       ]
     },
     {
-      "id": "when-to-tap",
-      "title": "When tapping beats a file analyzer",
-      "body": "A file analyzer needs the audio in your hands. Tapping works on anything with a pulse.",
+      "id": "when-tapping",
+      "title": "When tapping beats a file analyser",
+      "body": "Tapping needs no audio file at all, which makes it the faster route in three common cases.",
       "items": [
         {
-          "title": "No file at hand",
-          "body": "A record on a turntable, a stream, a video, a track playing in a club: if you can hear a beat, you can measure it."
+          "title": "Music playing out loud",
+          "body": "A song on the radio, in a club or on a stream: you cannot drop it in a tool, but you can tap it."
         },
         {
-          "title": "Cross-checking a doubtful BPM",
-          "body": "When a track's detected tempo looks wrong, thirty seconds of tapping gives an independent second opinion. Where automated readings can be trusted is the subject of the [accuracy guide](/accuracy/)."
+          "title": "A quick reality check",
+          "body": "If a file analyser reports 174 and your ears say the groove sits at 87, ten taps settle the argument in seconds."
         },
         {
-          "title": "Timing live",
-          "body": "DJs and drummers use a tap tempo mid-set, where there is no file to analyze at all."
-        },
-        {
-          "title": "Tapping elsewhere",
-          "body": "Other finders treat tapping as a side mode next to their file analyzer, as [Suno.bi's guide pairs the two](https://suno.bi/features/bpm-key-finder) (read 21 Dec 2026). This page gives it the whole screen."
-        },
-        {
-          "title": "Slowing a track down",
-          "body": "Once the BPM is known, the [pitch & BPM changer](/pitch-bpm-changer/) can move the tempo by a percentage, without touching the key."
+          "title": "Your own playing",
+          "body": "Tap along to your own practice at the piano or drum pad to see what tempo you actually keep."
         }
       ]
-    },
-    {
-      "id": "stability",
-      "title": "Reading the stability figure",
-      "body": "The stability reading tells you how much to trust your own taps, which is usually the weak link in the chain.",
-      "items": [
-        {
-          "title": "What it measures",
-          "body": "How consistently you tapped. Eight taps spaced like a metronome read high; eight taps that drift read low."
-        },
-        {
-          "title": "What low stability means",
-          "body": "Either the tempo genuinely shifts, as in a live recording, or your beat wandered. Re-tap and compare the two numbers."
-        },
-        {
-          "title": "Fix it by re-defining the beat",
-          "body": "Tap half as often on slow songs and twice as often on very fast ones, and the reading lands where the track's usual pulse sits."
-        }
-      ]
-    },
-    {
-      "id": "faq",
-      "title": "Tap tempo questions",
-      "body": "The three things people ask about tapping."
-    },
-    {
-      "id": "start-tapping",
-      "title": "Tap it now",
-      "body": "Scroll back up, put the track on, and tap along: the BPM is eight taps away."
     }
   ],
   "faq": [
     {
-      "question": "How many taps make a reliable BPM?",
-      "answer": "Around eight to twelve steady taps settle a tempo for most music. Fewer than that and one sloppy tap swings the average; more adds little once the number stops moving. If the displayed BPM keeps drifting, restart and re-tap rather than trusting a longer, shakier run."
+      "question": "How accurate is tap tempo?",
+      "answer": "As accurate as your taps. Ten or more steady taps usually land within one or two BPM of a metronome-locked track. Live music drifts, so the average is exactly that: an average."
     },
     {
-      "question": "Why do I get double or half the BPM I expected?",
-      "answer": "You are tapping a different level of the beat than the track's usual pulse. Slow songs tempt you to tap every other beat, and half-time rhythms do the opposite. Halve or double your reading, then check it against a similar track you already know."
+      "question": "How many taps do I need?",
+      "answer": "Around ten for a rough reading, twenty for a stable one. The tool shows every tap in the history, so you can see the average settle and stop tapping."
     },
     {
-      "question": "Can I tap along to a video or a record?",
-      "answer": "Yes. The tool only counts your taps, so it does not care where the sound comes from: a turntable, a phone speaker, a club system mid-set. That is why tapping is the quickest way to time something you cannot drop into a file analyzer."
+      "question": "What tempo range can it measure?",
+      "answer": "Any tempo you can tap: roughly 30 to 300 BPM. Slower than that, tap twice per beat and halve the result; faster, tap every other beat and double it."
+    },
+    {
+      "question": "Do I need to upload the song?",
+      "answer": "No. Tapping works on any sound you can hear, and the tool itself never receives audio. There is nothing to upload and no sign-up."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "SoftwareApplication",
-        "name": "Tap Tempo — Song Key BPM Finder",
+        "@type": "WebApplication",
+        "name": "Tap Tempo",
         "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "Any (runs in the browser)",
-        "description": "Tap tempo tool: tap in time with the music and read the tempo in BPM with a stability reading, entirely in the browser.",
-        "url": "https://songkeyandbpmfinder.com/tap-tempo/",
-        "dateModified": "2026-12-26"
+        "operatingSystem": "Any (browser-based)",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "url": "https://songkeyandbpmfinder.com/tap-tempo/"
       },
       {
-        "@type": "FAQPage",
-        "mainEntity": [
+        "@type": "Article",
+        "headline": "Tap Tempo – Find BPM by Tapping",
+        "author": {
+          "@type": "Organization",
+          "name": "Song Key BPM Finder"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Song Key BPM Finder"
+        },
+        "url": "https://songkeyandbpmfinder.com/tap-tempo/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
           {
-            "@type": "Question",
-            "name": "How many taps make a reliable BPM?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Around eight to twelve steady taps settle a tempo for most music. If the displayed BPM keeps drifting, restart and re-tap."
-            }
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://songkeyandbpmfinder.com/"
           },
           {
-            "@type": "Question",
-            "name": "Why do I get double or half the BPM I expected?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You are tapping a different level of the beat than the track's usual pulse. Halve or double your reading, then check it against a similar track you know."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I tap along to a video or a record?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. The tool only counts your taps, so the sound can come from anywhere."
-            }
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Tap Tempo",
+            "item": "https://songkeyandbpmfinder.com/tap-tempo/"
           }
         ]
       }

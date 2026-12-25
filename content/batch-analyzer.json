@@ -1,160 +1,177 @@
 {
-  "title": "Batch Key & BPM Analyzer — Free, Runs in Your Browser",
-  "description": "Work through a whole library with a free batch key and BPM analyzer. Key, Camelot code and BPM for every track, right in your browser. No upload.",
-  "h1": "Batch Key & BPM Analyzer",
-  "heroText": "A free analyzer for a whole library. Drop a track in and it shows the key, Camelot code, BPM, a confidence rating and the closest alternative readings — in your browser, with nothing uploaded. It reads one file at a time, so you work through your collection track by track and end with a clean, tagged library.",
+  "title": "Batch BPM & Key Analyzer – Many Files at Once, Free",
+  "description": "Analyse many audio files in one browser session. Get the key, Camelot code and BPM of each file, with nothing uploaded. Free to start.",
+  "h1": "Batch Analyzer: Key & BPM for Many Files",
+  "heroText": "Choose several songs and get each one's musical key, Camelot code and BPM in a single pass. Every file is analysed on your own device, with nothing uploaded — so a whole folder costs you no waiting in a queue.",
   "ctas": [
     {
-      "label": "Analyze a track now",
-      "href": "/batch-analyzer/",
+      "label": "Read what the results mean",
+      "href": "/accuracy/",
       "primary": true
     },
     {
-      "label": "How key detection works",
-      "href": "/accuracy/",
+      "label": "See credit packs",
+      "href": "/pricing/",
       "primary": false
     }
   ],
   "sections": [
     {
-      "id": "workflow",
-      "title": "Working through a library",
-      "body": "A library job is the same small step repeated. Four stages take you from an untagged folder to a playlist you can mix from.",
-      "steps": [
-        {
-          "title": "Drop the first track",
-          "body": "Use an MP3, WAV, FLAC, M4A or OGG file. The reading appears in seconds and stays on your device."
-        },
-        {
-          "title": "Note the result",
-          "body": "Write down the key and BPM beside the file name, or paste them into your DJ software's tag fields as you go."
-        },
-        {
-          "title": "Flag the uncertain ones",
-          "body": "A low confidence reading or a narrow gap between the top two keys means the track deserves an ear check before a live set."
-        },
-        {
-          "title": "Plan sets from the results",
-          "body": "Once every track has its code, compatible keys and tempos fall out of the list — build harmonic blocks before you open the software."
-        }
-      ]
-    },
-    {
-      "id": "rekordbox",
-      "title": "Getting results into Rekordbox",
-      "body": "Rekordbox stores key and BPM in each track's tag info, and it can also read them from a Rekordbox XML export. Paste each track's key and BPM into its Info tag inside Rekordbox, or edit the XML file for a batch of entries and import it back. Rekordbox then colours compatible keys in the browsing pane.",
-      "items": [
-        {
-          "title": "Match the code format",
-          "body": "Rekordbox can show keys as Camelot codes or as musical names. Pick the one you think in, and use it everywhere so your library stays consistent."
-        },
-        {
-          "title": "Let the software sort",
-          "body": "With codes in the tags, Rekordbox can sort and filter by key. The colours it shows follow the Camelot wheel's neighbour rule: codes one step apart mix smoothly."
-        }
-      ]
-    },
-    {
-      "id": "harmonic-blocks",
-      "title": "Planning harmonic sets",
-      "body": "A finished pass through your library is more than tidy tags. Each track's code tells you which neighbours to reach for next.",
-      "items": [
-        {
-          "title": "Compatible keys",
-          "body": "A track mixes smoothly into another whose code sits next to it on the wheel, or into its relative key — the major/minor pair that shares the same seven notes, such as C major (8B) and A minor (8A)."
-        },
-        {
-          "title": "Tempo windows",
-          "body": "Keep tempo jumps inside about 6% per blend. Anything wider needs a pitch ride or a mid-track re-cue."
-        }
-      ]
-    },
-    {
-      "id": "free-use",
-      "title": "Free, and what it costs",
-      "body": "Nothing. The analyzer here is the site's free tool: no account, no sign-up, no per-file charge. Your audio never leaves your device — the key and BPM are worked out in your browser.",
+      "id": "per-file-results",
+      "title": "What each file gets",
+      "body": "The analyzer reads every file you add and reports the same three findings the single-song tool gives, one line per file.",
       "table": {
-        "caption": "The free analyzer at a glance",
+        "caption": "Findings reported for each file in the batch",
         "columns": [
-          "What",
-          "Detail"
+          "Finding",
+          "What it tells you"
         ],
         "rows": [
           {
             "cells": [
-              "Price",
-              "Free, no account needed"
+              "Musical key",
+              "The key the track plays in, such as F minor, with its Camelot code beside it"
             ],
             "status": "working",
-            "recordKey": "ba-free-price",
-            "observedAt": "2026-12-21"
+            "recordKey": "batch-key",
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://songkeyandbpmfinder.com/"
           },
           {
             "cells": [
-              "Where it runs",
-              "Entirely in your browser, no upload"
+              "Camelot code",
+              "A number and letter, 1A to 12B, that shows which other keys mix harmonically"
             ],
             "status": "working",
-            "recordKey": "ba-runs-local",
-            "observedAt": "2026-12-21"
+            "recordKey": "batch-camelot",
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://songkeyandbpmfinder.com/"
           },
           {
             "cells": [
-              "Per pass",
-              "One file at a time"
+              "BPM",
+              "The tempo in beats per minute, shown so you can sort a whole set by speed"
             ],
             "status": "working",
-            "recordKey": "ba-one-file",
-            "observedAt": "2026-12-21"
-          },
-          {
-            "cells": [
-              "Formats",
-              "MP3, WAV, FLAC, M4A, OGG"
-            ],
-            "status": "working",
-            "recordKey": "ba-formats",
-            "observedAt": "2026-12-21"
+            "recordKey": "batch-bpm",
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://songkeyandbpmfinder.com/"
           }
-        ]
+        ],
+        "lastCheckedAt": "2026-12-25"
       }
     },
     {
-      "id": "close",
-      "title": "Start your library pass",
-      "body": "Pick the first track, drop it in, and let the readings do the sorting."
+      "id": "build-a-set",
+      "title": "Build a dj set from one folder",
+      "body": "Batch results turn a folder of songs into a mix plan: order tracks so each one sits next to a compatible key, and keep tempo steps small.",
+      "items": [
+        {
+          "title": "Sort by Camelot code first",
+          "body": "Tracks one code apart share most of their notes, so the transition sounds in tune. The [Camelot wheel](/camelot-wheel/) shows every compatible move at a glance."
+        },
+        {
+          "title": "Then keep BPM steps gentle",
+          "body": "A jump of a few beats per minute per track keeps the blend clean; bigger jumps need a hard cut instead of a long mix."
+        },
+        {
+          "title": "Flag the odd ones out",
+          "body": "A track whose key detection came back with low confidence is the one to check by ear before it reaches a live dj set."
+        }
+      ]
+    },
+    {
+      "id": "how-it-compares",
+      "title": "How it compares on limits",
+      "body": "Free daily limits are the usual cost of online key and tempo detection. This analyzer runs on your device, so a batch is not counted the way server-based tools count their analyses.",
+      "table": {
+        "caption": "What free tiers of comparable tools allow (read 25 Dec 2026)",
+        "columns": [
+          "Tool",
+          "Free daily analyses"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "DigMyLoop",
+              "5 analyses a day on the free account"
+            ],
+            "status": "working",
+            "recordKey": "digmyloop-free",
+            "evidenceRefs": [
+              "ev_079"
+            ],
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://digmyloop.com/pricing"
+          },
+          {
+            "cells": [
+              "Song Key BPM Finder batch analyzer",
+              "Runs on your device; deeper analysis uses credit packs"
+            ],
+            "status": "working",
+            "recordKey": "skbf-batch",
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://songkeyandbpmfinder.com/pricing/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-25"
+      }
+    },
+    {
+      "id": "limits",
+      "title": "Limits to expect",
+      "body": "Running on your device is the privacy win, and it also sets the practical ceiling.",
+      "items": [
+        {
+          "title": "Browser memory",
+          "body": "Dozens of long, high-bitrate files in one session can slow a laptop. Work a set at a time rather than an entire drive."
+        },
+        {
+          "title": "Very short or quiet files",
+          "body": "A two-second stab or a drum-free pad gives the detection less to read, and its confidence flag will say so."
+        }
+      ]
+    },
+    {
+      "id": "try-it",
+      "title": "Run your first batch",
+      "body": "Add your folder and read the key, code and tempo of every track on one screen. The whole run happens on your device, so nothing leaves your computer."
     }
   ],
   "faq": [
     {
-      "question": "Does the batch analyzer handle several files at once?",
-      "answer": "No. It reads one file at a time and shows the result instantly, so a library pass means dropping tracks in one by one. For a few hundred files that is a sitting's work; each reading takes seconds."
+      "question": "Does the batch analyzer upload my music anywhere?",
+      "answer": "No. Each file is analysed in your browser, on your device, with nothing uploaded. Your files never leave your computer, which is why a batch runs without an upload bar."
     },
     {
-      "question": "Do I need an account or a paid plan?",
-      "answer": "No. The analyzer is free with no sign-up, and your files never leave your device."
+      "question": "How many files can I analyse at once?",
+      "answer": "As many as your browser handles comfortably. The practical limit is your device's memory, not a counter: work through a crate of dozens of tracks in a session rather than thousands at once."
     },
     {
-      "question": "How do I get the results into Rekordbox?",
-      "answer": "Paste each track's key and BPM into its Info tag, or edit a Rekordbox XML export and import it back. Rekordbox then filters and colour-codes by key."
+      "question": "Can I export the batch results as a list?",
+      "answer": "The page shows every file's key, Camelot code and BPM together so you can read or screenshot the whole list. Deeper analysis options are on the [pricing page](/pricing/)."
     },
     {
-      "question": "What if two tracks have the same key but clash?",
-      "answer": "Same code does not guarantee a clean blend — check energy and tempo too. The wheel narrows choices; your ears pick the final pair."
+      "question": "Does batching change how accurate the results are?",
+      "answer": "No. Each file goes through the same detection as a single upload, so accuracy per file matches the single-song tool. The [accuracy page](/accuracy/) explains the confidence flag."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "name": "Batch Key & BPM Analyzer",
-        "url": "https://songkeyandbpmfinder.com/batch-analyzer/",
-        "publisher": {
-          "@type": "Organization",
-          "name": "Song Key BPM Finder"
-        }
-      }
-    ]
+    "@type": "SoftwareApplication",
+    "name": "Batch BPM & Key Analyzer",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Web browser",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Song Key BPM Finder",
+      "url": "https://songkeyandbpmfinder.com/"
+    }
   }
 }

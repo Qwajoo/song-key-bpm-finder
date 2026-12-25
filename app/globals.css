@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&family=Inter:wght@400..800&display=swap");
 @import "tailwindcss";
 @import "./frame-theme.css";
 
@@ -10,37 +11,43 @@
   /* Reading measure: frame.css's 80ch measures about 95 characters a line at 1440px (advisory
      A1, 2026-12-26). 72ch keeps every reading column inside the 45–90 character measure. */
   --ss-measure: 72ch;
-  /* night booth console: petrol ground, dark tool card, amber accent (approved design). */
-  --background: #0E2530;
-  --surface: #17333F;
-  --surface-alt: #1E3D4A;
-  --surface-deep: #0B1C24;
-  --text: #E9F1F1;
-  --text-muted: #A9C0C4;
-  --line: #3C5A64;
-  --line-strong: #587880;
+  /* warm studio card: deep pine-green ground, warm-white tool cards, amber accent
+     (approved design, recipe-styles.ts). Text on the ground is light; text on the
+     light cards is dark ink. */
+  --background: #0F2E2A;
+  --surface: #F7F4EC;
+  --surface-alt: #EDE7DA;
+  --surface-deep: #0A211E;
+  --text: #1B2422;
+  --text-muted: #5A6660;
+  --text-inverse: #F3EFE6;
+  --muted-inverse: #A9C3BC;
+  --line-inverse: #2C554D;
+  --line: #C9C2B2;
+  --line-strong: #A79E8C;
 
-  --accent: #F2A93B;
-  --accent-ink: #F2A93B;
+  --accent: #EFA53C;
+  --accent-ink: #8A5B06;
+  --accent-ink-inverse: #EFA53C;
 
   /* real values */
-  --accent-hover: #D08C18;
-  --accent-active: #A97012;
+  --accent-hover: #E39614;
+  --accent-active: #B77607;
   --on-accent: #2A1B02;
   --accent-deep: #7A4E00;
-  --accent-soft: #F7E8C8;
-  --accent-line: #E3C489;
+  --accent-soft: #F8E9CB;
+  --accent-line: #D79A2B;
 
-  /* link ink follows the ground it sits on (amber on petrol, deep amber on light) */
-  --link: #F2A93B;
-  --link-hover: #FFBE5C;
+  /* link ink follows the ground it sits on (amber on the green ground, deep amber on light) */
+  --link: #EFA53C;
+  --link-hover: #F6B558;
 
-  --secondary: #45B8AC;
-  --secondary-hover: #2F9A8F;
-  --on-secondary: #ffffff;
-  --secondary-soft: #D8F0EC;
-  --secondary-line: #9AD3CB;
-  --secondary-ink: #45B8AC;
+  --secondary: #4FBFA9;
+  --secondary-hover: #3FA796;
+  --on-secondary: #10312B;
+  --secondary-soft: #DCEFE9;
+  --secondary-line: #A5D9CD;
+  --secondary-ink: #1F6E5C;
 
   --ok: #0b7a5f;
   --ok-soft: #d9ebe4;
@@ -55,9 +62,9 @@
   --bad-line: #dbb0a8;
   --bad-ink: #7c2a21;
 
-  --radius: 10px;
-  --radius-control: 6px;
-  --font-display: "Onest", "Inter", system-ui, sans-serif;
+  --radius: 14px;
+  --radius-control: 8px;
+  --font-display: "Gabarito", "Inter", system-ui, sans-serif;
   --font-body: "Inter", system-ui, -apple-system, sans-serif;
 }
 
@@ -99,13 +106,30 @@
 
 html {
   background: var(--background);
-  color: var(--text);
+  color: var(--text-inverse);
   font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.6;
 }
 
 body {
   background: var(--background);
-  color: var(--text);
+  color: var(--text-inverse);
+}
+
+/* prose on the green ground reads light; light surfaces set their own dark ink */
+main {
+  color: var(--text-inverse);
+}
+main p,
+main li,
+main dd,
+main td,
+main th,
+.ss-section p,
+.ss-lead,
+.lead {
+  color: var(--text-inverse);
 }
 
 h1, h2, h3, h4, h5, h6,
@@ -151,13 +175,13 @@ a:hover {
   top: 12px;
 }
 
-/* chrome paints from the tokens */
+/* chrome paints from the tokens: plain bars on the green ground, light ink */
 .ss-header {
-  background: var(--surface);
-  border-bottom: 1px solid var(--line);
+  background: var(--background);
+  border-bottom: 1px solid var(--line-inverse);
 }
 .ss-footer {
-  background: var(--surface-alt);
+  background: var(--surface-deep);
   border-top: 1px solid var(--line);
 }
 
@@ -230,13 +254,13 @@ a:hover {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  color: var(--text);
+  color: var(--text-inverse);
   font-family: var(--font-display);
   font-weight: 700;
   text-decoration: none;
 }
 .kb-brand:hover {
-  color: var(--text);
+  color: var(--text-inverse);
 }
 .kb-brand-mark {
   width: 26px;
@@ -244,23 +268,23 @@ a:hover {
   flex: none;
 }
 .kb-navlink {
-  color: var(--text-muted);
+  color: var(--muted-inverse);
   text-decoration: none;
   font-weight: 500;
   padding: 12px 2px;
 }
 .kb-navlink:hover {
-  color: var(--text);
+  color: var(--text-inverse);
 }
 .kb-navlink[aria-current="page"] {
-  color: var(--accent-ink);
+  color: var(--accent);
   font-weight: 600;
 }
 .kb-footer-title {
   margin: 0 0 10px;
   font-size: 0.85rem;
   font-weight: 700;
-  color: var(--text);
+  color: var(--text-inverse);
 }
 .kb-footer-links {
   list-style: none;
@@ -271,18 +295,18 @@ a:hover {
   gap: 8px;
 }
 .kb-footer-links a {
-  color: var(--text-muted);
+  color: var(--muted-inverse);
   text-decoration: none;
   display: inline-block;
   padding: 4px 0;
 }
 .kb-footer-links a:hover {
-  color: var(--text);
+  color: var(--text-inverse);
   text-decoration: underline;
 }
 .kb-footer-note {
   margin: 0;
-  color: var(--text-muted);
+  color: var(--muted-inverse);
   font-size: 0.85rem;
   line-height: 1.55;
   max-inline-size: var(--ss-measure);

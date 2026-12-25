@@ -1,0 +1,165 @@
+{
+  "title": "Free BPM Finder – Find Any Song's Tempo Online",
+  "description": "Find any song's BPM free. Tempo detection runs in your browser: drop in an audio file and get the tempo with half-time and double-time readings. Nothing uploaded.",
+  "h1": "BPM Finder",
+  "heroText": "Drop in a song and the BPM Finder gives you its tempo in seconds: one main reading plus half-time and double-time readings, so you always know which number to trust. It runs free in your browser, and nothing is uploaded. Need the key too? The [key finder on the home page](/) detects it from the same file.",
+  "ctas": [
+    {
+      "label": "Get my song's BPM",
+      "href": "/bpm-finder/",
+      "primary": true
+    },
+    {
+      "label": "Try Tap Tempo instead",
+      "href": "/tap-tempo/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Find the BPM of your song",
+      "body": "Choose an audio file and the tempo detection runs right here on your device. You get the BPM, a confidence flag, and half-time and double-time readings beside the main one."
+    },
+    {
+      "id": "tempo-guide",
+      "title": "How to read a tempo result",
+      "body": "A song's BPM is how many beats pass in one minute. Most pop, rock and hip-hop tracks sit between 70 and 160 BPM, but detectors often report half or double the number you expect, because a slow groove can be counted fast and the other way round.",
+      "steps": [
+        {
+          "title": "Drop your file in",
+          "body": "Pick a WAV, MP3, M4A or FLAC file from your device. The file never leaves your browser, so there is no upload wait."
+        },
+        {
+          "title": "Read the main number first",
+          "body": "The main BPM is the reading the detector is most confident in. Check it against the feel of the song: if a 128 reads on a slow ballad, you are looking at a double-time reading."
+        },
+        {
+          "title": "Compare half-time and double-time",
+          "body": "A 174 drum-and-bass track is also 87 at half speed. Both are correct; producers and DJs pick the one that matches how they count. The confidence flag tells you which reading the beat grid actually supports."
+        },
+        {
+          "title": "Use the number where you need it",
+          "body": "Set the tempo in your DAW, check whether two tracks fit a DJ set, or match a sample's speed to your project before you pitch it."
+        }
+      ],
+      "table": {
+        "caption": "Typical tempo ranges by style",
+        "columns": [
+          "Style",
+          "Typical BPM",
+          "Common reading trap"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Hip-hop / trap",
+              "60–90 (often 130–150 at double-time)",
+              "808-heavy beats can double or halve the reading"
+            ]
+          },
+          {
+            "cells": [
+              "House / techno",
+              "120–130",
+              "Rarely misread, the steady kick anchors the grid"
+            ]
+          },
+          {
+            "cells": [
+              "Drum & bass / jungle",
+              "160–180",
+              "Usually reported at half-time, around 87"
+            ]
+          },
+          {
+            "cells": [
+              "Pop / rock",
+              "90–130",
+              "Ballads sometimes read double their felt tempo"
+            ]
+          },
+          {
+            "cells": [
+              "Breakbeats",
+              "150–170",
+              "Syncopation lowers confidence"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "limitations",
+      "title": "What lowers the confidence",
+      "body": "Tempo detection reads the beat grid in the recording, so some material resists it. The tool flags these cases instead of guessing quietly.",
+      "items": [
+        {
+          "title": "Sparse or half-time grooves",
+          "body": "A slow trap beat with no steady hi-hat can read at double its felt tempo. Use the half-time and double-time readings to decide."
+        },
+        {
+          "title": "Live recordings",
+          "body": "Drummers breathe with the song. A live take drifts a few BPM across the track, so treat the result as an average."
+        },
+        {
+          "title": "Very short clips",
+          "body": "A clip under a few seconds has too few beats for a stable reading. Cut a longer passage for a confident result."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can it find the key as well as the BPM?",
+      "answer": "Yes, on the home page the same file also gives you key detection results: the musical key and its Camelot code. This page focuses on tempo only, set up for a quick BPM check."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "BPM Finder",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any (browser-based)",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "url": "https://songkeyandbpmfinder.com/bpm-finder/"
+      },
+      {
+        "@type": "Article",
+        "headline": "Free BPM Finder – Find Any Song's Tempo Online",
+        "author": {
+          "@type": "Organization",
+          "name": "Song Key BPM Finder"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Song Key BPM Finder"
+        },
+        "url": "https://songkeyandbpmfinder.com/bpm-finder/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://songkeyandbpmfinder.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "BPM Finder",
+            "item": "https://songkeyandbpmfinder.com/bpm-finder/"
+          }
+        ]
+      }
+    ]
+  }
+}

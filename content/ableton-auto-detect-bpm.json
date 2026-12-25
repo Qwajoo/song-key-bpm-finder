@@ -1,110 +1,118 @@
 {
-  "title": "Ableton Auto Detect BPM — How It Works & Fixes | Song Key BPM Finder",
-  "description": "How Ableton's Auto-Warp guesses a clip's BPM, why it lands half or double, and the fixes. Check any track's BPM free in your browser first, no upload.",
-  "h1": "Ableton Auto Detect BPM: How It Works and Fixes",
-  "heroText": "Ableton Live guesses a clip's tempo the moment you drop it in. Most of the time the guess in the Seg. BPM field is right; on loops with a soft first hit or swing, it lands on half or double the real tempo. This page explains how the detection works and the quickest fixes.",
-  "ctas": [
-    {
-      "label": "Check a BPM in your browser first",
-      "href": "/",
-      "primary": true
-    },
-    {
-      "label": "Tap out a tempo",
-      "href": "/tap-tempo/",
-      "primary": false
-    }
-  ],
+  "title": "Ableton Auto-Detect BPM: How It Compares – Free Check",
+  "description": "How Ableton Live estimates tempo when you drop in audio, where that guess comes from, and when a free in-browser BPM and key check saves you opening a project.",
+  "h1": "Ableton BPM Detect vs a Free Browser Check",
+  "heroText": "Ableton Live estimates a file's tempo automatically when you drag it into a set, because its warping engine needs a starting point ([Ableton Reference Manual](https://www.ableton.com/en/live-manual/11/audio-clips-tempo-and-warping)). That guess is good — and this page shows when a quick browser check tells you more before you open a project.",
+  "ctas": [],
   "sections": [
     {
-      "id": "how-it-works",
-      "title": "How Auto-Warp reads a tempo",
-      "body": "When a long sample is loaded, Live's Auto-Warp Long Samples setting analyses the audio, finds its transients — the peaks where notes or beats begin — and places warp markers, one per bar, at the beats it finds. From that grid it writes its tempo guess into the clip's Seg. BPM field.",
-      "items": [
-        {
-          "title": "Short samples",
-          "body": "The Loop/Warp Short Samples setting decides whether a short clip is warped, looped, or left alone; Auto picks per sample and is the default."
-        },
-        {
-          "title": "The analysis file",
-          "body": "Live analyses each file once, on import, before it can be played or edited — the guess comes from that pass."
-        }
-      ]
+      "id": "how-live-detects",
+      "title": "How Live detects tempo",
+      "body": "Live syncs any warped clip to the set's tempo, and to do that it first estimates the clip's original tempo and lays warp markers to match ([Ableton Reference Manual](https://www.ableton.com/en/live-manual/11/audio-clips-tempo-and-warping)). The estimate is meant to make stretching work, not to hand you a verified number: guides to warping in Live treat it as a first pass you confirm on the grid ([Sound On Sound, Warping 101](https://www.soundonsound.com/techniques/warping-101-ableton-live))."
     },
     {
-      "id": "wrong-bpm",
-      "title": "When the guess is half or double",
-      "body": "A wrong reading almost always doubles or halves the true tempo: a 174 BPM drum and bass loop reported as 87, a house loop at 60. The tell is simple — play the clip with the metronome on and hear which grid the clicks actually land on.",
-      "steps": [
-        {
-          "title": "Open the clip and find Seg. BPM",
-          "body": "Double-click the clip to open it for editing. It shows Live's guess of the clip's tempo, and the value updates whenever the warp markers change."
-        },
-        {
-          "title": "Halve or double it",
-          "body": "Use the ×2 and ÷2 tempo buttons beside Seg. BPM when the reading is off by a factor of two. The warp grid re-flows to match."
-        },
-        {
-          "title": "Nudge the first marker",
-          "body": "For swing or a soft first hit, drag the first warp marker onto the actual downbeat, then use Warp From Here so the rest of the grid follows."
-        },
-        {
-          "title": "Re-check with the metronome",
-          "body": "Play four bars against the click. If the clicks and the beats agree bar after bar, the grid is right — stop there."
-        }
-      ]
+      "id": "side-by-side",
+      "title": "Side by side",
+      "body": "Where each way of checking fits.",
+      "table": {
+        "caption": "Ableton's auto-detect vs Song Key BPM Finder",
+        "columns": [
+          "Ableton Live",
+          "This site"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Where it runs",
+              "Inside your project, after a paid install"
+            ],
+            "status": "working",
+            "recordKey": "abl-runs",
+            "evidenceRefs": [
+              "ev_099"
+            ],
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://www.ableton.com/en/live-manual/11/audio-clips-tempo-and-warping"
+          },
+          {
+            "cells": [
+              "What you get",
+              "A tempo estimate and warp markers for stretching"
+            ],
+            "status": "working",
+            "recordKey": "abl-output",
+            "evidenceRefs": [
+              "ev_099",
+              "ev_102"
+            ],
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://www.soundonsound.com/techniques/warping-101-ableton-live"
+          },
+          {
+            "cells": [
+              "Key and Camelot code",
+              "Not part of tempo detection"
+            ],
+            "status": "working",
+            "recordKey": "abl-key",
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://songkeyandbpmfinder.com/ableton-auto-detect-bpm/"
+          },
+          {
+            "cells": [
+              "Speed to an answer",
+              "Open a project and import the file"
+            ],
+            "status": "working",
+            "recordKey": "abl-speed",
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://songkeyandbpmfinder.com/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-25"
+      }
     },
     {
-      "id": "tap-first",
-      "title": "Set the tempo by tapping first",
-      "body": "Live's own manual suggests another route: tap the tempo in first, then warp from there. The Tap Tempo button in the Control Bar follows your clicks, and Live reports that the more you tap, the closer the reading gets. [Ableton Live 12 manual](https://www.ableton.com/en/manual/audio-clips-tempo-and-warping/). A browser [tap tempo page](/tap-tempo/) does the same job before you even open Live."
+      "id": "when-to-use-which",
+      "title": "When to use which",
+      "body": "Live wins when the next step is production: its estimate feeds warp markers, and you would be in the project anyway. The browser check wins when the question is simply what a track is — crate digging, planning a dj set, checking a sample's key — because it answers with key, Camelot code and tempo in one read, before any software opens."
     },
     {
-      "id": "before-import",
-      "title": "Check before you import",
-      "body": "You can settle a track's BPM in your browser instead of fixing it inside Live afterwards. The site's free finder reads a whole file in your browser — no upload — and shows the BPM with a confidence rating, so a suspect reading is obvious before it reaches your project. For a tempo change rather than a measurement, the [pitch and BPM changer](/pitch-bpm-changer/) renders the adjusted audio for download."
-    },
-    {
-      "id": "close",
-      "title": "Get the number right first",
-      "body": "Confirm the true tempo free in your browser, then let Live's grid work from a number you trust."
+      "id": "verdict",
+      "title": "The honest verdict",
+      "body": "Use both. Trust Live's estimate when a clip is already in your set and you are about to warp it; use the free check here when you want tempo plus key with nothing uploaded and nothing installed."
     }
   ],
   "faq": [
     {
-      "question": "Why does Ableton detect the wrong BPM on my loop?",
-      "answer": "Most often the loop has swing or a soft first hit, so Live's transient search locks onto the wrong beat and lands half or double the true tempo. Halve or double Seg. BPM and align the first warp marker on the real downbeat."
+      "question": "Does Ableton Live detect BPM automatically?",
+      "answer": "Yes. When you drop audio into a set, Live's warping engine estimates the clip's original tempo and adds warp markers so it can stretch the clip to the set's tempo. The estimate serves the stretching, and the manual treats tempo as something you verify against your set."
     },
     {
-      "question": "Where is the detected BPM shown in Live?",
-      "answer": "In the Seg. BPM field in Clip View, next to the Warp switch. It holds Live's guess of the clip's own tempo, not the Set tempo in the Control Bar."
+      "question": "Does Ableton tell you the key of a track?",
+      "answer": "Live's tempo detection does not report a musical key or a Camelot code. To get a key reading you need a separate key-detection tool, such as the site's free in-browser finder."
     },
     {
-      "question": "Does warping change the pitch?",
-      "answer": "No. In the default Warp Modes, time-stretching changes only timing; pitch stays as recorded. Tone mode keeps longer material sounding natural through bigger stretches."
+      "question": "Why does Ableton sometimes guess the wrong BPM?",
+      "answer": "The same files that trip any detector trip Live's: half-time beats, off-grid live drums and tempo changes. Guides to warping recommend checking the first downbeat and confirming the guess before you rely on the warp."
     },
     {
-      "question": "Can I stop Live from warping samples automatically?",
-      "answer": "Yes. In Record, Warp & Launch settings, switch off Auto-Warp Long Samples, or set Loop/Warp Short Samples to Off — it offers On, Off and Auto, and Off is what makes new short imports keep their original (unwarped) timing."
+      "question": "Is the browser check here really free?",
+      "answer": "Yes, the detection itself is free to use and runs with nothing uploaded, so you can check a track without opening Live at all. Deeper analysis options are listed on the [pricing page](/pricing/)."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Article",
-        "headline": "Ableton Auto Detect BPM: How It Works and Fixes",
-        "author": {
-          "@type": "Organization",
-          "name": "Song Key BPM Finder"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "Song Key BPM Finder"
-        },
-        "url": "https://songkeyandbpmfinder.com/ableton-auto-detect-bpm/",
-        "mainEntityOfPage": "https://songkeyandbpmfinder.com/ableton-auto-detect-bpm/"
-      }
-    ]
+    "@type": "Article",
+    "headline": "Ableton BPM Detect vs a Free Browser Check",
+    "author": {
+      "@type": "Organization",
+      "name": "Song Key BPM Finder"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Song Key BPM Finder",
+      "url": "https://songkeyandbpmfinder.com/"
+    }
   }
 }

@@ -1,58 +1,51 @@
 {
-  "title": "Terms of Service — Song Key BPM Finder",
-  "description": "The terms for using Song Key BPM Finder: free tools provided as they are, run in your own browser.",
+  "title": "Terms of Service – Song Key BPM Finder",
+  "description": "The terms for using Song Key BPM Finder: free in-browser tools, credit packs for deeper analysis, fair use and the limits of our liability.",
   "h1": "Terms of Service",
-  "heroText": "By using this site you agree to the terms below. They are short because the service is simple: free tools that run in your browser.",
-  "ctas": [
-    {
-      "label": "Back to the key and BPM finder",
-      "href": "/",
-      "primary": true
-    }
-  ],
+  "heroText": "",
+  "ctas": [],
   "sections": [
     {
-      "id": "using-the-site",
-      "title": "Using the site",
-      "body": "The tools are provided free, as they are, with no promise of fitness for a particular purpose. The owner may change or end any feature at any time.",
-      "items": [
-        {
-          "title": "Your files are your responsibility",
-          "body": "Only process audio you have the right to use. The site never receives your files, so it cannot police them; the responsibility for the source material is yours."
-        }
-      ]
-    },
-    {
-      "id": "no-affiliation",
-      "title": "No affiliation",
-      "body": "Song Key BPM Finder is an independent site run by its owner. It is not affiliated with, endorsed by, or connected to any DAW maker or key-detection product it may mention, including Ableton, Mixed In Key or Tunebat. Names are used only to describe how things work.",
-      "items": [
-        {
-          "title": "No warranty",
-          "body": "Key and tempo readings are estimates. Check a doubtful result by ear or with the confidence rating before a performance, and see the page on how accurate key detection is."
-        }
-      ]
+      "id": "the-service",
+      "title": "What this service is",
+      "body": "Song Key BPM Finder is an independent website that analyses audio in your browser: it detects a musical key, Camelot code and tempo, computes a tempo from taps, analyses batches of files and exports re-pitched audio. There is no sign-up required to use the free tools. The site is run by its owner and is not affiliated with, endorsed by or connected to any DAW maker, sample library or audio brand named on its pages."
     },
     {
       "id": "acceptable-use",
-      "title": "Acceptable Use, Breach & Suspension",
-      "body": "You must not upload or process content you have no right to use, abuse or attempt to disrupt the service, or misuse the tools. The owner may suspend or terminate access for breach of these terms, without prejudice to any other remedy available to the owner."
+      "title": "Using the site",
+      "body": "Use the tools for lawful purposes with audio you have the right to analyse. Do not attempt to disrupt the site, automate requests in a way that degrades it for others, or resell access. You keep all rights in the files you analyse; we claim none."
     },
     {
-      "id": "governing-law",
-      "title": "Governing Law & Jurisdiction",
-      "body": "These terms are governed by the laws of the owner's place of establishment, and any dispute arising from them is subject to the exclusive jurisdiction of its competent courts."
+      "id": "payments",
+      "title": "Purchases and credits",
+      "body": "Credit packs for deeper analysis are sold through our payment provider. Credits are granted after the provider confirms your payment and do not expire. What each pack includes, and how to cancel or get a refund, is stated on the [refund and cancellation page](/refund/) and the [pricing page](/pricing/). Prices shown at checkout are the prices you pay."
     },
     {
-      "id": "liability",
-      "title": "Liability",
-      "body": "Use of the site is at your own risk. The owner is not liable for lost files, missed deadlines or any damage arising from the output of the tools. Questions go through the [contact form](/contact/), and the [privacy policy](/privacy/) covers your data."
+      "id": "no-warranty",
+      "title": "Results and liability",
+      "body": "Detection results are automated readings, not verified facts; we give them with confidence flags and expect you to check anything that matters by ear. The site is provided as is. To the extent law allows, we are not liable for losses arising from use of the results, and nothing here limits liability that cannot be limited by law."
+    },
+    {
+      "id": "changes",
+      "title": "Changes",
+      "body": "We may update these terms as the service changes. Material changes will be reflected on this page with a new effective date, and continued use of the site after that means you accept the updated terms. Questions go through the [contact page](/contact/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Who owns the audio I analyse?",
+      "answer": "You do. Files stay on your device, and we receive nothing from them, so we can make no claim over your samples or your outputs."
+    },
+    {
+      "question": "Can I use detection results commercially?",
+      "answer": "Yes, within your rights in the underlying audio. A detected key or tempo is a fact about a file, but the sample itself may still be owned by someone else, and clearing rights to it is your responsibility."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "Terms of Service",
+    "url": "https://songkeyandbpmfinder.com/terms/",
     "author": {
       "@type": "Organization",
       "name": "Song Key BPM Finder"
