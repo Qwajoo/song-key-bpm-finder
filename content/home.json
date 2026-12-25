@@ -17,7 +17,7 @@
   ],
   "sections": [
     {
-      "id": "tool",
+      "id": "tool-details",
       "title": "Song Key & BPM Finder",
       "body": "Pick a file, press analyze, and the result appears on this page. You get the key in standard key notation (like F minor), its Camelot code for harmonic mixing, and the tempo with half-time and double-time readings and a confidence flag."
     },

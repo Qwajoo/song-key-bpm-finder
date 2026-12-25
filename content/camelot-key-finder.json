@@ -17,7 +17,7 @@
   ],
   "sections": [
     {
-      "id": "tool",
+      "id": "tool-details",
       "title": "Find the Camelot code here",
       "body": "This page runs the site's key tool preset for one job: give you the Camelot code and the neighbours worth mixing into next. Drop a file in and the reading appears on the spot.",
       "items": [
@@ -179,7 +179,7 @@
       ]
     },
     {
-      "id": "closing",
+      "id": "closing-note",
       "title": "Find your next mix",
       "body": "Load your track, read the code, pick the neighbour. The [Camelot key finder](#tool) is right above, free and without upload."
     }

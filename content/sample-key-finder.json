@@ -17,7 +17,7 @@
   ],
   "sections": [
     {
-      "id": "tool",
+      "id": "tool-details",
       "title": "Key and BPM of your sample",
       "body": "Drop a sample in and this page returns its musical key, Camelot code and BPM in seconds. The whole analysis runs in your browser: the audio file is never uploaded, and wav and mp3 files both work. Alongside the key you get half-time and double-time BPM readings and a confidence flag, so you know whether the reading is a guess or a lock. Detected-key chord playback and a click-on-beat let you check the result by ear before you chop anything."
     },

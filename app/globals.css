@@ -342,6 +342,14 @@ a:hover {
   background: var(--surface-deep);
 }
 
+/* an anchor styled as a secondary action keeps its own readable ink on hover — the page's
+   amber link-hover (#F6B558) is decorative-light and unreadable against the page ground */
+a.ss-secondary:hover,
+a.ss-secondary:focus-visible {
+  color: var(--accent-ink);
+  text-decoration-thickness: 2px;
+}
+
 .ss-drop {
   transition: border-color 120ms ease, background 120ms ease;
 }

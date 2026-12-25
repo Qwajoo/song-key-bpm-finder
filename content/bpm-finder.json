@@ -17,7 +17,7 @@
   ],
   "sections": [
     {
-      "id": "tool",
+      "id": "tool-details",
       "title": "Find the BPM of your song",
       "body": "Choose an audio file and the tempo detection runs right here on your device. You get the BPM, a confidence flag, and half-time and double-time readings beside the main one."
     },

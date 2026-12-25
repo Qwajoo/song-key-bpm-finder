@@ -6,757 +6,608 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Song Key & BPM Finder – Free, In-Browser, No Upload",
-    "description": "Drop a song, get its key, Camelot code and BPM in seconds. The finder runs entirely in your browser — nothing is uploaded — and gives you 3 free full analyses a day.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Key & BPM Finder",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "4c97058c6422cb8a21d1da1e5b8e5db8afe1c21ddf8579940eef891eb8c65725",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:813d60714c3cac254924dc558949da0deff277db3d6683a2af2beb51fd403d59",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/bpm-finder/",
-    "contentKey": "bpm-finder",
-    "title": "Free BPM Finder – Find Any Song's Tempo Online",
-    "description": "Find any song's BPM free. Tempo detection runs in your browser: drop in an audio file and get the tempo with half-time and double-time readings. Nothing uploaded.",
-    "index": true,
-    "canonical": "/bpm-finder/",
-    "navLabel": "BPM Finder",
-    "role": "tool",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:a70d2f769303aa4e04839be881e2f299ae73180a1f638d66a2fa07662cc89ad1",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/camelot-key-finder/",
-    "contentKey": "camelot-key-finder",
-    "title": "Camelot Key Finder – Harmonic Keys for DJs | Song Key BPM Finder",
-    "description": "Find any song's Camelot code and its compatible neighbours free in your browser. Nothing uploaded. Get the key, BPM and the mixes that fit, in seconds.",
-    "index": true,
-    "canonical": "/camelot-key-finder/",
-    "navLabel": "Camelot Key Finder",
-    "role": "tool",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:166c93b5a48e64846663c8aa8d222867950edf74eb7f98b4938d024fb9208310",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/sample-key-finder/",
-    "contentKey": "sample-key-finder",
-    "title": "Sample Key Finder – Find the Key of a Sample, Free",
-    "description": "Find the key of a sample in your browser: musical key, Camelot code and BPM from your own audio file. No upload, no sign-up, works with wav and mp3.",
-    "index": true,
-    "canonical": "/sample-key-finder/",
-    "navLabel": "Sample Key Finder",
-    "role": "tool",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:4526a894c3f326b137261552a8f4d30544b8fa74ae5a042608230514970ade72",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/tap-tempo/",
-    "contentKey": "tap-tempo",
-    "title": "Tap Tempo – Find BPM by Tapping",
-    "description": "Tap along to a song and get its BPM live. A free tap tempo calculator in your browser with a running average, tap history and reset. No upload, no sign-up.",
-    "index": true,
-    "canonical": "/tap-tempo/",
-    "navLabel": "Tap Tempo",
-    "role": "tool",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:e72bd8950002f373c028a64201b352655d11f28a8269326d29918f51dd1a14bd",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/pitch-bpm-changer/",
-    "contentKey": "pitch-bpm-changer",
-    "title": "Pitch & BPM Changer – Shift Speed Online Free",
-    "description": "Change a song's speed and pitch together, free in your browser. Export the shifted audio as a WAV file. Nothing uploaded, no sign-up needed.",
-    "index": true,
-    "canonical": "/pitch-bpm-changer/",
-    "navLabel": "Pitch & BPM Changer",
-    "role": "tool",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:aac46a46e607f2818eb991173c10ff31e67d2fb7c5096fe1dc6a2313d735391f",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/batch-analyzer/",
-    "contentKey": "batch-analyzer",
-    "title": "Batch BPM & Key Analyzer – Many Files at Once, Free",
-    "description": "Analyse many audio files in one browser session. Get the key, Camelot code and BPM of each file, with nothing uploaded. Free to start.",
-    "index": true,
-    "canonical": "/batch-analyzer/",
-    "navLabel": "Batch Analyzer",
-    "role": "tool_variant",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:1b748e0b9d54aeddb30e0ac9b9a27d7ca3bd93fae2580e5720e875abc322bac9",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/camelot-wheel/",
-    "contentKey": "camelot-wheel",
-    "title": "Camelot Wheel – Interactive Harmonic Mixing Chart",
-    "description": "The Camelot wheel maps all 24 musical keys to codes from 1A to 12B. Read the chart, learn the mixing rules, and find compatible keys for your dj set.",
-    "index": true,
-    "canonical": "/camelot-wheel/",
-    "navLabel": "Camelot Wheel",
-    "role": "tool_adjacent",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/camelot-wheel/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "4bbe3c63c2512d2868ff7e65e3a641a2457c0795a30e0834cafe263b7d859df7",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:2461f588016ce8c1a38bf368bdf082a324025fea9b1e3649c79be5b4127eed2b",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/accuracy/",
-    "contentKey": "accuracy",
-    "title": "How Accurate Is Key & BPM Detection? Our Method",
-    "description": "How Song Key BPM Finder detects key, Camelot code and tempo in your browser, what the confidence flag means, and which files trip up detection.",
-    "index": true,
-    "canonical": "/accuracy/",
-    "navLabel": "Accuracy",
-    "role": "detail",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:da0525fea9657cf96e90d0a193091a97c56c8b1b32ccea453b996e8fee63d83a",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/ableton-auto-detect-bpm/",
-    "contentKey": "ableton-auto-detect-bpm",
-    "title": "Ableton Auto-Detect BPM: How It Compares – Free Check",
-    "description": "How Ableton Live estimates tempo when you drop in audio, where that guess comes from, and when a free in-browser BPM and key check saves you opening a project.",
-    "index": true,
-    "canonical": "/ableton-auto-detect-bpm/",
-    "navLabel": "Ableton BPM Detect",
-    "role": "compare",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:7f633ff3bd363642d5c2786a7b447ed02f5407fc5220ba87c8894a5ed0b7e34e",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/how-to-find-the-key-of-a-song/",
-    "contentKey": "how-to-find-the-key-of-a-song",
-    "title": "How to Find the Key of a Song (Free Tool Inside)",
-    "description": "Find the key of a song by ear, in your DAW, or with a free browser tool. Steps, worked examples, and the fastest way to get the key, Camelot code and BPM.",
-    "index": true,
-    "canonical": "/how-to-find-the-key-of-a-song/",
-    "navLabel": "Find a Song's Key",
-    "role": "guide",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:356e49677a53c19ad2e24dd6ed31063069e0ede6688232d962700f89e84f6e8e",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact Song Key BPM Finder",
-    "description": "Write to Song Key BPM Finder about a reading that looks wrong, a missing feature or a privacy request. The message form reaches the site's owner directly.",
-    "index": true,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:4adbd51ac703942e1f5e1dae0a6465047a8a0d67e06ab106062fe432614e0aab",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy Policy – Song Key BPM Finder",
-    "description": "How Song Key BPM Finder handles your data: audio files are analysed in your browser and never uploaded; the site stores only contact-form messages.",
-    "index": true,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:3ef2683d676750c68b64e702c89dc282deeffe7cf663a7a92afa6e1a92ac6363",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Service – Song Key BPM Finder",
-    "description": "The terms for using Song Key BPM Finder: free in-browser tools, credit packs for deeper analysis, fair use and the limits of our liability.",
-    "index": true,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:2af0f6a5f3bd18aa971ebbf46fe0538c9587ffbb8f412234e5033e94be2a153a",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookie Policy – Song Key BPM Finder",
-    "description": "What Song Key BPM Finder stores on your device, which cookies appear during checkout, and how to control cookies in your browser.",
-    "index": true,
-    "canonical": "/cookies/",
-    "navLabel": "Cookies",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:c9144d174475c77f77aadf34142d26c78eda063f49d416f76e2e092876d20f78",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/refund/",
-    "contentKey": "refund",
-    "title": "Refund & Cancellation Policy – Song Key BPM Finder",
-    "description": "Credit packs are one-time purchases that never expire. Refunds within 14 days of purchase, requested through the contact form — here is exactly how it works.",
-    "index": true,
-    "canonical": "/refund/",
-    "navLabel": "Refunds",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:5a6ae2452aea362b727f1b84325e0051208909c90db2c0890096b8accaa5f508",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "Pricing – Credit Packs for Deeper Analysis | Song Key BPM Finder",
-    "description": "Every key, Camelot and BPM tool on Song Key BPM Finder is free with no sign-up. One-time credit packs for deeper analysis are in preparation.",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "Pricing",
-    "role": "pricing",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "2acb5f13c4d1fc3eb4554ec529add4ffec9ba1b6901cde30135f730431404621",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:7af81e2bad3ed00ab8be6db818cc25cf1e7fa232247569a0ead8d428d1c6d9da",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Song Key & BPM Finder – Free, In-Browser, No Upload",
+      "description": "Drop a song, get its key, Camelot code and BPM in seconds. The finder runs entirely in your browser — nothing is uploaded — and gives you 3 free full analyses a day.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Key & BPM Finder",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "4c97058c6422cb8a21d1da1e5b8e5db8afe1c21ddf8579940eef891eb8c65725",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:813d60714c3cac254924dc558949da0deff277db3d6683a2af2beb51fd403d59",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/bpm-finder/",
+      "contentKey": "bpm-finder",
+      "title": "Free BPM Finder – Find Any Song's Tempo Online",
+      "description": "Find any song's BPM free. Tempo detection runs in your browser: drop in an audio file and get the tempo with half-time and double-time readings. Nothing uploaded.",
+      "index": true,
+      "canonical": "/bpm-finder/",
+      "navLabel": "BPM Finder",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:a70d2f769303aa4e04839be881e2f299ae73180a1f638d66a2fa07662cc89ad1",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/camelot-key-finder/",
+      "contentKey": "camelot-key-finder",
+      "title": "Camelot Key Finder – Harmonic Keys for DJs | Song Key BPM Finder",
+      "description": "Find any song's Camelot code and its compatible neighbours free in your browser. Nothing uploaded. Get the key, BPM and the mixes that fit, in seconds.",
+      "index": true,
+      "canonical": "/camelot-key-finder/",
+      "navLabel": "Camelot Key Finder",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:166c93b5a48e64846663c8aa8d222867950edf74eb7f98b4938d024fb9208310",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/sample-key-finder/",
+      "contentKey": "sample-key-finder",
+      "title": "Sample Key Finder – Find the Key of a Sample, Free",
+      "description": "Find the key of a sample in your browser: musical key, Camelot code and BPM from your own audio file. No upload, no sign-up, works with wav and mp3.",
+      "index": true,
+      "canonical": "/sample-key-finder/",
+      "navLabel": "Sample Key Finder",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:4526a894c3f326b137261552a8f4d30544b8fa74ae5a042608230514970ade72",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/tap-tempo/",
+      "contentKey": "tap-tempo",
+      "title": "Tap Tempo – Find BPM by Tapping",
+      "description": "Tap along to a song and get its BPM live. A free tap tempo calculator in your browser with a running average, tap history and reset. No upload, no sign-up.",
+      "index": true,
+      "canonical": "/tap-tempo/",
+      "navLabel": "Tap Tempo",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:e72bd8950002f373c028a64201b352655d11f28a8269326d29918f51dd1a14bd",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/pitch-bpm-changer/",
+      "contentKey": "pitch-bpm-changer",
+      "title": "Pitch & BPM Changer – Shift Speed Online Free",
+      "description": "Change a song's speed and pitch together, free in your browser. Export the shifted audio as a WAV file. Nothing uploaded, no sign-up needed.",
+      "index": true,
+      "canonical": "/pitch-bpm-changer/",
+      "navLabel": "Pitch & BPM Changer",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:aac46a46e607f2818eb991173c10ff31e67d2fb7c5096fe1dc6a2313d735391f",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/batch-analyzer/",
+      "contentKey": "batch-analyzer",
+      "title": "Batch BPM & Key Analyzer – Many Files at Once, Free",
+      "description": "Analyse many audio files in one browser session. Get the key, Camelot code and BPM of each file, with nothing uploaded. Free to start.",
+      "index": true,
+      "canonical": "/batch-analyzer/",
+      "navLabel": "Batch Analyzer",
+      "role": "tool_variant",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:1b748e0b9d54aeddb30e0ac9b9a27d7ca3bd93fae2580e5720e875abc322bac9",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/camelot-wheel/",
+      "contentKey": "camelot-wheel",
+      "title": "Camelot Wheel – Interactive Harmonic Mixing Chart",
+      "description": "The Camelot wheel maps all 24 musical keys to codes from 1A to 12B. Read the chart, learn the mixing rules, and find compatible keys for your dj set.",
+      "index": true,
+      "canonical": "/camelot-wheel/",
+      "navLabel": "Camelot Wheel",
+      "role": "tool_adjacent",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/camelot-wheel/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "4bbe3c63c2512d2868ff7e65e3a641a2457c0795a30e0834cafe263b7d859df7",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:2461f588016ce8c1a38bf368bdf082a324025fea9b1e3649c79be5b4127eed2b",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/accuracy/",
+      "contentKey": "accuracy",
+      "title": "How Accurate Is Key & BPM Detection? Our Method",
+      "description": "How Song Key BPM Finder detects key, Camelot code and tempo in your browser, what the confidence flag means, and which files trip up detection.",
+      "index": true,
+      "canonical": "/accuracy/",
+      "navLabel": "Accuracy",
+      "role": "detail",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:da0525fea9657cf96e90d0a193091a97c56c8b1b32ccea453b996e8fee63d83a",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/ableton-auto-detect-bpm/",
+      "contentKey": "ableton-auto-detect-bpm",
+      "title": "Ableton Auto-Detect BPM: How It Compares – Free Check",
+      "description": "How Ableton Live estimates tempo when you drop in audio, where that guess comes from, and when a free in-browser BPM and key check saves you opening a project.",
+      "index": true,
+      "canonical": "/ableton-auto-detect-bpm/",
+      "navLabel": "Ableton BPM Detect",
+      "role": "compare",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:7f633ff3bd363642d5c2786a7b447ed02f5407fc5220ba87c8894a5ed0b7e34e",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/how-to-find-the-key-of-a-song/",
+      "contentKey": "how-to-find-the-key-of-a-song",
+      "title": "How to Find the Key of a Song (Free Tool Inside)",
+      "description": "Find the key of a song by ear, in your DAW, or with a free browser tool. Steps, worked examples, and the fastest way to get the key, Camelot code and BPM.",
+      "index": true,
+      "canonical": "/how-to-find-the-key-of-a-song/",
+      "navLabel": "Find a Song's Key",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:356e49677a53c19ad2e24dd6ed31063069e0ede6688232d962700f89e84f6e8e",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Song Key BPM Finder",
+      "description": "Write to Song Key BPM Finder about a reading that looks wrong, a missing feature or a privacy request. The message form reaches the site's owner directly.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:4adbd51ac703942e1f5e1dae0a6465047a8a0d67e06ab106062fe432614e0aab",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy – Song Key BPM Finder",
+      "description": "How Song Key BPM Finder handles your data: audio files are analysed in your browser and never uploaded; the site stores only contact-form messages.",
+      "index": true,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:3ef2683d676750c68b64e702c89dc282deeffe7cf663a7a92afa6e1a92ac6363",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Service – Song Key BPM Finder",
+      "description": "The terms for using Song Key BPM Finder: free in-browser tools, credit packs for deeper analysis, fair use and the limits of our liability.",
+      "index": true,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:2af0f6a5f3bd18aa971ebbf46fe0538c9587ffbb8f412234e5033e94be2a153a",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Policy – Song Key BPM Finder",
+      "description": "What Song Key BPM Finder stores on your device, which cookies appear during checkout, and how to control cookies in your browser.",
+      "index": true,
+      "canonical": "/cookies/",
+      "navLabel": "Cookies",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:c9144d174475c77f77aadf34142d26c78eda063f49d416f76e2e092876d20f78",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Refund & Cancellation Policy – Song Key BPM Finder",
+      "description": "Credit packs are one-time purchases that never expire. Refunds within 14 days of purchase, requested through the contact form — here is exactly how it works.",
+      "index": true,
+      "canonical": "/refund/",
+      "navLabel": "Refunds",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:5a6ae2452aea362b727f1b84325e0051208909c90db2c0890096b8accaa5f508",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Pricing – Credit Packs for Deeper Analysis | Song Key BPM Finder",
+      "description": "Every key, Camelot and BPM tool on Song Key BPM Finder is free with no sign-up. One-time credit packs for deeper analysis are in preparation.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "2acb5f13c4d1fc3eb4554ec529add4ffec9ba1b6901cde30135f730431404621",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:7af81e2bad3ed00ab8be6db818cc25cf1e7fa232247569a0ead8d428d1c6d9da",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    }
+  ],
   "nav": [
-  {
-    "label": "Key & BPM Finder",
-    "href": "/"
-  },
-  {
-    "label": "Pricing",
-    "href": "/pricing/"
-  }
-],
+    {
+      "label": "Key & BPM Finder",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
   "navGroups": [
-  {
-    "label": "Guides",
-    "items": [
-      {
-        "label": "Tap Tempo",
-        "href": "/tap-tempo/"
-      },
-      {
-        "label": "Pitch & BPM",
-        "href": "/pitch-bpm-changer/"
-      }
-    ]
-  }
-],
+    {
+      "label": "Guides",
+      "items": [
+        {
+          "label": "Tap Tempo",
+          "href": "/tap-tempo/"
+        },
+        {
+          "label": "Pitch & BPM",
+          "href": "/pitch-bpm-changer/"
+        }
+      ]
+    }
+  ],
   "navMore": [],
   "design": {
-  "background": "#0f2e2a",
-  "surface": "#f7f4ec",
-  "text": "#1b2422",
-  "accent": "#efa53c",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "one instrument card centred on a dim ground, sections below",
-  "navigationModel": "header carries the brand left and three task links (Tap Temp",
-  "heroComposition": "tool stage: one compact headline line, then the analyzer car",
-  "radiusFamily": "one family: 14px on the card and panels, 8px on inner contro",
-  "buttonGeometry": "flat solid rectangles, slightly rounded; one amber fill for",
-  "surfaceTreatment": "warm-white panels sit flat on the pine ground with no restin",
-  "backgroundTexture": "none — the ground is a flat deep pine, like a dimmed studio",
-  "dataDisplay": "answers as big labelled figures with amber top-rule lamps an",
-  "iconLanguage": "sparse single-weight line marks in ink; the only filled shap",
-  "sectionSequence": [
-    "tool",
-    "how-it-works-with-a-worked-example-beside-it",
-    "honest-limits",
-    "closing-action-in-the-tool-s-verb"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "the beat dot pulses at the detected tempo and stills under r",
-    "result figures enter with a short opacity/translate rise whe",
-    "progress bar fills with the named stage ticking"
-  ],
-  "typeScale": 1.4,
-  "headingWeight": 600,
-  "headingCase": "none",
-  "contentMeasure": 72,
-  "maxWidth": 1160,
-  "colors": {
     "background": "#0f2e2a",
     "surface": "#f7f4ec",
     "text": "#1b2422",
     "accent": "#efa53c",
-    "secondary": "#4fbfa9",
-    "gradient": {
-      "angle": 195,
-      "from": "#2a3c2c",
-      "to": "#52522f"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "one instrument card centred on a dim ground, sections below",
+    "navigationModel": "header carries the brand left and three task links (Tap Temp",
+    "heroComposition": "tool stage: one compact headline line, then the analyzer car",
+    "radiusFamily": "one family: 14px on the card and panels, 8px on inner contro",
+    "buttonGeometry": "flat solid rectangles, slightly rounded; one amber fill for",
+    "surfaceTreatment": "warm-white panels sit flat on the pine ground with no restin",
+    "backgroundTexture": "none — the ground is a flat deep pine, like a dimmed studio",
+    "dataDisplay": "answers as big labelled figures with amber top-rule lamps an",
+    "iconLanguage": "sparse single-weight line marks in ink; the only filled shap",
+    "sectionSequence": [
+      "tool",
+      "how-it-works-with-a-worked-example-beside-it",
+      "honest-limits",
+      "closing-action-in-the-tool-s-verb"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "the beat dot pulses at the detected tempo and stills under r",
+      "result figures enter with a short opacity/translate rise whe",
+      "progress bar fills with the named stage ticking"
+    ],
+    "typeScale": 1.4,
+    "headingWeight": 600,
+    "headingCase": "none",
+    "contentMeasure": 72,
+    "maxWidth": 1160,
+    "colors": {
+      "background": "#0f2e2a",
+      "surface": "#f7f4ec",
+      "text": "#1b2422",
+      "accent": "#efa53c",
+      "secondary": "#4fbfa9",
+      "gradient": {
+        "angle": 195,
+        "from": "#2a3c2c",
+        "to": "#52522f"
+      },
+      "font": "'Inter',system-ui,sans-serif",
+      "headingFont": "'Gabarito',system-ui,sans-serif"
     },
-    "font": "'Inter',system-ui,sans-serif",
-    "headingFont": "'Gabarito',system-ui,sans-serif"
-  },
-  "variantDefaults": {
-    "hero": "tool stage: one compact headline line, then the tool card; n",
-    "cards": "quiet warm-white surfaces on the pine ground, no icon tops",
-    "faq": "quiet collapsed rows, one style site-wide",
-    "tool": "one warm-white card: drop zone, one primary action, result r",
-    "primaryButton": "solid amber #EFA53C, ink #2A1B02 700 text, 8px corners, 48px",
-    "primaryButtonNotReady": "same amber at lowered contrast (saturate .35, brightened), a",
-    "secondaryButton": "transparent fill, 1.5px ink edge, ink 600 text, 8px corners,",
-    "quietLink": "underlined ink text link with 4px underline offset, 24px-plu",
-    "input": "warm-white field, 1.5px #C9C2B2 edge (3:1 on the surface), 8",
-    "select": "same family as input with appearance:none and a drawn ink ca",
-    "slider": "ink track, amber thumb, the live value printed beside it as",
-    "uploadArea": "2px dashed amber-family edge on the warm-white card face, a"
-  },
-  "aestheticDirection": "studio meter",
-  "customDialect": {
-    "space": {
-      "related": 0.9,
-      "group": 1.1,
-      "section": 1.3
+    "variantDefaults": {
+      "hero": "tool stage: one compact headline line, then the tool card; n",
+      "cards": "quiet warm-white surfaces on the pine ground, no icon tops",
+      "faq": "quiet collapsed rows, one style site-wide",
+      "tool": "one warm-white card: drop zone, one primary action, result r",
+      "primaryButton": "solid amber #EFA53C, ink #2A1B02 700 text, 8px corners, 48px",
+      "primaryButtonNotReady": "same amber at lowered contrast (saturate .35, brightened), a",
+      "secondaryButton": "transparent fill, 1.5px ink edge, ink 600 text, 8px corners,",
+      "quietLink": "underlined ink text link with 4px underline offset, 24px-plu",
+      "input": "warm-white field, 1.5px #C9C2B2 edge (3:1 on the surface), 8",
+      "select": "same family as input with appearance:none and a drawn ink ca",
+      "slider": "ink track, amber thumb, the live value printed beside it as",
+      "uploadArea": "2px dashed amber-family edge on the warm-white card face, a"
     },
-    "headingTracking": "-0.01em",
-    "displayFloorBoost": 1.15,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.9,
-      "distance": 1,
-      "ease": "cubic-bezier(0.2,0,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Hears the whole track.",
-    "lede": "Key, Camelot code and BPM from your whole file — analysed in your browser, nothing uploaded, free."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "studio meter",
+    "customDialect": {
+      "space": {
+        "related": 0.9,
+        "group": 1.1,
+        "section": 1.3
       },
-      {
-        "type": "tool",
-        "emphasis": "lead",
-        "capability": "key-bpm-analyzer"
-      },
-      {
-        "type": "hero",
-        "variant": "tool stage: one compact headline line, then the full-width a",
-        "source": "tool"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 8,
-            "children": [
-              {
-                "type": "steps",
-                "variant": "three numbered plain steps at text size, the file's own read",
-                "source": "how-it-works"
-              }
-            ]
-          },
-          {
-            "type": "aside",
-            "span": 4,
-            "sticky": true,
-            "children": [
-              {
-                "type": "dataGrid",
-                "variant": "example result card: one real reading with key, Camelot, BPM",
-                "source": "examples"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "group",
-        "children": [
-          {
-            "type": "prose",
-            "variant": "short honest limits list on the content column",
-            "source": "limitations"
-          }
-        ]
-      },
-      {
-        "type": "actions",
-        "variant": "closing: one filled amber button saying the tool's own verb,",
-        "source": "try-it"
-      },
-      {
-        "type": "footer"
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1.15,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.9,
+        "distance": 1,
+        "ease": "cubic-bezier(0.2,0,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/camelot-wheel/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "one compact title line, then the ring drawn in code",
-          "source": "origin"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "dataGrid",
-                  "variant": "the 24 codes as a table grouped by outer ring, codes and key",
-                  "source": "full-chart"
-                }
-              ]
-            },
-            {
-              "type": "aside",
-              "span": 5,
-              "sticky": true,
-              "children": [
-                {
-                  "type": "media",
-                  "variant": "the ring figure, quiet in the side column",
-                  "source": "origin"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "group",
-          "children": [
-            {
-              "type": "prose",
-              "source": "mixing-rules"
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "tool",
-                  "variant": "a code lookup card: one select of the 24 codes and keys, one",
-                  "capability": "camelot-neighbours"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "how to jump from a code to the track that carries it",
-                  "source": "from-code-to-track"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Hears the whole track.",
+      "lede": "Key, Camelot code and BPM from your whole file — analysed in your browser, nothing uploaded, free."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -822,1202 +673,1379 @@
       ]
     }
   },
-  "/pricing/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "tool stage: one compact headline line, then the full-width a",
-          "source": "tool"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "steps",
-                  "variant": "three numbered plain steps at text size, the file's own read",
-                  "source": "how-it-works"
-                }
-              ]
-            },
-            {
-              "type": "aside",
-              "span": 4,
-              "sticky": true,
-              "children": [
-                {
-                  "type": "dataGrid",
-                  "variant": "example result card: one real reading with key, Camelot, BPM",
-                  "source": "examples"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "group",
-          "children": [
-            {
-              "type": "prose",
-              "variant": "short honest limits list on the content column",
-              "source": "limitations"
-            }
-          ]
-        },
-        {
-          "type": "actions",
-          "variant": "closing: one filled amber button saying the tool's own verb,",
-          "source": "try-it"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  }
-},
-  "capabilities": [
-  {
-    "id": "camelot-neighbours",
-    "title": "Camelot neighbour lookup",
-    "summary": "Enter a Camelot code (or musical key) and get its code, its relative key and the three compatible neighbour codes for mixing",
-    "operation": "dataset-query",
-    "params": {
-      "source": "tempo-guide",
-      "pageSize": 25
-    },
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Runs entirely in this browser; nothing is sent.",
-    "inputs": [],
-    "outputs": [
-      {
-        "kind": "table",
-        "label": "Compatible keys"
-      }
-    ],
-    "states": {
-      "idle": "choose your key or code",
-      "working": "Working…",
-      "success": "the code with its neighbours beside it",
-      "error": "pick a code from the list",
-      "empty": "No result yet"
-    },
-    "validation": [
-      {
-        "id": "code-required",
-        "rule": "code must be one of the 24 codes or keys",
-        "message": "Pick a key or Camelot code from the list"
-      }
-    ],
-    "limits": {
-      "maxInputBytes": 1024,
-      "notes": "static wheel data, no audio involved"
-    },
-    "telemetry": [
-      "camelot-neighbours-run"
-    ]
-  }
-],
-  "toolSpecs": [
-  {
-    "id": "key-bpm-analyzer",
-    "title": "Key & BPM Analyzer",
-    "jtbd": "Detect the musical key, Camelot code and BPM of a visitor-chosen audio file entirely in the visitor's browser, showing half-time and double-time BPM readings and a confidence flag, with playable detected-key chord playback and click-on-beat",
-    "inputs": [
-      {
-        "id": "f0",
-        "kind": "file",
-        "label": "Audio file",
-        "required": true
-      }
-    ],
-    "output": {
-      "label": "Reading with key, Camelot code, BPM and confidence"
-    },
-    "acceptance": [
-      {
-        "id": "basic",
-        "given": {},
-        "expect": [
+  "routeCompositions": {
+    "/camelot-wheel/": {
+      "root": {
+        "type": "shell",
+        "children": [
           {
-            "kind": "non-empty"
+            "type": "nav"
           },
           {
-            "kind": "contains",
-            "value": "BPM"
-          }
-        ],
-        "files": {
-          "f0": {
-            "name": "shipsite-test-music.wav",
-            "mimeType": "audio/wav",
-            "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
-          }
-        }
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Runs entirely in this browser. Nothing is uploaded."
-  },
-  {
-    "id": "tap-tempo",
-    "title": "Tap Tempo",
-    "jtbd": "Compute a live BPM average from visitor screen taps on the tap-tempo page entirely in the browser, with reset and tap-history display.",
-    "inputs": [
-      {
-        "id": "tap",
-        "kind": "text",
-        "label": "Tap pad"
-      }
-    ],
-    "output": {
-      "label": "Live BPM average with tap history"
-    },
-    "acceptance": [
-      {
-        "id": "basic",
-        "given": {
-          "tap": "sample text"
-        },
-        "expect": [
+            "type": "hero",
+            "variant": "one compact title line, then the ring drawn in code",
+            "source": "origin"
+          },
           {
-            "kind": "non-empty"
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "dataGrid",
+                    "variant": "the 24 codes as a table grouped by outer ring, codes and key",
+                    "source": "full-chart"
+                  }
+                ]
+              },
+              {
+                "type": "aside",
+                "span": 5,
+                "sticky": true,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "the ring figure, quiet in the side column",
+                    "source": "origin"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "prose",
+                "source": "mixing-rules"
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "tool",
+                    "variant": "a code lookup card: one select of the 24 codes and keys, one",
+                    "capability": "camelot-neighbours"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "how to jump from a code to the track that carries it",
+                    "source": "from-code-to-track"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
           }
         ]
       }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Taps stay in memory for the session only."
-  },
-  {
-    "id": "batch-analyzer",
-    "title": "Batch Analyzer",
-    "jtbd": "Analyse multiple visitor-chosen audio files in one browser session on the batch analyzer page, showing key, Camelot code and BPM per file with no upload.",
-    "inputs": [
-      {
-        "id": "f2",
-        "kind": "file",
-        "label": "Audio files",
-        "required": true
-      }
-    ],
-    "output": {
-      "label": "Per-file results table with CSV export"
     },
-    "acceptance": [
-      {
-        "id": "basic",
-        "given": {},
-        "expect": [
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
           {
-            "kind": "non-empty"
+            "type": "nav"
+          },
+          {
+            "type": "tool",
+            "emphasis": "lead",
+            "capability": "key-bpm-analyzer"
+          },
+          {
+            "type": "hero",
+            "variant": "tool stage: one compact headline line, then the full-width a",
+            "source": "tool"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "three numbered plain steps at text size, the file's own read",
+                    "source": "how-it-works"
+                  }
+                ]
+              },
+              {
+                "type": "aside",
+                "span": 4,
+                "sticky": true,
+                "children": [
+                  {
+                    "type": "dataGrid",
+                    "variant": "example result card: one real reading with key, Camelot, BPM",
+                    "source": "examples"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "prose",
+                "variant": "short honest limits list on the content column",
+                "source": "limitations"
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "variant": "closing: one filled amber button saying the tool's own verb,",
+            "source": "try-it"
+          },
+          {
+            "type": "footer"
           }
-        ],
-        "files": {
-          "f2": {
-            "name": "shipsite-test-music.wav",
-            "mimeType": "audio/wav",
-            "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
-          }
-        }
+        ]
       }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Each file is decoded and analysed locally."
+    },
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "tool stage: one compact headline line, then the full-width a",
+            "source": "tool"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "three numbered plain steps at text size, the file's own read",
+                    "source": "how-it-works"
+                  }
+                ]
+              },
+              {
+                "type": "aside",
+                "span": 4,
+                "sticky": true,
+                "children": [
+                  {
+                    "type": "dataGrid",
+                    "variant": "example result card: one real reading with key, Camelot, BPM",
+                    "source": "examples"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "prose",
+                "variant": "short honest limits list on the content column",
+                "source": "limitations"
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "variant": "closing: one filled amber button saying the tool's own verb,",
+            "source": "try-it"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
   },
-  {
-    "id": "speed-pitch-changer",
-    "title": "Pitch & BPM Changer",
-    "jtbd": "Change a visitor-chosen audio file's playback speed and pitch together in the visitor's browser and export the changed audio as a downloadable WAV file with no upload.",
-    "inputs": [
-      {
-        "id": "f3",
-        "kind": "file",
-        "label": "Audio file",
-        "required": true
+  "capabilities": [
+    {
+      "id": "camelot-neighbours",
+      "title": "Camelot neighbour lookup",
+      "summary": "Enter a Camelot code (or musical key) and get its code, its relative key and the three compatible neighbour codes for mixing",
+      "operation": "dataset-query",
+      "params": {
+        "source": "tempo-guide",
+        "pageSize": 25
       },
-      {
-        "id": "rate",
-        "kind": "number",
-        "label": "Speed"
-      }
-    ],
-    "output": {
-      "label": "Shifted audio with WAV export"
-    },
-    "acceptance": [
-      {
-        "id": "basic",
-        "given": {
-          "rate": "42"
-        },
-        "expect": [
-          {
-            "kind": "non-empty"
-          }
-        ],
-        "files": {
-          "f3": {
-            "name": "shipsite-test-music.wav",
-            "mimeType": "audio/wav",
-            "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Runs entirely in this browser; nothing is sent.",
+      "inputs": [],
+      "outputs": [
+        {
+          "kind": "table",
+          "label": "Compatible keys"
+        }
+      ],
+      "states": {
+        "idle": "choose your key or code",
+        "working": "Working…",
+        "success": "the code with its neighbours beside it",
+        "error": "pick a code from the list",
+        "empty": "No result yet"
+      },
+      "validation": [
+        {
+          "id": "code-required",
+          "rule": "code must be one of the 24 codes or keys",
+          "message": "Pick a key or Camelot code from the list"
+        }
+      ],
+      "limits": {
+        "maxInputBytes": 1024,
+        "notes": "static wheel data, no audio involved"
+      },
+      "telemetry": [
+        "camelot-neighbours-run"
+      ]
+    }
+  ],
+  "toolSpecs": [
+    {
+      "id": "key-bpm-analyzer",
+      "title": "Key & BPM Analyzer",
+      "jtbd": "Detect the musical key, Camelot code and BPM of a visitor-chosen audio file entirely in the visitor's browser, showing half-time and double-time BPM readings and a confidence flag, with playable detected-key chord playback and click-on-beat",
+      "inputs": [
+        {
+          "id": "f0",
+          "kind": "file",
+          "label": "Audio file",
+          "required": true
+        }
+      ],
+      "output": {
+        "label": "Reading with key, Camelot code, BPM and confidence"
+      },
+      "acceptance": [
+        {
+          "id": "basic",
+          "given": {},
+          "expect": [
+            {
+              "kind": "non-empty"
+            },
+            {
+              "kind": "contains",
+              "value": "BPM"
+            }
+          ],
+          "files": {
+            "f0": {
+              "name": "shipsite-test-music.wav",
+              "mimeType": "audio/wav",
+              "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
+            }
           }
         }
-      }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Runs entirely in this browser. Nothing is uploaded."
+    },
+    {
+      "id": "tap-tempo",
+      "title": "Tap Tempo",
+      "jtbd": "Compute a live BPM average from visitor screen taps on the tap-tempo page entirely in the browser, with reset and tap-history display.",
+      "inputs": [
+        {
+          "id": "tap",
+          "kind": "text",
+          "label": "Tap pad"
+        }
+      ],
+      "output": {
+        "label": "Live BPM average with tap history"
+      },
+      "acceptance": [
+        {
+          "id": "basic",
+          "given": {
+            "tap": "sample text"
+          },
+          "expect": [
+            {
+              "kind": "non-empty"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Taps stay in memory for the session only."
+    },
+    {
+      "id": "batch-analyzer",
+      "title": "Batch Analyzer",
+      "jtbd": "Analyse multiple visitor-chosen audio files in one browser session on the batch analyzer page, showing key, Camelot code and BPM per file with no upload.",
+      "inputs": [
+        {
+          "id": "f2",
+          "kind": "file",
+          "label": "Audio files",
+          "required": true
+        }
+      ],
+      "output": {
+        "label": "Per-file results table with CSV export"
+      },
+      "acceptance": [
+        {
+          "id": "basic",
+          "given": {},
+          "expect": [
+            {
+              "kind": "non-empty"
+            }
+          ],
+          "files": {
+            "f2": {
+              "name": "shipsite-test-music.wav",
+              "mimeType": "audio/wav",
+              "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
+            }
+          }
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Each file is decoded and analysed locally."
+    },
+    {
+      "id": "speed-pitch-changer",
+      "title": "Pitch & BPM Changer",
+      "jtbd": "Change a visitor-chosen audio file's playback speed and pitch together in the visitor's browser and export the changed audio as a downloadable WAV file with no upload.",
+      "inputs": [
+        {
+          "id": "f3",
+          "kind": "file",
+          "label": "Audio file",
+          "required": true
+        },
+        {
+          "id": "rate",
+          "kind": "number",
+          "label": "Speed"
+        }
+      ],
+      "output": {
+        "label": "Shifted audio with WAV export"
+      },
+      "acceptance": [
+        {
+          "id": "basic",
+          "given": {
+            "rate": "42"
+          },
+          "expect": [
+            {
+              "kind": "non-empty"
+            }
+          ],
+          "files": {
+            "f3": {
+              "name": "shipsite-test-music.wav",
+              "mimeType": "audio/wav",
+              "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
+            }
+          }
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The WAV is assembled locally from the chosen file."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [
+      "file-transform"
     ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "The WAV is assembled locally from the chosen file."
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["file-transform"],"toolPromises":["Detect the musical key, Camelot code and BPM of a visitor-chosen audio file entirely in the visitor's browser, showing half-time and double-time BPM readings and a confidence flag, with playable detected-key chord playback and click-on-beat","Compute a live BPM average from visitor screen taps on the tap-tempo page entirely in the browser, with reset and tap-history display.","Analyse multiple visitor-chosen audio files in one browser session on the batch analyzer page, showing key, Camelot code and BPM per file with no upload.","Change a visitor-chosen audio file's playback speed and pitch together in the visitor's browser and export the changed audio as a downloadable WAV file with no upload."],"requiresAuth":false,"requiresBilling":false},
+    "toolPromises": [
+      "Detect the musical key, Camelot code and BPM of a visitor-chosen audio file entirely in the visitor's browser, showing half-time and double-time BPM readings and a confidence flag, with playable detected-key chord playback and click-on-beat",
+      "Compute a live BPM average from visitor screen taps on the tap-tempo page entirely in the browser, with reset and tap-history display.",
+      "Analyse multiple visitor-chosen audio files in one browser session on the batch analyzer page, showing key, Camelot code and BPM per file with no upload.",
+      "Change a visitor-chosen audio file's playback speed and pitch together in the visitor's browser and export the changed audio as a downloadable WAV file with no upload."
+    ],
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "599aebf5cd14368be0c801b7e6662fe9e0eaafb2cdd07a13e389fc3aab2274ce",
   "assetPlan": [
-  {
-    "path": "/images/entities/hip-hop-trap.svg",
-    "subject": "Hip-hop / trap",
-    "purpose": "",
-    "alt": "Hip-hop / trap",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Hip-hop / trap",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/house-techno.svg",
-    "subject": "House / techno",
-    "purpose": "",
-    "alt": "House / techno",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "House / techno",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/drum-bass-jungle.svg",
-    "subject": "Drum & bass / jungle",
-    "purpose": "",
-    "alt": "Drum & bass / jungle",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Drum & bass / jungle",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/pop-rock.svg",
-    "subject": "Pop / rock",
-    "purpose": "",
-    "alt": "Pop / rock",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Pop / rock",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/breakbeats.svg",
-    "subject": "Breakbeats",
-    "purpose": "",
-    "alt": "Breakbeats",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Breakbeats",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/camelot-read-key.svg",
-    "subject": "Musical key",
-    "purpose": "",
-    "alt": "Musical key",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "camelot-read-key",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/camelot-read-code.svg",
-    "subject": "Camelot code",
-    "purpose": "",
-    "alt": "Camelot code",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "camelot-read-code",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/camelot-read-bpm.svg",
-    "subject": "BPM",
-    "purpose": "",
-    "alt": "BPM",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "camelot-read-bpm",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/camelot-move-same.svg",
-    "subject": "Stay on the code",
-    "purpose": "",
-    "alt": "Stay on the code",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "camelot-move-same",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/camelot-move-ab.svg",
-    "subject": "Swap A and B",
-    "purpose": "",
-    "alt": "Swap A and B",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "camelot-move-ab",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/camelot-move-step.svg",
-    "subject": "Step one number",
-    "purpose": "",
-    "alt": "Step one number",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "camelot-move-step",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/camelot-move-jump.svg",
-    "subject": "Jump two numbers",
-    "purpose": "",
-    "alt": "Jump two numbers",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "camelot-move-jump",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/batch-key.svg",
-    "subject": "Musical key",
-    "purpose": "",
-    "alt": "Musical key",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "batch-key",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/batch-camelot.svg",
-    "subject": "Camelot code",
-    "purpose": "",
-    "alt": "Camelot code",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "batch-camelot",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/batch-bpm.svg",
-    "subject": "BPM",
-    "purpose": "",
-    "alt": "BPM",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "batch-bpm",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/digmyloop-free.svg",
-    "subject": "DigMyLoop",
-    "purpose": "",
-    "alt": "DigMyLoop",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "digmyloop-free",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/skbf-batch.svg",
-    "subject": "Song Key BPM Finder batch analyzer",
-    "purpose": "",
-    "alt": "Song Key BPM Finder batch analyzer",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "skbf-batch",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/camelot-1.svg",
-    "subject": "1B / 1A",
-    "purpose": "",
-    "alt": "1B / 1A",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "camelot-1",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/camelot-2.svg",
-    "subject": "2B / 2A",
-    "purpose": "",
-    "alt": "2B / 2A",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "camelot-2",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/camelot-3.svg",
-    "subject": "3B / 3A",
-    "purpose": "",
-    "alt": "3B / 3A",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "camelot-3",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/camelot-4.svg",
-    "subject": "4B / 4A",
-    "purpose": "",
-    "alt": "4B / 4A",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "camelot-4",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/camelot-5.svg",
-    "subject": "5B / 5A",
-    "purpose": "",
-    "alt": "5B / 5A",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "camelot-5",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/camelot-6.svg",
-    "subject": "6B / 6A",
-    "purpose": "",
-    "alt": "6B / 6A",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "camelot-6",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/camelot-7.svg",
-    "subject": "7B / 7A",
-    "purpose": "",
-    "alt": "7B / 7A",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "camelot-7",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/camelot-8.svg",
-    "subject": "8B / 8A",
-    "purpose": "",
-    "alt": "8B / 8A",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "camelot-8",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/camelot-9.svg",
-    "subject": "9B / 9A",
-    "purpose": "",
-    "alt": "9B / 9A",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "camelot-9",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/camelot-10.svg",
-    "subject": "10B / 10A",
-    "purpose": "",
-    "alt": "10B / 10A",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "camelot-10",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/camelot-11.svg",
-    "subject": "11B / 11A",
-    "purpose": "",
-    "alt": "11B / 11A",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "camelot-11",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/camelot-12.svg",
-    "subject": "12B / 12A",
-    "purpose": "",
-    "alt": "12B / 12A",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "camelot-12",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/acc-live-drums.svg",
-    "subject": "Live drums played slightly off the grid",
-    "purpose": "",
-    "alt": "Live drums played slightly off the grid",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "acc-live-drums",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/acc-halftime.svg",
-    "subject": "Half-time trap or hip-hop beats",
-    "purpose": "",
-    "alt": "Half-time trap or hip-hop beats",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "acc-halftime",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/acc-keychange.svg",
-    "subject": "Key changes mid-song",
-    "purpose": "",
-    "alt": "Key changes mid-song",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "acc-keychange",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/acc-effects.svg",
-    "subject": "Heavy distortion or dense effects",
-    "purpose": "",
-    "alt": "Heavy distortion or dense effects",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "acc-effects",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/abl-runs.svg",
-    "subject": "Where it runs",
-    "purpose": "",
-    "alt": "Where it runs",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "abl-runs",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/abl-output.svg",
-    "subject": "What you get",
-    "purpose": "",
-    "alt": "What you get",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "abl-output",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/abl-key.svg",
-    "subject": "Key and Camelot code",
-    "purpose": "",
-    "alt": "Key and Camelot code",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "abl-key",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/abl-speed.svg",
-    "subject": "Speed to an answer",
-    "purpose": "",
-    "alt": "Speed to an answer",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "abl-speed",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/by-ear.svg",
-    "subject": "By ear",
-    "purpose": "",
-    "alt": "By ear",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "By ear",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/daw-piano-roll.svg",
-    "subject": "DAW piano roll",
-    "purpose": "",
-    "alt": "DAW piano roll",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "DAW piano roll",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/song-key-bpm-finder.svg",
-    "subject": "Song Key BPM Finder",
-    "purpose": "",
-    "alt": "Song Key BPM Finder",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Song Key BPM Finder",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/competitor-digmyloop.svg",
-    "subject": "DigMyLoop",
-    "purpose": "",
-    "alt": "DigMyLoop",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "competitor-digmyloop",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/competitor-mixmasterai.svg",
-    "subject": "MixMasterAI",
-    "purpose": "",
-    "alt": "MixMasterAI",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "competitor-mixmasterai",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/price-free.svg",
-    "subject": "Price",
-    "purpose": "",
-    "alt": "Price",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "price-free",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/price-packs.svg",
-    "subject": "Availability",
-    "purpose": "",
-    "alt": "Availability",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "price-packs",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/signup-free.svg",
-    "subject": "Sign-up",
-    "purpose": "",
-    "alt": "Sign-up",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "signup-free",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/get-tiers.svg",
-    "subject": "What you get",
-    "purpose": "",
-    "alt": "What you get",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "get-tiers",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/entities/hip-hop-trap.svg",
+      "subject": "Hip-hop / trap",
+      "purpose": "",
+      "alt": "Hip-hop / trap",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Hip-hop / trap",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/house-techno.svg",
+      "subject": "House / techno",
+      "purpose": "",
+      "alt": "House / techno",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "House / techno",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/drum-bass-jungle.svg",
+      "subject": "Drum & bass / jungle",
+      "purpose": "",
+      "alt": "Drum & bass / jungle",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Drum & bass / jungle",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/pop-rock.svg",
+      "subject": "Pop / rock",
+      "purpose": "",
+      "alt": "Pop / rock",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Pop / rock",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/breakbeats.svg",
+      "subject": "Breakbeats",
+      "purpose": "",
+      "alt": "Breakbeats",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Breakbeats",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/camelot-read-key.svg",
+      "subject": "Musical key",
+      "purpose": "",
+      "alt": "Musical key",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "camelot-read-key",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/camelot-read-code.svg",
+      "subject": "Camelot code",
+      "purpose": "",
+      "alt": "Camelot code",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "camelot-read-code",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/camelot-read-bpm.svg",
+      "subject": "BPM",
+      "purpose": "",
+      "alt": "BPM",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "camelot-read-bpm",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/camelot-move-same.svg",
+      "subject": "Stay on the code",
+      "purpose": "",
+      "alt": "Stay on the code",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "camelot-move-same",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/camelot-move-ab.svg",
+      "subject": "Swap A and B",
+      "purpose": "",
+      "alt": "Swap A and B",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "camelot-move-ab",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/camelot-move-step.svg",
+      "subject": "Step one number",
+      "purpose": "",
+      "alt": "Step one number",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "camelot-move-step",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/camelot-move-jump.svg",
+      "subject": "Jump two numbers",
+      "purpose": "",
+      "alt": "Jump two numbers",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "camelot-move-jump",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/batch-key.svg",
+      "subject": "Musical key",
+      "purpose": "",
+      "alt": "Musical key",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "batch-key",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/batch-camelot.svg",
+      "subject": "Camelot code",
+      "purpose": "",
+      "alt": "Camelot code",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "batch-camelot",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/batch-bpm.svg",
+      "subject": "BPM",
+      "purpose": "",
+      "alt": "BPM",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "batch-bpm",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/digmyloop-free.svg",
+      "subject": "DigMyLoop",
+      "purpose": "",
+      "alt": "DigMyLoop",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "digmyloop-free",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/skbf-batch.svg",
+      "subject": "Song Key BPM Finder batch analyzer",
+      "purpose": "",
+      "alt": "Song Key BPM Finder batch analyzer",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "skbf-batch",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/camelot-1.svg",
+      "subject": "1B / 1A",
+      "purpose": "",
+      "alt": "1B / 1A",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "camelot-1",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/camelot-2.svg",
+      "subject": "2B / 2A",
+      "purpose": "",
+      "alt": "2B / 2A",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "camelot-2",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/camelot-3.svg",
+      "subject": "3B / 3A",
+      "purpose": "",
+      "alt": "3B / 3A",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "camelot-3",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/camelot-4.svg",
+      "subject": "4B / 4A",
+      "purpose": "",
+      "alt": "4B / 4A",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "camelot-4",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/camelot-5.svg",
+      "subject": "5B / 5A",
+      "purpose": "",
+      "alt": "5B / 5A",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "camelot-5",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/camelot-6.svg",
+      "subject": "6B / 6A",
+      "purpose": "",
+      "alt": "6B / 6A",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "camelot-6",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/camelot-7.svg",
+      "subject": "7B / 7A",
+      "purpose": "",
+      "alt": "7B / 7A",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "camelot-7",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/camelot-8.svg",
+      "subject": "8B / 8A",
+      "purpose": "",
+      "alt": "8B / 8A",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "camelot-8",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/camelot-9.svg",
+      "subject": "9B / 9A",
+      "purpose": "",
+      "alt": "9B / 9A",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "camelot-9",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/camelot-10.svg",
+      "subject": "10B / 10A",
+      "purpose": "",
+      "alt": "10B / 10A",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "camelot-10",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/camelot-11.svg",
+      "subject": "11B / 11A",
+      "purpose": "",
+      "alt": "11B / 11A",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "camelot-11",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/camelot-12.svg",
+      "subject": "12B / 12A",
+      "purpose": "",
+      "alt": "12B / 12A",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "camelot-12",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/acc-live-drums.svg",
+      "subject": "Live drums played slightly off the grid",
+      "purpose": "",
+      "alt": "Live drums played slightly off the grid",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "acc-live-drums",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/acc-halftime.svg",
+      "subject": "Half-time trap or hip-hop beats",
+      "purpose": "",
+      "alt": "Half-time trap or hip-hop beats",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "acc-halftime",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/acc-keychange.svg",
+      "subject": "Key changes mid-song",
+      "purpose": "",
+      "alt": "Key changes mid-song",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "acc-keychange",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/acc-effects.svg",
+      "subject": "Heavy distortion or dense effects",
+      "purpose": "",
+      "alt": "Heavy distortion or dense effects",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "acc-effects",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/abl-runs.svg",
+      "subject": "Where it runs",
+      "purpose": "",
+      "alt": "Where it runs",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "abl-runs",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/abl-output.svg",
+      "subject": "What you get",
+      "purpose": "",
+      "alt": "What you get",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "abl-output",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/abl-key.svg",
+      "subject": "Key and Camelot code",
+      "purpose": "",
+      "alt": "Key and Camelot code",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "abl-key",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/abl-speed.svg",
+      "subject": "Speed to an answer",
+      "purpose": "",
+      "alt": "Speed to an answer",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "abl-speed",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/by-ear.svg",
+      "subject": "By ear",
+      "purpose": "",
+      "alt": "By ear",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "By ear",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/daw-piano-roll.svg",
+      "subject": "DAW piano roll",
+      "purpose": "",
+      "alt": "DAW piano roll",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "DAW piano roll",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/song-key-bpm-finder.svg",
+      "subject": "Song Key BPM Finder",
+      "purpose": "",
+      "alt": "Song Key BPM Finder",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Song Key BPM Finder",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/competitor-digmyloop.svg",
+      "subject": "DigMyLoop",
+      "purpose": "",
+      "alt": "DigMyLoop",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "competitor-digmyloop",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/competitor-mixmasterai.svg",
+      "subject": "MixMasterAI",
+      "purpose": "",
+      "alt": "MixMasterAI",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "competitor-mixmasterai",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/price-free.svg",
+      "subject": "Price",
+      "purpose": "",
+      "alt": "Price",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "price-free",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/price-packs.svg",
+      "subject": "Availability",
+      "purpose": "",
+      "alt": "Availability",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "price-packs",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/signup-free.svg",
+      "subject": "Sign-up",
+      "purpose": "",
+      "alt": "Sign-up",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "signup-free",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/get-tiers.svg",
+      "subject": "What you get",
+      "purpose": "",
+      "alt": "What you get",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "get-tiers",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#0F2E2A;--surface:#F7F4EC;--surface-alt:#EDE7DA;--text:#1B2422;--text-inverse:#F3EFE6;--accent:#EFA53C;--on-accent:#2A1B02;--secondary:#4FBFA9;--line:#C9C2B2;--radius:14px;--radius-s:8px;}\nbody{background:var(--background);color:var(--text-inverse);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;}\n.ss-hero-intro p,.ss-section p{color:var(--text-inverse);}\n.ss-tool,.ss-card,.panel{background:var(--surface);color:var(--text);border-radius:var(--radius);}\ntable{background:var(--surface);color:var(--text);border-radius:var(--radius-s);}\nh1,h2,h3{font-family:'Gabarito',system-ui,sans-serif;font-weight:600;letter-spacing:-0.01em;}\n \n.ss-primary{background:var(--accent);color:var(--on-accent);min-height:48px;border-radius:var(--radius-s);font-weight:700;}\n \n.ss-primary[aria-disabled='true']{filter:saturate(.35) brightness(1.12);cursor:not-allowed;}\n.ss-primary:hover{filter:brightness(1.06);}\n.ss-primary:active{filter:brightness(.94);}\n \n.ss-secondary{background:transparent;border:1.5px solid var(--text);border-radius:var(--radius-s);color:var(--text);min-height:44px;}\n.ss-secondary:hover{background:var(--surface-alt);}\n.quiet-link{text-decoration:underline;text-underline-offset:4px;color:inherit;}\n \n.ss-drop{border:2px dashed #D79A2B;background:var(--surface);border-radius:var(--radius-s);}\n.ss-drop.is-dragover{border-width:3px;background:var(--surface-alt);}\n \n.ss-field input,.ss-field select,.ss-field textarea{background:var(--surface);border:1.5px solid var(--line);border-radius:var(--radius-s);min-height:44px;color:var(--text);}\n.ss-field select{appearance:none;}\n.ss-field input:hover,.ss-field select:hover{border-color:var(--text);}\n:focus-visible{outline:3px solid var(--secondary);outline-offset:2px;}\n@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important;}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "camelot-neighbours",
-    "key-bpm-analyzer",
-    "tap-tempo",
-    "batch-analyzer",
-    "speed-pitch-changer"
+    "executableCapabilityIds": [
+      "camelot-neighbours",
+      "key-bpm-analyzer",
+      "tap-tempo",
+      "batch-analyzer",
+      "speed-pitch-changer"
+    ],
+    "authE2E": true,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Gabarito:wght@400;700&display=swap"
   ],
-  "authE2E": true,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Gabarito:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Tools",
-    "links": [
-      {
-        "label": "Key & BPM Finder",
-        "href": "/"
-      },
-      {
-        "label": "BPM Finder",
-        "href": "/bpm-finder/"
-      },
-      {
-        "label": "Camelot Key Finder",
-        "href": "/camelot-key-finder/"
-      },
-      {
-        "label": "Sample Key Finder",
-        "href": "/sample-key-finder/"
-      },
-      {
-        "label": "Tap Tempo",
-        "href": "/tap-tempo/"
-      },
-      {
-        "label": "Pitch & BPM Changer",
-        "href": "/pitch-bpm-changer/"
-      },
-      {
-        "label": "Batch Analyzer",
-        "href": "/batch-analyzer/"
-      }
-    ]
+    {
+      "title": "Tools",
+      "links": [
+        {
+          "label": "Key & BPM Finder",
+          "href": "/"
+        },
+        {
+          "label": "BPM Finder",
+          "href": "/bpm-finder/"
+        },
+        {
+          "label": "Camelot Key Finder",
+          "href": "/camelot-key-finder/"
+        },
+        {
+          "label": "Sample Key Finder",
+          "href": "/sample-key-finder/"
+        },
+        {
+          "label": "Tap Tempo",
+          "href": "/tap-tempo/"
+        },
+        {
+          "label": "Pitch & BPM Changer",
+          "href": "/pitch-bpm-changer/"
+        },
+        {
+          "label": "Batch Analyzer",
+          "href": "/batch-analyzer/"
+        }
+      ]
+    },
+    {
+      "title": "Learn",
+      "links": [
+        {
+          "label": "How to Find a Song's Key",
+          "href": "/how-to-find-the-key-of-a-song/"
+        },
+        {
+          "label": "Camelot Wheel",
+          "href": "/camelot-wheel/"
+        },
+        {
+          "label": "Accuracy",
+          "href": "/accuracy/"
+        },
+        {
+          "label": "Ableton BPM Detect",
+          "href": "/ableton-auto-detect-bpm/"
+        }
+      ]
+    },
+    {
+      "title": "About",
+      "links": [
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        },
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        },
+        {
+          "label": "Refunds",
+          "href": "/refund/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Independent site, not affiliated with any DJ software maker. Readings are estimates — always trust your ears over a flag. Checkout for credit packs is in preparation; nothing is charged before it opens.",
+  "analyticsTags": {
+    "ga4": "G-XGR8V5Y22E",
+    "clarity": "zwz8wmfb2d",
+    "gtm": "GTM-P4ZDSRQF",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "songkeyandbpmfinder.com"
+    }
   },
-  {
-    "title": "Learn",
-    "links": [
-      {
-        "label": "How to Find a Song's Key",
-        "href": "/how-to-find-the-key-of-a-song/"
-      },
-      {
-        "label": "Camelot Wheel",
-        "href": "/camelot-wheel/"
-      },
-      {
-        "label": "Accuracy",
-        "href": "/accuracy/"
-      },
-      {
-        "label": "Ableton BPM Detect",
-        "href": "/ableton-auto-detect-bpm/"
-      }
-    ]
-  },
-  {
-    "title": "About",
-    "links": [
-      {
-        "label": "Pricing",
-        "href": "/pricing/"
-      },
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      },
-      {
-        "label": "Privacy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookies",
-        "href": "/cookies/"
-      },
-      {
-        "label": "Refunds",
-        "href": "/refund/"
-      }
-    ]
-  }
-],
-  "footerNote": "Independent site, not affiliated with any DJ software maker. Readings are estimates — always trust your ears over a flag. Checkout for credit packs is in preparation; nothing is charged before it opens."
+  "googleSiteVerification": "I5QRQXVAPL7K2nC9O6yO0F016b5QSndCw1PGcF5Ig0A"
 }
