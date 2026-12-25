@@ -199,6 +199,13 @@ a:hover {
   font-size: 14px;
   color: var(--text-muted);
 }
+.kb-wait-link {
+  display: inline-block;
+  margin-top: 10px;
+  color: var(--accent-ink, var(--accent));
+  font-weight: 600;
+  text-decoration: underline;
+}
 .kb-wait-dismiss {
   appearance: none;
   border: 0;
