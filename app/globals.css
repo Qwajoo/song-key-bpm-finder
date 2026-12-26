@@ -1175,6 +1175,20 @@ a.ss-primary { display: inline-flex; align-items: center; justify-content: cente
   }
 }
 
+/* One section rhythm: frame.css only collapses space between plain
+   section + section, so a section after the hero and the closing band kept
+   double gaps. Every pair of main-level sections now sits one --ss-section
+   apart; the closing band keeps its inner top padding by starting one gap
+   earlier, so its content still sits one token below the section before. */
+main > .ss-hero + .ss-section,
+main > .ss-section + .ss-section {
+  padding-block-start: 0;
+}
+main > .ss-section + .ss-section.ss-band {
+  padding-block-start: var(--ss-section);
+  margin-block-start: calc(-1 * var(--ss-section));
+}
+
 /* --- axe + design-tell fixes (turn 5) --- */
 main :where(p, li, dd, figcaption) a:not(.ss-primary):not(.ss-secondary):not(.kb-action-link):not([data-shipsite-cta]) {
   text-decoration: underline;

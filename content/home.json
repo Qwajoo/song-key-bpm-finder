@@ -42,7 +42,17 @@
           "title": "Where the work happens",
           "body": "Decoding, tempo detection and key detection all run in your browser on the file you chose. The audio file is never uploaded, and the wav, mp3, flac, m4a and ogg files you drag in stay on the machine you opened the page on. There is no length cap: the file is read to the end."
         }
-      ]
+      ],
+      "table": {
+        "caption": "What the analyzer measures, and where the work happens",
+        "columns": ["Measurement", "What it reads", "What you get"],
+        "rows": [
+          { "cells": ["Tempo", "Onset strength over time", "Tempo with half-time and double-time readings"] },
+          { "cells": ["Key", "Twelve pitch classes against 24 major and minor profiles", "Musical key and Camelot code"] },
+          { "cells": ["Confidence", "The margin between the closest match and the rest", "High or low flag"] },
+          { "cells": ["Processing", "The audio buffer inside your browser", "No upload and no length cap"] }
+        ]
+      }
     },
     {
       "id": "examples",
@@ -57,7 +67,19 @@
           "title": "Harmonic neighbours",
           "body": "A track in 8A mixes cleanly with its neighbours on the wheel: 7A and 9A sit beside it, and 8B sits opposite as its relative major. The [Camelot wheel](/camelot-wheel/) shows those moves."
         }
-      ]
+      ],
+      "table": {
+        "caption": "A finished reading of a 174 BPM drum-and-bass track",
+        "columns": ["Reading", "Result", "How to use it"],
+        "rows": [
+          { "cells": ["Musical key", "A minor", "The key signature of the track"] },
+          { "cells": ["Camelot code", "8A", "The code a CDJ shows for harmonic mixing"] },
+          { "cells": ["Tempo", "174 BPM", "The main beat grid"] },
+          { "cells": ["Half-time / double-time", "87 / 348 BPM", "The same grid read at half or double speed"] },
+          { "cells": ["Harmonic neighbours", "7A, 9A and 8B", "Mixes that stay in key beside 8A"] },
+          { "cells": ["Confidence", "High", "The key and tempo agreed with a clear margin"] }
+        ]
+      }
     },
     {
       "id": "limitations",
@@ -80,7 +102,17 @@
           "title": "No separate mode for sample packs",
           "body": "A one-bar sample and a full-length track go through the same analysis, so a short loop with little chord change can come back with a low confidence flag. The [sample key finder](/sample-key-finder/) covers that case."
         }
-      ]
+      ],
+      "table": {
+        "caption": "What the analyzer reports and what it leaves to another tool",
+        "columns": ["Limitation", "What happens", "What to do instead"],
+        "rows": [
+          { "cells": ["Chord sheet or solo breakdown", "Returns the overall key, not bar-by-bar changes", "A track that modulates returns the key that fits the most"] },
+          { "cells": ["Live input", "Reads a file you already have", "Use the tap tempo tool for a tempo you tap out"] },
+          { "cells": ["Long files", "Read in full, so the wait grows with length", "Keep the tab open on a phone"] },
+          { "cells": ["Sample packs", "One-bar samples share the full-track analysis", "Use the sample key finder for short loops"] }
+        ]
+      }
     }
   ],
   "faq": [
