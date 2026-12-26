@@ -185,7 +185,7 @@ function Player({ name, label, src, solo, onActivate, ui }: {
   );
 }
 
-export default function PitchChanger({ ui }: { ui: UiStrings }) {
+export default function PitchChanger({ ui, omitSharedHints = false }: { ui: UiStrings; omitSharedHints?: boolean }) {
   const [file, setFile] = useState<File | null>(null);
   const [autoRun, setAutoRun] = useState(false);
   const [pitchVal, setPitchVal] = useState(0);
@@ -409,7 +409,7 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
         >
           {exampleState === "loading" ? ui.pitch.exampleLoading : ui.pitch.example}
         </button>
-        <span className="kb-example-credit" data-shipsite-example-credit>{ui.pitch.exampleCredit}</span>
+        {omitSharedHints ? null : <span className="kb-example-credit" data-shipsite-example-credit>{ui.pitch.exampleCredit}</span>}
         {exampleState === "failed" ? <p className="kb-note" role="alert">{ui.pitch.exampleFailed}</p> : null}
       </div>
 
@@ -459,7 +459,7 @@ export default function PitchChanger({ ui }: { ui: UiStrings }) {
         }}
         aria-disabled={file ? undefined : true}
         aria-busy={phase === "working" || undefined}
-        hint={ui.pitch.notReady}
+        hint={omitSharedHints ? undefined : ui.pitch.notReady}
       >
         {phase === "working" ? ui.pitch.running : ui.pitch.run}
       </PrimaryAction>

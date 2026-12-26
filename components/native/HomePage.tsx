@@ -89,7 +89,7 @@ export function HomePage({ content, config }: NativeRouteProps) {
           <BatchAnalyzer ui={ui} />
         </Section>
         <Section id="pitch-tool" title="Change pitch and BPM">
-          <PitchChanger ui={ui} />
+          <PitchChanger ui={ui} omitSharedHints />
         </Section>
         <AdSlot />
         <Closing
