@@ -5,11 +5,6 @@
   "heroText": "Ableton can guess a clip's tempo when you warp it, and it can guess wrong on a loop that starts off the beat. Reading the file in a browser first gives you a BPM and key to type in, with nothing uploaded. The two answer the same question from different directions.",
   "ctas": [
     {
-      "label": "Read a file's BPM free",
-      "href": "/bpm-finder/",
-      "primary": true
-    },
-    {
       "label": "See how the reading is made",
       "href": "/accuracy/",
       "primary": false

@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&family=Inter:wght@400..800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Syne:wght@600..800&family=Karla:ital,wght@0,400..700;1,400..700&display=swap");
 @import "tailwindcss";
 @import "./frame-theme.css";
 
@@ -14,44 +14,42 @@
   /* warm studio card: deep pine-green ground, warm-white tool cards, amber accent
      (approved design, recipe-styles.ts). Text on the ground is light; text on the
      light cards is dark ink. */
-  --background: #F7F4EC;
-  /* the page ground itself: the deep pine of the approved design. The root tokens keep the
-     light-card semantics (dark ink on warm-light); anything painted on the ground uses
-     --pine and the inverse ink tokens. */
-  --pine: #0F2E2A;
-  --surface: #F7F4EC;
-  --surface-alt: #EDE7DA;
-  --surface-deep: #0A211E;
-  --text: #1B2422;
-  --text-muted: #5A6660;
-  --text-inverse: #F3EFE6;
-  --muted-inverse: #A9C3BC;
+  /* approved design: a light mint-grey page ground, deep jade bands (header, hero,
+     footer) and an off-white tool surface; raspberry accent, mint only on jade. */
+  --background: #E6EEE8;
+  --pine: #0E3A32;
+  --surface: #FBFDFB;
+  --surface-alt: #EFF4EF;
+  --surface-deep: #0A2B25;
+  --text: #10231F;
+  --text-muted: #3E5A50;
+  --text-inverse: #EAF3EE;
+  --muted-inverse: #A9C4B8;
   --line-inverse: #2C554D;
-  --line: #C9C2B2;
-  --line-strong: #A79E8C;
+  --line: #6B8A7C;
+  --line-strong: #4E6A5E;
 
-  --accent: #EFA53C;
-  --accent-ink: #8A5B06;
-  --accent-ink-inverse: #EFA53C;
+  --accent: #D22B7C;
+  --accent-ink: #A81C60;
+  --accent-ink-inverse: #6FE3C0;
 
-  /* real values */
-  --accent-hover: #E39614;
-  --accent-active: #B77607;
-  --on-accent: #2A1B02;
-  --accent-deep: #7A4E00;
-  --accent-soft: #F8E9CB;
-  --accent-line: #D79A2B;
+  --accent-hover: #B81F6B;
+  --accent-active: #9E1A5B;
+  --on-accent: #FFFFFF;
+  --accent-deep: #7E1449;
+  --accent-soft: #F6DBE7;
+  --accent-line: #D22B7C;
 
-  /* link ink follows the ground it sits on (amber on the green ground, deep amber on light) */
-  --link: #EFA53C;
-  --link-hover: #F6B558;
+  /* link ink on the light ground: deep raspberry */
+  --link: #A81C60;
+  --link-hover: #7E1449;
 
-  --secondary: #4FBFA9;
-  --secondary-hover: #3FA796;
-  --on-secondary: #10312B;
-  --secondary-soft: #DCEFE9;
-  --secondary-line: #A5D9CD;
-  --secondary-ink: #1F6E5C;
+  --secondary: #0E3A32;
+  --secondary-hover: #145147;
+  --on-secondary: #EAF3EE;
+  --secondary-soft: #DDEAE3;
+  --secondary-line: #A9C4B8;
+  --secondary-ink: #0E3A32;
 
   --ok: #0b7a5f;
   --ok-soft: #d9ebe4;
@@ -66,10 +64,10 @@
   --bad-line: #dbb0a8;
   --bad-ink: #7c2a21;
 
-  --radius: 14px;
-  --radius-control: 8px;
-  --font-display: "Gabarito", "Inter", system-ui, sans-serif;
-  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --radius: 16px;
+  --radius-control: 10px;
+  --font-display: "Syne", "Karla", system-ui, sans-serif;
+  --font-body: "Karla", system-ui, -apple-system, sans-serif;
 }
 
 
@@ -110,21 +108,21 @@
 /* ---------------------------------------------------------------- base */
 
 html {
-  background: var(--pine);
-  color: var(--text-inverse);
+  background: var(--background);
+  color: var(--text);
   font-family: var(--font-body);
   font-size: 17px;
   line-height: 1.6;
 }
 
 body {
-  background: var(--pine);
-  color: var(--text-inverse);
+  background: var(--background);
+  color: var(--text);
 }
 
-/* prose on the green ground reads light; light surfaces set their own dark ink */
+/* the page ground is light; dark jade bands set their own on-jade ink */
 main {
-  color: var(--text-inverse);
+  color: var(--text);
 }
 
 /* anything painted on a light surface (surface / surface-alt) reads dark */
@@ -652,10 +650,10 @@ p.kb-readout {
 .kb-camelot {
   display: inline-flex;
   align-items: baseline;
-  background: var(--secondary-soft);
-  border: 1px solid var(--secondary-line);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-line);
   border-radius: var(--radius-control);
-  color: var(--warn-ink);
+  color: var(--accent-ink);
   padding: 3px 10px;
   font-weight: 700;
   font-size: 1.05rem;
@@ -769,7 +767,7 @@ p.kb-readout {
 }
 .kb-pad:hover {
   border-color: var(--accent);
-  background: #cbdfd7;
+  background: #F0C7DA;
 }
 .kb-pad:active {
   background: var(--accent);
@@ -1096,18 +1094,21 @@ a.ss-primary { display: inline-flex; align-items: center; justify-content: cente
   line-height: 1.55;
 }
 
-/* --- ink on the pine ground ----------------------------------------------
-   The kit's own tokens are dark-ink-on-light by default; anything it paints
-   directly on the page ground (pine) needs the inverse ink instead. */
+/* --- quiet ink on each ground -------------------------------------------
+   The page ground is light, so quiet text on it uses the muted ink; the
+   footer stays on the deep jade field and keeps the on-jade ink. */
 .ss-hint,
 .kb-page-lede,
 .kb-checkline,
 .kb-hint,
 .kb-example-credit,
-.ss-footer-small,
 .ss-index-label,
 .ss-index-list a,
 :where(main) :where(.ss-faq-item, details) > summary::after {
+  color: var(--text-muted);
+}
+.ss-footer-small,
+.ss-footer .ss-hint {
   color: var(--muted-inverse);
 }
 .ss-tool .ss-hint {

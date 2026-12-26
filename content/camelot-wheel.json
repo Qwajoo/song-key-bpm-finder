@@ -8,11 +8,6 @@
       "label": "Find a track's Camelot code",
       "href": "/camelot-key-finder/",
       "primary": true
-    },
-    {
-      "label": "Analyze a whole set list",
-      "href": "/batch-analyzer/",
-      "primary": false
     }
   ],
   "sections": [

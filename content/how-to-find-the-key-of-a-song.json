@@ -8,11 +8,6 @@
       "label": "Analyze a song's key now",
       "href": "/camelot-key-finder/",
       "primary": true
-    },
-    {
-      "label": "Find a song's tempo too",
-      "href": "/bpm-finder/",
-      "primary": false
     }
   ],
   "sections": [

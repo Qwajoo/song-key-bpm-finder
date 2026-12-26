@@ -8,11 +8,6 @@
       "label": "Tap the tempo",
       "href": "/tap-tempo/",
       "primary": true
-    },
-    {
-      "label": "Find a song's BPM from a file",
-      "href": "/bpm-finder/",
-      "primary": false
     }
   ],
   "sections": [
