@@ -11,7 +11,7 @@
     },
     {
       "label": "Change a track's key or tempo",
-      "href": "/pitch-bpm-changer/",
+      "href": "/",
       "primary": false
     }
   ],
@@ -198,7 +198,7 @@
     {
       "id": "full-song-check",
       "title": "Take the number further: a full-song key & BPM check",
-      "body": "Tapping is at its best on anything playing out loud, and it nails the tempo. When you have the actual file, the [free key and BPM finder](/) reads the whole recording — it reports the BPM with a confidence score, the key, and the Camelot code alongside it, so the number you found by tapping gets a second, independent witness. Run the file through it and compare: when the detector's BPM and your taps agree, the tempo is settled. If you still have the file afterwards and the tempo needs moving rather than measuring, the [pitch and BPM changer](/pitch-bpm-changer/) shifts it by a percentage without touching the key. To judge a key read before you tag it, [check key detection accuracy on your own file](/accuracy/)."
+      "body": "Tapping is at its best on anything playing out loud, and it nails the tempo. When you have the actual file, the [free key and BPM finder](/) reads the whole recording — it reports the BPM with a confidence score, the key, and the Camelot code alongside it, so the number you found by tapping gets a second, independent witness. Run the file through it and compare: when the detector's BPM and your taps agree, the tempo is settled. If you still have the file afterwards and the tempo needs moving rather than measuring, the [pitch and BPM changer](/) shifts it by a percentage without touching the key. To judge a key read before you tag it, [check key detection accuracy on your own file](/accuracy/)."
     },
     {
       "id": "tap-faq",

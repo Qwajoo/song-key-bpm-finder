@@ -177,7 +177,7 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
             <input
               ref={fileRef}
               type="file"
-              data-tool-input="f0"
+              data-tool-input="audio"
               accept="audio/*,.mp3,.wav,.m4a,.flac,.ogg,.aac"
               className="ss-file-input"
               onChange={(event) => pick(event.target.files)}
@@ -323,7 +323,7 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
 
   return (
     <div
-      data-capability="key-bpm-analyzer"
+      data-capability="analyze-track"
       data-operation="file-transform"
       data-state={state}
       data-error={state === "error" ? errorCode ?? undefined : undefined}

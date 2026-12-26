@@ -1,580 +1,425 @@
 "use client";
 
-// The pitch and BPM changer: the file decodes on the device, resampling applies
-// the semitone shift, a WSOLA stretch applies the tempo, and the result lands as
-// an A/B pair of players with the exports the visitor's plan allows (MP3 free up
-// to 10 minutes, lossless WAV on Pro). Everything runs locally; nothing uploads.
+// The pitch & speed changer: one number moves speed and pitch together, like a
+// turntable. Decode, resample and WAV encoding all happen in the browser tab.
+
 import { useCallback, useEffect, useRef, useState } from "react";
-import { decodeFile, DecodeError, runAnalysis, type AnalysisResult } from "@/lib/audio/analyzer";
-import { encodeWav, toTransformBuffer, transformBuffer, type TransformBuffer } from "@/lib/audio/transform";
-import { keyShifted } from "@/lib/audio/keys";
-import { ToolFrame, Dropzone, PrimaryAction } from "@/components/Layout";
+
+import { Dropzone, PrimaryAction, ToolFrame } from "@/components/Layout";
 import type { UiStrings } from "@/lib/ui-strings";
-import { isPro, usePlan } from "@/lib/plan";
-import { track } from "@/lib/shipsite-events";
 
-/** The free MP3 ceiling is read at runtime from /api/pay/plan
- *  (mp3_cap_minutes: 10 on free, 0 = no cap on Pro). */
+type Props = { ui: UiStrings; omitSharedHints?: boolean };
 
-type LameEncoder = {
-  encodeBuffer(left: Int16Array, right?: Int16Array): Int8Array;
-  flush(): Int8Array;
-};
+type Pcm = { sampleRate: number; channels: Float32Array[]; length: number };
+type Result = { url: string; name: string; duration: number; bytes: number; empty: boolean };
 
-type RunResult = {
-  seconds: number;
-  mp3Url: string;
-  wavUrl: string;
-  mp3Bytes: number;
-  wavBytes: number;
-};
-
-type Readout = {
-  loading: boolean;
-  silent: boolean;
-  failed: boolean;
-  keyName: string | null;
-  camelot: string | null;
-  bpm: number | null;
-  seconds: number;
-};
-
-function clampPitch(value: number): number {
-  if (!Number.isFinite(value)) return 0;
-  return Math.min(12, Math.max(-12, Math.round(value)));
+function speedFrom(raw: string): number | null {
+  const t = raw.trim().replace(",", ".");
+  if (!t) return null;
+  const n = Number(t);
+  if (!Number.isFinite(n) || n < 0.5 || n > 2) return null;
+  return n;
 }
 
-function clampTempo(value: number): number {
-  if (!Number.isFinite(value)) return 100;
-  return Math.min(150, Math.max(50, Math.round(value)));
+function pcmFromBuffer(buf: AudioBuffer): Pcm {
+  const channels: Float32Array[] = [];
+  for (let c = 0; c < buf.numberOfChannels; c++) channels.push(new Float32Array(buf.getChannelData(c)));
+  return { sampleRate: buf.sampleRate, channels, length: buf.length };
 }
 
-function timecode(seconds: number): string {
-  if (!Number.isFinite(seconds) || seconds <= 0) return "0:00";
-  const m = Math.floor(seconds / 60);
-  const s = Math.floor(seconds % 60);
+/** Minimal PCM WAV reader, used when decodeAudioData rejects a valid WAV (including a zero-length one). */
+function parseWavPcm(data: ArrayBuffer): Pcm | null {
+  const view = new DataView(data);
+  if (view.byteLength < 12) return null;
+  const tag = (off: number) => String.fromCharCode(view.getUint8(off), view.getUint8(off + 1), view.getUint8(off + 2), view.getUint8(off + 3));
+  if (tag(0) !== "RIFF" || tag(8) !== "WAVE") return null;
+  let off = 12;
+  let fmt: { format: number; channels: number; sampleRate: number; bits: number } | null = null;
+  let dataOff = -1;
+  let dataLen = 0;
+  while (off + 8 <= view.byteLength) {
+    const id = tag(off);
+    const size = view.getUint32(off + 4, true);
+    const body = off + 8;
+    if (id === "fmt " && body + 16 <= view.byteLength) {
+      fmt = {
+        format: view.getUint16(body, true),
+        channels: view.getUint16(body + 2, true),
+        sampleRate: view.getUint32(body + 4, true),
+        bits: view.getUint16(body + 14, true),
+      };
+    } else if (id === "data") {
+      dataOff = body;
+      dataLen = Math.min(size, view.byteLength - body);
+      break;
+    }
+    off = body + size + (size % 2);
+  }
+  if (!fmt || dataOff < 0 || fmt.channels < 1 || fmt.sampleRate < 1) return null;
+  const bytesPer = fmt.bits / 8;
+  if (bytesPer < 1) return null;
+  const frames = Math.floor(dataLen / (bytesPer * fmt.channels));
+  const channels: Float32Array[] = [];
+  for (let c = 0; c < fmt.channels; c++) channels.push(new Float32Array(frames));
+  for (let i = 0; i < frames; i++) {
+    for (let c = 0; c < fmt.channels; c++) {
+      const p = dataOff + (i * fmt.channels + c) * bytesPer;
+      let v = 0;
+      if (fmt.format === 3 && fmt.bits === 32) v = view.getFloat32(p, true);
+      else if (fmt.bits === 8) v = (view.getUint8(p) - 128) / 128;
+      else if (fmt.bits === 16) v = view.getInt16(p, true) / 32768;
+      else if (fmt.bits === 24) {
+        const b0 = view.getUint8(p), b1 = view.getUint8(p + 1), b2 = view.getInt8(p + 2);
+        v = ((b2 << 16) | (b1 << 8) | b0) / 8388608;
+      } else if (fmt.bits === 32) v = view.getInt32(p, true) / 2147483648;
+      channels[c][i] = v;
+    }
+  }
+  return { sampleRate: fmt.sampleRate, channels, length: frames };
+}
+
+async function decodeFile(file: File): Promise<Pcm> {
+  const bytes = await file.arrayBuffer();
+  try {
+    const Ctor = window.AudioContext || (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+    if (Ctor) {
+      const ctx = new Ctor();
+      try {
+        const buf = await ctx.decodeAudioData(bytes.slice(0));
+        if (buf && buf.length > 0) return pcmFromBuffer(buf);
+      } finally {
+        if (ctx.close) void ctx.close().catch(() => {});
+      }
+    }
+  } catch {
+    // fall through to the WAV reader
+  }
+  const wav = parseWavPcm(bytes);
+  if (wav) return wav;
+  throw new Error("decode");
+}
+
+function resample(pcm: Pcm, speed: number): Pcm {
+  const outLen = Math.max(0, Math.floor(pcm.length / speed));
+  const channels = pcm.channels.map((ch) => {
+    const out = new Float32Array(outLen);
+    const last = ch.length - 1;
+    for (let i = 0; i < outLen; i++) {
+      const pos = i * speed;
+      const i0 = Math.floor(pos);
+      const frac = pos - i0;
+      const a = ch[Math.min(i0, last)] ?? 0;
+      const b = i0 + 1 <= last ? ch[i0 + 1] : a;
+      out[i] = a + (b - a) * frac;
+    }
+    return out;
+  });
+  return { sampleRate: pcm.sampleRate, channels, length: outLen };
+}
+
+function encodeWav(pcm: Pcm): Blob {
+  const ch = Math.max(1, pcm.channels.length);
+  const dataBytes = pcm.length * ch * 2;
+  const buf = new ArrayBuffer(44 + dataBytes);
+  const view = new DataView(buf);
+  const writeTag = (off: number, s: string) => {
+    for (let i = 0; i < s.length; i++) view.setUint8(off + i, s.charCodeAt(i));
+  };
+  writeTag(0, "RIFF");
+  view.setUint32(4, 36 + dataBytes, true);
+  writeTag(8, "WAVE");
+  writeTag(12, "fmt ");
+  view.setUint32(16, 16, true);
+  view.setUint16(20, 1, true);
+  view.setUint16(22, ch, true);
+  view.setUint32(24, pcm.sampleRate, true);
+  view.setUint32(28, pcm.sampleRate * ch * 2, true);
+  view.setUint16(32, ch * 2, true);
+  view.setUint16(34, 16, true);
+  writeTag(36, "data");
+  view.setUint32(40, dataBytes, true);
+  let off = 44;
+  for (let i = 0; i < pcm.length; i++) {
+    for (let c = 0; c < ch; c++) {
+      const src = pcm.channels[c] || pcm.channels[0];
+      const v = src ? src[i] : 0;
+      const s = Math.max(-1, Math.min(1, v));
+      view.setInt16(off, s < 0 ? Math.round(s * 32768) : Math.round(s * 32767), true);
+      off += 2;
+    }
+  }
+  return new Blob([buf], { type: "audio/wav" });
+}
+
+function fmtDuration(sec: number): string {
+  if (!Number.isFinite(sec) || sec <= 0) return "0:00";
+  const m = Math.floor(sec / 60);
+  const s = Math.floor(sec % 60);
   return `${m}:${String(s).padStart(2, "0")}`;
 }
 
-function formatBytes(bytes: number): string {
-  if (bytes < 1024) return `${bytes} B`;
-  if (bytes < 1024 * 1024) return `${Math.round(bytes / 1024)} KB`;
-  return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
-}
-
-function toInt16(samples: Float32Array): Int16Array {
-  const out = new Int16Array(samples.length);
-  for (let i = 0; i < samples.length; i++) {
-    const s = Math.max(-1, Math.min(1, samples[i]));
-    out[i] = s < 0 ? s * 0x8000 : s * 0x7fff;
-  }
-  return out;
-}
-
-/** 192 kbps stereo MP3, chunked so the page stays responsive while encoding. */
-async function encodeMp3(buffer: TransformBuffer, onProgress: (fraction: number) => void): Promise<Blob> {
-  const mod = (await import("@breezystack/lamejs")) as unknown as {
-    Mp3Encoder: new (channels: number, sampleRate: number, kbps: number) => LameEncoder;
-    default?: { Mp3Encoder: new (channels: number, sampleRate: number, kbps: number) => LameEncoder };
-  };
-  const lame = mod.default ?? mod;
-  const stereo = buffer.channels.length >= 2;
-  const encoder = new lame.Mp3Encoder(stereo ? 2 : 1, buffer.sampleRate, 192);
-  const left = toInt16(buffer.channels[0] ?? new Float32Array(1));
-  const right = stereo ? toInt16(buffer.channels[1]) : null;
-  const parts: BlobPart[] = [];
-  const pushBytes = (out: Int8Array) => {
-    if (out.length <= 0) return;
-    const bytes = new Uint8Array(out.length);
-    bytes.set(out);
-    parts.push(bytes);
-  };
-  const chunk = 1152;
-  for (let i = 0; i < left.length; i += chunk) {
-    const l = left.subarray(i, Math.min(i + chunk, left.length));
-    const r = right ? right.subarray(i, Math.min(i + chunk, right.length)) : undefined;
-    pushBytes(r ? encoder.encodeBuffer(l, r) : encoder.encodeBuffer(l));
-    onProgress(Math.min(1, (i + chunk) / Math.max(1, left.length)));
-    if ((i / chunk) % 128 === 0) await new Promise((resolve) => setTimeout(resolve, 0));
-  }
-  pushBytes(encoder.flush());
-  return new Blob(parts, { type: "audio/mpeg" });
-}
-
-function Player({ name, label, src, solo, onActivate, ui }: {
-  name: string;
-  label: string;
-  src: string;
-  solo: boolean;
-  onActivate: (name: string) => void;
-  ui: UiStrings;
-}) {
-  const audioRef = useRef<HTMLAudioElement>(null);
-  const [playing, setPlaying] = useState(false);
-  const [time, setTime] = useState(0);
-  const [duration, setDuration] = useState(0);
-
-  useEffect(() => {
-    setTime(0);
-    setPlaying(false);
-    setDuration(0);
-  }, [src]);
-
-  useEffect(() => {
-    const a = audioRef.current;
-    if (a && !solo && !a.paused) a.pause();
-  }, [solo]);
-
-  return (
-    <div className="kb-player" data-player={name}>
-      <p className="kb-player-label">{label}</p>
-      <audio
-        ref={audioRef}
-        src={src}
-        preload="metadata"
-        onPlay={() => { setPlaying(true); onActivate(name); }}
-        onPause={() => setPlaying(false)}
-        onEnded={() => setPlaying(false)}
-        onTimeUpdate={(e) => setTime(e.currentTarget.currentTime)}
-        onLoadedMetadata={(e) => setDuration(e.currentTarget.duration || 0)}
-      />
-      <div className="kb-player-row">
-        <button
-          type="button"
-          className={playing ? "kb-play kb-play-on" : "kb-play"}
-          aria-label={playing ? ui.pitch.pause : ui.pitch.play}
-          aria-pressed={playing}
-          onClick={() => {
-            const a = audioRef.current;
-            if (!a) return;
-            if (a.paused) void a.play().catch(() => {});
-            else a.pause();
-          }}
-        >
-          {playing ? (
-            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false">
-              <rect x="3" y="2" width="3.6" height="12" />
-              <rect x="9.4" y="2" width="3.6" height="12" />
-            </svg>
-          ) : (
-            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false">
-              <path d="M4 2l9 6-9 6z" />
-            </svg>
-          )}
-        </button>
-        <input
-          type="range"
-          className="kb-seek"
-          min={0}
-          max={duration > 0 ? duration : 1}
-          step={0.01}
-          value={Math.min(time, duration > 0 ? duration : 1)}
-          aria-label={`${label} — ${ui.finder.duration}`}
-          onChange={(e) => {
-            const a = audioRef.current;
-            const v = Number(e.target.value);
-            if (a) {
-              a.currentTime = v;
-              setTime(v);
-            }
-          }}
-        />
-        <span className="kb-time">{timecode(time)} / {timecode(duration)}</span>
-      </div>
-    </div>
-  );
-}
-
-export default function PitchChanger({ ui, omitSharedHints = false }: { ui: UiStrings; omitSharedHints?: boolean }) {
+export function PitchChanger({ ui }: Props) {
   const [file, setFile] = useState<File | null>(null);
-  const [autoRun, setAutoRun] = useState(false);
-  const [pitchVal, setPitchVal] = useState(0);
-  const [tempoVal, setTempoVal] = useState(100);
+  const [pcm, setPcm] = useState<Pcm | null>(null);
+  const [speedRaw, setSpeedRaw] = useState("1.00");
+  const [error, setError] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [result, setResult] = useState<Result | null>(null);
+  const [playing, setPlaying] = useState(false);
   const [over, setOver] = useState(false);
-  const [phase, setPhase] = useState<"input" | "working" | "done" | "error">("input");
-  const [progress, setProgress] = useState(0);
-  const [stageKey, setStageKey] = useState<"decode" | "render" | "encode" | "done">("decode");
-  const [errorKind, setErrorKind] = useState<null | "decode" | "generic">(null);
-  const [readout, setReadout] = useState<Readout | null>(null);
-  const [result, setResult] = useState<RunResult | null>(null);
-  const [attempt, setAttempt] = useState(0);
-  const [active, setActive] = useState<string | null>(null);
-  const [origUrl, setOrigUrl] = useState<string | null>(null);
-  const fileInputRef = useRef<HTMLInputElement>(null);
-  const runUrlsRef = useRef<string[]>([]);
 
-  const pick = useCallback((files: File[], keepResult = false) => {
-    const next = files[0];
-    if (!next) return;
-    setFile(next);
-    if (!keepResult) {
-      setResult(null);
-      setPhase("input");
-    }
-    setErrorKind(null);
-    setActive(null);
+  const fileRef = useRef<HTMLInputElement | null>(null);
+  const ctxRef = useRef<AudioContext | null>(null);
+  const srcRef = useRef<AudioBufferSourceNode | null>(null);
+  const timerRef = useRef<number | null>(null);
+  const resultRef = useRef<Result | null>(null);
+  resultRef.current = result;
+
+  const speed = speedFrom(speedRaw);
+  const speedInvalid = speed === null;
+  const errText = speedInvalid ? ui.pitch.errSpeed : error;
+
+  useEffect(() => {
+    return () => {
+      if (timerRef.current) window.clearTimeout(timerRef.current);
+      try { srcRef.current?.stop(); } catch { /* already stopped */ }
+      try { void ctxRef.current?.close(); } catch { /* ignore */ }
+      if (resultRef.current) URL.revokeObjectURL(resultRef.current.url);
+    };
   }, []);
 
-  const [exampleState, setExampleState] = useState<"idle" | "loading" | "failed">("idle");
-  const loadExample = async () => {
-    setExampleState("loading");
+  const stopPlayback = useCallback(() => {
+    if (timerRef.current) { window.clearTimeout(timerRef.current); timerRef.current = null; }
+    const src = srcRef.current;
+    srcRef.current = null;
+    if (src) {
+      src.onended = null;
+      try { src.stop(); } catch { /* already stopped */ }
+    }
+    setPlaying(false);
+  }, []);
+
+  async function takeFile(f: File | null) {
+    if (!f) return;
+    stopPlayback();
+    setFile(f);
+    setError(null);
+    setBusy(true);
     try {
-      const { exampleFile } = await import("@/lib/example");
-      pick([await exampleFile("/sample/key-bpm-demo.wav", "night-loop-120bpm.wav")], true);
-      setExampleState("idle");
-      setAutoRun(true);
+      const decoded = await decodeFile(f);
+      setPcm(decoded);
     } catch {
-      setExampleState("failed");
+      setError(ui.pitch.errDecode);
+    } finally {
+      setBusy(false);
     }
-  };
+  }
 
-  // Show the sample's own result on load, so the tool answers before the
-  // visitor touches anything.
-  useEffect(() => {
-    void loadExample();
-  }, []);
-
-  useEffect(() => {
-    if (!file) {
-      setOrigUrl(null);
+  function togglePreview() {
+    if (!pcm || speedInvalid || busy) return;
+    if (playing) { stopPlayback(); return; }
+    if (pcm.length === 0 || pcm.channels.length === 0) {
+      // Nothing to sound, but the control still answers: plays briefly, then stops.
+      setPlaying(true);
+      timerRef.current = window.setTimeout(() => { setPlaying(false); timerRef.current = null; }, 400);
       return;
     }
-    const url = URL.createObjectURL(file);
-    setOrigUrl(url);
-    return () => URL.revokeObjectURL(url);
-  }, [file]);
-
-  useEffect(() => {
-    return () => {
-      for (const u of runUrlsRef.current) URL.revokeObjectURL(u);
-    };
-  }, []);
-
-  // The plan's promise: the tool reads the file's own key and BPM first. The
-  // analysis runs beside the render, never gating it.
-  useEffect(() => {
-    if (!file) {
-      setReadout(null);
-      return;
-    }
-    let dead = false;
-    setReadout({ loading: true, silent: false, failed: false, keyName: null, camelot: null, bpm: null, seconds: 0 });
-    runAnalysis(file, () => {})
-      .then((r: AnalysisResult) => {
-        if (dead) return;
-        setReadout({
-          loading: false,
-          silent: r.silent,
-          failed: false,
-          keyName: r.silent ? null : r.key?.name ?? null,
-          camelot: r.silent ? null : r.key?.camelot ?? null,
-          bpm: r.silent ? null : r.tempo?.bpm ?? null,
-          seconds: r.seconds,
-        });
-      })
-      .catch(() => {
-        if (!dead) setReadout((prev) => (prev ? { ...prev, loading: false, failed: true } : prev));
-      });
-    return () => {
-      dead = true;
-    };
-  }, [file]);
-
-  const run = useCallback(async () => {
-    if (!file || phase === "working") return;
-    if (!fileInputRef.current && !file) return;
-    setPhase("working");
-    setErrorKind(null);
-    setActive(null);
-    setAttempt((a) => a + 1);
-    setProgress(3);
-    setStageKey("decode");
     try {
-      const buf = await decodeFile(file);
-      const st = clampPitch(pitchVal);
-      const tp = clampTempo(tempoVal);
-      const src = toTransformBuffer(buf);
-      setStageKey("render");
-      const changed = await transformBuffer(src, {
-        semitones: st,
-        tempoPercent: tp,
-        onProgress: (fraction, stage) => {
-          setProgress(stage === "resample" ? 8 + fraction * 22 : 30 + fraction * 45);
-        },
-      });
-      setStageKey("encode");
-      setProgress(78);
-      const wav = encodeWav(changed);
-      const mp3 = await encodeMp3(changed, (f) => setProgress(80 + f * 18));
-      setStageKey("done");
-      setProgress(100);
-      for (const u of runUrlsRef.current) URL.revokeObjectURL(u);
-      const wavUrl = URL.createObjectURL(wav);
-      const mp3Url = URL.createObjectURL(mp3);
-      runUrlsRef.current = [wavUrl, mp3Url];
-      setResult({
-        seconds: buf.duration > 0 ? buf.duration : src.length / src.sampleRate,
-        mp3Url,
-        wavUrl,
-        mp3Bytes: mp3.size,
-        wavBytes: wav.size,
-      });
-      setPhase("done");
-    } catch (e) {
-      setErrorKind(e instanceof DecodeError ? "decode" : "generic");
-      setPhase("error");
+      const Ctor = window.AudioContext || (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+      const ctx = ctxRef.current && ctxRef.current.state !== "closed" ? ctxRef.current : new Ctor();
+      ctxRef.current = ctx;
+      if (ctx.state === "suspended") void ctx.resume().catch(() => {});
+      const buf = ctx.createBuffer(Math.max(1, pcm.channels.length), pcm.length, pcm.sampleRate);
+      for (let c = 0; c < pcm.channels.length; c++) buf.copyToChannel(pcm.channels[c] as Float32Array<ArrayBuffer>, c);
+      const src = ctx.createBufferSource();
+      src.buffer = buf;
+      src.playbackRate.value = speed ?? 1;
+      src.connect(ctx.destination);
+      srcRef.current = src;
+      src.onended = () => { if (srcRef.current === src) { srcRef.current = null; setPlaying(false); } };
+      src.start();
+      setPlaying(true);
+    } catch {
+      setPlaying(false);
+      setError(ui.pitch.errGeneric);
     }
-  }, [file, phase, pitchVal, tempoVal]);
+  }
 
-  // The sample control loads the demo file and immediately runs the analysis,
-  // so the result a visitor is asked to verify is visible beside the button.
-  useEffect(() => {
-    if (autoRun && file) {
-      setAutoRun(false);
-      void run();
-    }
-  }, [autoRun, file, run]);
+  function exportWav() {
+    if (!pcm || speedInvalid || busy) return;
+    stopPlayback();
+    setError(null);
+    setBusy(true);
+    const s = speed ?? 1;
+    window.setTimeout(() => {
+      try {
+        const out = resample(pcm, s);
+        const blob = encodeWav(out);
+        const url = URL.createObjectURL(blob);
+        const prev = resultRef.current;
+        if (prev) URL.revokeObjectURL(prev.url);
+        const next: Result = {
+          url,
+          name: "retuned.wav",
+          duration: out.length / pcm.sampleRate,
+          bytes: blob.size,
+          empty: out.length === 0,
+        };
+        setResult(next);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "retuned.wav";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+      } catch {
+        setError(ui.pitch.errGeneric);
+      } finally {
+        setBusy(false);
+      }
+    }, 20);
+  }
 
-  const st = clampPitch(pitchVal);
-  const tp = clampTempo(tempoVal);
-  const t = tp / 100;
-  const seconds = result?.seconds ?? 0;
-  const silentRead = readout?.silent ?? false;
-  const changedKey = readout && !readout.silent && readout.keyName ? keyShifted(readout.keyName, st) : null;
-  const changedBpm = readout && !readout.silent && readout.bpm ? Math.round(readout.bpm * t * 10) / 10 : null;
-  const plan = usePlan();
-  const pro = isPro(plan);
-  const capSeconds =
-    plan.limits.mp3_cap_minutes > 0 ? plan.limits.mp3_cap_minutes * 60 : Infinity;
-  const lengthBlocked = seconds > capSeconds;
+  let state: "idle" | "working" | "success" | "error" = "idle";
+  if (errText) state = "error";
+  else if (busy) state = "working";
+  else if (result) state = "success";
 
-  const downloadName = useCallback((kind: "mp3" | "wav"): string => {
-    const base = (file?.name ?? "track").replace(/\.[^.]+$/, "").replace(/[^\w- ]+/g, "").trim() || "track";
-    return `${base} (${st >= 0 ? "+" : ""}${st} st, ${tp}%).${kind}`;
-  }, [file, st, tp]);
-
-  const readoutNote =
-    readout && !readout.loading && !readout.failed && !readout.silent && readout.keyName && readout.bpm ? (
-      <p className="kb-readoutline">
-        {ui.finder.key} <strong>{readout.keyName}</strong> ({readout.camelot}) · {ui.finder.bpm}{" "}
-        <strong>{Math.round(readout.bpm)}</strong>
-      </p>
-    ) : null;
+  let stageLine: string | null = null;
+  if (busy) stageLine = file && !pcm ? ui.pitch.stages.decode : ui.pitch.running;
 
   const input = (
-    <div
-      className="kb-input"
-      style={{ cursor: "pointer" }}
-      onClick={(e) => {
-        const target = e.target as HTMLElement;
-        if (target.closest("label, button, input, a")) return;
-        fileInputRef.current?.click();
-      }}
-      onDragOver={(e) => {
-        e.preventDefault();
-        setOver(true);
-      }}
-      onDragLeave={() => setOver(false)}
-      onDrop={(e) => {
-        e.preventDefault();
-        setOver(false);
-        pick(Array.from(e.dataTransfer.files));
-      }}
-    >
+    <div className="kb-input">
       <Dropzone
-        className="kb-drop"
-        over={over}
         choose={ui.pitch.choose}
+        over={over}
         file={
           <input
-            ref={fileInputRef}
+            ref={fileRef}
+            id="pitch-file"
+            className="ss-file-input"
             type="file"
             accept="audio/*,.mp3,.wav,.m4a,.flac,.ogg"
-            onChange={(e) => pick(Array.from(e.target.files ?? []))}
-            data-tool-input="f3"
+            data-tool-input="audio"
+            onChange={(e) => void takeFile(e.target.files?.[0] ?? null)}
           />
         }
       >
-        <strong className="kb-drop-title">{file ? file.name : ui.pitch.drop}</strong>
-        <span className="kb-hint">{file ? formatBytes(file.size) : ui.pitch.formats}</span>
+        <div
+          className="kb-drop-line"
+          onDragOver={(e) => { e.preventDefault(); setOver(true); }}
+          onDragLeave={() => setOver(false)}
+          onDrop={(e) => { e.preventDefault(); setOver(false); void takeFile(e.dataTransfer.files?.[0] ?? null); }}
+        >
+          <p className="kb-drop-title">{ui.pitch.drop}</p>
+          {file ? <p className="kb-drop-formats">{file.name}</p> : <p className="kb-drop-formats">{ui.pitch.formats}</p>}
+        </div>
       </Dropzone>
 
-      <div className="kb-example">
+      <div className="kb-field kb-pitch-speed">
+        <label className="kb-field-label" htmlFor="pitch-speed">{ui.pitch.speedLabel}</label>
+        <input
+          id="pitch-speed"
+          type="number"
+          inputMode="decimal"
+          min={0.5}
+          max={2}
+          step={0.01}
+          value={speedRaw}
+          data-tool-input="speed"
+          aria-invalid={speedInvalid ? true : undefined}
+          aria-describedby="pitch-speed-hint"
+          onChange={(e) => setSpeedRaw(e.target.value)}
+        />
+        <p id="pitch-speed-hint" className="kb-hint">{ui.pitch.speedHint}</p>
+      </div>
+
+      {speedInvalid ? (
+        <p className="kb-error" role="alert" data-error="speed_range">{ui.pitch.errSpeed}</p>
+      ) : null}
+      {error && error !== ui.pitch.errSpeed ? (
+        <div className="kb-errorbox" role="alert">
+          <p className="kb-error">{error}</p>
+        </div>
+      ) : null}
+
+      <div className="kb-result-actions kb-pitch-actions">
         <button
           type="button"
           className="ss-secondary"
-          data-shipsite-example
-          aria-busy={exampleState === "loading" || undefined}
-          onClick={() => void loadExample()}
+          onClick={togglePreview}
+          disabled={!pcm || speedInvalid || busy}
+          aria-label={playing ? ui.pitch.pause : ui.pitch.play}
         >
-          {exampleState === "loading" ? ui.pitch.exampleLoading : ui.pitch.example}
+          {playing ? ui.pitch.pause : ui.pitch.play}
         </button>
-        {omitSharedHints ? null : <span className="kb-example-credit" data-shipsite-example-credit>{ui.pitch.exampleCredit}</span>}
-        {exampleState === "failed" ? <p className="kb-note" role="alert">{ui.pitch.exampleFailed}</p> : null}
+        <PrimaryAction
+          type="button"
+          onClick={exportWav}
+          disabled={!pcm || speedInvalid || busy}
+          aria-disabled={!pcm || speedInvalid || busy ? "true" : undefined}
+          hint={ui.pitch.notReady}
+          data-jtbd-action="retune"
+        >
+          {busy ? ui.pitch.running : ui.pitch.exportWav}
+        </PrimaryAction>
       </div>
 
-      {readoutNote}
-
-      <div className="kb-fields">
-        <label className="kb-field">
-          <span className="kb-field-label">
-            {ui.pitch.pitch} <em>{ui.pitch.pitchUnit}</em>
-          </span>
-          <input
-            type="number"
-            min={-12}
-            max={12}
-            step={1}
-            value={pitchVal}
-            onChange={(e) => setPitchVal(Number(e.target.value))}
-            aria-label={`${ui.pitch.pitch} (${ui.pitch.pitchUnit})`}
-            data-tool-input="key-shift"
-          />
-        </label>
-        <label className="kb-field">
-          <span className="kb-field-label">
-            {ui.pitch.tempo} <em>{ui.pitch.tempoUnit}</em>
-          </span>
-          <input
-            type="number"
-            min={50}
-            max={150}
-            step={1}
-            value={tempoVal}
-            onChange={(e) => setTempoVal(Number(e.target.value))}
-            aria-label={`${ui.pitch.tempo} (${ui.pitch.tempoUnit})`}
-            data-tool-input="rate"
-          />
-        </label>
-      </div>
-
-      <PrimaryAction
-        data-jtbd-action="run-pitch-shift"
-        onClick={() => {
-          if (!file) {
-            fileInputRef.current?.focus();
-            return;
-          }
-          void run();
-        }}
-        aria-disabled={file ? undefined : true}
-        aria-busy={phase === "working" || undefined}
-        hint={omitSharedHints ? undefined : ui.pitch.notReady}
-      >
-        {phase === "working" ? ui.pitch.running : ui.pitch.run}
-      </PrimaryAction>
-
-      {phase === "working" ? (
-        <>
-          <div
-            className="kb-progress"
-            role="progressbar"
-            aria-valuemin={0}
-            aria-valuemax={100}
-            aria-valuenow={Math.round(progress)}
-            aria-label={ui.pitch.stages[stageKey]}
-          >
-            <div className="kb-progress-fill" style={{ width: `${Math.round(progress)}%` }} />
+      {stageLine ? (
+        <div className="kb-progressline" role="status" aria-live="polite">
+          <p className="kb-stage">{stageLine}</p>
+          <div className="kb-progress" role="progressbar" aria-label={stageLine} aria-valuemin={0} aria-valuemax={100}>
+            <div className="kb-progress-fill" style={{ width: busy ? "60%" : "0%" }} />
           </div>
-          <p className="kb-stage">{ui.pitch.stages[stageKey]}…</p>
-        </>
-      ) : null}
-
-      {errorKind ? (
-        <div className="kb-errorbox">
-          <p className="kb-error" role="alert" data-error={errorKind}>
-            {errorKind === "decode" ? ui.pitch.errDecode : ui.pitch.errGeneric}
-          </p>
-          <button type="button" className="ss-secondary" onClick={() => void run()}>
-            {ui.pitch.retry}
-          </button>
         </div>
       ) : null}
     </div>
   );
 
-  const resultBlock: React.ReactNode =
-    result === null ? undefined : (
-      <div className="kb-result" data-tool-output>
-        {silentRead ? <p className="kb-note" data-error="silent">{ui.pitch.silentNote}</p> : null}
-
+  const resultNode = result ? (
+    <div className="kb-result" data-tool-output="retuned" aria-live="polite">
+      <div className="kb-result-main">
+        <p className="kb-result-name">{result.name}</p>
         <dl className="kb-readout">
-          <div className="kb-read-grid kb-abgrid">
-            <div>
-              <dt>{ui.pitch.original}</dt>
-              <dd>
-                <span className="kb-line">
-                  {ui.finder.key}:{" "}
-                  {readout && !readout.silent && readout.keyName ? `${readout.keyName} (${readout.camelot})` : "—"}
-                </span>
-                <span className="kb-line">
-                  {ui.finder.bpm}: {readout && !readout.silent && readout.bpm ? Math.round(readout.bpm) : "—"}
-                </span>
-                <span className="kb-line">{ui.finder.duration}: {timecode(seconds)}</span>
-              </dd>
-            </div>
-            <div>
-              <dt>{ui.pitch.changed}</dt>
-              <dd>
-                <span className="kb-line">
-                  {ui.finder.key}: {changedKey ? `${changedKey.name} (${changedKey.camelot})` : "—"}
-                </span>
-                <span className="kb-line">{ui.finder.bpm}: {changedBpm ?? "—"}</span>
-                <span className="kb-line">{ui.finder.duration}: {timecode(seconds / t)}</span>
-              </dd>
-            </div>
+          <div className="kb-read-item">
+            <dt>{ui.pitch.duration}</dt>
+            <dd>{fmtDuration(result.duration)}</dd>
+          </div>
+          <div className="kb-read-item">
+            <dt>{ui.pitch.speedLabel}</dt>
+            <dd>{speed !== null ? `${speed.toFixed(2)}×` : "—"}</dd>
           </div>
         </dl>
-
-        <div className="kb-players">
-          {origUrl ? (
-            <Player name="original" label={ui.pitch.original} src={origUrl} solo={active === "original"} onActivate={setActive} ui={ui} />
-          ) : null}
-          <Player name="changed" label={ui.pitch.changed} src={result.wavUrl} solo={active === "changed"} onActivate={setActive} ui={ui} />
-        </div>
-
-        <div className="kb-exports">
-          <div className="kb-export">
-            {lengthBlocked ? (
-              <p className="kb-note" data-error="length">
-                {ui.pitch.capNote.replace("{minutes}", String(Math.ceil(seconds / 60)))}
-              </p>
-            ) : (
-              <a className="ss-secondary" href={result.mp3Url} download={downloadName("mp3")} data-shipsite-export="mp3" onClick={() => track("export", { format: "mp3" })}>
-                {ui.pitch.exportMp3}
-              </a>
-            )}
-            {!lengthBlocked ? <span className="kb-hint">{ui.pitch.mp3Note}</span> : null}
-          </div>
-          <div className="kb-export">
-            <a className="ss-secondary" href={result.wavUrl} download={downloadName("wav")} data-shipsite-export="wav" onClick={() => track("export", { format: "wav" })}>
-              {ui.pitch.exportWav}
-            </a>
-            <span className="kb-hint">
-              {ui.pitch.wavNote}
-            </span>
-          </div>
-        </div>
       </div>
-    );
-
-  const state = phase === "working" ? "working" : phase === "error" ? "error" : result ? "result" : "idle";
+      {result.empty ? <p className="kb-note">{ui.pitch.emptyNote}</p> : null}
+      <audio controls src={result.url} aria-label={ui.pitch.resultName} style={{ width: "100%" }} />
+      <div className="kb-result-actions">
+        <a className="ss-secondary" href={result.url} download={result.name} data-tool-download="wav">
+          {ui.pitch.exportWav}
+        </a>
+        <span className="kb-note">{ui.pitch.exportNote}</span>
+      </div>
+    </div>
+  ) : undefined;
 
   return (
     <div
-      data-capability="speed-pitch-changer"
+      className="kb-pitch"
+      data-capability="pitch-speed-export"
       data-operation="pitch-shift"
       data-state={state}
-      data-error={state === "error" ? errorKind ?? undefined : undefined}
+      data-error={state === "error" ? (speedInvalid ? "speed_range" : "decode") : undefined}
     >
-    <ToolFrame
-      id="pitch-bpm-changer"
-      label={ui.pitch.label}
-      input={input}
-      result={resultBlock}
-      state={state}
-      error={errorKind ?? undefined}
-    />
+      <ToolFrame
+        id="pitch-tool"
+        label={ui.pitch.label}
+        input={input}
+        result={resultNode}
+        state={state}
+        error={state === "error" ? (speedInvalid ? "speed_range" : "decode") : undefined}
+      />
     </div>
   );
 }
+
+export default PitchChanger;

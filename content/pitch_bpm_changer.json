@@ -6,7 +6,7 @@
   "ctas": [
     {
       "label": "Change a track's key now",
-      "href": "/pitch-bpm-changer/",
+      "href": "/",
       "primary": true
     },
     {

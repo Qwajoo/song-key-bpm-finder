@@ -92,11 +92,11 @@
       "items": [
         {
           "title": "Change the sample's speed and key",
-          "body": "The [pitch and BPM changer](/pitch-bpm-changer/) changes playback speed and pitch together in your browser and exports the result as a WAV file."
+          "body": "The [pitch and BPM changer](/) changes playback speed and pitch together in your browser and exports the result as a WAV file."
         },
         {
           "title": "Batch your whole sample folder",
-          "body": "The [batch analyzer](/batch-analyzer/) reads many files at once and gives you one row per file with its key, Camelot code and BPM, downloadable as a CSV."
+          "body": "The [batch analyzer](/) reads many files at once and gives you one row per file with its key, Camelot code and BPM, downloadable as a CSV."
         },
         {
           "title": "Check how the method works",
@@ -125,11 +125,11 @@
     },
     {
       "question": "Does the analysis change my sample?",
-      "answer": "No. The file stays where it is on your device and is only read to work out the key and tempo. Nothing about the file is uploaded, and the tool does not write back to it. When you want the sample changed, use the [pitch and BPM changer](/pitch-bpm-changer/)."
+      "answer": "No. The file stays where it is on your device and is only read to work out the key and tempo. Nothing about the file is uploaded, and the tool does not write back to it. When you want the sample changed, use the [pitch and BPM changer](/)."
     },
     {
       "question": "Can I export the result for a whole folder of samples?",
-      "answer": "Yes, with the [batch analyzer](/batch-analyzer/): it reads many files in one pass and returns one row per file with its key, Camelot code and BPM, downloadable as a CSV you can open in a spreadsheet."
+      "answer": "Yes, with the [batch analyzer](/): it reads many files in one pass and returns one row per file with its key, Camelot code and BPM, downloadable as a CSV you can open in a spreadsheet."
     },
     {
       "question": "What formats work for a sample?",

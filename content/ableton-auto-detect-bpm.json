@@ -84,7 +84,7 @@
       "items": [
         {
           "title": "Before you open the DAW",
-          "body": "Read the file in the [BPM Finder](/bpm-finder/) and the [key finder](/camelot-key-finder/) first. Type the BPM into Live and the warp markers line up on the grid without a guess."
+          "body": "Read the file in the [BPM Finder](/) and the [key finder](/camelot-key-finder/) first. Type the BPM into Live and the warp markers line up on the grid without a guess."
         },
         {
           "title": "Inside Ableton",
@@ -92,7 +92,7 @@
         },
         {
           "title": "For a DJ set",
-          "body": "If you need the key and tempo of a whole crate, the [batch analyzer](/batch-analyzer/) reads every file in one pass and hands you a CSV."
+          "body": "If you need the key and tempo of a whole crate, the [batch analyzer](/) reads every file in one pass and hands you a CSV."
         }
       ]
     }
@@ -104,7 +104,7 @@
     },
     {
       "question": "Can I get a BPM to type into Ableton without owning Live?",
-      "answer": "Yes. Drop the file into the browser-based [BPM finder](/bpm-finder/) and read the number; nothing is uploaded and no account is needed."
+      "answer": "Yes. Drop the file into the browser-based [BPM finder](/) and read the number; nothing is uploaded and no account is needed."
     },
     {
       "question": "Does this site connect to Ableton?",

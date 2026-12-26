@@ -36,6 +36,7 @@ type Row = {
   status: RowStatus;
   fraction: number;
   stage: Stage;
+  sample?: boolean;
   result?: Awaited<ReturnType<typeof runAnalysis>>;
 };
 
@@ -81,28 +82,32 @@ export default function BatchAnalyzer({ ui }: { ui: UiStrings }) {
   }, []);
 
   const pick = useCallback(
-    (incoming: File[]) => {
+    (incoming: File[], isSample = false) => {
       const audio = incoming.filter((file) => AUDIO_RE.test(file.name));
       if (audio.length === 0) return;
-      const room = maxFiles - rows.length;
+      // A sample row is a preview only: the visitor's own files replace it so
+      // the sample never takes the free session's single slot.
+      const kept = isSample ? rows : rows.filter((row) => !row.sample);
+      const room = maxFiles - kept.length;
       if (room <= 0) {
         setProNote(true);
         return;
       }
       const accepted = audio.slice(0, room);
       if (audio.length > room) setProNote(true);
-      setRows((current) => [
-        ...current,
+      setRows([
+        ...kept,
         ...accepted.map((file) => ({
           file,
           name: file.name,
           status: "queued" as RowStatus,
           fraction: 0,
           stage: "decode" as Stage,
+          sample: isSample,
         })),
       ]);
     },
-    [maxFiles, rows.length],
+    [maxFiles, rows],
   );
 
   const [exampleState, setExampleState] = useState<"idle" | "loading" | "failed">("idle");
@@ -110,7 +115,7 @@ export default function BatchAnalyzer({ ui }: { ui: UiStrings }) {
     setExampleState("loading");
     try {
       const { exampleFile } = await import("@/lib/example");
-      pick([await exampleFile("/sample/key-bpm-demo.wav", "night-loop-120bpm.wav")]);
+      pick([await exampleFile("/sample/key-bpm-demo.wav", "night-loop-120bpm.wav")], true);
       setExampleState("idle");
       setAutoRun(true);
     } catch {
@@ -246,7 +251,7 @@ export default function BatchAnalyzer({ ui }: { ui: UiStrings }) {
                 pick(Array.from(e.target.files ?? []));
                 e.target.value = "";
               }}
-              data-tool-input="f2"
+              data-tool-input="files"
             />
             <button
               type="button"
@@ -421,7 +426,7 @@ export default function BatchAnalyzer({ ui }: { ui: UiStrings }) {
 
   return (
     <div
-      data-capability="batch-analyzer"
+      data-capability="batch-analyze"
       data-operation="batch-analysis"
       data-state={state}
     >
