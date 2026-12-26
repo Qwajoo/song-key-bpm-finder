@@ -5,7 +5,7 @@
   "heroText": "Drop in a song and the BPM Finder gives you its tempo in seconds: one main reading plus half-time and double-time readings, so you always know which number to trust. It runs free in your browser, and nothing is uploaded. Need the key too? The [key finder on the home page](/) detects it from the same file.",
   "ctas": [
     {
-      "label": "Get my song's BPM",
+      "label": "Analyse the track",
       "href": "/bpm-finder/",
       "primary": true
     },

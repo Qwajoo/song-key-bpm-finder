@@ -63,7 +63,7 @@ const en = {
     label: "Pitch and BPM changer",
     choose: "Choose audio file",
     drop: "Drop an audio file here",
-    formats: "MP3, WAV, M4A, FLAC or OGG — processed on your device, never uploaded",
+    formats: "MP3, WAV, M4A, FLAC or OGG",
     pitch: "Pitch shift",
     pitchUnit: "semitones",
     tempo: "Tempo",
