@@ -300,11 +300,12 @@ export function AccountAreaView({ account, layout = "menu", labels, planName, pr
 
   if (account.status !== "signed-in") {
     const ready = account.status === "signed-out" && account.signInReady;
+    const signInStyle = className?.includes("kb-account") ? { ...look.signIn, background: "transparent", color: "var(--text-inverse)", border: "1px solid var(--line-inverse)" } : look.signIn;
     return (
       <div ref={root} className={className} data-shipsite-account="signed-out" style={layout === "list" ? look.list : look.area}>
         {account.status === "signed-out" && account.options ? <ContinueHere here={here} options={account.options} googleReady={ready} words={words}/> : ready
-          ? <a href={`/api/auth/google/start?returnTo=${encodeURIComponent(here)}`} data-shipsite-google-login="true" onClick={loginStarted} style={look.signIn}>{words.signIn}</a>
-          : <button type="button" disabled data-shipsite-google-login="true" onClick={loginStarted} style={{ ...look.signIn, ...look.disabled }}>{account.status === "loading" ? words.signIn : words.comingSoon}</button>}
+          ? <a href={`/api/auth/google/start?returnTo=${encodeURIComponent(here)}`} data-shipsite-google-login="true" onClick={loginStarted} style={signInStyle}>{words.signIn}</a>
+          : <button type="button" disabled data-shipsite-google-login="true" onClick={loginStarted} style={{ ...signInStyle, ...look.disabled, ...(className?.includes("kb-account") ? { opacity: 0.86 } : null) }}>{account.status === "loading" ? words.signIn : words.comingSoon}</button>}
       </div>
     );
   }

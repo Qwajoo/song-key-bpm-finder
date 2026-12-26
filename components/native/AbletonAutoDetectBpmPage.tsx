@@ -40,7 +40,7 @@ function sectionPart(section: PageSection) {
   return (
     <Section
       key={section.id}
-      id={section.id}
+      id={section.id === "tool" ? "tool-notes" : section.id}
       title={section.title}
       lead={section.body ? <>{copyLinks(section.body, section.id)}</> : undefined}
     >

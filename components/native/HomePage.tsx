@@ -20,7 +20,7 @@ const lastUpdated = pageLastUpdated;
 function sectionPart(section: PageSection) {
   const items = (section.steps ?? section.items)?.map((item) => ({ title: item.title, text: item.body }));
   return (
-    <Section key={section.id} id={section.id} title={section.title} lead={section.body || undefined}>
+    <Section key={section.id} id={section.id === "tool" ? "tool-notes" : section.id} title={section.title} lead={section.body || undefined}>
       {items ? <Points items={items} ordered={Boolean(section.steps)} /> : null}
       {section.table ? (
         <>

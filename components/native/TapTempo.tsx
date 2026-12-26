@@ -77,7 +77,7 @@ export function TapTempo({ ui }: { ui: UiStrings }) {
       data-state={reading ? "result" : "idle"}
     >
       <ToolFrame
-        id="tap-tool"
+        id="tap-frame"
         label={ui.tap.label}
         state={reading ? "result" : "idle"}
         input={

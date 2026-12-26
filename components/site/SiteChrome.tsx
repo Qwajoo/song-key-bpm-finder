@@ -46,7 +46,7 @@ export function SiteHeader({
             logo={
               config.brandLogo ? (
                 // eslint-disable-next-line @next/next/no-img-element
-                <img src={config.brandLogo} alt="" width={30} height={30} className="brand-logo kb-brand-mark" />
+                <img src={config.brandLogo === "/brand/logo.svg" ? "/brand/logo-light.svg" : config.brandLogo} alt="" width={30} height={30} className="brand-logo kb-brand-mark" />
               ) : null
             }
           />
@@ -66,7 +66,7 @@ export function SiteHeader({
           </>
         }
         menuLabel={ui.chrome.menu}
-        actions={<AccountArea />}
+        actions={<AccountArea className="kb-account" />}
       />
     </header>
   );

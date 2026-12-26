@@ -5,6 +5,8 @@ import { siteConfig } from "@/lib/site-config";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { AdSlot } from "@/components/site/AdSlot";
 import { CamelotPairCards, CamelotWheelCards } from "@/components/native/CamelotCodeCards";
+import { CamelotWheel } from "@/components/native/CamelotWheel";
+import { uiStringsFor } from "@/lib/ui-strings";
 import type { PageSection } from "@/lib/content";
 import type { NativeRouteProps } from "@/components/native/registry";
 
@@ -45,7 +47,8 @@ function sectionPart(section: PageSection) {
   );
 }
 
-export function CamelotWheelPage({ content }: NativeRouteProps) {
+export function CamelotWheelPage({ content, config }: NativeRouteProps) {
+  const ui = uiStringsFor(config?.language ?? siteConfig.language);
   const faq = content.faq ?? [];
   const [primaryCta, secondaryCta] = content.ctas ?? [];
   return (
@@ -69,6 +72,9 @@ export function CamelotWheelPage({ content }: NativeRouteProps) {
               ) : null}
             </p>
           </header>
+          <section className="kb-wheel-stage" aria-label={ui.wheel.label}>
+            <CamelotWheel ui={ui.wheel} />
+          </section>
           <div className="kb-cols">
             <div className="kb-main">{content.sections.map(sectionPart)}</div>
             <aside className="kb-side">

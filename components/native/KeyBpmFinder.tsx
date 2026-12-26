@@ -265,22 +265,22 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
                   <CamelotRing camelot={result.key.camelot} neighbours={result.key.neighbours} />
                   <figcaption className="kb-ring-caption">{ui.finder.ringCaption}</figcaption>
                 </figure>
-                <dl className="kb-readout">
-                  <div className="kb-read-main">
+                <div className="kb-readout">
+                  <dl className="kb-read-main">
                     <dt>{ui.finder.key}</dt>
                     <dd className="kb-keyline">
                       <span className="kb-keyname">{result.key.name}</span>
                       <span className="kb-camelot">{result.key.camelot}</span>
                     </dd>
-                  </div>
-                  <div className="kb-read-main">
+                  </dl>
+                  <dl className="kb-read-main">
                     <dt>{ui.finder.bpm}</dt>
                     <dd className="kb-bpmline">
                       <span className="kb-big">{result.tempo.bpm.toFixed(1)}</span>
                       <span className="kb-unit">{ui.finder.bpm}</span>
                     </dd>
-                  </div>
-                  <div className="kb-read-grid">
+                  </dl>
+                  <dl className="kb-read-grid">
                     <div>
                       <dt>{ui.finder.confidence}</dt>
                       <dd>
@@ -301,15 +301,15 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
                       <dt>{ui.finder.duration}</dt>
                       <dd>{timecode(result.seconds)}</dd>
                     </div>
-                  </div>
+                  </dl>
                   {result.key.candidates.length > 0 ? (
-                    <div className="kb-read-alt">
+                    <dl className="kb-read-alt">
                       <dt>{ui.finder.candidates}</dt>
                       <dd>{result.key.candidates.map((c) => `${c.name} (${c.camelot})`).join(", ")}</dd>
-                    </div>
+                    </dl>
                   ) : null}
                   {result.key.band === "low" ? <p className="kb-note">{ui.finder.lowNote}</p> : null}
-                </dl>
+                </div>
               </div>
               <div className="kb-result-actions">
                 <button type="button" className="ss-secondary" onClick={() => void copy()}>
@@ -329,7 +329,7 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
       data-error={state === "error" ? errorCode ?? undefined : undefined}
     >
       <ToolFrame
-        id="tool"
+        id="kb-tool"
         label={ui.finder.label}
         input={input}
         result={resultBlock}

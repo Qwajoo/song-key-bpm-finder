@@ -1,1 +1,34 @@
-{}
+{
+  "/images/check-by-ear.png": {
+    "width": 867,
+    "height": 1300,
+    "variants": [
+      {
+        "src": "/images/derived/check-by-ear.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/check-by-ear.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/dj-booth-camelot.png": {
+    "width": 867,
+    "height": 1300,
+    "variants": [
+      {
+        "src": "/images/derived/dj-booth-camelot.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/dj-booth-camelot.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  }
+}

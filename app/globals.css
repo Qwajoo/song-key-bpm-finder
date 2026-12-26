@@ -1160,3 +1160,271 @@ a.ss-primary { display: inline-flex; align-items: center; justify-content: cente
     margin-inline: 0 !important;
   }
 }
+
+/* --- axe + design-tell fixes (turn 5) --- */
+main :where(p, li, dd, figcaption) a:not(.ss-primary):not(.ss-secondary):not(.kb-action-link):not([data-shipsite-cta]) {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.ss-primary, .ss-secondary, .kb-action-link, a[data-shipsite-cta] { text-decoration: none; }
+
+footer.ss-footer h2, footer.ss-footer h3 { color: var(--text-inverse); }
+footer.ss-footer a { color: var(--muted-inverse); }
+footer.ss-footer a:hover { color: var(--text-inverse); }
+
+header.ss-header, footer.ss-footer { border-block: 0; }
+.ss-faq { border-block-start: 0; gap: 0.5rem; }
+:where(.ss-faq-item, main details:not([class], .ss-tool details)) {
+  border-block-end: 0;
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding-inline: clamp(0.75rem, 1.5vw, 1.1rem);
+}
+.kb-read-main, .kb-read-grid, .kb-read-alt, dl.kb-readout { margin: 0; }
+
+/* ---------------------------------------------------------- camelot wheel */
+
+.kb-wheel-stage {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 24px;
+  margin-block: 20px 36px;
+}
+.cw-wrap {
+  display: grid;
+  grid-template-columns: minmax(240px, 360px) minmax(0, 1fr);
+  gap: 32px;
+  align-items: center;
+}
+.cw-figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.cw-svg {
+  display: block;
+  inline-size: 100%;
+  max-inline-size: 360px;
+  block-size: auto;
+  margin-inline: auto;
+}
+.cw-disc {
+  fill: var(--surface-alt);
+  stroke: var(--line);
+  stroke-width: 1;
+}
+.cw-seg {
+  cursor: pointer;
+  outline: none;
+}
+.cw-seg path {
+  fill: var(--surface);
+  stroke: var(--line);
+  stroke-width: 1.5;
+  transition: fill 140ms ease, stroke 140ms ease;
+}
+.cw-seg:hover path {
+  fill: var(--surface-alt);
+  stroke: var(--line-strong);
+  stroke-width: 2;
+}
+.cw-seg.is-mix path {
+  fill: #dcebe3;
+  stroke: var(--pine);
+  stroke-width: 2.5;
+}
+.cw-seg.is-sel path {
+  fill: var(--accent);
+  stroke: var(--accent-active);
+  stroke-width: 2.5;
+}
+.cw-seg:focus-visible path {
+  stroke: var(--accent-active);
+  stroke-width: 3.5;
+}
+.cw-lab {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  fill: var(--text);
+  pointer-events: none;
+}
+.cw-seg.is-sel .cw-lab {
+  fill: var(--on-accent);
+  font-weight: 700;
+}
+.cw-hub {
+  fill: var(--surface);
+  stroke: var(--line);
+  stroke-width: 1.5;
+}
+.cw-center-code {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 700;
+  fill: var(--text);
+}
+.cw-center-name {
+  font-family: var(--font-body);
+  font-size: 13px;
+  fill: var(--text-muted);
+}
+.cw-caption {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+  text-align: center;
+}
+.cw-side {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-inline-size: 0;
+}
+.cw-picked,
+.cw-rel {
+  margin: 0;
+  font-size: 1.05rem;
+  color: var(--text);
+}
+.cw-picked strong {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+}
+.cw-k {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+.cw-mixes-head {
+  margin-top: 6px;
+}
+.cw-mix-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.cw-mix-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  min-block-size: 44px;
+  padding: 8px 14px;
+  border: 2px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface-alt);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 120ms ease, border-color 120ms ease;
+}
+.cw-mix-btn strong {
+  font-family: var(--font-display);
+}
+.cw-mix-btn:hover {
+  background: var(--surface);
+  border-color: var(--pine);
+}
+.cw-mix-btn:active {
+  background: #dcebe3;
+}
+.cw-mix-btn:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+.cw-mix-btn span {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+}
+
+@media (max-width: 48rem) {
+  .kb-wheel-stage {
+    padding: 16px;
+  }
+  .cw-wrap {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+  .cw-svg {
+    max-inline-size: 320px;
+  }
+}
+
+/* phone header: fit brand, account and menu on one row at 390 */
+@media (max-width: 40rem) {
+  .kb-brand {
+    font-size: 0.95rem;
+    gap: 8px;
+    min-inline-size: 0;
+  }
+  .kb-brand-mark {
+    width: 22px;
+    height: 22px;
+  }
+  .kb-page-head {
+    padding-top: 20px;
+  }
+  .kb-page-head h1 {
+    line-height: 1.15;
+  }
+}
+
+/* ------------------------------------------------- side FAQ card + phone brand */
+
+/* The kit Section is a 3-column grid; inside the 320px aside it must collapse
+   to one column so FAQ text never squeezes into single words. */
+.kb-cols .kb-side-card,
+.kb-read-grid .kb-side-card,
+.kb-side .kb-side-card {
+  display: block;
+  grid-template-columns: none;
+  padding: 20px 22px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.kb-cols .kb-side-card > *,
+.kb-read-grid .kb-side-card > *,
+.kb-side .kb-side-card > * {
+  grid-column: auto;
+  max-width: none;
+  width: auto;
+}
+.kb-cols .kb-side-card :is(h2, h3),
+.kb-side .kb-side-card :is(h2, h3) {
+  font-size: 1.1rem;
+  line-height: 1.25;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 40rem) {
+  .kb-brand {
+    white-space: normal;
+    text-overflow: clip;
+    overflow: visible;
+    line-height: 1.12;
+    max-width: 8.25rem;
+    font-size: 0.95rem;
+  }
+}
+
+/* ------------------------------------------------- phone brand wraps, quiet header account */
+@media (max-width: 40rem) {
+  .kb-brand .ss-brand-name {
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+    line-height: 1.12;
+    text-align: left;
+  }
+}
+.kb-account { display: inline-flex; align-items: center; }
