@@ -1,254 +1,96 @@
 {
-  "title": "Camelot Wheel – Interactive Harmonic Mixing Chart",
-  "description": "The Camelot wheel maps all 24 musical keys to codes from 1A to 12B. Read the chart, learn the mixing rules, and find compatible keys for your dj set.",
-  "h1": "Camelot Wheel: The Harmonic Mixing Chart",
-  "heroText": "The Camelot wheel is the circle of fifths renumbered for DJs. Each of the 24 keys gets a code — a number from 1 to 12 plus A for minor or B for major — and codes that sit close together mix in tune.",
-  "ctas": [],
+  "title": "Camelot Wheel – Interactive DJ Key Wheel",
+  "description": "Read the Camelot wheel at a glance: neighbours that mix cleanly, relative major and minor pairs, and how to spin a set in one key. Free, no sign-up.",
+  "h1": "Camelot Wheel",
+  "heroText": "The Camelot wheel puts all 24 musical keys on one numbered circle so you can see which tracks mix cleanly before you load them. Every key gets a number from 1 to 12 and a letter, A for minor and B for major. Neighbouring numbers sit next to each other because they share notes.",
+  "ctas": [
+    {
+      "label": "Find a track's Camelot code",
+      "href": "/camelot-key-finder/",
+      "primary": true
+    },
+    {
+      "label": "Analyze a whole set list",
+      "href": "/batch-analyzer/",
+      "primary": false
+    }
+  ],
   "sections": [
     {
-      "id": "origin",
-      "title": "Where the codes come from",
-      "body": "Mark Davis built the Camelot system in 1992 as a DJ-friendly relabelling of the circle of fifths, the theory chart that places neighbouring keys so they share the most notes ([Dubspot, Harmonic Mixing Part 1](http://blog.dubspot.com/harmonic-mixing-w-dj-endo-part-1)). Major keys carry a B suffix, minor keys an A suffix: C major is 8B and A minor is 8A."
-    },
-    {
-      "id": "full-chart",
-      "title": "The full chart",
-      "body": "Every code on the wheel, with the major and minor key it names.",
-      "table": {
-        "caption": "All 24 Camelot codes",
-        "columns": [
-          "Code",
-          "Major key",
-          "Minor key"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "1B / 1A",
-              "B major",
-              "G-sharp (A-flat) minor"
-            ],
-            "status": "working",
-            "recordKey": "camelot-1",
-            "evidenceRefs": [
-              "ev_109"
-            ],
-            "observedAt": "2026-12-25",
-            "sourceUrl": "http://blog.dubspot.com/harmonic-mixing-w-dj-endo-part-1"
-          },
-          {
-            "cells": [
-              "2B / 2A",
-              "F-sharp major",
-              "D-sharp (E-flat) minor"
-            ],
-            "status": "working",
-            "recordKey": "camelot-2",
-            "evidenceRefs": [
-              "ev_109"
-            ],
-            "observedAt": "2026-12-25",
-            "sourceUrl": "http://blog.dubspot.com/harmonic-mixing-w-dj-endo-part-1"
-          },
-          {
-            "cells": [
-              "3B / 3A",
-              "D-flat major",
-              "B-flat minor"
-            ],
-            "status": "working",
-            "recordKey": "camelot-3",
-            "evidenceRefs": [
-              "ev_109"
-            ],
-            "observedAt": "2026-12-25",
-            "sourceUrl": "http://blog.dubspot.com/harmonic-mixing-w-dj-endo-part-1"
-          },
-          {
-            "cells": [
-              "4B / 4A",
-              "A-flat major",
-              "F minor"
-            ],
-            "status": "working",
-            "recordKey": "camelot-4",
-            "evidenceRefs": [
-              "ev_109"
-            ],
-            "observedAt": "2026-12-25",
-            "sourceUrl": "http://blog.dubspot.com/harmonic-mixing-w-dj-endo-part-1"
-          },
-          {
-            "cells": [
-              "5B / 5A",
-              "E-flat major",
-              "C minor"
-            ],
-            "status": "working",
-            "recordKey": "camelot-5",
-            "evidenceRefs": [
-              "ev_109"
-            ],
-            "observedAt": "2026-12-25",
-            "sourceUrl": "http://blog.dubspot.com/harmonic-mixing-w-dj-endo-part-1"
-          },
-          {
-            "cells": [
-              "6B / 6A",
-              "B-flat major",
-              "G minor"
-            ],
-            "status": "working",
-            "recordKey": "camelot-6",
-            "evidenceRefs": [
-              "ev_109"
-            ],
-            "observedAt": "2026-12-25",
-            "sourceUrl": "http://blog.dubspot.com/harmonic-mixing-w-dj-endo-part-1"
-          },
-          {
-            "cells": [
-              "7B / 7A",
-              "F major",
-              "D minor"
-            ],
-            "status": "working",
-            "recordKey": "camelot-7",
-            "evidenceRefs": [
-              "ev_109"
-            ],
-            "observedAt": "2026-12-25",
-            "sourceUrl": "http://blog.dubspot.com/harmonic-mixing-w-dj-endo-part-1"
-          },
-          {
-            "cells": [
-              "8B / 8A",
-              "C major",
-              "A minor"
-            ],
-            "status": "working",
-            "recordKey": "camelot-8",
-            "evidenceRefs": [
-              "ev_109"
-            ],
-            "observedAt": "2026-12-25",
-            "sourceUrl": "http://blog.dubspot.com/harmonic-mixing-w-dj-endo-part-1"
-          },
-          {
-            "cells": [
-              "9B / 9A",
-              "G major",
-              "E minor"
-            ],
-            "status": "working",
-            "recordKey": "camelot-9",
-            "evidenceRefs": [
-              "ev_109"
-            ],
-            "observedAt": "2026-12-25",
-            "sourceUrl": "http://blog.dubspot.com/harmonic-mixing-w-dj-endo-part-1"
-          },
-          {
-            "cells": [
-              "10B / 10A",
-              "D major",
-              "B minor"
-            ],
-            "status": "working",
-            "recordKey": "camelot-10",
-            "evidenceRefs": [
-              "ev_109"
-            ],
-            "observedAt": "2026-12-25",
-            "sourceUrl": "http://blog.dubspot.com/harmonic-mixing-w-dj-endo-part-1"
-          },
-          {
-            "cells": [
-              "11B / 11A",
-              "A major",
-              "F-sharp minor"
-            ],
-            "status": "working",
-            "recordKey": "camelot-11",
-            "evidenceRefs": [
-              "ev_109"
-            ],
-            "observedAt": "2026-12-25",
-            "sourceUrl": "http://blog.dubspot.com/harmonic-mixing-w-dj-endo-part-1"
-          },
-          {
-            "cells": [
-              "12B / 12A",
-              "E major",
-              "C-sharp minor"
-            ],
-            "status": "working",
-            "recordKey": "camelot-12",
-            "evidenceRefs": [
-              "ev_109"
-            ],
-            "observedAt": "2026-12-25",
-            "sourceUrl": "http://blog.dubspot.com/harmonic-mixing-w-dj-endo-part-1"
-          }
-        ],
-        "lastCheckedAt": "2026-12-25"
-      }
-    },
-    {
-      "id": "mixing-rules",
-      "title": "Moves that mix",
-      "body": "Three moves on the wheel are safe bets; everything else needs your ear.",
-      "steps": [
+      "id": "reading-the-wheel",
+      "title": "Reading the wheel",
+      "body": "Two moves cover most DJ sets: step one number round the circle, or switch letter at the same number. Both keep the tracks in the same key family.",
+      "items": [
         {
-          "title": "Stay on your number",
-          "body": "Mixing 8A into 8B keeps the same key family and swaps minor for major. It is the smoothest change of mood on the wheel."
+          "title": "One number up or down",
+          "body": "8A to 9A, or 8A to 7A. Neighbouring numbers share six of seven notes, so the blend sounds clean while the harmony shifts by a step."
         },
         {
-          "title": "Step one code sideways",
-          "body": "Moving to 7A or 9A shifts by one position on the circle of fifths, so the two keys share nearly every note."
+          "title": "Same number, other letter",
+          "body": "8A to 8B. This is the relative major or minor of the same key (A minor to C major), so the chords fit without moving the number."
         },
         {
-          "title": "Save an energy lift for a peak",
-          "body": "Raising the number by one (8A to 9A) raises energy for a build; this move sounds brighter and works best into a drop. Dropping the number by one (8A to 7A) does the opposite, softening and darkening the mood."
+          "title": "The energy jump",
+          "body": "Jump three numbers round the wheel (8A to 11A) for a harder harmonic shift. It can clash, so check by ear before you drop it in the mix."
         }
       ]
     },
     {
-      "id": "from-code-to-track",
-      "title": "From code to track",
-      "body": "You do not need to know the wheel by heart to use it: the site's tools print the Camelot code next to every key they detect, so a track list sorts itself. To test which reading fits a song you are unsure about, the guide to [finding the key of a song](/how-to-find-the-key-of-a-song/) walks through checking by ear."
+      "id": "a-set-in-practice",
+      "title": "A set in practice",
+      "body": "Say a house track reads 8A at 124 BPM. Here is how the wheel turns that into a short harmonic sequence.",
+      "steps": [
+        {
+          "title": "Read the opener's code",
+          "body": "8A, A minor. The track sets the home key for the next few minutes of the set."
+        },
+        {
+          "title": "Step one number",
+          "body": "9A keeps the groove while the chords move. Load it next for a smooth mix."
+        },
+        {
+          "title": "Switch the letter",
+          "body": "8B, C major, is the relative major of 8A. Drop back to 8B when you want the mix to sit in the same key."
+        },
+        {
+          "title": "Watch the tempo too",
+          "body": "Key alone does not make a blend. Keep the BPM within a couple of beats and use the [BPM finder](/bpm-finder/) if you are unsure of a track's tempo."
+        }
+      ]
+    },
+    {
+      "id": "what-the-wheel-is-not",
+      "title": "What the wheel is not",
+      "body": "The Camelot wheel is a mixing aid, not a music-theory textbook.",
+      "items": [
+        {
+          "title": "Not a substitute for your ears",
+          "body": "A compatible pair can still clash on a specific chord or vocal line. Treat the code as a strong hint, then listen before you commit a blend."
+        },
+        {
+          "title": "Not a notation system",
+          "body": "Musicians read keys as C major or A minor; the wheel gives you 8B and 8A for the same two keys. The two describe the same thing in different words."
+        }
+      ]
     }
   ],
   "faq": [
     {
-      "question": "What does a Camelot code like 8A mean?",
-      "answer": "The number is the key's position on the wheel, 1 to 12, and the letter is its quality: A is minor, B is major. 8A is A minor. Codes that sit close together on the wheel share most of their notes, which is why they mix cleanly."
+      "question": "What is the Camelot code of A minor?",
+      "answer": "A minor is 8A and C major, its relative key, is 8B. The number places the pair on the wheel; the letter says which of the two you have."
+    },
+    {
+      "question": "How do I get the Camelot code of a song?",
+      "answer": "Analyze the audio file in the [Camelot Key Finder](/camelot-key-finder/) and it returns the musical key and the Camelot code together, read in your browser."
     },
     {
       "question": "Is the Camelot wheel the same as the circle of fifths?",
-      "answer": "It is the circle of fifths renumbered. The note names become simple codes, so a DJ can see harmonic compatibility without reading key notation like G-sharp minor or D-flat major."
-    },
-    {
-      "question": "Can two tracks with different Camelot codes still mix well?",
-      "answer": "Yes. The wheel covers the safest moves, not the only ones. A key clash is about the notes that sound at the same time, so short blends or cuts between distant codes often work fine."
-    },
-    {
-      "question": "How do I find the Camelot code of a track?",
-      "answer": "Run it through the site's free [Camelot key finder](/camelot-key-finder/). It detects the musical key and prints the code beside it, so the wheel's rules apply straight away."
+      "answer": "It is built on the circle of fifths: the numbers run round the circle and the letters split each position into major and minor. The wheel just labels them for mixing rather than for reading music."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Camelot Wheel: The Harmonic Mixing Chart",
-    "author": {
-      "@type": "Organization",
-      "name": "Song Key BPM Finder"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Song Key BPM Finder",
-      "url": "https://songkeyandbpmfinder.com/"
-    }
+    "@type": "WebPage",
+    "name": "Camelot Wheel"
   }
 }

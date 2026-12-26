@@ -1,53 +1,116 @@
 {
-  "title": "Contact Song Key BPM Finder",
-  "description": "Write to Song Key BPM Finder about a reading that looks wrong, a missing feature or a privacy request. The message form reaches the site's owner directly.",
-  "h1": "Contact Song Key BPM Finder",
-  "heroText": "The owner reads every message sent through the form below. Tell us what you were working on and we will answer what we can.",
+  "title": "Contact Song Key & BPM Finder – Send a Message",
+  "description": "Send Song Key & BPM Finder a message about a wrong reading, a missing feature or a billing question. The form and the answer page are both here.",
+  "h1": "Contact Song Key & BPM Finder",
+  "heroText": "Use the form on this page to reach the operator. Say what you ran into and what you expected, and the reply comes to the email address you type into the form.",
   "ctas": [
     {
       "label": "Send a message",
-      "href": "#form",
+      "href": "/contact/",
       "primary": true
     }
   ],
   "sections": [
     {
-      "id": "what-to-write",
-      "title": "What to include",
-      "body": "The more of the file's story your message carries, the faster it can be acted on.",
+      "id": "what-to-write-about",
+      "title": "What to write about",
+      "body": "Two kinds of message get answered fastest: one that carries a result to check, and one that names something the tool does not do yet.",
       "items": [
         {
-          "title": "A reading that looks wrong",
-          "body": "Name the file's title, the key or BPM the tool gave you, and what you expected to hear. A sixty-second clip of the audio helps most."
+          "title": "A result that looks wrong",
+          "body": "Tell the file type, the key or tempo the tool gave you, and the one you expected. Just the format and duration is enough for most cases."
         },
         {
-          "title": "A missing feature or a paid-plan question",
-          "body": "Say what you tried to do and where you got stuck. Credit-pack and billing questions get answers straight from the current policy."
+          "title": "A billing question",
+          "body": "A pack is not on sale yet, so a charge on this site is worth flagging the same day. Give the date, the amount and the email you used, and the [refund and cancellation policy](/refund/) says what applies."
         },
         {
-          "title": "A privacy or deletion request",
-          "body": "Name the request and the address to reply to. See the [privacy policy](/privacy/) for what the site does and does not hold."
+          "title": "A privacy request",
+          "body": "The tool does not upload the files you analyze and keeps no copy of them on a server. If you want to know what the [privacy policy](/privacy/) covers about a message you sent, write and ask."
+        },
+        {
+          "title": "A missing feature",
+          "body": "Say the job you were doing and where the tool stopped you. A batch, a long file, a pitch change, a format the browser could not decode: name it and say what you would have done with the result."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Open the form",
+          "body": "The message form sits at the top of this page. It takes a subject, your email address and your message."
+        },
+        {
+          "title": "Put the detail in the message",
+          "body": "The most useful messages carry one concrete thing: a file name and the key it returned, or the step where the tool stopped."
+        },
+        {
+          "title": "Send it",
+          "body": "The message goes to the site's own inbox and a reply comes back to the address you gave. Include that address in the form, and one reply is enough to continue the thread."
         }
       ]
     },
     {
-      "id": "not-covered",
-      "title": "What we cannot help with",
-      "body": "This site analyses audio files you choose; it does not clear copyright, supply stems or songs, or support other sites' software. Questions about whether a reading makes musical sense are best checked against the [accuracy method](/accuracy/) page, and purchases are covered by the [refund policy](/refund/) once checkout opens. Use the form above for everything else; it is the fastest route in and the only one this site offers."
+      "id": "cannot-help",
+      "title": "What this site cannot help with",
+      "body": "Some requests come in that the site cannot act on, and it is quicker to say so here than to leave a message waiting.",
+      "items": [
+        {
+          "title": "Finding or supplying a song",
+          "body": "The tool reads a file you already have. It does not search for recordings, holds no library and cannot fetch a track from a link or a streaming service."
+        },
+        {
+          "title": "Reading a file it cannot decode",
+          "body": "If your browser cannot play the file, the tool cannot hear it either. A format that fails is usually fixed by converting the file first."
+        },
+        {
+          "title": "Legal or copyright advice",
+          "body": "The site can tell you a track's key and tempo. It cannot say whether you may use a recording, and it does not answer licensing questions."
+        },
+        {
+          "title": "Help with another program",
+          "body": "A reading from this site matches the notation other key tools use, but the site does not support a DJ program, a DAW or a plugin made by someone else."
+        }
+      ]
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Contact Song Key BPM Finder",
-    "author": {
-      "@type": "Organization",
-      "name": "Song Key BPM Finder"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Song Key BPM Finder",
-      "url": "https://songkeyandbpmfinder.com/"
-    }
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://songkeyandbpmfinder.com/contact/#article",
+        "headline": "Contact Song Key & BPM Finder",
+        "author": {
+          "@type": "Organization",
+          "name": "Song Key & BPM Finder",
+          "url": "https://songkeyandbpmfinder.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Song Key & BPM Finder",
+          "url": "https://songkeyandbpmfinder.com/"
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://songkeyandbpmfinder.com/contact/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Song Key & BPM Finder",
+            "item": "https://songkeyandbpmfinder.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Contact",
+            "item": "https://songkeyandbpmfinder.com/contact/"
+          }
+        ]
+      }
+    ]
   }
 }

@@ -1,44 +1,75 @@
 {
   "title": "Cookie Policy – Song Key BPM Finder",
-  "description": "What Song Key BPM Finder stores on your device, which cookies appear during checkout, and how to control cookies in your browser.",
+  "description": "Which cookies and local storage Song Key BPM Finder uses, what they are for, and how to clear them. The site analyses your audio in your browser, never uploaded.",
   "h1": "Cookie Policy",
-  "heroText": "This site is built to store as little as possible on your device. Audio analysis runs in your browser with nothing uploaded, and no advertising cookies are used anywhere on the site.",
-  "ctas": [],
+  "heroText": "This policy explains what Song Key BPM Finder stores in your browser and what it does not. Your audio files are analysed on your device and never uploaded, so the site never gets a copy of the music you check.",
+  "ctas": [
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": true
+    }
+  ],
   "sections": [
     {
-      "id": "what-the-site-stores",
-      "title": "What the site itself stores",
-      "body": "The detection tools keep your files on your device: an audio file you choose is analysed in your browser and never sent to a server, so there is no upload cookie trail to explain. Site preferences, where they exist, are stored locally in your browser and cleared when you clear site data."
+      "id": "what-is-stored",
+      "title": "What is stored in your browser",
+      "body": "The site itself stores only what it needs to remember your setup between visits, such as your theme or browser preference. No audio and no analysis result is kept.",
+      "items": [
+        {
+          "title": "Site preferences",
+          "body": "Local storage holds display settings, so a page loads the way you left it."
+        },
+        {
+          "title": "No advertising or analytics cookies today",
+          "body": "Song Key BPM Finder runs no third-party advertising or analytics scripts at this time. If that changes, this page will name each one."
+        }
+      ]
     },
     {
-      "id": "checkout-cookies",
-      "title": "Cookies during checkout",
-      "body": "If you buy a credit pack, the payment provider sets its own cookies and security tokens during checkout to process the payment and prevent fraud. Those cookies belong to the payment provider, and their own policy governs them. Browsing the tools, guides and comparison pages sets none of them."
+      "id": "what-is-not-stored",
+      "title": "What is not stored",
+      "body": "Nothing about the audio you analyse is recorded by the site.",
+      "items": [
+        {
+          "title": "No audio and no results",
+          "body": "Files are read in your browser and discarded when you close the tab. The site has no server copy to store."
+        },
+        {
+          "title": "No payment data",
+          "body": "Checkout is in preparation and no payment is taken on the site today. When credits open, payment details are handled by the payment provider and not stored by Song Key BPM Finder."
+        }
+      ]
     },
     {
-      "id": "analytics-cookies",
-      "title": "Analytics cookies",
-      "body": "The site loads two third-party analytics services, which set their own cookies: Google Analytics 4, loaded through Google Tag Manager, sets the `_ga` cookie to measure visits, and Microsoft Clarity sets `_clck` and `_clsk` to record how pages are used. Alongside them the site runs a first-party, aggregate count of tool jobs that sets no cookies and uses no visitor or session identifier. The detection tools themselves store nothing on your device."
-    },
-    {
-      "id": "no-ads",
-      "title": "No advertising or tracking cookies",
-      "body": "The site runs no advertising cookies and no cross-site tracking scripts; the analytics described above measure this site only. If that ever changes, this page will describe the change before it takes effect."
-    },
-    {
-      "id": "controls",
+      "id": "controlling-cookies",
       "title": "Controlling cookies",
-      "body": "Your browser's settings let you block or delete cookies per site. Blocking the payment provider's cookies during checkout will stop a purchase from completing, so keep them enabled for the checkout step if you restrict cookies elsewhere."
+      "body": "You can clear or block stored data in your browser's settings without losing any function of the tool.",
+      "items": [
+        {
+          "title": "Clearing in your browser",
+          "body": "Clearing site data in your browser's privacy settings removes all preferences this site keeps."
+        },
+        {
+          "title": "Blocking",
+          "body": "Blocking storage may reset your preferences on each visit, but the file analysis still runs."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need to accept cookies to use the tool?",
+      "answer": "No. The analyzer runs without accepting anything and works in a private window."
+    },
+    {
+      "question": "Does the site track which songs I analyze?",
+      "answer": "No. Files are read in your browser and nothing about them is sent to or recorded by the site."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Cookie Policy",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Song Key BPM Finder",
-      "url": "https://songkeyandbpmfinder.com/"
-    }
+    "name": "Cookie Policy"
   }
 }

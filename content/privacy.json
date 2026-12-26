@@ -1,58 +1,134 @@
 {
-  "title": "Privacy Policy – Song Key BPM Finder",
-  "description": "How Song Key BPM Finder handles your data: audio files are analysed in your browser and never uploaded; the site stores only contact-form messages.",
+  "title": "Song Key BPM Finder Privacy Policy – Files Analysed in Your Browser",
+  "description": "How Song Key BPM Finder handles your files and data: audio is analysed in your browser and never uploaded, and this page states what the site does store.",
   "h1": "Privacy Policy",
-  "heroText": "",
-  "ctas": [],
+  "heroText": "Song Key BPM Finder analyses your audio in your browser, so the files you open are never sent to this site or to anyone else. This policy states what the site does and does not keep.",
+  "ctas": [
+    {
+      "label": "Contact us about privacy",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
   "sections": [
     {
-      "id": "what-we-store",
-      "title": "What we store",
-      "body": "We store two things: the messages you send through the [contact page](/contact/), so the owner can answer them, and the records needed to deliver anything you buy, such as a payment confirmation from our payment provider. Everything else about your use of the tools is not kept on our side."
-    },
-    {
-      "id": "your-audio",
+      "id": "what-we-do-with-your-files",
       "title": "Your audio files",
-      "body": "Every tool on this site analyses your audio in your own browser. Your files are never uploaded to us or to anyone else, and they are not copied anywhere when you check a key, tap a tempo, analyse a batch or export a changed file."
+      "body": "Audio you choose is read by the analysis running in your browser on your own device. The file is not uploaded to this site, and the tool does not store a copy of it.",
+      "items": [
+        {
+          "title": "What is not sent",
+          "body": "The audio itself, its file name, and the readings produced from it (key, Camelot code, BPM) stay on your device. No part of the file is transmitted to this site or to a third party."
+        },
+        {
+          "title": "What happens in the browser",
+          "body": "The browser decodes the file for long enough to measure pitch and tempo, then releases it. Closing or reloading the page ends that session."
+        }
+      ]
     },
     {
-      "id": "third-parties",
-      "title": "Third parties",
-      "body": "This site counts tool jobs with a first-party, aggregate counter: it sets no cookies and uses no visitor or session identifier, and it stores only an anonymous count per page and job type. This first-party counting is its own, separate from the third-party analytics the site loads: Google Analytics 4 (via Google Tag Manager, which sets the `_ga` cookie) and Microsoft Clarity (which sets `_clck` and `_clsk`). Those third-party analytics do set cookies, as disclosed on the [cookie policy](/cookies/). When you buy a credit pack, checkout is handled by our payment provider, which processes your payment details under its own privacy terms; we receive only what is needed to grant the credits and keep a receipt."
+      "id": "what-the-site-stores",
+      "title": "What this site keeps",
+      "body": "This site keeps only what is needed to run the page and to answer messages you send it.",
+      "items": [
+        {
+          "title": "Server records",
+          "body": "Like any website, the hosting provider records the request that delivered the page, which includes an IP address, browser type and the page requested. These records are used to deliver pages and to keep the service running, and they are not tied to the audio you analyse."
+        },
+        {
+          "title": "Local browser storage",
+          "body": "The site may keep a small amount of data on your device, such as your display preferences, so a setting you made is remembered. It is stored in your browser and does not travel with you to other sites."
+        },
+        {
+          "title": "Messages you send",
+          "body": "If you write through the form on the [contact page](/contact/), the site receives your name, your contact address if you give one, and your message, so it can reply. These are kept only as long as the conversation needs them."
+        }
+      ]
     },
     {
-      "id": "your-files",
-      "title": "Your Files",
-      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+      "id": "cookies-and-third-parties",
+      "title": "Cookies and other parties",
+      "body": "The analysis pages run without advertising or analytics scripts of their own, and the site runs no sign-in and no checkout today.",
+      "items": [
+        {
+          "title": "No tracking for the tool pages",
+          "body": "The key, BPM, batch and tap tools do not require a cookie to work, and the site does not run an advertising or analytics tracker on them."
+        },
+        {
+          "title": "Payment provider",
+          "body": "If paid credit packs open for purchase, checkout will be handled by a payment provider, which processes the card details and receives what it needs to confirm the purchase. Card numbers never reach this site."
+        },
+        {
+          "title": "Sign-in",
+          "body": "If a free account is offered later, sign-in would use a third-party identity provider to verify who you are, and that provider would see the address you signed in with."
+        }
+      ]
     },
     {
       "id": "your-rights",
-      "title": "Your choices",
-      "body": "You can ask us to delete a message you sent or a purchase record connected to your payment, and we will do it. Write to us through the [contact page](/contact/) with what you want removed and we will confirm once it is done."
-    }
-  ],
-  "faq": [
-    {
-      "question": "Do I need an account to use the tools?",
-      "answer": "No. The key, BPM and tempo tools run without any sign-in, so there is no account holding personal data. An email address is only involved if you choose to write to us."
+      "title": "Your choices and rights",
+      "body": "You can ask about the data the site holds, and you can use the tools without giving the site anything about yourself.",
+      "items": [
+        {
+          "title": "Ask for a copy or a deletion",
+          "body": "Write to the site through the [contact page](/contact/) and ask what is held about you, or ask for it to be corrected or deleted. The site answers requests about the data it holds."
+        },
+        {
+          "title": "Requests are answered",
+          "body": "A request about stored messages or account data is answered directly. Audio you analysed never left your device and so cannot be deleted from the site: there is nothing stored to delete."
+        }
+      ]
     },
     {
-      "question": "Do you sell or share data?",
-      "answer": "No. There is no data to sell from the tools themselves, and we do not share contact messages or purchase records with advertisers."
+      "id": "changes-and-contact",
+      "title": "Changes to this policy",
+      "body": "If the data practices change, this page is updated with the new wording, and the date below shows when the policy last changed.",
+      "items": [
+        {
+          "title": "Questions about privacy",
+          "body": "If anything in this policy is unclear, send it through the [contact page](/contact/) and the site will answer it."
+        },
+        {
+          "title": "Related documents",
+          "body": "Our [terms of service](/terms/) and [cookie policy](/cookies/) set out the rest of how this site is run."
+        }
+      ]
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Privacy Policy",
-    "url": "https://songkeyandbpmfinder.com/privacy/",
-    "author": {
-      "@type": "Organization",
-      "name": "Song Key BPM Finder"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Song Key BPM Finder"
-    }
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Song Key BPM Finder Privacy Policy – Files Analysed in Your Browser",
+        "description": "How Song Key BPM Finder handles your files and data: audio is analysed in your browser and never uploaded, and this page states what the site does store.",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://songkeyandbpmfinder.com/privacy/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Song Key BPM Finder",
+          "url": "https://songkeyandbpmfinder.com/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Song Key & BPM Finder",
+            "item": "https://songkeyandbpmfinder.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Privacy Policy",
+            "item": "https://songkeyandbpmfinder.com/privacy/"
+          }
+        ]
+      }
+    ]
   }
 }

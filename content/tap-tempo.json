@@ -1,128 +1,84 @@
 {
-  "title": "Tap Tempo – Find BPM by Tapping",
-  "description": "Tap along to a song and get its BPM live. A free tap tempo calculator in your browser with a running average, tap history and reset. No upload, no sign-up.",
+  "title": "Tap Tempo – Tap to Find Any Song's BPM Free",
+  "description": "Tap along with a song and get its average BPM from your last eight taps. Free, in your browser, nothing uploaded. No account needed.",
   "h1": "Tap Tempo",
-  "heroText": "Tap a key in time with the music and this tap tempo tool shows a live average BPM that sharpens with every tap. It keeps your tap history and a reset, runs free in your browser, and never asks for a file or an upload. For a full file analysis, use the [BPM Finder](/bpm-finder/) instead.",
+  "heroText": "Tap along to any song at its beat and the average of your last eight taps comes back as its tempo in BPM. Reset and tap again whenever you lose the beat. Everything happens in your browser, so nothing uploaded ever leaves your device.",
   "ctas": [
     {
-      "label": "Start tapping",
+      "label": "Tap the tempo",
       "href": "/tap-tempo/",
       "primary": true
     },
     {
-      "label": "Analyse a file instead",
+      "label": "Find a song's BPM from a file",
       "href": "/bpm-finder/",
       "primary": false
     }
   ],
   "sections": [
     {
-      "id": "tool",
-      "title": "Tap out the beat",
-      "body": "Tap any key or click the pad in time with the beat. The average updates live after every tap, so you can stop as soon as the number settles."
-    },
-    {
-      "id": "how-it-works",
-      "title": "How tapping finds a tempo",
-      "body": "BPM is just beats per minute, and your taps mark the beats. The tool records when each tap lands, measures the gaps between them, and averages the gaps into one number.",
-      "steps": [
+      "id": "tap-vs-analyze",
+      "title": "Tapping vs. analyzing a file",
+      "body": "A tap gives you a number from your own sense of the beat; an analysis reads the audio itself. Use whichever matches what you have in front of you.",
+      "items": [
         {
-          "title": "Start the track",
-          "body": "Play the song anywhere: your phone, a speaker, your DAW. The tool does not need the audio itself."
+          "title": "Tap when you can hear the beat",
+          "body": "DJing a set, watching a live band, or counting a riff in your head: tap in time and the average arrives in a couple of seconds."
         },
         {
-          "title": "Tap on the beat",
-          "body": "Tap in time with the kick or snare, not the melody. Ten to twenty taps give a steady average."
-        },
-        {
-          "title": "Read and reset",
-          "body": "The average settles after a few taps. Start a new song with reset, and check your tap history to see how the number converged."
+          "title": "Analyze when you have the file",
+          "body": "Drop a song into the [BPM Finder](/bpm-finder/) and it reads the tempo, key and [Camelot code](/camelot-key-finder/) straight from the audio, half-time and double-time readings included."
         }
       ]
     },
     {
-      "id": "when-tapping",
-      "title": "When tapping beats a file analyser",
-      "body": "Tapping needs no audio file at all, which makes it the faster route in three common cases.",
+      "id": "where-tapping-works",
+      "title": "Where tapping works best",
+      "body": "Tapping is the fastest way to answer a question about tempo, and the least accurate when the tempo drifts.",
       "items": [
         {
-          "title": "Music playing out loud",
-          "body": "A song on the radio, in a club or on a stream: you cannot drop it in a tool, but you can tap it."
+          "title": "One tempo for the whole song",
+          "body": "Tap the first few bars and then again halfway through. If the numbers match, the song holds a steady tempo and the reading is reliable."
         },
         {
-          "title": "A quick reality check",
-          "body": "If a file analyser reports 174 and your ears say the groove sits at 87, ten taps settle the argument in seconds."
+          "title": "Half-time and double-time traps",
+          "body": "Tap a slow ballad twice as fast and you get double the real BPM. Tap a drum-and-bass track at half speed and you get half. Both readings describe the same groove, so pick the one you count."
         },
         {
-          "title": "Your own playing",
-          "body": "Tap along to your own practice at the piano or drum pad to see what tempo you actually keep."
+          "title": "Live players",
+          "body": "Tapping works without a file at all. Use it to check what BPM a drummer is playing at before you set a click."
         }
       ]
     }
   ],
   "faq": [
     {
-      "question": "How accurate is tap tempo?",
-      "answer": "As accurate as your taps. Ten or more steady taps usually land within one or two BPM of a metronome-locked track. Live music drifts, so the average is exactly that: an average."
+      "question": "How many taps does Tap Tempo need before it shows a BPM?",
+      "answer": "The reading is the average of your last eight taps, so the number settles after eight taps. Early taps count too; they are simply replaced as the window fills."
     },
     {
-      "question": "How many taps do I need?",
-      "answer": "Around ten for a rough reading, twenty for a stable one. The tool shows every tap in the history, so you can see the average settle and stop tapping."
+      "question": "Does the tap tempo reading change if I tap faster or slower?",
+      "answer": "Yes. It averages the interval between your last eight taps, so tapping double time gives you double the BPM. Slow or speed up to the beat you actually count."
     },
     {
-      "question": "What tempo range can it measure?",
-      "answer": "Any tempo you can tap: roughly 30 to 300 BPM. Slower than that, tap twice per beat and halve the result; faster, tap every other beat and double it."
+      "question": "Is tapping a tempo accurate enough to trust?",
+      "answer": "It is as accurate as your sense of the beat over eight taps. A steady song gives you a repeatable number; if the tempo drifts, tap again at the point you care about."
     },
     {
-      "question": "Do I need to upload the song?",
-      "answer": "No. Tapping works on any sound you can hear, and the tool itself never receives audio. There is nothing to upload and no sign-up."
+      "question": "Does Tap Tempo know the key of the song?",
+      "answer": "No. Tapping gives you tempo only. To get the musical key and Camelot code of a song, use the [key finder](/camelot-key-finder/) with the audio file."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebApplication",
-        "name": "Tap Tempo",
-        "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "Any (browser-based)",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "url": "https://songkeyandbpmfinder.com/tap-tempo/"
-      },
-      {
-        "@type": "Article",
-        "headline": "Tap Tempo – Find BPM by Tapping",
-        "author": {
-          "@type": "Organization",
-          "name": "Song Key BPM Finder"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "Song Key BPM Finder"
-        },
-        "url": "https://songkeyandbpmfinder.com/tap-tempo/"
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://songkeyandbpmfinder.com/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Tap Tempo",
-            "item": "https://songkeyandbpmfinder.com/tap-tempo/"
-          }
-        ]
-      }
-    ]
+    "@type": "SoftwareApplication",
+    "name": "Tap Tempo",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any modern browser",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
   }
 }

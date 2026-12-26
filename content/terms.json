@@ -1,58 +1,137 @@
 {
-  "title": "Terms of Service – Song Key BPM Finder",
-  "description": "The terms for using Song Key BPM Finder: free in-browser tools, credit packs for deeper analysis, fair use and the limits of our liability.",
+  "title": "Song Key BPM Finder Terms of Service",
+  "description": "The terms for using Song Key BPM Finder: free in-browser key and BPM analysis, what you may analyse, and the status of paid credit packs.",
   "h1": "Terms of Service",
-  "heroText": "",
-  "ctas": [],
+  "heroText": "These terms set out what Song Key BPM Finder is, what you may do with it, and what it promises about the readings it produces. Using the site means you accept them.",
+  "ctas": [
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": true
+    }
+  ],
   "sections": [
     {
       "id": "the-service",
-      "title": "What this service is",
-      "body": "Song Key BPM Finder is an independent website that analyses audio in your browser: it detects a musical key, Camelot code and tempo, computes a tempo from taps, analyses batches of files and exports re-pitched audio. There is no sign-up required to use the free tools. The site is run by its owner and is not affiliated with, endorsed by or connected to any DAW maker, sample library or audio brand named on its pages."
+      "title": "What the service is",
+      "body": "Song Key BPM Finder is an independent website that analyses audio to report a musical key, a Camelot code and a tempo in BPM.",
+      "items": [
+        {
+          "title": "Free to use",
+          "body": "The analysis tools run in your browser at no charge, with no account needed to try them. The tool reads your file on your own device and returns the reading."
+        },
+        {
+          "title": "What the readings are",
+          "body": "A result is an automated estimate of a key and a tempo from the audio you supply. It can be wrong, and it comes with a confidence flag that says when it is unsure of itself."
+        }
+      ]
     },
     {
-      "id": "acceptable-use",
-      "title": "Using the site",
-      "body": "Use the tools for lawful purposes with audio you have the right to analyse. Do not attempt to disrupt the site, automate requests in a way that degrades it for others, or resell access. You keep all rights in the files you analyse; we claim none."
+      "id": "your-material-and-your-use",
+      "title": "Your material and what you may do",
+      "body": "You keep whatever rights you have in the audio you bring. The site claims none in it.",
+      "items": [
+        {
+          "title": "Only analyse what you may use",
+          "body": "Upload nothing here except audio you have the right to read and work with. Analysis runs in your browser, but using a track you do not have rights to is still your responsibility."
+        },
+        {
+          "title": "What the site claims",
+          "body": "The site keeps no copy of your audio and claims no licence in it, in the readings it produces, or in the material around them."
+        }
+      ]
     },
     {
-      "id": "payments",
-      "title": "Purchases and credits",
-      "body": "Credit packs for deeper analysis are sold through our payment provider. Credits are granted after the provider confirms your payment and do not expire. What each pack includes, and how to cancel or get a refund, is stated on the [refund and cancellation page](/refund/) and the [pricing page](/pricing/). Prices shown at checkout are the prices you pay."
+      "id": "use-of-the-site",
+      "title": "Fair use of the site",
+      "body": "The site is run for people analysing audio, and the following limits apply.",
+      "items": [
+        {
+          "title": "Do not overload or scrape it",
+          "body": "Do not attempt to disable, degrade or overload the service, to automate mass access, or to use the site or its tools in a way aimed at harming other visitors."
+        },
+        {
+          "title": "One owner",
+          "body": "Song Key BPM Finder is an independent site, run by its owner, and it is not affiliated with or endorsed by any brand it names."
+        }
+      ]
     },
     {
       "id": "no-warranty",
-      "title": "Results and liability",
-      "body": "Detection results are automated readings, not verified facts; we give them with confidence flags and expect you to check anything that matters by ear. The site is provided as is. To the extent law allows, we are not liable for losses arising from use of the results, and nothing here limits liability that cannot be limited by law."
+      "title": "No warranty",
+      "body": "The analysis is provided as it is. The site does not promise that a reading is accurate for a particular track, loop or use, and it does not promise that the site will be uninterrupted or free of errors.",
+      "items": [
+        {
+          "title": "Your own judgement",
+          "body": "Check a reading against the material before relying on it for a set, a release or a session. The site is not responsible for decisions made on a reading it produced."
+        },
+        {
+          "title": "Third-party names",
+          "body": "Names of software and other brands appear in this site only to say how they compare. They are not affiliated with this site and do not vouch for it."
+        }
+      ]
     },
     {
-      "id": "changes",
-      "title": "Changes",
-      "body": "We may update these terms as the service changes. Material changes will be reflected on this page with a new effective date, and continued use of the site after that means you accept the updated terms. Questions go through the [contact page](/contact/)."
-    }
-  ],
-  "faq": [
-    {
-      "question": "Who owns the audio I analyse?",
-      "answer": "You do. Files stay on your device, and we receive nothing from them, so we can make no claim over your samples or your outputs."
+      "id": "paid-plans",
+      "title": "Paid credit packs",
+      "body": "Paid credit packs are in preparation. No charge is taken today, and nothing is sold through this site at present.",
+      "items": [
+        {
+          "title": "Until packs open",
+          "body": "The [pricing page](/pricing/) states the current status. While packs are in preparation there is no checkout, and no payment is taken."
+        },
+        {
+          "title": "When packs open",
+          "body": "The [refund and cancellation policy](/refund/) will apply, and the pricing page will state the price and the credits before you pay."
+        }
+      ]
     },
     {
-      "question": "Can I use detection results commercially?",
-      "answer": "Yes, within your rights in the underlying audio. A detected key or tempo is a fact about a file, but the sample itself may still be owned by someone else, and clearing rights to it is your responsibility."
+      "id": "changes-and-contact",
+      "title": "Changes and questions",
+      "body": "These terms may be updated as the site changes, with the new wording shown on this page.",
+      "items": [
+        {
+          "title": "Questions about the terms",
+          "body": "Send them through the [contact page](/contact/). The [privacy policy](/privacy/) describes what the site keeps about your use."
+        }
+      ]
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Terms of Service",
-    "url": "https://songkeyandbpmfinder.com/terms/",
-    "author": {
-      "@type": "Organization",
-      "name": "Song Key BPM Finder"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Song Key BPM Finder"
-    }
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Song Key BPM Finder Terms of Service",
+        "description": "The terms for using Song Key BPM Finder: free in-browser key and BPM analysis, what you may analyse, and the status of paid credit packs.",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://songkeyandbpmfinder.com/terms/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Song Key BPM Finder",
+          "url": "https://songkeyandbpmfinder.com/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Song Key & BPM Finder",
+            "item": "https://songkeyandbpmfinder.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Terms of Service",
+            "item": "https://songkeyandbpmfinder.com/terms/"
+          }
+        ]
+      }
+    ]
   }
 }

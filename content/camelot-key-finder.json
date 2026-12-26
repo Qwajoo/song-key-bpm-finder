@@ -1,209 +1,184 @@
 {
-  "title": "Camelot Key Finder – Harmonic Keys for DJs | Song Key BPM Finder",
-  "description": "Find any song's Camelot code and its compatible neighbours free in your browser. Nothing uploaded. Get the key, BPM and the mixes that fit, in seconds.",
+  "title": "Camelot Key Finder – Key, Camelot Code and Mix Moves",
+  "description": "Drop a song and get its musical key, its Camelot code and the codes that mix with it. Free, runs in your browser, and your file is never uploaded.",
   "h1": "Camelot Key Finder",
-  "heroText": "Drop in an audio file and read its musical key, Camelot code and BPM in seconds. This camelot key finder runs entirely in your browser, so nothing uploaded leaves your machine, and it shows the four neighbouring codes that mix smoothly, so you can plan a DJ set by key instead of by ear alone. If tempo is all you need, the [BPM Finder](/bpm-finder/) gives you a number without the key work.",
+  "heroText": "Pick an audio file and Song Key & BPM Finder finds its musical key, then shows that key as a Camelot code and as its three harmonic neighbours. Everything runs in your browser and nothing is uploaded.",
   "ctas": [
     {
-      "label": "Analyse a file now",
-      "href": "#tool",
-      "primary": true
-    },
-    {
-      "label": "See the Camelot Wheel",
+      "label": "Get a key's mix moves",
       "href": "/camelot-wheel/",
       "primary": false
     }
   ],
   "sections": [
     {
-      "id": "tool-details",
-      "title": "Find the Camelot code here",
-      "body": "This page runs the site's key tool preset for one job: give you the Camelot code and the neighbours worth mixing into next. Drop a file in and the reading appears on the spot.",
+      "id": "tool",
+      "title": "Find the key and its code",
+      "body": "Your file is read in the browser, so the key, the Camelot code and the neighbour codes come back without a file ever leaving your computer.",
       "items": [
         {
-          "title": "Key, Camelot code and BPM",
-          "body": "One reading covers both key notation styles: the classic name like A minor and its Camelot code 8A, plus the tempo with half-time and double-time readings."
+          "title": "The key in two notations",
+          "body": "Your result shows the key as a name musicians answer to, such as A minor, and as its Camelot code, such as 8A."
         },
         {
-          "title": "Neighbour codes for your next mix",
-          "body": "The result lists the adjacent Camelot codes that mix smoothly, so the next track you cue is already a harmonic match."
+          "title": "The three neighbours",
+          "body": "Beside the code you get the codes that mix with it: one number up, one number down, and the same number with the other letter."
         },
         {
-          "title": "Confidence flag",
-          "body": "A low-confidence flag marks readings worth a second listen, common on short loops or tracks that modulate between keys."
+          "title": "A confidence flag",
+          "body": "A short file, a heavily compressed MP3 or a drum-only loop may score low, and the result says so instead of stating a key it cannot stand behind."
         },
         {
-          "title": "Chord playback and click-on-beat",
-          "body": "Play the detected key's chords in the page and hear whether the reading fits your ear, then click along to check the beat the tool locked onto."
-        }
-      ],
-      "table": {
-        "caption": "What the reading gives you",
-        "columns": [
-          "Reading",
-          "What it is"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Musical key",
-              "The classic name, for example F sharp minor"
-            ],
-            "status": "working",
-            "recordKey": "camelot-read-key"
-          },
-          {
-            "cells": [
-              "Camelot code",
-              "The same key on the two-character scale, for example 4A"
-            ],
-            "status": "working",
-            "recordKey": "camelot-read-code"
-          },
-          {
-            "cells": [
-              "BPM",
-              "The tempo, shown once at half-time and once at double-time"
-            ],
-            "status": "working",
-            "recordKey": "camelot-read-bpm"
-          }
-        ]
-      }
-    },
-    {
-      "id": "camelot-guide",
-      "title": "How Camelot codes work",
-      "body": "The Camelot system writes every key as a number from 1 to 12 plus the letter A for minor or B for major. The number runs clockwise around the circle of fifths, so a DJ never has to translate a key signature into shared chords again.",
-      "items": [
-        {
-          "title": "Worked example",
-          "body": "A house track reads 8A at 124 BPM. Its neighbours are 7A, 9A, 8B and itself. Cue any of those and the harmonies line up before you touch the crossfader."
-        },
-        {
-          "title": "808 bass makes key clashes loud",
-          "body": "On tracks built around an 808 bass, a wrong key is heard instantly, because the bass slides out of tune against the melody. Check the code of both tracks before you layer them."
-        },
-        {
-          "title": "Breakbeat tempo and key together",
-          "body": "A breakbeat track at 170 BPM may read as 85. Match the BPM reading style your other track uses first, then choose the neighbour code, or the beats will drift even when the keys fit."
-        },
-        {
-          "title": "Codes on the dig sites",
-          "body": "Sample marketplaces such as DigMyLoop label their packs with Camelot codes for exactly this reason, so a crate you buy can slot into your sets. See [digmyloop.com](https://digmyloop.com), read 25 December 2026."
-        },
-        {
-          "title": "Where to go deeper",
-          "body": "For how the numbers relate, open the [interactive Camelot Wheel](/camelot-wheel/); for the underlying craft, read the guide on [how to find the key of a song](/how-to-find-the-key-of-a-song/)."
-        }
-      ],
-      "steps": [
-        {
-          "title": "Read the code",
-          "body": "A result of 8A means the key sits at eight o'clock on the Camelot wheel and is minor. 8B is the same spot, major. That two-character key notation is all you need to compare any two tracks."
-        },
-        {
-          "title": "Pick a neighbour",
-          "body": "Harmonic mixing means choosing the next track from the codes adjacent to the one you are playing. Steps that keep you near the current code stay consonant; bigger jumps change the mood and need your ear."
-        }
-      ],
-      "table": {
-        "caption": "Camelot moves and how they sound",
-        "columns": [
-          "Move",
-          "Example",
-          "How it sounds"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Stay on the code",
-              "8A into 8A",
-              "Perfect match; same key on both decks"
-            ],
-            "status": "working",
-            "recordKey": "camelot-move-same"
-          },
-          {
-            "cells": [
-              "Swap A and B",
-              "8A into 8B",
-              "Same key, minor flips to major; a bright lift"
-            ],
-            "status": "working",
-            "recordKey": "camelot-move-ab"
-          },
-          {
-            "cells": [
-              "Step one number",
-              "8A into 7A or 9A",
-              "The classic smooth harmonic mixing move"
-            ],
-            "status": "working",
-            "recordKey": "camelot-move-step"
-          },
-          {
-            "cells": [
-              "Jump two numbers",
-              "8A into 6A or 10A",
-              "Noticeable shift of mood; test it first"
-            ],
-            "status": "working",
-            "recordKey": "camelot-move-jump"
-          }
-        ]
-      }
-    },
-    {
-      "id": "limitations",
-      "title": "Where detection struggles",
-      "body": "Key detection is a measurement, not a certainty, and some audio reads less cleanly than others.",
-      "items": [
-        {
-          "title": "Percussion-only loops",
-          "body": "A drum loop with no pitched material has no key, so the tool reports a low-confidence flag instead of guessing."
-        },
-        {
-          "title": "Modulating tracks",
-          "body": "A song that changes key halfway gives one reading for the strongest section; trust your ears over the flag there."
-        },
-        {
-          "title": "Very short clips",
-          "body": "Under a few seconds of audio there is too little to measure, and longer clips read more reliably."
-        },
-        {
-          "title": "Tuned drums and detuned samples",
-          "body": "Heavily pitched or detuned material can pull the reading a semitone off, so compare against chord playback before you commit."
+          "title": "One file at a time",
+          "body": "A long track still returns one key. For a folder of files, the [batch analyzer](/batch-analyzer/) reads every one and lists the key beside each file name."
         }
       ]
     },
     {
-      "id": "closing-note",
-      "title": "Find your next mix",
-      "body": "Load your track, read the code, pick the neighbour. The [Camelot key finder](#tool) is right above, free and without upload."
+      "id": "camelot-guide",
+      "title": "How to read a Camelot code",
+      "body": "A Camelot code is a position on a wheel, not a new kind of music theory. The number tells you where the key sits, and the letter tells you which ring it is on: A for the minor keys and B for the major ones.",
+      "items": [
+        {
+          "title": "Same number, other letter",
+          "body": "A code and the same number with the other letter are a relative pair: the minor key and the major key that share a key signature, so the seven notes are the same. The arrangements can still clash, so listen as you mix."
+        },
+        {
+          "title": "One number up or down",
+          "body": "Moving to the adjacent number keeps you close on the wheel. From 8A the neighbours are 7A and 9A, and from 5A they are 4A and 6A. Both moves often give a smooth transition."
+        },
+        {
+          "title": "The wrap at 12",
+          "body": "The numbers run 1 to 12 like the hours on a clock, so the neighbour of 12A upward is 1A. A build that climbs the wheel keeps going past 12B."
+        },
+        {
+          "title": "Major to minor",
+          "body": "Moving across keeps the same number and switches from the minor side of the wheel to the major side. From 8A that is 8B, and from 5A it is 5B."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Take the key",
+          "body": "Start from the key of the track playing right now, read off the code on its result."
+        },
+        {
+          "title": "Pick a move",
+          "body": "Choose same code, one number up, one number down, or the other letter. What you pick depends on what you want: the same colour, a gentle shift, or a lift."
+        },
+        {
+          "title": "Put the neighbour code in the search",
+          "body": "The codes you can go to are the ones your next record must carry. Sort by one of them and a library of 5,000 tracks narrows to the handful that mix with what is playing."
+        }
+      ],
+      "table": {
+        "caption": "Where a key from 8A can go",
+        "columns": [
+          "Move",
+          "Target code",
+          "What the move does"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Stay",
+              "8A",
+              "The track's own code: a layer, a loop or a long blend that sits in the same key, the anchor for an 808 bass line or a breakbeat pattern that holds while the set runs."
+            ],
+            "status": "working",
+            "recordKey": "camelot-8a-stay",
+            "evidenceRefs": [
+              "ev_104",
+              "ev_121"
+            ],
+            "observedAt": "2026-12-26",
+            "sourceUrl": "https://mixedinkey.com/wiki/harmonic-mixing-explained-everything-you-need-to-know"
+          },
+          {
+            "cells": [
+              "One up",
+              "9A",
+              "Keep the letter and add 1."
+            ],
+            "status": "working",
+            "recordKey": "camelot-8a-up",
+            "evidenceRefs": [
+              "ev_103"
+            ],
+            "observedAt": "2026-12-26",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel"
+          },
+          {
+            "cells": [
+              "One down",
+              "7A",
+              "Keep the letter and subtract 1."
+            ],
+            "status": "working",
+            "recordKey": "camelot-8a-down",
+            "evidenceRefs": [
+              "ev_103"
+            ],
+            "observedAt": "2026-12-26",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel"
+          },
+          {
+            "cells": [
+              "Same number, other letter",
+              "8B",
+              "Move across: the same number on the major side of the wheel."
+            ],
+            "status": "working",
+            "recordKey": "camelot-8a-rel",
+            "evidenceRefs": [
+              "ev_105"
+            ],
+            "observedAt": "2026-12-26",
+            "sourceUrl": "https://mixedinkey.com/workflows/how-to-use-the-camelot-wheel"
+          }
+        ],
+        "lastCheckedAt": "2026-12-26"
+      }
+    },
+    {
+      "id": "limitations",
+      "title": "Where the reading can miss",
+      "body": "A key estimate is a measurement of what the audio implies, not a label a musician signed off on. These are the cases where the result deserves a second look.",
+      "items": [
+        {
+          "title": "Relative keys can swap",
+          "body": "A track that hovers between a key and its relative can come back as either one. Both answer to the same seven notes, so the mix still works, but the letter on your result may differ from the one on a record sleeve."
+        },
+        {
+          "title": "Drums alone say nothing",
+          "body": "Drums carry no key. A loop or a one-bar break gives the reader nothing to measure and may return a low confidence flag instead of a key."
+        },
+        {
+          "title": "No energy, vocal or title reading",
+          "body": "The result is a key, a code and a tempo. It says nothing about how busy the track is, whether a vocal is present, or which record it is."
+        },
+        {
+          "title": "One file, no library",
+          "body": "Each drop returns one result. There is no collection to search, and harmonic mixing against a library of your own is the one job left to a tool that keeps that library."
+        }
+      ]
     }
   ],
   "faq": [
     {
-      "question": "What is a Camelot code?",
-      "answer": "A two-character way of writing a musical key: a number from 1 to 12 plus A for minor or B for major. A minor, for example, is 8A. DJs use it because two adjacent codes almost always mix together cleanly, without learning key signatures."
+      "question": "What key is 8A in?",
+      "answer": "The A ring holds the minor keys, so 8A is a minor key. Which letter name that is depends on the chart you read: some publish the wheel with 8A as A minor and 8B as C major, others with 8A as C minor and 8B as E-flat major. The seven notes behind the code are the same. With 8A, the wheel offers 8A, 7A, 9A and 8B."
     },
     {
-      "question": "Which codes can I mix into each other?",
-      "answer": "Stay close to your current code: the same code, the same number with the other letter, or one number up or down. Those moves share enough harmony to sound smooth. Jumps of two or more numbers still work sometimes, but audition them first."
+      "question": "Where did the Camelot wheel come from?",
+      "answer": "The wheel was worked out in the early 1990s by Mark Davis, a DJ who wanted a quicker way to find compatible keys. It became the standard notation when key-detection software adopted it. Song Key & BPM Finder uses the same numbering as those tools, so a code you get here reads the same elsewhere."
     },
     {
-      "question": "How do Camelot codes compare with key names like A minor?",
-      "answer": "They are the same information in a different notation. The tool shows both: the classic name for reading sheet music or DAW displays, the code for planning mixes. Nothing is lost in either direction."
+      "question": "Is the Camelot key finder free?",
+      "answer": "Yes. The key finder is free to use in your browser as often as you like, and it does not need a sign-up. You get the key, the code, its three neighbours and a confidence flag on the same screen, and the file stays on your computer."
     },
     {
-      "question": "Why does the result show two BPM values?",
-      "answer": "Many tracks can be counted at double or half their speed, and producers write both ways. The tool shows the direct reading plus its half-time and double-time forms, so you can match whatever counting style your set uses."
-    },
-    {
-      "question": "Can I mix tracks with different tempos?",
-      "answer": "Yes, once you shift one of them. The [pitch and BPM changer](/pitch-bpm-changer/) moves a track's speed and pitch together and exports a WAV, and the [tap tempo](/tap-tempo/) page counts a beat you can hear when a file is not at hand."
+      "question": "Does it work on a sample, a loop or a full track?",
+      "answer": "Any audio file the browser can decode: a full track, a sample or a loop. A full track gives the most reliable key because chords and a melody have time to repeat. A one-shot or a drum-only loop may return a low confidence flag rather than a key. For finding a sample's key, the [sample key finder](/sample-key-finder/) is set up for that."
     }
   ],
   "schema": {
@@ -211,27 +186,35 @@
     "@graph": [
       {
         "@type": "SoftwareApplication",
-        "name": "Song Key BPM Finder",
-        "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "Web browser",
+        "@id": "https://songkeyandbpmfinder.com/camelot-key-finder/#software",
+        "name": "Camelot Key Finder",
+        "applicationCategory": "MusicApplication",
+        "operatingSystem": "Any modern browser",
+        "url": "https://songkeyandbpmfinder.com/camelot-key-finder/",
+        "description": "Finds an audio file's musical key and Camelot code in the browser, with the three compatible neighbour codes and a confidence flag.",
         "offers": {
           "@type": "Offer",
           "price": "0",
           "priceCurrency": "USD"
-        },
-        "description": "Detects the musical key, Camelot code and BPM of an audio file in the browser, with neighbour codes for harmonic mixing."
+        }
       },
       {
         "@type": "Article",
-        "headline": "Camelot Key Finder – Harmonic Keys for DJs",
+        "@id": "https://songkeyandbpmfinder.com/camelot-key-finder/#article",
+        "headline": "Camelot Key Finder",
         "author": {
           "@type": "Organization",
-          "name": "Song Key BPM Finder"
+          "name": "Song Key & BPM Finder",
+          "url": "https://songkeyandbpmfinder.com/"
         },
         "publisher": {
           "@type": "Organization",
-          "name": "Song Key BPM Finder",
+          "name": "Song Key & BPM Finder",
           "url": "https://songkeyandbpmfinder.com/"
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://songkeyandbpmfinder.com/camelot-key-finder/"
         }
       },
       {
@@ -240,7 +223,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "Song Key & BPM Finder",
             "item": "https://songkeyandbpmfinder.com/"
           },
           {

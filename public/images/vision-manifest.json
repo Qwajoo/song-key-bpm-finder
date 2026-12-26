@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-26T14:57:23.167Z",
+  "assets": {
+    "/images/check-by-ear.png": {
+      "path": "/images/check-by-ear.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "Close-up of hands typing on a backlit keyboard in dim blue and purple light, with black headphones resting in the foreground and another person blurred in the background.",
+      "subjectTags": [
+        "hands",
+        "keyboard",
+        "headphones",
+        "backlit",
+        "low-light",
+        "close-up"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "decorative-texture"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-26T14:57:23.167Z",
+      "sourceEtag": "fa4909265f6a8dac517f64a211ca42a9"
+    },
+    "/images/dj-booth-camelot.png": {
+      "path": "/images/dj-booth-camelot.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "Close-up of a person's hand adjusting a knob on a DJ mixer with lit pads and controls next to a turntable in a dark booth with warm and cool lighting.",
+      "subjectTags": [
+        "dj",
+        "mixer",
+        "hand",
+        "turntable",
+        "dim-lighting",
+        "music"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "decorative-texture"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-26T14:57:23.167Z",
+      "sourceEtag": "448876fce341d7b84c013a03da37e829"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-26T14:57:23.167Z"
+  }
+}

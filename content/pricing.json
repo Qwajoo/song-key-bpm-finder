@@ -1,120 +1,204 @@
 {
-  "title": "Pricing – Credit Packs for Deeper Analysis | Song Key BPM Finder",
-  "description": "Every key, Camelot and BPM tool on Song Key BPM Finder is free with no sign-up. One-time credit packs for deeper analysis are in preparation.",
-  "h1": "Pricing: free tools now, credit packs next",
-  "heroText": "Song Key BPM Finder is built for DJs, producers and editors who need a key or tempo reading without paying for a subscription first. Every tool on the site runs free in your browser today; one-time credit packs for deeper analysis are in preparation below.",
+  "title": "Pricing – Free Analysis Today, Credit Packs in Preparation",
+  "description": "Key and BPM analysis is free in your browser. Credit packs that unlock longer files and batch export are being built, and no checkout is open yet.",
+  "h1": "Pricing: Free Today, Packs in Preparation",
+  "heroText": "Everything on Song Key & BPM Finder is free right now, and there is no account to make and nothing to cancel. Credit packs that will unlock the paid parts of the tool are in preparation, and this page tells you what is coming and what it will not do.",
   "ctas": [
     {
-      "label": "Use the free finder",
+      "label": "Analyze a file without a price",
       "href": "/",
       "primary": true
     },
     {
-      "label": "Read the refund policy",
-      "href": "/refund/",
+      "label": "See what a pack will unlock",
+      "href": "/pricing/#comparison",
       "primary": false
     }
   ],
   "sections": [
     {
       "id": "plans",
-      "title": "Plans",
-      "body": "One free tier is live. The paid packs are not sold yet, so no checkout is open and no card can be charged.",
+      "title": "What the plans are",
+      "body": "The plans below answer one question: what the paid option will add to a tool whose key, tempo and Camelot reading are already there for free. A credit pack is a one-time purchase, and it will not renew.",
       "items": [
         {
-          "title": "Free – $0",
-          "body": "Every tool on the site, with no stated cap: key, Camelot code and BPM detection, tap tempo, pitch and BPM changes with WAV export, and batch analysis. No account, nothing uploaded."
+          "title": "Free",
+          "body": "The free tier is the whole tool as it runs today: a file dropped in the browser gives its key, Camelot code, tempo with half-time and double-time readings, and a confidence flag. It asks for no account and no card."
         },
         {
-          "title": "Credit packs – deeper analysis",
-          "body": "One-time packs of usage credits that never expire and stack additively, for deeper analysis passes on the files that matter. Checkout is in preparation; it opens with published prices, and nothing is charged before it does."
+          "title": "Credit packs",
+          "body": "Pack sizes are not published here and no price is set for release, because the packs are still in preparation. No card is charged for one and no checkout opens on this page until they launch."
+        },
+        {
+          "title": "Why a pack, not a subscription",
+          "body": "A pack is bought once and used when a job needs it: a folder of samples, a long set to check, a batch export to take away. Nothing renews and nothing is taken each month."
         }
-      ]
-    },
-    {
-      "id": "comparison",
-      "title": "What separates the tiers",
-      "body": "The differences, one row each.",
+      ],
       "table": {
-        "caption": "Free today versus credit packs",
+        "caption": "What the two options are today",
         "columns": [
-          "Free",
-          "Credit packs"
+          "Option",
+          "What it is",
+          "Where it stands"
         ],
         "rows": [
           {
             "cells": [
-              "Price",
-              "$0"
-            ],
-            "status": "working",
-            "recordKey": "price-free"
-          },
-          {
-            "cells": [
-              "Availability",
-              "Live now"
+              "Free",
+              "The full key, Camelot and tempo reading in your browser, with no account and no card.",
+              "Open now."
             ],
             "status": "unconfirmed",
-            "recordKey": "price-packs"
+            "recordKey": "pricing-option-free",
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://songkeyandbpmfinder.com/pricing/"
           },
           {
             "cells": [
-              "Sign-up",
-              "None"
+              "Credit pack",
+              "A one-time purchase sold in sizes that are not published yet; nothing renews.",
+              "No price is set and no checkout is open; the packs are in preparation."
             ],
-            "status": "working",
-            "recordKey": "signup-free"
-          },
-          {
-            "cells": [
-              "What you get",
-              "Every free tool in the browser"
-            ],
-            "status": "working",
-            "recordKey": "get-tiers"
+            "status": "unconfirmed",
+            "recordKey": "pricing-option-pack",
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://songkeyandbpmfinder.com/pricing/"
           }
-        ]
+        ],
+        "lastCheckedAt": "2026-12-25"
+      }
+    },
+    {
+      "id": "comparison",
+      "title": "What the pack adds",
+      "body": "Nothing in the pack column is sold until the packs open. These are the rows where the two options will differ.",
+      "items": [
+        {
+          "title": "Today's limit is the size of a job, not a number",
+          "body": "There is no allowance to run out of on the free tier: the only thing that stops you is how many files you want to read at once. That is the gap a pack is being built to close."
+        }
+      ],
+      "table": {
+        "caption": "Free today against what a credit pack will change",
+        "columns": [
+          "What it covers",
+          "Free",
+          "A credit pack"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Files per drop",
+              "One file at a time.",
+              "A whole folder in a batch, one row per file."
+            ],
+            "status": "unconfirmed",
+            "recordKey": "comparison-batch",
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://songkeyandbpmfinder.com/pricing/"
+          },
+          {
+            "cells": [
+              "Batch export",
+              "Nothing to download from a single result.",
+              "The batch's results as a CSV file."
+            ],
+            "status": "unconfirmed",
+            "recordKey": "comparison-csv",
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://songkeyandbpmfinder.com/pricing/"
+          },
+          {
+            "cells": [
+              "Payment",
+              "No cost, no account, no card.",
+              "One-time purchase; no subscription and nothing to cancel."
+            ],
+            "status": "unconfirmed",
+            "recordKey": "comparison-payment",
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://songkeyandbpmfinder.com/pricing/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-25"
       }
     },
     {
       "id": "faq",
       "title": "Billing questions",
-      "body": "The billing facts as they stand today, one place each."
+      "body": "The answers below cover what happens to money on this site today and what a pack will do once it opens."
     }
   ],
   "faq": [
     {
-      "question": "Is the site really free?",
-      "answer": "Yes. Key, Camelot and BPM detection, tap tempo, the pitch and BPM changer and the batch analyzer all run free in your browser, with no account and nothing uploaded to a server."
+      "question": "Is anything charged today?",
+      "answer": "No. Key and BPM analysis runs free, and no checkout opens on this page. A credit pack cannot be bought yet, so no card is taken and no subscription starts."
     },
     {
-      "question": "Do I need an account?",
-      "answer": "No. Every free tool runs without sign-up, in your browser, with no upload."
+      "question": "Do I need an account to use the free tool?",
+      "answer": "No. Drop a file on the home page and the key, Camelot code and tempo come back in the browser. There is nothing to sign into, and no order history to manage."
     },
     {
-      "question": "What will credit packs buy?",
-      "answer": "One-time packs of usage credits that never expire and stack, spent on deeper analysis passes rather than a recurring subscription. Sizes and prices will be published here the day checkout opens."
+      "question": "What happens to my files?",
+      "answer": "They stay on your computer. The tool reads a file you choose and never uploads it, so there is no file on a server to sign in and collect. That is true on the free tier and will stay true for the paid one."
     },
     {
-      "question": "Am I charged anything today?",
-      "answer": "No. Checkout is in preparation, so there is no payment step to reach and no card is charged. When it opens, this page will show live prices and the payment methods accepted."
+      "question": "Can I cancel a credit pack?",
+      "answer": "A pack is a one-time purchase rather than a recurring one, so there is no cancel step. For anything about a charge you have already made, the [refund and cancellation policy](/refund/) states what applies, and the [contact form](/contact/) sends a request about it to the site."
     },
     {
-      "question": "What happens if I buy credits and change my mind?",
-      "answer": "The [refund and cancellation policy](/refund/) states the terms in full before any purchase is possible."
+      "question": "Where do I go if I read a result that looks wrong?",
+      "answer": "Send it through the [contact page](/contact/) with the file type and the key or tempo you expected. The [accuracy and method page](/accuracy/) explains how the reading is made and where it can go wrong."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "FAQPage",
+        "@id": "https://songkeyandbpmfinder.com/pricing/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is anything charged today?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Key and BPM analysis runs free, and no checkout opens on this page. A credit pack cannot be bought yet, so no card is taken and no subscription starts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need an account to use the free tool?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Drop a file on the home page and the key, Camelot code and tempo come back in the browser. There is nothing to sign into, and no order history to manage."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens to my files?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They stay on your computer. The tool reads a file you choose and never uploads it, so there is no file on a server to sign in and collect."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I cancel a credit pack?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A pack is a one-time purchase rather than a recurring one, so there is no cancel step. The refund and cancellation policy states what applies."
+            }
+          }
+        ]
+      },
+      {
         "@type": "BreadcrumbList",
         "itemListElement": [
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "Song Key & BPM Finder",
             "item": "https://songkeyandbpmfinder.com/"
           },
           {
@@ -122,27 +206,6 @@
             "position": 2,
             "name": "Pricing",
             "item": "https://songkeyandbpmfinder.com/pricing/"
-          }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Is the site really free?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Key, Camelot and BPM detection, tap tempo, the pitch and BPM changer and the batch analyzer all run free in your browser, with no account and nothing uploaded to a server."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Am I charged anything today?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Checkout is in preparation, so there is no payment step to reach and no card is charged."
-            }
           }
         ]
       }

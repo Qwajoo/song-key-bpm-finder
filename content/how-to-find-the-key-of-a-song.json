@@ -1,179 +1,231 @@
 {
-  "title": "How to Find the Key of a Song (Free Tool Inside)",
-  "description": "Find the key of a song by ear, in your DAW, or with a free browser tool. Steps, worked examples, and the fastest way to get the key, Camelot code and BPM.",
+  "title": "How to Find the Key of a Song: 5 Methods Compared",
+  "description": "How to find the key of a song: hear it by ear, count it from the chords, or analyze the audio file. Compare all five methods and check your result.",
   "h1": "How to Find the Key of a Song",
-  "heroText": "",
+  "heroText": "You can find the key of a song by ear, from its sheet music, or from its audio. Most producers and DJs skip the guesswork and drop the audio file into a [song key finder](/camelot-key-finder/) that reports the musical key and its Camelot code. Song Key & BPM Finder does that in this browser, free, with nothing uploaded.",
   "ctas": [
     {
-      "label": "Find the key of a song now",
-      "href": "/",
+      "label": "Analyze a song's key now",
+      "href": "/camelot-key-finder/",
       "primary": true
+    },
+    {
+      "label": "Find a song's tempo too",
+      "href": "/bpm-finder/",
+      "primary": false
     }
   ],
   "sections": [
     {
       "id": "answer",
-      "title": "How to find the key of a song",
-      "body": "The fastest way to find the key of a song is to load its audio file into a key detector, which reads the chords and returns the key, the Camelot code and the tempo in seconds. You can also do it by ear: play the song, find the note that feels like home, and name the scale that note and its chords belong to. This guide walks through both, so you can pick the method that fits the moment. The tool this site is named for does the listening for you: [drop a song into Song Key BPM Finder](/) and it returns the musical key, the Camelot code and the BPM without uploading anything, because the whole analysis runs in your browser. Try that first, then come back here if you want to understand what the numbers mean."
+      "title": "The short answer",
+      "body": "A song's key is the set of notes it leans on and the note it keeps landing on. Most songs sit in one of 24 keys: a major or a minor key built on one of 12 notes. DJs and producers often see the same key written as a Camelot code, so A minor reads as 8A and C major as 8B.",
+      "items": [
+        {
+          "title": "Listen for the tonic",
+          "body": "Hum the chord the song seems to settle on when a phrase ends. That note is the likely tonic, and the chord before it usually tells you the mode."
+        },
+        {
+          "title": "Try two or three candidate chords",
+          "body": "Play a major chord on the tonic, then the same note as a minor chord. Whichever makes the song sound finished names the key and its major or minor form."
+        },
+        {
+          "title": "Confirm the reading",
+          "body": "Ear judgement drifts on dense mixes, noisy recordings and songs that change key. Run the file through a key detector when you need a number you can act on."
+        }
+      ]
     },
     {
       "id": "methods",
-      "title": "Three ways to get there",
-      "body": "Each method answers the same question, but they differ in speed, in what you learn, and in what they need.",
+      "title": "Five ways to find the key",
+      "body": "Every method below ends at the same answer: a name like F minor and a [Camelot code](/camelot-key-finder/) like 4A. What differs is the gear, the time and the guesswork each one costs.",
       "steps": [
         {
-          "title": "By ear: find the note that feels like home",
-          "body": "Play the song and hum the note that sounds settled, the one you would end the track on. That is the tonic. Check it against an instrument or a tuner. Then listen to the third above the tonic: if the chord over that home note sounds bright, the song is major; if it sounds sombre, it is minor. A song built on C with sombre thirds is C minor. This method is slow the first hundred times, and it is the only one that trains your ear. Producers who dig for samples still use it when software guesses wrong on a sparse or detuned loop."
+          "title": "Find the key by ear",
+          "body": "Loop a four-bar section that sounds like home, then hum the note it settles on. Fast on a simple song, unreliable on a thick mix or a noisy recording, which is why most producers use it to sanity-check a detector rather than as the only reading."
         },
         {
-          "title": "In your DAW: let the piano roll tell you",
-          "body": "Drop the song or the stem into your DAW and play it alongside a MIDI clip. Move notes until the melody sounds in tune, then look at which of the twelve notes your clip keeps returning to and whether the chords are major or minor around them. Ableton Live can do part of this itself: its Warp and tuning panels, and the way its auto-detect reads a file's tempo, are worth a look if you live in that DAW. We wrote a separate page on [how Ableton's auto-detect handles BPM](/ableton-auto-detect-bpm/). This method works well for songs you are already arranging, and it is slower than a dedicated detector for files you only want to sort."
+          "title": "Lean on the chords",
+          "body": "If you can play along, list the chords in the loop. A progression built on one tonic and its relative minor usually names the key outright, which is how most guitarists and pianists learn the answer before they own a tuner."
         },
         {
-          "title": "With a browser tool: seconds, no upload",
-          "body": "A key detector listens through the whole audio file and answers with three things: the key in standard key notation such as F# minor, the Camelot code such as 11A that harmonic mixing charts use, and the tempo. Song Key BPM Finder reads the file on your own device, so nothing is uploaded and no account is needed. It also shows half-time and double-time BPM readings, which save you when a track's beat pattern makes the tempo ambiguous, and plays the detected key's chords so you can confirm by ear. For tempo alone, the [BPM finder](/bpm-finder/) isolates the beat, and if you would rather trust your own feet, the [tap tempo page](/tap-tempo/) averages your taps into a live BPM. Reading the Camelot code is a small skill of its own; the [Camelot wheel](/camelot-wheel/) shows how the codes sit and which neighbours mix smoothly, and the [Camelot key finder](/camelot-key-finder/) explains the whole system. If the file you are sorting is a loop rather than a full song, the [sample key finder](/sample-key-finder/) handles the same job for samples, where a short 808 bass phrase or a breakbeat changes what the detector should trust."
+          "title": "Analyze the audio file",
+          "body": "The reliable route works on the recording itself. Key detection turns the audio file into a chroma profile, a twelve-number summary of how much energy each pitch class carries, then scores it against 24 major and minor reference profiles with the Krumhansl-Schmuckler key-finding algorithm. The best correlation wins, and bpm detection reads the beat energy in the same pass."
+        },
+        {
+          "title": "Read the confidence flag",
+          "body": "A good detector says when it is unsure. A high flag means the leading key is well clear of the rest; a low flag means the song is ambiguous or moves through more than one key, so you check it by ear before relying on it."
+        },
+        {
+          "title": "Check the reading in context",
+          "body": "A key is not an endpoint. You transpose a file, build a [DJ set](/camelot-key-finder/) or lay a sample over a track with the number, so the order of the steps matters and the keys either side of your answer matter just as much."
+        },
+        {
+          "title": "Retest when the result reads wrong",
+          "body": "If the detector and your ear disagree, cut a clean loop of eight bars with no drums and run it again. Filters, a vocal-only section or a long intro can each pull the reading toward a key the song only visits."
         }
       ]
     },
     {
       "id": "tools-compared",
-      "title": "Ear, DAW, or a dedicated tool?",
-      "body": "Here is how the methods and the tools around them actually differ, so you can choose once and stop re-deciding every time.",
+      "title": "Tools compared",
+      "body": "The methods above need different tools. The table names what each kind of tool actually returns so you can pick the shortest route to a number you can trust.",
       "table": {
-        "caption": "Ways to find a song's key, compared on 2026-12-25",
+        "caption": "Where each way of finding a key ends and what it costs you",
         "columns": [
-          "Method or tool",
-          "What it needs",
-          "Speed",
-          "Good for"
+          "Method",
+          "What it returns",
+          "Best for",
+          "Watch out for"
         ],
         "rows": [
           {
             "cells": [
+              "Browser key detector (Song Key & BPM Finder)",
+              "Musical key, Camelot code, tempo, confidence",
+              "Any audio file, on the spot",
+              "Low confidence on thick or modulating mixes"
+            ],
+            "status": "working",
+            "recordKey": "method-browser-detector",
+            "evidenceRefs": [
+              "ev_022",
+              "ev_025"
+            ],
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://octaverum.com/song-key-and-bpm-finder"
+          },
+          {
+            "cells": [
+              "Catalog lookup (Tunebat and similar sites)",
+              "Key and BPM from a song database",
+              "A commercial release already listed",
+              "Nothing on your own recordings, edits or demos"
+            ],
+            "status": "working",
+            "recordKey": "method-catalog-lookup",
+            "evidenceRefs": [
+              "ev_039",
+              "ev_046"
+            ],
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://producerhive.com/buyer-guides/dj-gear/tunebat-review"
+          },
+          {
+            "cells": [
               "By ear",
-              "your ears and an instrument",
-              "minutes per song",
-              "training your ear; settling a doubtful answer"
-            ]
-          },
-          {
-            "cells": [
-              "DAW piano roll",
-              "a DAW and a MIDI clip",
-              "a few minutes",
-              "songs you are already arranging"
-            ]
-          },
-          {
-            "cells": [
-              "Song Key BPM Finder",
-              "an audio file chosen on your device",
-              "seconds per file",
-              "sorting a crate fast, with no upload"
-            ]
-          },
-          {
-            "cells": [
-              "DigMyLoop",
-              "a link from YouTube, SoundCloud or Bandcamp",
-              "seconds per link",
-              "digging on streaming platforms"
+              "A key you hum and commit to",
+              "Quick checks on songs you know",
+              "Wrong on dense mixes and key changes"
             ],
             "status": "working",
-            "recordKey": "competitor-digmyloop",
-            "evidenceRefs": [
-              "ev_079"
-            ],
-            "observedAt": "2026-12-25",
-            "sourceUrl": "https://digmyloop.com/pricing"
+            "recordKey": "method-by-ear",
+            "observedAt": "2026-12-26"
           },
           {
             "cells": [
-              "MixMasterAI",
-              "an AI mastering pipeline",
-              "minutes per track",
-              "mixing and mastering, not key or BPM detection"
+              "Sheet music or chords",
+              "The printed key from the score",
+              "Songs with a published score",
+              "Remix and live scores may be transposed"
             ],
             "status": "working",
-            "recordKey": "competitor-mixmasterai",
+            "recordKey": "method-sheet-music",
+            "observedAt": "2026-12-26"
+          },
+          {
+            "cells": [
+              "Desktop DJ key software",
+              "Key, BPM and a library for a whole collection",
+              "DJs managing a large library",
+              "Costs money, needs an install and library upkeep"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "method-desktop-software",
             "evidenceRefs": [
-              "ev_077"
+              "ev_045"
             ],
             "observedAt": "2026-12-25",
-            "sourceUrl": "https://mixmasterai.co/pricing"
+            "sourceUrl": "https://bpmfinder.net/"
+          },
+          {
+            "cells": [
+              "Smartphone tuner apps",
+              "A reading of a single played note",
+              "A single instrument or an acoustic take",
+              "Not built for a mixed recording"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "method-phone-tuner",
+            "observedAt": "2026-12-26"
           }
         ],
-        "lastCheckedAt": "2026-12-25"
+        "lastCheckedAt": "2026-12-26"
       }
     },
     {
-      "id": "confirm-and-troubleshoot",
-      "title": "How to confirm the answer",
-      "body": "A detector's answer is a strong first read, not a verdict. Three checks settle a doubtful key in under a minute.",
-      "steps": [
+      "id": "where-it-goes-wrong",
+      "title": "Where key detection goes wrong",
+      "body": "Automated key detection is not perfect, and the errors follow a pattern you can plan for.",
+      "items": [
         {
-          "title": "Play the chords back",
-          "body": "Our tool plays the detected key's chords over your song. If they sit under the track instead of clashing, the key is right. If the pull toward one chord is stronger a semitone or tone away, the detector has picked the relative major or minor, which shares the same notes."
+          "title": "Adjacent keys",
+          "body": "Most misses land one step around the circle of fifths: a key that shares six of the seven notes with the answer. A reading of G major that sounds slightly off may really be C major or E minor."
         },
         {
-          "title": "Check the ending",
-          "body": "Most songs end on their home chord. Scrub to the last two seconds and listen: that final chord's root is usually the tonic. Producers sorting samples find this less reliable, since loops end wherever the cut happened."
+          "title": "Relative keys",
+          "body": "A relative pair, like C major and A minor, uses the same notes. Detectors pick the twin often enough that a mixed set can sound sour on exactly those transitions."
         },
         {
-          "title": "Cross-check the tempo the same way",
-          "body": "Key and tempo travel together in a sorted crate. A reading that is exactly half or double another detector's answer is the same track read through half-time and double-time beats; our tool shows both readings so you can see it straight away. When in doubt, tap along on the tap tempo page and compare."
+          "title": "Key changes and ambiguity",
+          "body": "Songs that modulate halfway through, or loops with two equal contenders, produce the low-confidence reading the detector flagged. Check those by ear before you pitch-shift or mix."
+        },
+        {
+          "title": "The public test-set ceiling",
+          "body": "In the [2019 MIREX audio key detection evaluation](https://music-ir.org/mirex/wiki/2019:Audio_Key_Detection_Results) the best entry scored 84.19% correct, and the misses sat overwhelmingly in adjacent and relative keys."
         }
       ]
     },
     {
-      "id": "closing",
-      "title": "Try it while it is fresh",
-      "body": "Load a song and read its key, Camelot code and BPM in seconds: [open Song Key BPM Finder](/)."
-    },
-    {
-      "id": "choosing",
-      "title": "Which one to use when",
-      "body": "Each method has a moment where it is the right one. Match the method to the job in front of you.",
+      "id": "check-the-result-by-ear",
+      "title": "Check the result by ear",
+      "body": "A detector gives you a number; a five-second check keeps a wrong key out of your mix.",
       "items": [
         {
-          "title": "Sorting a crate of files",
-          "body": "Use the browser tool. Each file comes back with key, Camelot code and BPM together, and nothing leaves your device."
+          "title": "Play the tonic",
+          "body": "Hold the reported tonic against a loop of the track. It is confirmed when it sounds settled and wrong when it clashes."
         },
         {
-          "title": "Digging on streaming platforms",
-          "body": "Use [DigMyLoop](https://digmyloop.com/pricing), built for links on YouTube, SoundCloud and Bandcamp. Our uploader does not take links."
+          "title": "Try the relative minor",
+          "body": "Play the relative minor scale over the loop. If that fits better, the detector lost the major and its relative minor apart."
         },
         {
-          "title": "Songs you are already arranging",
-          "body": "Use your DAW's piano roll. The MIDI clip you tune to the track is work you were doing anyway, and it shows every note at once."
-        },
-        {
-          "title": "A result you doubt",
-          "body": "Use your ear. Play the chords back and check the ending chord. The [accuracy page](/accuracy/) explains where detectors are confident and what kinds of audio trip them up."
+          "title": "Compare Camelot neighbours",
+          "body": "Play the loop against the keys one step either side on the [Camelot wheel](/camelot-wheel/). A right answer feels settled from both directions."
         }
       ]
     }
   ],
   "faq": [
     {
-      "question": "What does a Camelot code like 8B actually mean?",
-      "answer": "Camelot notation labels each of the 24 major and minor keys with a number from 1 to 12 plus a letter, A for minor and B for major. 8B is C major, while A-flat major is 4B. Keys with the same number, or a number one step away, mix smoothly because they share notes. The Camelot wheel page shows the full layout."
+      "question": "How do I find the key of a song with just a laptop and no software install?",
+      "answer": "Drop the audio file into a browser key detector. Song Key & BPM Finder reads it on your own machine in a few seconds and returns the musical key and Camelot code, with the tempo and a confidence flag beside them. Nothing is uploaded, so the file never leaves your computer."
     },
     {
-      "question": "Why does one detector say F minor and another say A-flat major?",
-      "answer": "Those keys are relative: they use the same seven notes with a different home note. Both readings can be correct. Most songs are named for where they start and settle, so listen to the ending chord or play the detected chords back to decide which name fits."
+      "question": "Why does my detector sometimes return the wrong key?",
+      "answer": "Key detection matches the audio against 24 reference profiles, and the runner-up is usually a neighbour: one step around the circle of fifths, or the relative major or minor. That is where the misses sit on the MIREX 2019 audio key detection evaluation, where the best entry scored 84.19% correct."
     },
     {
-      "question": "Can the tool find the key of a sample or an a cappella?",
-      "answer": "Yes, as long as it is an audio file you can choose on your device. Sparse material with few chords is where detectors disagree most, so confirm by ear and treat a low-confidence flag as a prompt to listen, not as a wrong answer."
+      "question": "A song comes back one semitone or a fifth off. What happened?",
+      "answer": "A recording made at a slightly different speed, a sped-up DJ edit or a pitch-shifted upload really is in another key; the answer is correct for the file you gave it. If you need the key of the original release, get an unedited copy or correct the file first."
     },
     {
-      "question": "Does the analysis upload my file anywhere?",
-      "answer": "No. The key, Camelot code and BPM detection run entirely in your browser, so the audio stays on your device. That is also why the tool works offline once the page has loaded."
+      "question": "Can I find a key from a vocal-only acapella?",
+      "answer": "Yes, and single-voice or solo instrument passages often read clearly because there is little harmonic clutter. Expect a low confidence flag on a spoken or partly spoken track, and check by ear when that flag shows up."
     },
     {
-      "question": "How do I find just the tempo, without the key?",
-      "answer": "Use the BPM finder, which focuses on tempo detection and shows half-time and double-time readings. If you would rather tap along with the beat yourself, the tap tempo page turns your taps into a live average."
+      "question": "Do Tunebat and similar catalog sites still work?",
+      "answer": "They give a fast answer for a release already in their database, and Tunebat charges for its Pro tier. They cannot read your own recording, a demo or a bootleg edit, because the key and BPM come from the catalogue entry, not from the audio."
     }
   ],
   "schema": {
@@ -181,26 +233,33 @@
     "@graph": [
       {
         "@type": "Article",
-        "headline": "How to Find the Key of a Song",
-        "description": "Three methods to find the key of a song: by ear, in your DAW, or with a free browser tool that detects the key, Camelot code and BPM without uploading the file.",
+        "@id": "https://songkeyandbpmfinder.com/how-to-find-the-key-of-a-song/#article",
+        "headline": "How to Find the Key of a Song: 5 Methods Compared",
+        "description": "How to find the key of a song: hear it by ear, count it from the chords, or analyze the audio file. Compare all five methods and check your result.",
         "author": {
           "@type": "Organization",
-          "name": "Song Key BPM Finder"
+          "name": "Song Key & BPM Finder",
+          "url": "https://songkeyandbpmfinder.com/"
         },
         "publisher": {
           "@type": "Organization",
-          "name": "Song Key BPM Finder"
+          "name": "Song Key & BPM Finder",
+          "url": "https://songkeyandbpmfinder.com/"
         },
-        "url": "https://songkeyandbpmfinder.com/how-to-find-the-key-of-a-song/",
-        "mainEntityOfPage": "https://songkeyandbpmfinder.com/how-to-find-the-key-of-a-song/"
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://songkeyandbpmfinder.com/how-to-find-the-key-of-a-song/"
+        },
+        "url": "https://songkeyandbpmfinder.com/how-to-find-the-key-of-a-song/"
       },
       {
         "@type": "BreadcrumbList",
+        "@id": "https://songkeyandbpmfinder.com/how-to-find-the-key-of-a-song/#breadcrumb",
         "itemListElement": [
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Song Key BPM Finder",
+            "name": "Song Key & BPM Finder",
             "item": "https://songkeyandbpmfinder.com/"
           },
           {
@@ -208,6 +267,52 @@
             "position": 2,
             "name": "How to Find the Key of a Song",
             "item": "https://songkeyandbpmfinder.com/how-to-find-the-key-of-a-song/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://songkeyandbpmfinder.com/how-to-find-the-key-of-a-song/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I find the key of a song with just a laptop and no software install?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Drop the audio file into a browser key detector. Song Key & BPM Finder reads it on your own machine in a few seconds and returns the musical key and Camelot code, with the tempo and a confidence flag beside them. Nothing is uploaded, so the file never leaves your computer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does my detector sometimes return the wrong key?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Key detection matches the audio against 24 reference profiles, and the runner-up is usually a neighbour: one step around the circle of fifths, or the relative major or minor. That is where the misses sit on the MIREX 2019 audio key detection evaluation, where the best entry scored 84.19% correct."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "A song comes back one semitone or a fifth off. What happened?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A recording made at a slightly different speed, a sped-up DJ edit or a pitch-shifted upload really is in another key; the answer is correct for the file you gave it. If you need the key of the original release, get an unedited copy or correct the file first."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I find a key from a vocal-only acapella?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, and single-voice or solo instrument passages often read clearly because there is little harmonic clutter. Expect a low confidence flag on a spoken or partly spoken track, and check by ear when that flag shows up."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do Tunebat and similar catalog sites still work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They give a fast answer for a release already in their database, and Tunebat charges for its Pro tier. They cannot read your own recording, a demo or a bootleg edit, because the key and BPM come from the catalogue entry, not from the audio."
+            }
           }
         ]
       }

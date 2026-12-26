@@ -1,48 +1,65 @@
 {
   "title": "Refund & Cancellation Policy – Song Key BPM Finder",
-  "description": "Credit packs are one-time purchases that never expire. Refunds within 14 days of purchase, requested through the contact form — here is exactly how it works.",
+  "description": "Song Key BPM Finder takes no payment today: checkout for credit packs is in preparation. What that means for refunds and cancellation, stated plainly.",
   "h1": "Refund & Cancellation Policy",
-  "heroText": "Credit packs on this site are one-time purchases, not subscriptions, and the credits they contain never expire. If a pack is not right for you, you can request a refund within 14 days of buying it.",
-  "ctas": [],
+  "heroText": "Song Key BPM Finder sells nothing at the moment. Checkout for credit packs is in preparation, so no charge can be taken and there is nothing to refund. This page states the policy that will apply when credits open.",
+  "ctas": [
+    {
+      "label": "See current pricing",
+      "href": "/pricing/",
+      "primary": true
+    },
+    {
+      "label": "Contact us",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
   "sections": [
     {
-      "id": "refunds",
-      "title": "Refunds",
-      "body": "Any credit pack can be refunded in full within 14 days of purchase, whether unused or partially used. If the tool fails to deliver a result you paid for — a pack that will not apply, a batch that errors out — request the refund regardless of when you bought it, and it will be honoured.",
-      "steps": [
+      "id": "today",
+      "title": "Today",
+      "body": "The analysis tools are free to use and no payment page is live. No card is asked for and no order is created.",
+      "items": [
         {
-          "title": "Send the request",
-          "body": "Use the [contact form](/contact/) and include the payment reference from your receipt, so the right purchase can be found."
+          "title": "No charges",
+          "body": "Nothing on Song Key BPM Finder takes payment while checkout is in preparation, so no refund is needed and none is due."
         },
         {
-          "title": "Processing",
-          "body": "Approved refunds go back through the original payment method. Your bank decides how long the money takes to appear."
-        },
-        {
-          "title": "What happens to unused credits",
-          "body": "On a refund, the credits from that pack are removed from the account it was bought on."
+          "title": "Free analysis",
+          "body": "The key, tempo and Camelot readings run in your browser at no cost, with no account."
         }
       ]
     },
     {
-      "id": "cancellation",
-      "title": "Cancellation",
-      "body": "There is no subscription to cancel: a pack is bought once, and nothing renews and nothing charges again after the purchase. If you bought a pack by mistake and have not used any credits from it, the same 14-day refund covers it."
+      "id": "when-credits-open",
+      "title": "When credits open",
+      "body": "Credit packs will be one-time purchases rather than subscriptions, so there is nothing to cancel.",
+      "items": [
+        {
+          "title": "Asking for a refund",
+          "body": "If you buy credits and want your money back, write through the [contact page](/contact/) with the date of purchase and the email address you used. A request is answered by the site's owner."
+        },
+        {
+          "title": "What is not owed",
+          "body": "Credits that have already been spent on a run of the tool are not refundable. Unused credits and charges made in error are the ones to report."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I get a refund right now?",
+      "answer": "You cannot be charged right now. Checkout is in preparation and no payment is taken, so there is no purchase to refund."
     },
     {
-      "id": "scope",
-      "title": "What this policy covers",
-      "body": "This policy covers purchases made on this site. Questions about a purchase, a receipt or an unintended charge go through the [contact form](/contact/) as well, and the [terms](/terms/) govern the rest of the agreement."
+      "question": "Do credit packs renew?",
+      "answer": "No. Credit packs are one-time purchases, so there is nothing to cancel and no renewal to stop. Any subscription added later will say so on the [pricing page](/pricing/)."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Refund & Cancellation Policy",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Song Key BPM Finder",
-      "url": "https://songkeyandbpmfinder.com/"
-    }
+    "name": "Refund & Cancellation Policy"
   }
 }

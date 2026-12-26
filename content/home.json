@@ -1,113 +1,108 @@
 {
   "title": "Song Key & BPM Finder – Free, In-Browser, No Upload",
-  "description": "Drop a song, get its key, Camelot code and BPM in seconds. The finder runs entirely in your browser — nothing is uploaded — and gives you 3 free full analyses a day.",
+  "description": "Free song key & BPM finder: drop an audio file and read its musical key, Camelot code and tempo in seconds. Runs in your browser — nothing is uploaded.",
   "h1": "Song Key & BPM Finder",
-  "heroText": "Drop an audio file and read its musical key, Camelot code and BPM in seconds. Every song key & BPM finder result here is computed on your own device, so nothing is uploaded and nothing waits in a queue. Your first three full analyses each day are free, with no sign-up.",
+  "heroText": "Drop a song and read its musical key, Camelot code and tempo in seconds. Song Key & BPM Finder runs the whole analysis in your browser, so the audio file stays on your device and nothing is uploaded. No sign-up and no card are needed to analyze a track; [pricing](/pricing/) lists the batch and export plans when you need a whole crate at once.",
   "ctas": [
     {
-      "label": "Analyze a file",
+      "label": "Analyze my song",
       "href": "/",
       "primary": true
     },
     {
-      "label": "Find a BPM by tapping",
-      "href": "/tap-tempo/",
+      "label": "See the key and tempo of a sample",
+      "href": "/sample-key-finder/",
       "primary": false
     }
   ],
   "sections": [
     {
-      "id": "tool-details",
-      "title": "Song Key & BPM Finder",
-      "body": "Pick a file, press analyze, and the result appears on this page. You get the key in standard key notation (like F minor), its Camelot code for harmonic mixing, and the tempo with half-time and double-time readings and a confidence flag."
+      "id": "tool",
+      "title": "Drop a song, read its key and BPM",
+      "body": "Choose an audio file and the analyzer returns its musical key, Camelot code, tempo with half-time and double-time readings, and a confidence flag. Every frame is read on your device."
     },
     {
       "id": "how-it-works",
-      "title": "How the key and BPM detection works",
-      "body": "Three steps, no setup, no account. The whole job happens in your browser, which is why it stays free to run.",
-      "steps": [
+      "title": "How the analyzer gets the answer",
+      "body": "Two measurements run on the same audio buffer inside your browser, and neither sends a byte to a server.",
+      "items": [
         {
-          "title": "Bring your audio",
-          "body": "Drop a file in or choose one from your device. Standard formats like WAV or MP3 work, and there is no length limit to work around: the full file is read, not a 15-second window like some free tools give you."
+          "title": "Tempo from the beat grid",
+          "body": "Onset strength is summed into a spectrum over time, and the strongest repeating lag is the tempo. The analyzer reports that reading with its half-time and double-time neighbours, because a breakbeat tempo of 174 BPM and an 87 BPM half-time groove share one grid."
         },
         {
-          "title": "We analyze it",
-          "body": "The page breaks your track into short frames and measures which pitches dominate and where the beats fall, using methods from [an open-source audio analysis library](https://essentia.upf.edu/). Because the work runs on your device, the analysis costs nothing to serve and your file never leaves the room."
+          "title": "Key from the chord content",
+          "body": "A chromagram folds the spectrum into twelve pitch classes, then compares the result against the 24 major and minor profiles. The closest match gives the musical key; the [what the reading means](/accuracy/) page sets out how the profiles are built and where they lose confidence."
         },
         {
-          "title": "Read the result",
-          "body": "You see the detected musical key and its Camelot code, the BPM, and the same tempo at half and double speed so you can pick the reading that matches how you hear the track. A confidence flag tells you how sure the reading is. Play the detected key's chord to check it by ear, and click along on the beat to confirm the tempo."
+          "title": "What the confidence flag tells you",
+          "body": "A high flag means the key and tempo agreed with a clear margin. A low flag means the arrangement is sparse, layered or pitched between keys, so you should confirm the result by ear before you trust it on a setlist."
+        },
+        {
+          "title": "Where the work happens",
+          "body": "Decoding, tempo detection and key detection all run in your browser on the file you chose. The audio file is never uploaded, and the wav, mp3, flac, m4a and ogg files you drag in stay on the machine you opened the page on. There is no length cap: the file is read to the end."
         }
       ]
     },
     {
       "id": "examples",
       "title": "What a result looks like",
-      "body": "A reading only helps if you know what to do with it. These are the moves DJs and producers make with one.",
+      "body": "Here is the reading a finished analysis shows, in Camelot notation a DJ can set against a CDJ.",
       "items": [
         {
-          "title": "Pick a compatible next track",
-          "body": "A track reading 8A, 124 BPM mixes cleanly into 7A, 9A or 8B at the same tempo. That two-character Camelot code turns key compatibility into arithmetic. The [Camelot wheel](/camelot-wheel/) shows the whole map, and the [Camelot key finder](/camelot-key-finder/) explains the codes in depth."
+          "title": "A finished analysis, read off the screen",
+          "body": "A drum-and-bass track in A minor at 174 BPM comes back with musical key A minor, Camelot code 8A and tempo 174 BPM, with 87 BPM half-time and 348 BPM double-time listed beside it and a high confidence flag. The key notation is the one a DJ reads off a CDJ display."
         },
         {
-          "title": "Flip a sample in key",
-          "body": "If you cut a loop from a track, its reading is your sample key. Pitch the loop up two semitones and 8A becomes 10A — same code, higher. The [sample key finder](/sample-key-finder/) works the same way on short clips."
-        },
-        {
-          "title": "Set your project tempo",
-          "body": "Producers drop a reference track first, read its BPM, and build the project at that tempo. For tempo alone, the dedicated [BPM finder](/bpm-finder/) skips straight to the number."
+          "title": "Harmonic neighbours",
+          "body": "A track in 8A mixes cleanly with its neighbours on the wheel: 7A and 9A sit beside it, and 8B sits opposite as its relative major. The [Camelot wheel](/camelot-wheel/) shows those moves."
         }
       ]
     },
     {
       "id": "limitations",
-      "title": "What detection cannot do",
-      "body": "Honest limits, so you know when to trust the reading and when to check it.",
+      "title": "What this analyzer does not do",
+      "body": "The tool reports what the audio contains. What it does not report:",
       "items": [
         {
-          "title": "Heavy processing fools the algorithm",
-          "body": "Screaming distortion, heavy sidechain pumping or a long quiet intro can pull a reading off. The confidence flag is low in those cases — treat it as a hint, then check the key by playing the chord."
+          "title": "No chord sheet or solo breakdown",
+          "body": "You get the song's overall key, not the chord changes bar by bar or a separate key for a solo section. A track that modulates halfway through returns the key that fits the most."
         },
         {
-          "title": "Tempo can be genuinely ambiguous",
-          "body": "Some tracks honestly sit between two speeds. That is why you see the half-time and double-time BPM: pick the one your ears agree with."
+          "title": "No live input",
+          "body": "The analyzer reads a file you already have. It does not listen to a turntable, a microphone or a DAW session in real time; for a tempo you tap out yourself, use the [tap tempo tool](/tap-tempo/)."
         },
         {
-          "title": "It does not isolate vocals",
-          "body": "You get key, code and tempo, not separated stems. If you want to work out a key by ear from the melody, the guide on [how to find the key of a song](/how-to-find-the-key-of-a-song/) walks through it step by step."
+          "title": "Long files take longer",
+          "body": "A ten-minute set opener is read in full, so the wait grows with the file. On a phone the analysis is slower than on a laptop and needs the tab to stay open."
         },
         {
-          "title": "Very short clips are weaker",
-          "body": "A two-second snippet gives the detector little to work with. Ten seconds or more is enough for a solid reading on most material."
+          "title": "No separate mode for sample packs",
+          "body": "A one-bar sample and a full-length track go through the same analysis, so a short loop with little chord change can come back with a low confidence flag. The [sample key finder](/sample-key-finder/) covers that case."
         }
       ]
-    },
-    {
-      "id": "try-it",
-      "title": "Get the key and BPM now",
-      "body": "Your file is one drop away."
     }
   ],
   "faq": [
     {
+      "question": "Can I check a song that is already playing on the page?",
+      "answer": "No. The analyzer needs an audio file, so the page cannot read a track dragged from a streaming tab. It reads whatever file you choose — an mp3 you own, a wav export from your DAW or a sample from a pack — and gives you the key and tempo from that file."
+    },
+    {
+      "question": "Why is the BPM reading 87 when my track is 174?",
+      "answer": "The same beat pattern fits both tempos, so the analyzer reports the reading it is most confident about and lists the half-time and double-time neighbours beside it. If the track is a drum-and-bass or double-time groove, read the higher figure."
+    },
+    {
+      "question": "Can the key reading be wrong?",
+      "answer": "Yes, and the confidence flag says when to doubt it. Tracks with heavy percussion, a sparse loop or a long spoken intro can pull the chromagram off, and a song that changes key midway returns one reading. Cross-check a low flag by ear against a reference tone."
+    },
+    {
       "question": "What is a Camelot code?",
-      "answer": "A two-character code, like 8A or 8B, that replaces the key name so mixing rules become simple arithmetic. The number 8 means the key's position on a wheel of twelve; the letter A or B means minor or major. Codes next to each other on the wheel mix cleanly, which is why DJs plan transitions by code rather than by key notation."
+      "answer": "The Camelot wheel numbers the 24 major and minor keys from 1 to 12 and labels each as A or B. The code lets a DJ see at a glance that 8A and 9A sit beside each other, so the keys will mix without a clash. The [Camelot wheel](/camelot-wheel/) explains every step."
     },
     {
-      "question": "How accurate is the detection?",
-      "answer": "On full, well-produced tracks the key and BPM readings are usually correct, and every result carries a confidence flag so you know when the algorithm is unsure. Distorted or heavily processed material lowers it. The honest habit is to confirm a flagged result by ear — play the detected chord over the track. Our [accuracy page](/accuracy/) explains the method and its limits."
-    },
-    {
-      "question": "Why do I see two BPM readings?",
-      "answer": "A beat detector can lock onto the pulse or onto twice (or half) of it, and both are valid readings of the same track. We show all three — half-time, double-time and the main reading — so you choose the one that matches how you count the track instead of accepting a wrong number."
-    },
-    {
-      "question": "Is my file uploaded anywhere?",
-      "answer": "No. The analysis runs entirely inside your browser on your own device. Your audio is never sent to a server, which is also why results appear in seconds even on a slow connection."
-    },
-    {
-      "question": "Is the tool really free?",
-      "answer": "Yes — three complete analyses every day, no account and no card. You get the key, Camelot code, BPM, chord playback and the confidence flag on every free run. If you find yourself analyzing whole crates of files in one sitting, that is what a bigger allowance is for."
+      "question": "Is this an official Mixed In Key or Tunebat tool?",
+      "answer": "Neither. Song Key & BPM Finder is an independent site, run by its owner, and it is not affiliated with or endorsed by any brand it names. It is not the Tunebat key finder; it is its own browser analyzer with its own key-detection method."
     }
   ],
   "schema": {
@@ -116,11 +111,8 @@
       {
         "@type": "WebSite",
         "@id": "https://songkeyandbpmfinder.com/#website",
-        "url": "https://songkeyandbpmfinder.com/",
         "name": "Song Key BPM Finder",
-        "publisher": {
-          "@id": "https://songkeyandbpmfinder.com/#organization"
-        }
+        "url": "https://songkeyandbpmfinder.com/"
       },
       {
         "@type": "Organization",
@@ -131,11 +123,11 @@
       {
         "@type": "SoftwareApplication",
         "@id": "https://songkeyandbpmfinder.com/#app",
-        "name": "Song Key BPM Finder",
-        "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "Any (runs in the browser)",
+        "name": "Song Key & BPM Finder",
+        "applicationCategory": "MusicApplication",
+        "operatingSystem": "Any modern browser",
         "url": "https://songkeyandbpmfinder.com/",
-        "description": "Free in-browser finder for a song's musical key, Camelot code and BPM, with half-time and double-time readings and a confidence flag.",
+        "description": "Free in-browser analyzer that returns an audio file's musical key, Camelot code, BPM with half-time and double-time readings and a confidence flag, with nothing uploaded.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -148,42 +140,42 @@
         "mainEntity": [
           {
             "@type": "Question",
+            "name": "Can I check a song that is already playing on the page?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The analyzer needs an audio file, so the page cannot read a track dragged from a streaming tab. It reads whatever file you choose — an mp3 you own, a wav export from your DAW or a sample from a pack — and gives you the key and tempo from that file."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is the BPM reading 87 when my track is 174?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The same beat pattern fits both tempos, so the analyzer reports the reading it is most confident about and lists the half-time and double-time neighbours beside it. If the track is a drum-and-bass or double-time groove, read the higher figure."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can the key reading be wrong?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, and the confidence flag says when to doubt it. Tracks with heavy percussion, a sparse loop or a long spoken intro can pull the chromagram off, and a song that changes key midway returns one reading. Cross-check a low flag by ear against a reference tone."
+            }
+          },
+          {
+            "@type": "Question",
             "name": "What is a Camelot code?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A two-character code, like 8A or 8B, that replaces the key name so mixing rules become simple arithmetic. Codes next to each other on the wheel mix cleanly, which is why DJs plan transitions by code rather than by key notation."
+              "text": "The Camelot wheel numbers the 24 major and minor keys from 1 to 12 and labels each as A or B. The code lets a DJ see at a glance that 8A and 9A sit beside each other, so the keys will mix without a clash. The Camelot wheel explains every step."
             }
           },
           {
             "@type": "Question",
-            "name": "How accurate is the detection?",
+            "name": "Is this an official Mixed In Key or Tunebat tool?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "On full, well-produced tracks the key and BPM readings are usually correct, and every result carries a confidence flag so you know when the algorithm is unsure. The honest habit is to confirm a flagged result by ear."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Why do I see two BPM readings?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A beat detector can lock onto the pulse or onto twice (or half) of it. We show half-time, double-time and the main reading so you choose the one that matches how you count the track."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is my file uploaded anywhere?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. The analysis runs entirely inside your browser on your own device. Your audio is never sent to a server."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is the tool really free?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes — three complete analyses every day, no account and no card, with key, Camelot code, BPM, chord playback and the confidence flag on every free run."
+              "text": "Neither. Song Key & BPM Finder is an independent site, run by its owner, and it is not affiliated with or endorsed by any brand it names. It is not the Tunebat key finder; it is its own browser analyzer with its own key-detection method."
             }
           }
         ]

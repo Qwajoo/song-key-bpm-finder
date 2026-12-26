@@ -1,125 +1,93 @@
 {
-  "title": "How Accurate Is Key & BPM Detection? Our Method",
-  "description": "How Song Key BPM Finder detects key, Camelot code and tempo in your browser, what the confidence flag means, and which files trip up detection.",
-  "h1": "Accuracy of Key & BPM Detection: Our Method",
-  "heroText": "Key and tempo detection is an estimate, and honest tools say how confident they are. Every result here carries a confidence flag, plus half-time and double-time BPM readings, so you can judge a reading before you trust it in a mix.",
-  "ctas": [],
+  "title": "Key & BPM Detection Accuracy – Our Method",
+  "description": "How Song Key BPM Finder reads a track's key and tempo in your browser, what the confidence flag means, and the cases where you should not trust a reading.",
+  "h1": "Key & BPM detection accuracy",
+  "heroText": "A reading from this site is an estimate made from the audio in the file, computed on your device. It comes with a confidence flag so you can see whether the analyzer is sure. It is never a guarantee, and you should know the cases where it goes wrong.",
+  "ctas": [
+    {
+      "label": "Analyze a file and see the flag",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Read how to find a key by ear",
+      "href": "/how-to-find-the-key-of-a-song/",
+      "primary": false
+    }
+  ],
   "sections": [
     {
-      "id": "what-the-tool-reports",
-      "title": "What a result tells you",
-      "body": "Beyond the headline musical key and tempo, each result carries two readings that catch the common errors.",
+      "id": "how-it-reads",
+      "title": "How the analyzer reads a file",
+      "body": "The file is decoded in your browser and the audio itself is measured: nothing is sent to a server, and the same file gives the same numbers each time.",
       "items": [
         {
-          "title": "The confidence flag",
-          "body": "A low-confidence flag means the audio gave the detection little to read — quiet drums, a short clip or heavy effects. Treat that result as a first guess and check by ear."
+          "title": "Tempo from the beat grid",
+          "body": "Onsets are picked out frame by frame and matched against a tempo grid. The result is a BPM, shown beside a half-time and a double-time reading for you to choose from."
         },
         {
-          "title": "Half-time and double-time readings",
-          "body": "Downtempo trap beats are often read at twice their felt speed, and ballads at half. Showing both readings lets you pick the one that matches how you would count the track."
+          "title": "Key from the pitch content",
+          "body": "The notes in the audio are compared with the 12 major and 12 minor key profiles to pick the most likely musical key, and its Camelot code is shown alongside."
+        },
+        {
+          "title": "A confidence flag",
+          "body": "The flag says how clearly the reading stood out from the alternatives. A steady pop track is usually clear; a short or percussive sample often is not."
         }
       ]
     },
     {
-      "id": "how-detection-works",
-      "title": "How detection works",
-      "body": "Tempo detection reads the repeating pattern of beats in the audio and finds the interval that fits it best; key detection reads which notes dominate the harmony and matches them against the 24 major and minor keys. Both run on your device, and the same analysis powers the site's single-song finder and its batch analyzer."
-    },
-    {
-      "id": "what-lowers-confidence",
-      "title": "What lowers confidence",
-      "body": "The same few situations cause most wrong readings.",
-      "table": {
-        "caption": "Common causes of a wrong or shaky reading",
-        "columns": [
-          "Situation",
-          "What tends to happen"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Live drums played slightly off the grid",
-              "Tempo readings wobble between neighbouring values"
-            ],
-            "status": "working",
-            "recordKey": "acc-live-drums",
-            "observedAt": "2026-12-25",
-            "sourceUrl": "https://songkeyandbpmfinder.com/accuracy/"
-          },
-          {
-            "cells": [
-              "Half-time trap or hip-hop beats",
-              "The detector reports the double-time reading"
-            ],
-            "status": "working",
-            "recordKey": "acc-halftime",
-            "observedAt": "2026-12-25",
-            "sourceUrl": "https://songkeyandbpmfinder.com/accuracy/"
-          },
-          {
-            "cells": [
-              "Key changes mid-song",
-              "Key detection reports the dominant key; the confidence flag usually drops"
-            ],
-            "status": "working",
-            "recordKey": "acc-keychange",
-            "observedAt": "2026-12-25",
-            "sourceUrl": "https://songkeyandbpmfinder.com/accuracy/"
-          },
-          {
-            "cells": [
-              "Heavy distortion or dense effects",
-              "Harmony gets masked, and the key reading needs an ear check"
-            ],
-            "status": "working",
-            "recordKey": "acc-effects",
-            "observedAt": "2026-12-25",
-            "sourceUrl": "https://songkeyandbpmfinder.com/accuracy/"
-          }
-        ],
-        "lastCheckedAt": "2026-12-25"
-      }
-    },
-    {
-      "id": "context",
-      "title": "Detection is a starting point everywhere",
-      "body": "No tool nails every file on the first pass. Ableton's own documentation treats tempo as something you verify and adjust against the set, not a number to trust blindly ([Ableton Reference Manual](https://www.ableton.com/en/live-manual/11/audio-clips-tempo-and-warping)), and producers who analyse full songs in Live check the guess before warping. Treat this site's results the same way: right most of the time, flagged when unsure."
+      "id": "when-to-doubt",
+      "title": "When to doubt the reading",
+      "body": "There is no published benchmark behind these numbers, so read the flag and check the reading in these cases.",
+      "items": [
+        {
+          "title": "Percussion with no pitch",
+          "body": "A breakbeat drum loop has a tempo but no real key. The key the analyzer reports there is a guess from the noise, so trust only the BPM."
+        },
+        {
+          "title": "A drifting tempo",
+          "body": "A live recording speeds up and slows down. A single BPM is an average of the whole file, so read the part of the song you are mixing."
+        },
+        {
+          "title": "A very short sample",
+          "body": "Under a second of audio holds too few notes and too few beats to read reliably. Loop the sample for a few bars and analyze the loop instead."
+        },
+        {
+          "title": "A track under a heavy vocal",
+          "body": "Speech sits over the pitch content at the frequency range the key profile looks at. A cappella and rap-heavy tracks can come back with a key the confidence flag doubts."
+        }
+      ]
     }
   ],
   "faq": [
     {
-      "question": "How accurate is BPM detection?",
-      "answer": "For produced music with a steady beat, the tempo reading is usually exact, because the beat pattern repeats cleanly. Live drumming, tempo changes and half-time styles are where the confidence flag earns its place: those files give the reading a nudge rather than a guarantee."
+      "question": "Does the analyzer send my file anywhere?",
+      "answer": "No. The audio is decoded and measured in your browser, so nothing is uploaded and the file never leaves your device."
     },
     {
-      "question": "How accurate is key detection?",
-      "answer": "Most produced songs with clear harmony detect to the correct key. Detection can waver on dense, distorted or modulating music, which is why each result carries a confidence flag instead of a bare answer."
+      "question": "How wrong can a key reading be?",
+      "answer": "It is a best guess from the audio. A track with a weak pitch signal is the kind most likely to come out wrong, and the confidence flag is there to show when that has happened."
     },
     {
-      "question": "Why does the tool show two BPM readings?",
-      "answer": "Half-time and double-time styles can be counted two ways: a 70 BPM trap beat is also 140. Both readings are shown so you can pick the one that matches how you mix, rather than guessing which one the tool meant."
+      "question": "Which of the two tempo readings should I use?",
+      "answer": "Both are correct descriptions of the same groove, so use the one that matches how you count the song. A half-time reading suits a slow ballad; a double-time reading suits a fast hi-hat pattern."
     },
     {
-      "question": "Is my audio uploaded when a result is calculated?",
-      "answer": "There is nothing uploaded at any point. Analysis runs in your browser on your device, so results are as fast as your machine and your files stay private."
-    },
-    {
-      "question": "Can I double-check a result without re-running it?",
-      "answer": "Yes. Tap along to the track on the [tap tempo page](/tap-tempo/) for a human cross-check of the tempo, and read the [Camelot wheel](/camelot-wheel/) for whether a neighbouring key would also fit."
+      "question": "Do you publish a measured accuracy percentage?",
+      "answer": "No. This site makes no claim of a measured accuracy figure. Judge a reading from the confidence flag and check it by ear on the tracks you care about."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Accuracy of Key & BPM Detection: Our Method",
+    "headline": "Key & BPM detection accuracy – our method",
     "author": {
       "@type": "Organization",
       "name": "Song Key BPM Finder"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "Song Key BPM Finder",
-      "url": "https://songkeyandbpmfinder.com/"
+      "name": "Song Key BPM Finder"
     }
   }
 }
