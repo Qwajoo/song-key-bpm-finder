@@ -85,7 +85,8 @@ export type ToolVariantClosing = {
 export function ToolVariantPage({
   content,
   closing,
-}: NativeRouteProps & { closing?: ToolVariantClosing }) {
+  toolHref,
+}: NativeRouteProps & { closing?: ToolVariantClosing; toolHref?: string }) {
   const fallbackClosing: ToolVariantClosing = {
     title: "Put it to work on your own track",
     line: "The finder on this page reads the whole song in your browser — nothing uploads.",
@@ -99,7 +100,15 @@ export function ToolVariantPage({
       <SiteHeader config={siteConfig} />
       <main id="main">
         <HeroTool id="tool" title={content.h1} intro={content.heroText}>
-          <KeyBpmFinder ui={ui} />
+          {toolHref ? (
+            <p>
+              <a className="ss-primary" href={toolHref}>
+                Open the key and BPM finder
+              </a>
+            </p>
+          ) : (
+            <KeyBpmFinder ui={ui} />
+          )}
         </HeroTool>
         <div className="ss-container kb-cols">
           <div className="kb-main">{content.sections.map(sectionPart)}</div>
@@ -116,8 +125,8 @@ export function ToolVariantPage({
           line={resolved.line}
           action={
             <>
-              <a className="kb-action-link" href="#tool">
-                {cta?.label ?? "Open the finder"}
+              <a className="kb-action-link" href={toolHref ?? "#tool"}>
+                {toolHref ? "Open the key and BPM finder" : cta?.label ?? "Open the finder"}
               </a>
               {(resolved.links ?? []).map((link) => (
                 <a key={link.href} className="kb-action-link" href={link.href}>
