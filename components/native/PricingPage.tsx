@@ -38,7 +38,6 @@ export function PricingPage({ content }: NativeRouteProps) {
                   <caption>{comparison.table.caption}</caption>
                   <thead>
                     <tr>
-                      <th scope="col">What changes</th>
                       {comparison.table.columns.map((column) => (
                         <th key={column} scope="col">{column}</th>
                       ))}

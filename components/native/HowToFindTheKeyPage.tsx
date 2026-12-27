@@ -18,7 +18,7 @@ function sectionPart(section: PageSection) {
   }));
   const steps = section.steps?.map((step) => ({
     title: step.title,
-    text: step.body ?? "",
+    text: inline(step.body ?? ""),
   }));
   return (
     <Section

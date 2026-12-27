@@ -7,14 +7,21 @@
     {
       "label": "Analyze a song's key now",
       "href": "/camelot-key-finder/",
-      "primary": true
+      "primary": true,
+      "action": "link"
+    },
+    {
+      "label": "Find a song's tempo too",
+      "href": "/bpm-finder/",
+      "primary": false,
+      "action": "link"
     }
   ],
   "sections": [
     {
       "id": "answer",
       "title": "The short answer",
-      "body": "A song's key is the group of notes it leans on and the note it comes home to. Most songs sit in one of 24 keys: a major or a minor key built on one of 12 notes. DJs and producers often read that key as a Camelot code, so A minor is 8A and C major is 8B. And because a mix or sample only fits when both pitch and tempo agree, run a BPM finder pass in the same analysis as your key reading rather than measuring them separately.",
+      "body": "A song's key is the set of notes it leans on and the note it keeps landing on. Most songs sit in one of 24 keys: a major or a minor key built on one of 12 notes. DJs and producers often see the same key written as a Camelot code, so A minor reads as 8A and C major as 8B. A song's key is the group of notes it leans on and the note it comes home to. Most songs sit in one of 24 keys: a major or a minor key built on one of 12 notes. DJs and producers often read that key as a Camelot code, so A minor is 8A and C major is 8B. And because a mix or sample only fits when both pitch and tempo agree, run a BPM finder pass in the same analysis as your key reading rather than measuring them separately.",
       "items": [
         {
           "title": "Listen for the tonic",
@@ -33,8 +40,32 @@
     {
       "id": "methods",
       "title": "Five ways to find the key",
-      "body": "There are five practical ways to find a song's key, from dropping the file into an analyzer to reading the score. Each one ends at a key name and a [Camelot code](/camelot-key-finder/), and each has a different failure mode. Whichever you use, finish by checking the tonic note and the tempo before you mix or transpose.",
+      "body": "Every method below ends at the same answer: a name like F minor and a [Camelot code](/camelot-key-finder/) like 4A. What differs is the gear, the time and the guesswork each one costs. There are five practical ways to find a song's key, from dropping the file into an analyzer to reading the score. Each one ends at a key name and a [Camelot code](/camelot-key-finder/), and each has a different failure mode. Whichever you use, finish by checking the tonic note and the tempo before you mix or transpose.",
       "steps": [
+        {
+          "title": "Find the key by ear",
+          "body": "Loop a four-bar section that sounds like home, then hum the note it settles on. Fast on a simple song, unreliable on a thick mix or a noisy recording, which is why most producers use it to sanity-check a detector rather than as the only reading."
+        },
+        {
+          "title": "Lean on the chords",
+          "body": "If you can play along, list the chords in the loop. A progression built on one tonic and its relative minor usually names the key outright, which is how most guitarists and pianists learn the answer before they own a tuner."
+        },
+        {
+          "title": "Analyze the audio file",
+          "body": "The reliable route works on the recording itself. Key detection turns the audio file into a chroma profile, a twelve-number summary of how much energy each pitch class carries, then scores it against 24 major and minor reference profiles with the Krumhansl-Schmuckler key-finding algorithm. The best correlation wins, and bpm detection reads the beat energy in the same pass."
+        },
+        {
+          "title": "Read the confidence flag",
+          "body": "A good detector says when it is unsure. A high flag means the leading key is well clear of the rest; a low flag means the song is ambiguous or moves through more than one key, so you check it by ear before relying on it."
+        },
+        {
+          "title": "Check the reading in context",
+          "body": "A key is not an endpoint. You transpose a file, build a [DJ set](/camelot-key-finder/) or lay a sample over a track with the number, so the order of the steps matters and the keys either side of your answer matter just as much."
+        },
+        {
+          "title": "Retest when the result reads wrong",
+          "body": "If the detector and your ear disagree, cut a clean loop of eight bars with no drums and run it again. Filters, a vocal-only section or a long intro can each pull the reading toward a key the song only visits."
+        },
         {
           "title": "Method 1: Analyze the audio file in a browser key & BPM finder",
           "body": "Steps: open the [key and BPM analyzer on the home page](/), drop in an MP3, WAV, M4A, FLAC or OGG file, and wait while your browser decodes it locally (nothing is uploaded) and returns the musical key, Camelot notation, confidence and BPM on one result panel. What to look for and click: read the key and Camelot code together, check the confidence indicator before trusting a close call, and read the BPM figure beside them; if you only have a short phrase, load a clean 20–40 second excerpt of the chorus or drop. Pitfalls: dense breakdowns, long atmospheric intros and songs that modulate can pull the reading toward a borrowed key, and low-confidence results can swap relative major and minor. You get 1 full-track analysis per session on the free plan, so pick a representative, full mix first."

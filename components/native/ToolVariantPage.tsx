@@ -110,9 +110,7 @@ export function ToolVariantPage({
             <KeyBpmFinder ui={ui} />
           )}
         </HeroTool>
-        <div className="ss-container kb-cols">
-          <div className="kb-main">{content.sections.map(sectionPart)}</div>
-        </div>
+        {content.sections.map(sectionPart)}
         {faq.length ? (
           <Section id="faq" title="Frequently asked questions">
             <Faq items={faq.map((entry) => ({ question: entry.question, answer: entry.answer }))} />
