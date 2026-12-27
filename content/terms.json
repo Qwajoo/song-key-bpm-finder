@@ -57,6 +57,21 @@
       ]
     },
     {
+      "id": "consequences-and-termination",
+      "title": "Consequences of violations and termination",
+      "body": "If you violate these terms—including mass scraping, overloading or disrupting the service, automating abusive access, or misusing the tools—we may take proportionate action depending on severity. This can include issuing a warning, throttling or restricting access to features, blocking IP addresses or automated traffic, and suspending or terminating access to the site or any future account or credits without refund where permitted by applicable law.",
+      "items": [
+        {
+          "title": "Breach of terms and your responsibility",
+          "body": "You are responsible for losses, damages or third-party claims caused by your breach of these terms, including unauthorised use of audio files or abusive automated requests."
+        },
+        {
+          "title": "Term and termination",
+          "body": "We may suspend or terminate access immediately for serious or repeated violations. Sections on user responsibility, intellectual property, no warranty and liability continue to apply after termination."
+        }
+      ]
+    },
+    {
       "id": "no-warranty",
       "title": "No warranty",
       "body": "The analysis is provided as it is. The site does not promise that a reading is accurate for a particular track, loop or use, and it does not promise that the site will be uninterrupted or free of errors.",
