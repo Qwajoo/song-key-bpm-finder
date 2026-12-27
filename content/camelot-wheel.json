@@ -14,7 +14,7 @@
     {
       "id": "reading-the-wheel",
       "title": "Reading the wheel",
-      "body": "Two moves cover most DJ sets: step one number round the circle, or switch letter at the same number. Both keep the tracks in the same key family.",
+      "body": "Using a Camelot wheel for harmonic mixing comes down to a few repeatable moves. The two that cover most DJ sets are stepping one number round the circle, or switching letter at the same number — both keep the tracks inside the same key family.",
       "items": [
         {
           "title": "One number up or down",
@@ -32,26 +32,97 @@
     },
     {
       "id": "a-set-in-practice",
-      "title": "A set in practice",
-      "body": "Say a house track reads 8A at 124 BPM. Here is how the wheel turns that into a short harmonic sequence.",
+      "title": "A set in practice: building a harmonic DJ mix on the Camelot wheel",
+      "body": "The Camelot wheel is a map of the 24 musical keys arranged like a clock: numbers 1 to 12 run round the outside, A marks minor keys on the inner ring logic (A for minor, B for major) and B marks their relative major keys. To use the Camelot wheel for harmonic mixing, you read each track's code, then pick the next track by moving along safe paths — the same number and letter (same key), one number up or down with the same letter (adjacent key a perfect fifth away, sharing six of seven notes), or the same number with the other letter (relative major/minor pair sharing the exact same notes). Here is a realistic house set built from an opening track coded 8A (A minor) at 124 BPM, and how to run every move in BPM.",
       "steps": [
         {
-          "title": "Read the opener's code",
-          "body": "8A, A minor. The track sets the home key for the next few minutes of the set."
+          "title": "Opening track — 8A at 124 BPM (A minor)",
+          "body": "Start on an 8A groove record at 124 BPM with a clean four-on-the-floor intro and a clear minor chord progression. Note the Camelot code from your library or run an unknown file through the [Camelot key finder](/camelot-key-finder/) before you cue it up. You now have three low-risk exits from this deck: stay at 8A for a pure same-key blend, move one number to 9A (E minor) or 7A (D minor), or flip the letter to 8B (C major)."
         },
         {
-          "title": "Step one number",
-          "body": "9A keeps the groove while the chords move. Load it next for a smooth mix."
+          "title": "Move 1 — 8A → 9A: adjacent minor up (+1 number on the A ring)",
+          "body": "Load an 8A → 9A follow-up at 124 BPM (or 126 BPM). Moving from 8A (A minor) to 9A (E minor) steps one position clockwise on the minor ring: E minor is the dominant minor of A minor and shares six of A minor's seven notes, so sustained chords overlap smoothly. Tempo plan: if the second track is 126 BPM, either pitch it down 2 BPM (−1.6% on the fader) to lock at 124 BPM during the blend, or bring the outgoing deck up slowly from 124 to 125–126 BPM over a phrase. Energy effect: a gentle lift without a harsh key jump."
         },
         {
-          "title": "Switch the letter",
-          "body": "8B, C major, is the relative major of 8A. Drop back to 8B when you want the mix to sit in the same key."
+          "title": "Move 2 — 9A → 9B: relative major / minor switch (same number, A → B)",
+          "body": "From 9A (E minor), step to 9B (G major) at 125–126 BPM. Keeping the number 9 and switching the letter moves to the relative major, which uses the identical seven notes as E minor — the difference is which chord feels like home. Because the pitch collection does not change, you can run long 16- or 32-bar blends with vocals and pads overlapping. Energy effect: lifts the mood from minor tension to a brighter, more open feel while keeping the drive at 126 BPM."
         },
         {
-          "title": "Watch the tempo too",
-          "body": "Key alone does not make a blend. Keep the BPM within a couple of beats and use the [BPM finder](/) if you are unsure of a track's tempo."
+          "title": "Move 3 — 9B → 8B: step down on the B ring (−1 number, G major → C major)",
+          "body": "Next bring in an 8B track (C major) around 126–128 BPM. Dropping from 9B (G major) to 8B (C major) moves one number anticlockwise on the major ring — the subdominant relationship, again sharing six of seven notes. Tempo plan: 126 BPM on deck A to 128 BPM on deck B is a +1.6% pitch adjustment on the incoming track, small enough for key lock to keep the vocal timbre natural. Energy effect: a clean step toward peak-time major-key bounce without leaving the harmonic family."
+        },
+        {
+          "title": "Move 4 — 8B → 8A: relative minor return (same number, B → A)",
+          "body": "To bring the room back down from peak major brightness, switch from 8B (C major) back to 8A (A minor) — the relative minor at the same number. If your next 8A track sits at 124 BPM while you are playing at 128 BPM, avoid a sudden −3.1% fader yank mid-phrase: either adjust the tempo gradually during an instrumental break over 16 bars, or pick an 8A track mastered around 126–128 BPM so the tempo gap stays within 1–2 BPM. This is also the point to remember the free plan allowance on the web tools: 1 full-track analysis per session on the free plan, so tag your library codes ahead of time and only analyze unknown tracks one at a time."
+        },
+        {
+          "title": "Energy lift or drop on the wheel: when to go further than one step",
+          "body": "Safe everyday moves are +1 / −1 with the same letter and A ↔ B at the same number. When you want a deliberate energy jump — for example 8A (A minor) up to 10A (B minor) or a bigger lift to 11A (C♯ minor) — expect real harmonic tension: 8A → 10A (A minor to B minor) shifts two notes and can clash on overlapping chords or vocals. Instead of long blends on a jump, use an echo-out, a drum-only loop, a breakdown with no chord pad, or a quick cut on the drop so the two keys never sing against each other."
+        },
+        {
+          "title": "What to avoid on the Camelot wheel",
+          "body": "Avoid mixing opposite sides of the wheel (6 numbers apart, like 8A into 2A, F minor) or jumping 2+ numbers during a long chord overlap — 8A (A minor) into 10A (B minor) clashes because B minor's F♯ and B fight A minor's C and E. Also avoid assuming matching codes mean matching tempos: 8A at 118 BPM into 8A at 132 BPM is still a trainwreck unless you beatmatch first. Always verify both key and BPM — for example with the [BPM finder on the home page](/) and [tap tempo](/tap-tempo/) — and check unfamiliar keys by ear, because automated detectors occasionally swap relative major and minor."
         }
-      ]
+      ],
+      "table": {
+        "caption": "Walkthrough summary: codes, keys and tempo moves for this Camelot wheel set",
+        "columns": [
+          "Move",
+          "Keys on the wheel",
+          "Why it works",
+          "Tempo plan (BPM)"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Start",
+              "8A — A minor",
+              "Home key for the opening section",
+              "124 BPM on deck A"
+            ]
+          },
+          {
+            "cells": [
+              "8A → 9A",
+              "A minor → E minor",
+              "Adjacent minor (+1 on A ring): 6 of 7 notes shared",
+              "124 → 126 BPM via −1.6% pitch on incoming or gentle fader ramp"
+            ]
+          },
+          {
+            "cells": [
+              "9A → 9B",
+              "E minor → G major",
+              "Relative major switch (same number, A → B): identical notes",
+              "126 BPM steady, long 16–32 bar blend"
+            ]
+          },
+          {
+            "cells": [
+              "9B → 8B",
+              "G major → C major",
+              "Step down on B ring (−1 on B): 6 of 7 notes shared",
+              "126 → 128 BPM (+1.6% on incoming, key lock on)"
+            ]
+          },
+          {
+            "cells": [
+              "8B → 8A",
+              "C major → A minor",
+              "Relative minor return (same number, B → A): mood drop",
+              "Bring 128 down gradually toward 124–126 BPM in an intro"
+            ]
+          },
+          {
+            "cells": [
+              "Avoid (long blend)",
+              "8A → 10A or 8A → 2A",
+              "Two-step or opposite-wheel jumps clash on overlapping chords",
+              "Use drum-only loops, echo-outs or hard cuts instead"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "what-the-wheel-is-not",

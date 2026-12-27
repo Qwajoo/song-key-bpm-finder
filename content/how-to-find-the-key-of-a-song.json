@@ -14,7 +14,7 @@
     {
       "id": "answer",
       "title": "The short answer",
-      "body": "A song's key is the set of notes it leans on and the note it keeps landing on. Most songs sit in one of 24 keys: a major or a minor key built on one of 12 notes. DJs and producers often see the same key written as a Camelot code, so A minor reads as 8A and C major as 8B.",
+      "body": "A song's key is the group of notes it leans on and the note it comes home to. Most songs sit in one of 24 keys: a major or a minor key built on one of 12 notes. DJs and producers often read that key as a Camelot code, so A minor is 8A and C major is 8B. And because a mix or sample only fits when both pitch and tempo agree, run a BPM finder pass in the same analysis as your key reading rather than measuring them separately.",
       "items": [
         {
           "title": "Listen for the tonic",
@@ -33,33 +33,122 @@
     {
       "id": "methods",
       "title": "Five ways to find the key",
-      "body": "Every method below ends at the same answer: a name like F minor and a [Camelot code](/camelot-key-finder/) like 4A. What differs is the gear, the time and the guesswork each one costs.",
+      "body": "There are five practical ways to find a song's key, from dropping the file into an analyzer to reading the score. Each one ends at a key name and a [Camelot code](/camelot-key-finder/), and each has a different failure mode. Whichever you use, finish by checking the tonic note and the tempo before you mix or transpose.",
       "steps": [
         {
-          "title": "Find the key by ear",
-          "body": "Loop a four-bar section that sounds like home, then hum the note it settles on. Fast on a simple song, unreliable on a thick mix or a noisy recording, which is why most producers use it to sanity-check a detector rather than as the only reading."
+          "title": "Method 1: Analyze the audio file in a browser key & BPM finder",
+          "body": "Steps: open the [key and BPM analyzer on the home page](/), drop in an MP3, WAV, M4A, FLAC or OGG file, and wait while your browser decodes it locally (nothing is uploaded) and returns the musical key, Camelot notation, confidence and BPM on one result panel. What to look for and click: read the key and Camelot code together, check the confidence indicator before trusting a close call, and read the BPM figure beside them; if you only have a short phrase, load a clean 20–40 second excerpt of the chorus or drop. Pitfalls: dense breakdowns, long atmospheric intros and songs that modulate can pull the reading toward a borrowed key, and low-confidence results can swap relative major and minor. You get 1 full-track analysis per session on the free plan, so pick a representative, full mix first."
         },
         {
-          "title": "Lean on the chords",
-          "body": "If you can play along, list the chords in the loop. A progression built on one tonic and its relative minor usually names the key outright, which is how most guitarists and pianists learn the answer before they own a tuner."
+          "title": "Method 2: Find the key by ear with an instrument",
+          "body": "Steps: loop a four- or eight-bar phrase where the chords settle rather than a busy fill, hum the single pitch that feels like home when a phrase resolves, then find that exact pitch on a piano, guitar or virtual keyboard. Play a major chord and then a minor chord on that root note over the loop and keep whichever sounds finished rather than sour. What to listen for: the tonic is the note your hum lands back on at bar endings, and a minor third above it sounding sweet confirms minor (a major third confirms major). Pitfalls: the dominant or fifth of the chord often feels just as singable as the tonic, thick basslines can hide the root, and a singer bending pitch can fool you by a few cents, so cross-check on headphones before committing."
         },
         {
-          "title": "Analyze the audio file",
-          "body": "The reliable route works on the recording itself. Key detection turns the audio file into a chroma profile, a twelve-number summary of how much energy each pitch class carries, then scores it against 24 major and minor reference profiles with the Krumhansl-Schmuckler key-finding algorithm. The best correlation wins, and bpm detection reads the beat energy in the same pass."
+          "title": "Method 3: Work it out from the chord progression",
+          "body": "Steps: play along with the track or look up its chords, write down the four to six chords that repeat in a verse or chorus, and identify which chord the progression resolves to. Check whether that home chord is major or minor: C–G–Am–F usually points to C major, while Am–F–C–G usually points to A minor even though both use the exact same chords. What to listen for: the chord that makes the loop sound answered when the vocals or melody pause is almost always the tonic. Pitfalls: relative major and minor share every diatonic chord, borrowed chords (like ♭VII in a major key) look like a key change when they are not, and EDM breakdowns often sit on the subdominant for eight bars without touching the tonic at all."
         },
         {
-          "title": "Read the confidence flag",
-          "body": "A good detector says when it is unsure. A high flag means the leading key is well clear of the rest; a low flag means the song is ambiguous or moves through more than one key, so you check it by ear before relying on it."
+          "title": "Method 4: Read sheet music, chord charts or exported MIDI",
+          "body": "Steps: count the sharps or flats in the key signature (no sharps or flats is C major or A minor; one sharp is G major or E minor), then look at the last bass note of the final cadence and the notes the melody lands on to choose between the major and relative minor key. For a MIDI file in your DAW, fold the clip and check which pitch classes dominate and which note the bass repeats. What to look for: accidentals outside the key signature tell you if a passage is only tonicizing a fifth or genuinely modulating. Pitfalls: transposed charts for B♭ or E♭ instruments do not show concert pitch, live arrangements and cover bands change keys, and a score prepared for a different pressing of a remix will be off by one or more semitones."
         },
         {
-          "title": "Check the reading in context",
-          "body": "A key is not an endpoint. You transpose a file, build a [DJ set](/camelot-key-finder/) or lay a sample over a track with the number, so the order of the steps matters and the keys either side of your answer matter just as much."
-        },
-        {
-          "title": "Retest when the result reads wrong",
-          "body": "If the detector and your ear disagree, cut a clean loop of eight bars with no drums and run it again. Filters, a vocal-only section or a long intro can each pull the reading toward a key the song only visits."
+          "title": "Method 5: Cross-check a catalog database or DJ library",
+          "body": "Steps: search the exact track title and artist on a key-and-BPM database such as Tunebat, or check the Key column in Traktor, rekordbox or Serato if the track is already in your library, and compare its Camelot code against what you hear. What to look for: match the exact mix version (original, extended, radio edit, remix) and note whether the database lists a musical key, an open key or a Camelot code. Pitfalls: catalog databases have nothing on your own edits, bootlegs, stems or unreleased tracks, streaming vs vinyl pressings are sometimes pitched differently, and databases sometimes swap relative major and minor just like automated detectors do — so treat a catalog entry as a cross-check, not gospel."
         }
       ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A complete worked example: one house track from file to mix-ready",
+      "body": "Here is one full pass on a fictional club house track, “Night Loop (Club Mix)” — a 6:12 stereo MP3 bounce sitting in your Downloads folder. We will find its key with the [song key and BPM analyzer](/), verify it on an instrument, cross-check its tempo and confirm it is ready to mix.",
+      "steps": [
+        {
+          "title": "Step 1: Upload the track to the analyzer",
+          "body": "Open the home page analyzer or the [Camelot key finder](/camelot-key-finder/) and drop “Night Loop (Club Mix).mp3” into the upload area (or click to choose the file). The file is decoded on your own device and never uploaded to a server. Skip running the whole track again unless you need to: on the free plan you get 1 full-track analysis per session on the free plan, so let this first run finish cleanly."
+        },
+        {
+          "title": "Step 2: Read the key and Camelot notation",
+          "body": "The result panel comes back with Key: A minor, Camelot: 8A, Tempo: 122 BPM and a confidence reading. That pairing is the shorthand DJs use: 8A tells you immediately that neighbouring tracks coded 7A, 9A or 8B will sit inside the same harmonic family on the [Camelot wheel](/camelot-wheel/), and that the relative major is C major (8B)."
+        },
+        {
+          "title": "Step 3: Verify the tonic note on an instrument",
+          "body": "Keep the track playing quietly and play an A on a piano, guitar or keyboard at A4 (440 Hz), then try an A minor triad (A–C–E). Both the single A and the A minor chord blend with the bassline and vocal without beating or sourness, while playing an A♭ immediately clashes. That confirms A minor rather than C major — the relative major shares the same notes, so playing a C major chord over a track that resolves to A minor can sound deceptively close."
+        },
+        {
+          "title": "Step 4: Cross-check the BPM with a BPM finder check",
+          "body": "The analyzer says 122 BPM. Open [/tap-tempo](/tap-tempo/) and tap a spacebar or button along with every kick drum for 16 beats: your tap average settles around 122.1 BPM. Also check the ×2 and ÷2 alternatives — 61 BPM would be half of the kick pulse and 244 BPM double it — and confirm your foot taps the quarter-note kick at ~122, not a slower half-time sway."
+        },
+        {
+          "title": "Step 5: Put both numbers to work",
+          "body": "You now know the track is 8A (A minor) at 122 BPM. To mix out of it, queue a track coded 8A, 9A, 7A or 8B whose tempo sits near 122–126 BPM, or sync 124 BPM material down by 2 BPM (−1.6%, a tiny pitch-fader move on a DJ deck) before blending on a phrase boundary."
+        }
+      ]
+    },
+    {
+      "id": "bpm-finder",
+      "title": "BPM finder: how to find a song’s tempo and verify it",
+      "body": "If you only need the tempo, the [BPM finder on the home page](/) reads average BPM alongside the key so one run gives you both numbers. Searching for a bpm finder usually means one of two jobs: you want the exact average tempo of a track you are mixing, or you have a number from somewhere else and it looks wrong. Song Key & BPM Finder handles both on one pass: the [home page analyzer](/) measures tempo from beat energy in the same run as musical key, so a single file drop gives you key, Camelot code and BPM together. If you only want to check a pulse by hand or you are away from your files, the dedicated [tap tempo tool](/tap-tempo/) gives you a live BPM reading with a running average of your taps.",
+      "steps": [
+        {
+          "title": "Run an automatic BPM finder pass on the audio file",
+          "body": "Drop your MP3, WAV, M4A, FLAC or OGG into the [analyzer on /](/) and read the BPM value next to the key and Camelot code. Automatic tempo tracking measures the spacing of onsets and low-frequency kicks across the whole track, which is far steadier than tapping for four bars. For unreleased edits or files not in any online database, file analysis is the only bpm finder route that reads the audio itself."
+        },
+        {
+          "title": "Know why half-time and double-time misreads happen",
+          "body": "Tempo trackers can lock onto half or double the true pulse because many rhythms repeat just as strongly at those multiples. A house track at 124 BPM can read 62 BPM when a tracker locks onto half the kicks or a laid-back bass pattern, or 248 BPM when busy 16th-note hi-hats and arpeggios dominate the onset detector. Half-time vs double-time confusion is also common in trap, hip-hop and drum & bass, where a 140 BPM groove with snares on beat three can be felt as 70 BPM, and 174 BPM D&B can look like 87 BPM."
+        },
+        {
+          "title": "Verify with tap tempo and the ×2 / ÷2 check",
+          "body": "Open [/tap-tempo](/tap-tempo/) alongside your track and tap once per beat you naturally nod or foot-tap to — usually the kick drum, not every hi-hat. Tap steadily for 12–20 beats and compare the average: if the analyzer read 62 BPM and your tapping lands near 124, multiply the analyzer reading by two (62 × 2 = 124). If it read 248 and your taps land near 124, divide by two (248 ÷ 2 = 124). Trust a tap average within ±1 BPM of a multiple, and watch whether snares land on beats 2 and 4 — that tells you which pulse is really the quarter note."
+        },
+        {
+          "title": "Why key and BPM are best read together in one analysis",
+          "body": "Key and tempo solve one decision — whether two tracks fit in the mix — so reading them in one pass saves work and avoids mismatch. On the free plan you get 1 full-track analysis per session on the free plan: one run on the [home analyzer](/) returns both the key/Camelot code and the BPM instead of spending a pass on a standalone bpm finder and still having to analyze key separately. Together the numbers tell you how far the pitch fader must move: bringing 122 BPM toward 126 BPM is only a +3.3% tempo change, a modest stretch with key lock on, and the [Camelot key finder](/camelot-key-finder/) helps you check neighbouring codes when you plan the order."
+        }
+      ],
+      "table": {
+        "caption": "Quick tempo cross-check guide: common BPM finder misreads and how to confirm them",
+        "columns": [
+          "Reading shown",
+          "Likely cause",
+          "×2 / ÷2 check",
+          "Confirm with tap tempo"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "61 BPM on a club house track",
+              "Half-time read — tracker locked onto half the kicks",
+              "61 × 2 = 122 BPM",
+              "Tap every kick beat; expect ~122 BPM"
+            ]
+          },
+          {
+            "cells": [
+              "248 BPM on a pop or house track",
+              "Double-time read — dense hi-hats or arpeggios",
+              "248 ÷ 2 = 124 BPM",
+              "Tap the kick/snare pulse, not hi-hats; expect ~124 BPM"
+            ]
+          },
+          {
+            "cells": [
+              "122 BPM, tap average ~121.5–122.5 BPM",
+              "Correct average tempo",
+              "No change needed",
+              "Already verified within normal tapping tolerance"
+            ]
+          },
+          {
+            "cells": [
+              "70 BPM on a trap track",
+              "True half-time feel or 140 BPM double-time feel",
+              "Compare 70 vs 70 × 2 = 140 BPM",
+              "Count where the snares land to pick the pulse"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "tools-compared",
@@ -221,6 +310,14 @@
     {
       "question": "Do Tunebat and similar catalog sites still work?",
       "answer": "They give a fast answer for a release already in their database, and Tunebat charges for its Pro tier. They cannot read your own recording, a demo or a bootleg edit, because the key and BPM come from the catalogue entry, not from the audio."
+    },
+    {
+      "question": "Can I use this page as a BPM finder as well as a key finder?",
+      "answer": "Yes. The analyzer on the home page measures BPM and key in the same pass, so one file drop returns the tempo alongside the musical key and Camelot code. For manual checks, the tap tempo page lets you tap the beat and read a running BPM average."
+    },
+    {
+      "question": "Why does the BPM finder say half or double the tempo I hear?",
+      "answer": "Tempo trackers can lock onto half the kicks or double-time hi-hats, especially in house, trap and drum & bass. Check with tap tempo on the main beat, then multiply by 2 (÷2 check in reverse) or divide by 2 if your tapped average sits at double or half the reported BPM."
     }
   ],
   "schema": {

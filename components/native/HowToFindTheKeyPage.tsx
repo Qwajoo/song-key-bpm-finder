@@ -16,6 +16,10 @@ function sectionPart(section: PageSection) {
     title: item.title,
     text: inline(item.body ?? ""),
   }));
+  const steps = section.steps?.map((step) => ({
+    title: step.title,
+    text: step.body ?? "",
+  }));
   return (
     <Section
       key={section.id}
@@ -32,6 +36,33 @@ function sectionPart(section: PageSection) {
             </article>
           ))}
         </Cards>
+      ) : null}
+      {steps?.length ? <Points items={steps} ordered /> : null}
+      {section.table ? (
+        <figure className="kb-table">
+          <div className="ss-scroll">
+            <table>
+              {section.table.caption ? <caption>{section.table.caption}</caption> : null}
+              <thead>
+                <tr>
+                  {section.table.columns.map((column) => (
+                    <th key={column} scope="col">{column}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {section.table.rows.map((row, index) => (
+                  <tr key={row.recordKey ?? index}>
+                    <th scope="row">{inline(row.cells[0] ?? "")}</th>
+                    {row.cells.slice(1).map((cell, cellIndex) => (
+                      <td key={cellIndex}>{inline(cell)}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </figure>
       ) : null}
     </Section>
   );
