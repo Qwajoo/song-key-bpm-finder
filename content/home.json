@@ -17,6 +17,35 @@
   ],
   "sections": [
     {
+      "id": "songkey-meaning",
+      "title": "What songkey means (a song's musical key)",
+      "body": "Songkey is a common one-word spelling of song key: a song's musical key, named by its root note and whether it is major or minor, such as C major or A minor. When people search for a songkey finder or a song key finder, they want that key read straight from the recording rather than worked out by ear on an instrument. On this page songkey refers to the harmonic centre of the track, and the reading pairs the musical key with its Camelot code so DJs can judge harmonic compatibility at a glance."
+    },
+    {
+      "id": "songkey-one-step",
+      "title": "Read song key and BPM in one step with the tool above",
+      "body": "To use this songkey finder, upload or drag an MP3, WAV, M4A, FLAC or OGG file into [the tool above](#tool) and read the song's key, Camelot code and BPM in seconds, decoded locally in your browser without uploading the file. The built-in Night Loop sample shows the same result format before you drop your own track: A minor, 8A and 120 BPM. This song key finder gives you all three numbers from one pass, and you can cross-check the tempo by hand with [Tap Tempo](/tap-tempo/) if a live drum intro drifts."
+    },
+    {
+      "id": "songkey-camelot-reference",
+      "title": "Key and Camelot code reference (A minor = 8A)",
+      "body": "Camelot codes write each key as a number from 1 to 12 plus a letter: A for minor keys and B for the relative major. A minor = 8A and C major = 8B are relative keys that share the same notes, so they mix smoothly together. Explore the full 24-code ring on the [Camelot wheel](/camelot-wheel/) or use the reference table below for common keys.",
+      "table": {
+        "caption": "Common musical keys and their Camelot codes",
+        "columns": ["Musical key", "Camelot code", "Relative key (same number, other letter)"],
+        "rows": [
+          { "cells": ["A minor", "8A", "C major (8B)"] },
+          { "cells": ["C major", "8B", "A minor (8A)"] },
+          { "cells": ["E minor", "9A", "G major (9B)"] },
+          { "cells": ["G major", "9B", "E minor (9A)"] },
+          { "cells": ["B minor", "10A", "D major (10B)"] },
+          { "cells": ["D major", "10B", "B minor (10A)"] },
+          { "cells": ["D minor", "7A", "F major (7B)"] },
+          { "cells": ["F major", "7B", "D minor (7A)"] }
+        ]
+      }
+    },
+    {
       "id": "tool",
       "title": "Drop a song, read its key and BPM",
       "body": "Choose an audio file and the analyzer returns its musical key, Camelot code, tempo with half-time and double-time readings, and a confidence flag. Every frame is read on your device."
