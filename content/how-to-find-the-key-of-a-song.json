@@ -12,7 +12,7 @@
     },
     {
       "label": "Find a song's tempo too",
-      "href": "/bpm-finder/",
+      "href": "/tap-tempo/",
       "primary": false,
       "action": "link"
     }
