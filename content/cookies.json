@@ -14,15 +14,42 @@
     {
       "id": "what-is-stored",
       "title": "What is stored in your browser",
-      "body": "The site itself stores only what it needs to remember your setup between visits, such as your theme or browser preference. No audio and no analysis result is kept.",
+      "body": "The site itself keeps only small local-storage preferences, and its analysis tools do not need cookies to run. It does load third-party analytics and tag-management tools that set the analytics cookies listed below. No audio and no analysis result is kept.",
       "items": [
         {
           "title": "Site preferences",
           "body": "Local storage holds display settings, so a page loads the way you left it."
         },
         {
-          "title": "No advertising or analytics cookies today",
-          "body": "Song Key BPM Finder runs no third-party advertising or analytics scripts at this time. If that changes, this page will name each one."
+          "title": "Analytics cookies",
+          "body": "Google Analytics 4 sets cookies named _ga and _ga_*, and Microsoft Clarity sets cookies named _clck and _clsk. Google Tag Manager helps load analytics tags, and Plausible Analytics is cookieless."
+        }
+      ]
+    },
+    {
+      "id": "analytics-and-tag-tools",
+      "title": "Analytics and tag tools loaded by this site",
+      "body": "Song Key BPM Finder loads four analytics and tag-management tools to measure page traffic, feature usage and interactions. It runs no third-party advertising scripts.",
+      "items": [
+        {
+          "title": "Google Analytics 4 (GA4)",
+          "body": "Measurement ID G-XGR8V5Y22E. Measures page views, feature usage, and device and browser information. Sets cookies _ga and _ga_* and sends usage data to Google."
+        },
+        {
+          "title": "Google Tag Manager (GTM)",
+          "body": "Container ID GTM-P4ZDSRQF. A tag management container used to load configured analytics tags on the site."
+        },
+        {
+          "title": "Microsoft Clarity",
+          "body": "Project ID zwz8wmfb2d. Captures interaction analytics including clicks, scroll depth, session diagnostics and heatmaps, and sends data to Microsoft. Sets cookies _clck and _clsk."
+        },
+        {
+          "title": "Plausible Analytics",
+          "body": "A privacy-friendly, cookieless aggregate traffic measurement tool configured for songkeyandbpmfinder.com. It measures aggregate page visits without setting cookies."
+        },
+        {
+          "title": "Your audio files are not sent to analytics",
+          "body": "Audio files or songs you upload or drop into the tools are decoded and analysed in your own browser. They are never sent to Google Analytics 4, Google Tag Manager, Microsoft Clarity, Plausible Analytics or any other analytics tool. Analytics scripts only receive page-view, device and on-page interaction metrics, never your music, file names or analysis results."
         }
       ]
     },
@@ -43,16 +70,16 @@
     },
     {
       "id": "controlling-cookies",
-      "title": "Controlling cookies",
-      "body": "You can clear or block stored data in your browser's settings without losing any function of the tool.",
+      "title": "Controlling cookies and opting out of analytics",
+      "body": "You can clear, block or opt out of analytics cookies and stored data in your browser's settings without losing any function of the tool.",
       "items": [
         {
           "title": "Clearing in your browser",
-          "body": "Clearing site data in your browser's privacy settings removes all preferences this site keeps."
+          "body": "Clearing site data or cookies for this site in your browser's privacy settings removes _ga, _ga_*, _clck and _clsk as well as any preferences this site keeps."
         },
         {
-          "title": "Blocking",
-          "body": "Blocking storage may reset your preferences on each visit, but the file analysis still runs."
+          "title": "Blocking and opt-out options",
+          "body": "You can block third-party cookies or all cookies for this site in your browser settings, use a private-browsing window, use a content or script blocker that prevents analytics scripts from loading, or install Google's official Google Analytics opt-out browser add-on. Blocking storage may reset preferences on each visit, but file analysis still runs and works fully without cookies."
         }
       ]
     }
@@ -60,11 +87,11 @@
   "faq": [
     {
       "question": "Do I need to accept cookies to use the tool?",
-      "answer": "No. The analyzer runs without accepting anything and works in a private window."
+      "answer": "No. The analyzer runs without accepting anything and works in a private window or with analytics cookies blocked."
     },
     {
       "question": "Does the site track which songs I analyze?",
-      "answer": "No. Files are read in your browser and nothing about them is sent to or recorded by the site."
+      "answer": "No. Files are read locally in your browser, and your audio files, file names and key or BPM results are never sent to the site or to Google Analytics 4, Google Tag Manager, Microsoft Clarity or Plausible Analytics. Those tools measure page views, device details and on-page interactions only."
     }
   ],
   "schema": {
