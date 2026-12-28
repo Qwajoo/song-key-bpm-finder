@@ -89,8 +89,8 @@ const en = {
     reset: "Reset",
     empty: "No taps yet — tap the pad and the BPM appears here.",
     log: "Tap log",
-    example: "Play an example: 8 taps at 120 BPM",
-    exampleCredit: "Example taps: an even 120 BPM count generated on this page and released CC0 public domain — your own taps replace it the moment you touch the pad.",
+    example: "Play an example: 8 steady taps",
+    exampleCredit: "Example taps: an even four-on-the-floor count generated on this page and released CC0 public domain — your own taps replace it the moment you touch the pad.",
   },
   pitch: {
     label: "Pitch and speed changer",

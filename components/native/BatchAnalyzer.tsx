@@ -315,7 +315,6 @@ export default function BatchAnalyzer({ ui }: { ui: UiStrings }) {
         }}
         aria-disabled={rows.some((row) => row.status === "queued") ? undefined : true}
         aria-busy={running || undefined}
-        hint={ui.batch.freeNote}
       >
         {running ? ui.batch.running : ui.finder.run}
       </PrimaryAction>

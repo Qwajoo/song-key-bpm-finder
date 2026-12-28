@@ -2,7 +2,7 @@
   "title": "Song Key & BPM Finder – Free, In-Browser, No Upload",
   "description": "Free song key & BPM finder: drop an audio file and read its musical key, Camelot code, tempo and confidence in your browser. No upload or account needed.",
   "h1": "Song Key & BPM Finder",
-  "heroText": "Song Key BPM Finder reads an audio file on your own device and returns its musical key, Camelot code, tempo in BPM with half-time and double-time readings, and a confidence flag. Nothing is uploaded and no account is needed, and the free plan includes 1 full-track analysis per session on the free plan.",
+  "heroText": "Song Key BPM Finder reads an audio file on your own device and returns its musical key, Camelot code, tempo in BPM with half-time and double-time readings, and a confidence flag. Nothing is uploaded and no account is needed to analyze a track here.",
   "ctas": [
     {
       "label": "Find key and BPM",
@@ -73,7 +73,7 @@
         },
         {
           "title": "Worked example",
-          "body": "Take a loop measured at 120 BPM in A minor: its code is 8A, its pulse alternatives read 60 and 240 BPM, and a C major loop at 8B is a direct harmonic neighbor. The [Camelot key finder](/camelot-key-finder/) shows more mixing moves."
+          "body": "Take a loop measured at 128 BPM in A minor: its code is 8A, its pulse alternatives read 64 and 256 BPM, and a C major loop at 8B is a direct harmonic neighbor. The [Camelot key finder](/camelot-key-finder/) shows more mixing moves."
         }
       ]
     },

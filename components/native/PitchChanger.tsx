@@ -383,7 +383,7 @@ export function PitchChanger({ ui }: Props) {
           onClick={exportWav}
           disabled={!pcm || speedInvalid || busy}
           aria-disabled={!pcm || speedInvalid || busy ? "true" : undefined}
-          hint={ui.pitch.notReady}
+          hint={pcm ? undefined : "Choose an audio file above to export a WAV"}
           data-jtbd-action="retune"
         >
           {busy ? ui.pitch.running : ui.pitch.exportWav}

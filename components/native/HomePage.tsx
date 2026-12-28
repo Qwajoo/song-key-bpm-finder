@@ -58,7 +58,7 @@ function sectionPart(section: PageSection) {
 
 export function HomePage({ content, config }: NativeRouteProps) {
   const ui = uiStringsFor(config.language);
-  const updated = lastUpdated(content);
+  const updated = lastUpdated(content) ?? siteConfig.routes.find((route) => route.path === "/")?.lastModified;
   const main = content.sections.filter(
     (section) => section.id !== "free-vs-pro" && section.id !== "faq"
   );
