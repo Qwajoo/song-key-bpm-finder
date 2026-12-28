@@ -92,7 +92,7 @@
         },
         {
           "title": "For a DJ set",
-          "body": "If you need the key and tempo of a whole crate, the [batch analyzer](/) reads every file in one pass and hands you a CSV."
+          "body": "Need the key and tempo of a whole crate? Whole-folder batch analysis and CSV export are planned and coming soon — not yet available. Today you can analyze one track at a time in your browser."
         }
       ]
     }

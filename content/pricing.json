@@ -1,6 +1,6 @@
 {
   "title": "Pricing – Free Analysis Today, Credit Packs in Preparation",
-  "description": "Key and BPM analysis is free in your browser. Credit packs that unlock longer files and batch export are being built, and no checkout is open yet.",
+  "description": "Key and BPM analysis is free in your browser. Only single-file in-browser analysis is currently available; whole-folder batch analysis and CSV, Rekordbox and Serato exports are planned / coming soon, and no checkout is open yet.",
   "h1": "Pricing: Free Today, Packs in Preparation",
   "heroText": "Everything on Song Key & BPM Finder is free right now, and there is no account to make and nothing to cancel. Credit packs that will unlock the paid parts of the tool are in preparation, and this page tells you what is coming and what it will not do.",
   "ctas": [
@@ -31,7 +31,7 @@
         },
         {
           "title": "Why a pack, not a subscription",
-          "body": "A pack is bought once and used when a job needs it: a folder of samples, a long set to check, a batch export to take away. Nothing renews and nothing is taken each month."
+          "body": "A pack is bought once and used when a job needs it: future planned / coming soon features such as whole-folder batch analysis and CSV, Rekordbox or Serato exports (none of which is available yet). Nothing renews and nothing is taken each month."
         }
       ],
       "table": {
@@ -90,7 +90,7 @@
             "cells": [
               "Files per drop",
               "One file at a time.",
-              "A whole folder in a batch, one row per file."
+              "Whole-folder batch analysis is planned / coming soon and not yet available to end users."
             ],
             "status": "unconfirmed",
             "recordKey": "comparison-batch",
@@ -99,9 +99,9 @@
           },
           {
             "cells": [
-              "Batch export",
-              "Nothing to download from a single result.",
-              "The batch's results as a CSV file."
+              "Batch and DJ exports",
+              "Planned / coming soon — only single-file in-browser analysis is currently available.",
+              "CSV, Rekordbox and Serato exports are planned / coming soon and not yet available to end users."
             ],
             "status": "unconfirmed",
             "recordKey": "comparison-csv",

@@ -236,6 +236,7 @@ export default function BatchAnalyzer({ ui }: { ui: UiStrings }) {
         pick(Array.from(e.dataTransfer.files));
       }}
     >
+      <p className="muted">{ui.batch.statusNote}</p>
       <Dropzone
         className="kb-drop"
         over={over}

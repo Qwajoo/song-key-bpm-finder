@@ -67,7 +67,7 @@ export function PricingPage({ content }: NativeRouteProps) {
         <Closing
           id="closing"
           title="Every tool is free while checkout is in preparation"
-          line="Use the finder, the tap pad, the pitch changer and the batch analyzer today — nothing to buy, nothing to sign up for."
+          line="Use single-file in-browser analysis, the tap pad and the pitch changer today — nothing to buy, nothing to sign up for. Whole-folder batch analysis and CSV, Rekordbox and Serato exports are planned / coming soon and not yet available to end users."
           action={
             <a className="kb-action-link" href="/">
               Use the free finder

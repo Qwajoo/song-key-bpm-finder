@@ -244,7 +244,7 @@
       "path": "/pricing/",
       "contentKey": "pricing",
       "title": "Pricing – Free Analysis Today, Credit Packs in Preparation",
-      "description": "Key and BPM analysis is free in your browser. Credit packs that unlock longer files and batch export are being built, and no checkout is open yet.",
+      "description": "Key and BPM analysis is free in your browser. Only single-file in-browser analysis is currently available; whole-folder batch analysis and CSV, Rekordbox and Serato exports are planned / coming soon, and no checkout is open yet.",
       "index": true,
       "canonical": "/pricing/",
       "navLabel": "Pricing",
@@ -569,7 +569,7 @@
               "type": "tool",
               "variant": "a second, quieter plate lower on the page: multiple-file dro",
               "source": "tool",
-              "label": "Analyze a whole folder",
+              "label": "Batch analysis (coming soon)",
               "capability": "batch-analyze"
             },
             {
@@ -1165,7 +1165,7 @@
                 "type": "tool",
                 "variant": "a second, quieter plate lower on the page: multiple-file dro",
                 "source": "tool",
-                "label": "Analyze a whole folder",
+                "label": "Batch analysis (coming soon)",
                 "capability": "batch-analyze"
               },
               {

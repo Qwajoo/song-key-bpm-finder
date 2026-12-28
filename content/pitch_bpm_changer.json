@@ -80,7 +80,7 @@
         },
         {
           "title": "No stems, no vocal removal",
-          "body": "This tool shifts the whole mix. It does not split stems or remove vocals, so the drums shift with the vocal. Pro adds batch processing, not stem separation."
+          "body": "This tool shifts the whole mix. It does not split stems or remove vocals, so the drums shift with the vocal. Batch processing is planned / coming soon and not yet available to end users, not part of this page's single-file tool. Stem separation is not offered."
         }
       ],
       "table": {
@@ -105,7 +105,7 @@
           {
             "cells": [
               "Everything in your browser, nothing uploaded",
-              "Batch processing — Pro's job, not this page's"
+              "Batch processing — planned / coming soon, not yet available"
             ]
           }
         ]

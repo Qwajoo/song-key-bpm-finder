@@ -95,8 +95,8 @@
           "body": "The [pitch and BPM changer](/) changes playback speed and pitch together in your browser and exports the result as a WAV file."
         },
         {
-          "title": "Batch your whole sample folder",
-          "body": "The [batch analyzer](/) reads many files at once and gives you one row per file with its key, Camelot code and BPM, downloadable as a CSV."
+          "title": "Batch sample-folder analysis (coming soon)",
+          "body": "Whole-folder batch analysis — one row per sample with its key, Camelot code and BPM — and CSV export are planned and coming soon, not yet available. For now, analyze samples one file at a time here on the page."
         },
         {
           "title": "Check how the method works",
@@ -129,7 +129,7 @@
     },
     {
       "question": "Can I export the result for a whole folder of samples?",
-      "answer": "Yes, with the [batch analyzer](/): it reads many files in one pass and returns one row per file with its key, Camelot code and BPM, downloadable as a CSV you can open in a spreadsheet."
+      "answer": "Not yet. Only single-file in-browser analysis is currently available to end users. Whole-folder batch analysis (including dropping or picking a whole folder at once) and CSV, Rekordbox and Serato exports are planned / coming soon and not yet available. Today you can analyze one audio file at a time in your browser. The free allowance is 1 full-track analysis per session on the free plan."
     },
     {
       "question": "What formats work for a sample?",

@@ -2,7 +2,7 @@
   "title": "Song Key & BPM Finder – Free, In-Browser, No Upload",
   "description": "Free song key & BPM finder: drop an audio file and read its musical key, Camelot code and tempo in seconds. Runs in your browser — nothing is uploaded.",
   "h1": "Song Key & BPM Finder",
-  "heroText": "Drop a song and read its musical key, Camelot code and tempo in seconds. Song Key & BPM Finder runs the whole analysis in your browser, so the audio file stays on your device and nothing is uploaded. No sign-up and no card are needed to analyze a track; [pricing](/pricing/) lists the batch and export plans when you need a whole crate at once.",
+  "heroText": "Drop a song and read its musical key, Camelot code and tempo in seconds. Song Key & BPM Finder runs the whole analysis in your browser, so the audio file stays on your device and nothing is uploaded. No sign-up and no card are needed to analyze a track; [pricing](/pricing/) lists what is free today and notes that whole-folder batch analysis and CSV, Rekordbox and Serato exports are planned / coming soon, not yet available.",
   "ctas": [
     {
       "label": "Analyze my song",
@@ -32,16 +32,68 @@
       "body": "Camelot codes write each key as a number from 1 to 12 plus a letter: A for minor keys and B for the relative major. A minor = 8A and C major = 8B are relative keys that share the same notes, so they mix smoothly together. Explore the full 24-code ring on the [Camelot wheel](/camelot-wheel/) or use the reference table below for common keys.",
       "table": {
         "caption": "Common musical keys and their Camelot codes",
-        "columns": ["Musical key", "Camelot code", "Relative key (same number, other letter)"],
+        "columns": [
+          "Musical key",
+          "Camelot code",
+          "Relative key (same number, other letter)"
+        ],
         "rows": [
-          { "cells": ["A minor", "8A", "C major (8B)"] },
-          { "cells": ["C major", "8B", "A minor (8A)"] },
-          { "cells": ["E minor", "9A", "G major (9B)"] },
-          { "cells": ["G major", "9B", "E minor (9A)"] },
-          { "cells": ["B minor", "10A", "D major (10B)"] },
-          { "cells": ["D major", "10B", "B minor (10A)"] },
-          { "cells": ["D minor", "7A", "F major (7B)"] },
-          { "cells": ["F major", "7B", "D minor (7A)"] }
+          {
+            "cells": [
+              "A minor",
+              "8A",
+              "C major (8B)"
+            ]
+          },
+          {
+            "cells": [
+              "C major",
+              "8B",
+              "A minor (8A)"
+            ]
+          },
+          {
+            "cells": [
+              "E minor",
+              "9A",
+              "G major (9B)"
+            ]
+          },
+          {
+            "cells": [
+              "G major",
+              "9B",
+              "E minor (9A)"
+            ]
+          },
+          {
+            "cells": [
+              "B minor",
+              "10A",
+              "D major (10B)"
+            ]
+          },
+          {
+            "cells": [
+              "D major",
+              "10B",
+              "B minor (10A)"
+            ]
+          },
+          {
+            "cells": [
+              "D minor",
+              "7A",
+              "F major (7B)"
+            ]
+          },
+          {
+            "cells": [
+              "F major",
+              "7B",
+              "D minor (7A)"
+            ]
+          }
         ]
       }
     },
@@ -74,12 +126,40 @@
       ],
       "table": {
         "caption": "What the analyzer measures, and where the work happens",
-        "columns": ["Measurement", "What it reads", "What you get"],
+        "columns": [
+          "Measurement",
+          "What it reads",
+          "What you get"
+        ],
         "rows": [
-          { "cells": ["Tempo", "Onset strength over time", "Tempo with half-time and double-time readings"] },
-          { "cells": ["Key", "Twelve pitch classes against 24 major and minor profiles", "Musical key and Camelot code"] },
-          { "cells": ["Confidence", "The margin between the closest match and the rest", "High or low flag"] },
-          { "cells": ["Processing", "The audio buffer inside your browser", "No upload and no length cap"] }
+          {
+            "cells": [
+              "Tempo",
+              "Onset strength over time",
+              "Tempo with half-time and double-time readings"
+            ]
+          },
+          {
+            "cells": [
+              "Key",
+              "Twelve pitch classes against 24 major and minor profiles",
+              "Musical key and Camelot code"
+            ]
+          },
+          {
+            "cells": [
+              "Confidence",
+              "The margin between the closest match and the rest",
+              "High or low flag"
+            ]
+          },
+          {
+            "cells": [
+              "Processing",
+              "The audio buffer inside your browser",
+              "No upload and no length cap"
+            ]
+          }
         ]
       }
     },
@@ -99,14 +179,54 @@
       ],
       "table": {
         "caption": "A finished reading of a 174 BPM drum-and-bass track",
-        "columns": ["Reading", "Result", "How to use it"],
+        "columns": [
+          "Reading",
+          "Result",
+          "How to use it"
+        ],
         "rows": [
-          { "cells": ["Musical key", "A minor", "The key signature of the track"] },
-          { "cells": ["Camelot code", "8A", "The code a CDJ shows for harmonic mixing"] },
-          { "cells": ["Tempo", "174 BPM", "The main beat grid"] },
-          { "cells": ["Half-time / double-time", "87 / 348 BPM", "The same grid read at half or double speed"] },
-          { "cells": ["Harmonic neighbours", "7A, 9A and 8B", "Mixes that stay in key beside 8A"] },
-          { "cells": ["Confidence", "High", "The key and tempo agreed with a clear margin"] }
+          {
+            "cells": [
+              "Musical key",
+              "A minor",
+              "The key signature of the track"
+            ]
+          },
+          {
+            "cells": [
+              "Camelot code",
+              "8A",
+              "The code a CDJ shows for harmonic mixing"
+            ]
+          },
+          {
+            "cells": [
+              "Tempo",
+              "174 BPM",
+              "The main beat grid"
+            ]
+          },
+          {
+            "cells": [
+              "Half-time / double-time",
+              "87 / 348 BPM",
+              "The same grid read at half or double speed"
+            ]
+          },
+          {
+            "cells": [
+              "Harmonic neighbours",
+              "7A, 9A and 8B",
+              "Mixes that stay in key beside 8A"
+            ]
+          },
+          {
+            "cells": [
+              "Confidence",
+              "High",
+              "The key and tempo agreed with a clear margin"
+            ]
+          }
         ]
       }
     },
@@ -134,12 +254,40 @@
       ],
       "table": {
         "caption": "What the analyzer reports and what it leaves to another tool",
-        "columns": ["Limitation", "What happens", "What to do instead"],
+        "columns": [
+          "Limitation",
+          "What happens",
+          "What to do instead"
+        ],
         "rows": [
-          { "cells": ["Chord sheet or solo breakdown", "Returns the overall key, not bar-by-bar changes", "A track that modulates returns the key that fits the most"] },
-          { "cells": ["Live input", "Reads a file you already have", "Use the tap tempo tool for a tempo you tap out"] },
-          { "cells": ["Long files", "Read in full, so the wait grows with length", "Keep the tab open on a phone"] },
-          { "cells": ["Sample packs", "One-bar samples share the full-track analysis", "Use the sample key finder for short loops"] }
+          {
+            "cells": [
+              "Chord sheet or solo breakdown",
+              "Returns the overall key, not bar-by-bar changes",
+              "A track that modulates returns the key that fits the most"
+            ]
+          },
+          {
+            "cells": [
+              "Live input",
+              "Reads a file you already have",
+              "Use the tap tempo tool for a tempo you tap out"
+            ]
+          },
+          {
+            "cells": [
+              "Long files",
+              "Read in full, so the wait grows with length",
+              "Keep the tab open on a phone"
+            ]
+          },
+          {
+            "cells": [
+              "Sample packs",
+              "One-bar samples share the full-track analysis",
+              "Use the sample key finder for short loops"
+            ]
+          }
         ]
       }
     }

@@ -14,23 +14,27 @@
     {
       "id": "what-we-do-with-your-files",
       "title": "Your audio files",
-      "body": "Audio you choose is read by the analysis running in your browser on your own device. The file is not uploaded to this site, and the tool does not store a copy of it.",
+      "body": "Audio you choose is read by the analysis running in your browser on your own device. Your audio content, file names, and analysis results (key, Camelot code and BPM) stay on your device and are never uploaded. The site only records anonymous, non-identifying job summary telemetry (such as duration, format, and success/failure status) without any file content, file name, or personal data.",
       "items": [
         {
           "title": "What is not sent",
-          "body": "The audio itself, its file name, and the readings produced from it (key, Camelot code, BPM) stay on your device. No part of the file is transmitted to this site or to a third party."
+          "body": "Your audio content, file names, and analysis results (key, Camelot code and BPM) are never sent to this site. They stay on your device: we do not receive, upload or store your audio files, their file names, or your key, Camelot code and BPM readings. The site only records anonymous, non-identifying job summary telemetry (such as duration, format, and success/failure status), with no file content, file name or personal data."
         },
         {
           "title": "What happens in the browser",
-          "body": "The browser decodes the file for long enough to measure pitch and tempo, then releases it. Closing or reloading the page ends that session."
+          "body": "The browser decodes the file for long enough to measure pitch and tempo, then releases it. Closing or reloading the page ends that session. Only anonymous, non-identifying job summary telemetry (such as duration, format and success/failure status) is recorded, with no file content, file name or analysis results."
         }
       ]
     },
     {
       "id": "what-the-site-stores",
       "title": "What this site keeps",
-      "body": "This site keeps only what is needed to run the page and to answer messages you send it.",
+      "body": "This site keeps only anonymous, non-identifying job summary telemetry about analysis runs, standard hosting request logs needed to deliver pages, and the messages you choose to send it.",
       "items": [
+        {
+          "title": "Anonymous job summary telemetry",
+          "body": "The site only records anonymous, non-identifying job summary telemetry from analysis runs, such as duration, format, and success/failure status. No file content, no file name, no audio data and no analysis results (key, Camelot code or BPM) are included, and this telemetry contains no personal data. Page-view and cookie measurements are separate and are disclosed under Cookies, analytics and other parties below."
+        },
         {
           "title": "Server records",
           "body": "Like any website, the hosting provider records the request that delivered the page, which includes an IP address, browser type and the page requested. These records are used to deliver pages and to keep the service running, and they are not tied to the audio you analyse."
@@ -48,7 +52,7 @@
     {
       "id": "cookies-and-third-parties",
       "title": "Cookies, analytics and other parties",
-      "body": "The key, BPM, batch and tap tools do not require cookies to work. The site does load third-party analytics and tag-management tools to measure page traffic, feature usage and interactions. It runs no advertising network and shows no ad slots.",
+      "body": "The key, BPM and tap tools do not require cookies to work. The site does load third-party analytics and tag-management tools to measure page traffic, feature usage and interactions. It runs no advertising network and shows no ad slots.",
       "items": [
         {
           "title": "Google Analytics 4 (GA4)",
@@ -68,7 +72,7 @@
         },
         {
           "title": "Your audio files are not sent to analytics",
-          "body": "Audio files or songs you open in the tools are analysed locally in your browser and are never sent to Google Analytics 4, Google Tag Manager, Microsoft Clarity, Plausible Analytics or any other analytics provider. These tools receive page-view and interaction metrics only, never your music files, file names or key and BPM readings."
+          "body": "Audio files or songs you open in the tools are analysed locally in your browser and are never sent to Google Analytics 4, Google Tag Manager, Microsoft Clarity, Plausible Analytics or any other analytics provider. These tools receive page-view and interaction metrics only, never your music files, file names or key and BPM readings. Your analysis results (key, Camelot code and BPM) stay on your device and are never sent to analytics providers either."
         },
         {
           "title": "Payment provider",
@@ -117,7 +121,7 @@
     {
       "id": "your-files",
       "title": "Your Files",
-      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+      "body": "Your audio content, file names, and analysis results (key, Camelot code and BPM) stay on your device and are never uploaded. Only single-file in-browser analysis is currently available, and it runs entirely in your browser on your own device. The site only records anonymous, non-identifying job summary telemetry (such as duration, format, and success/failure status) without any file content, file name, or personal data. Your audio files, their names and your readings are also never sent to Google Analytics 4, Google Tag Manager, Microsoft Clarity, Plausible Analytics or any other analytics provider."
     }
   ],
   "schema": {

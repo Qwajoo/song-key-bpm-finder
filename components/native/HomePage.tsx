@@ -85,7 +85,7 @@ export function HomePage({ content, config }: NativeRouteProps) {
         <Section id="tap-tool" title="Tap the tempo yourself">
           <TapTempo ui={ui} />
         </Section>
-        <Section id="batch-tool" title="Analyse a whole batch">
+        <Section id="batch-tool" title="Single-file analysis today; batch analysis and exports coming soon">
           <BatchAnalyzer ui={ui} />
         </Section>
         <Section id="pitch-tool" title="Change pitch and BPM">

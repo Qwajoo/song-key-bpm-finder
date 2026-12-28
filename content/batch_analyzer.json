@@ -1,8 +1,8 @@
 {
   "title": "Batch Key & BPM Analyzer – Analyze Many Tracks at Once",
-  "description": "Drop in several tracks or a whole folder and read every song's key and BPM at once — analyzed in your browser, nothing uploaded.",
+  "description": "Batch Key & BPM Analyzer: single-file in-browser key and BPM analysis is available now. Whole-folder batch analysis and CSV, Rekordbox and Serato exports are planned / coming soon and not yet available.",
   "h1": "Batch Key & BPM Analyzer",
-  "heroText": "Drop in several tracks or a whole folder and read every song's key and BPM at once — analyzed on your device, never uploaded.",
+  "heroText": "Only single-file in-browser analysis is currently available on this site. Whole-folder batch analysis and CSV, Rekordbox and Serato exports are planned / coming soon and not yet available to end users. You can analyze one track at a time in your browser today — key, Camelot code and BPM are read on your device and never uploaded.",
   "ctas": [
     {
       "label": "Choose audio files",
@@ -12,19 +12,19 @@
   "sections": [
     {
       "id": "how-to",
-      "title": "How to analyze a batch of tracks",
+      "title": "How single-file analysis works today (batch coming soon)",
       "steps": [
         {
-          "title": "Drop in your tracks",
-          "body": "Pick an audio file and drop it in — the read starts at once. 1 full-track analysis per session on the free plan; point at a whole folder to keep the next file one click away."
+          "title": "Drop in one track",
+          "body": "1 full-track analysis per session on the free plan, single file — the same read the home tool gives, and the only mode currently available. Whole-folder batch analysis and CSV, Rekordbox and Serato exports are planned / coming soon and not yet available. Before you trust a reading, see [how accurate a key read is](/accuracy/) on one of your own tracks."
         },
         {
-          "title": "Read every file",
-          "body": "Each track is decoded and read in turn: its key with the Camelot code, its BPM, a confidence band and its length, one result row per file as soon as it is known."
+          "title": "Read the file on your device",
+          "body": "Today only single-file in-browser analysis is available to end users: your track is decoded in the browser and shows its key with the Camelot code, its BPM, a confidence band and its length. Reading a whole folder in one batch is planned / coming soon and not yet available."
         },
         {
-          "title": "Sort, suggest and export",
-          "body": "The results sort along the Camelot wheel with a next-track suggestion per song, export as CSV, rekordbox XML or Serato CSV, and write Key and BPM into an MP3's ID3 tags."
+          "title": "On-screen results today; exports coming soon",
+          "body": "Today you read your key, Camelot code and BPM results on screen for one file at a time. Whole-folder batch analysis and CSV, Rekordbox and Serato exports are planned / coming soon and not yet available to end users."
         }
       ]
     },
@@ -34,7 +34,7 @@
       "items": [
         {
           "title": "Free plan",
-          "body": "1 full-track analysis per session on the free plan, single file — the same read the home tool gives. Before you tag a whole batch from its reads, see [how accurate a key read is](/accuracy/) on one of your own tracks."
+          "body": "1 full-track analysis per session on the free plan, single file — the same read the home tool gives, and the only mode currently available. Whole-folder batch analysis and CSV, Rekordbox and Serato exports are planned / coming soon and not yet available. Before you trust a reading, see [how accurate a key read is](/accuracy/) on one of your own tracks."
         },
         {
           "title": "Formats",
@@ -55,15 +55,15 @@
   "faq": [
     {
       "question": "Can I drop a whole folder in?",
-      "answer": "Yes — the folder picker queues every playable audio file inside it. The free allowance is 1 full-track analysis per session on the free plan."
+      "answer": "Not yet. Only single-file in-browser analysis is currently available to end users. Whole-folder batch analysis (including dropping or picking a whole folder at once) and CSV, Rekordbox and Serato exports are planned / coming soon and not yet available. Today you can analyze one audio file at a time in your browser. The free allowance is 1 full-track analysis per session on the free plan."
     },
     {
       "question": "Where do my files go?",
-      "answer": "Nowhere. The analysis decodes each file inside your browser tab and keeps every result on your device — there is no upload step in the batch tool either."
+      "answer": "Nowhere. The analysis decodes each file inside your browser tab and keeps every result on your device — there is no upload step in the analyzer either."
     },
     {
       "question": "What does the export contain?",
-      "answer": "CSV gives you a spreadsheet of file, key, Camelot code, BPM, confidence and length. The rekordbox XML and Serato CSV carry the same facts into your DJ software. The ID3 writer produces an MP3 copy with the key in TKEY and the BPM in TBPM."
+      "answer": "Exports are not yet available to end users. CSV export and Rekordbox and Serato exports are planned / coming soon. Only single-file in-browser analysis is currently available: one file is read in your browser and its key, Camelot code and BPM are shown on screen. Planned export columns or fields are a design goal only, not a downloadable feature today."
     },
     {
       "question": "How does the next-track suggestion work?",
