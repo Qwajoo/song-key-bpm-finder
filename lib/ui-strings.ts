@@ -98,6 +98,7 @@ const en = {
     drop: "Drop an audio file here",
     formats: "MP3, WAV, M4A, FLAC or OGG — decoded on your device",
     speedLabel: "Speed and pitch",
+    speedPercentLabel: "Playback speed (%)",
     speedHint: "0.5× plays at half speed an octave lower; 2× doubles the speed and raises the pitch an octave. They move together, like a turntable.",
     errSpeed: "Enter a speed between 0.5 and 2 — speed and pitch move together.",
     notReady: "Choose an audio file to start",
