@@ -428,6 +428,14 @@ summary.ss-more::marker,
 .kb-main {
   min-width: 0;
 }
+/* Sections inside the article column already sit in an inset container: drop
+   the second page gutter so they share the outer container's left edge. */
+.kb-main > .ss-section > .ss-container {
+  grid-column: 1 / -1;
+  inline-size: auto;
+  max-inline-size: none;
+  margin-inline: 0;
+}
 /* The article column never reaches the kit's 56rem three-column switch,
    so a three-item list there takes the kit's single-column row pattern
    (full-width items, divided) instead of 2 columns + an orphan. */

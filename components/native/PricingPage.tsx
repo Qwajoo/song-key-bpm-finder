@@ -13,6 +13,7 @@ export function PricingPage({ content }: NativeRouteProps) {
   const faq = content.faq ?? [];
   const plans = content.sections.find((section) => section.id === "plans");
   const comparison = content.sections.find((section) => section.id === "comparison");
+  const trust = content.sections.find((section) => section.id === "trust");
   return (
     <>
       <SiteHeader config={siteConfig} />
@@ -58,6 +59,7 @@ export function PricingPage({ content }: NativeRouteProps) {
             </figure>
           </Section>
         ) : null}
+        {trust ? <Section id={trust.id} title={trust.title} lead={trust.body} /> : null}
         {faq.length ? (
           <Section id="faq" title="Billing questions">
             <Faq items={faq.map((entry) => ({ question: entry.question, answer: entry.answer }))} />

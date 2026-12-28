@@ -1823,7 +1823,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -2911,11 +2910,12 @@
   "footerNote": "Song Key BPM Finder is an independent project run by its owner, not affiliated with or endorsed by Ableton, Mixed In Key or other brands named here. Audio is analysed on your device and never uploaded; estimates should be confirmed by ear.",
   "analyticsTags": {
     "ga4": "G-XGR8V5Y22E",
-    "gtm": "GTM-P4ZDSRQF",
     "clarity": "zwz8wmfb2d",
+    "gtm": "GTM-P4ZDSRQF",
     "plausible": {
-      "domain": "songkeyandbpmfinder.com",
-      "src": "https://plausible.shipsolo.io/js/script.js"
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "songkeyandbpmfinder.com"
     }
-  }
+  },
+  "googleSiteVerification": "I5QRQXVAPL7K2nC9O6yO0F016b5QSndCw1PGcF5Ig0A"
 }

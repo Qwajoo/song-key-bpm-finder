@@ -44,8 +44,8 @@
           "body": "An interval of 600 milliseconds gives 60,000 ÷ 600, which is 100 BPM. This sits in the range of relaxed hip-hop, downtempo and many melodic midtempo tracks."
         },
         {
-          "title": "A 750 ms gap",
-          "body": "A longer 750-millisecond interval gives 80 BPM. Slower pulse is not a measurement error: tapping twice as fast would simply double the reported figure to 160 BPM."
+          "title": "Pauses and first readings",
+          "body": "The pad shows a reading once four taps are in and keeps your latest eight. Pause for more than two seconds between taps and it starts a fresh run automatically, so an interruption or a new track never mixes into the tempo you are measuring."
         }
       ]
     },
