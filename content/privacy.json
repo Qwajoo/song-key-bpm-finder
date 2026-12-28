@@ -19,7 +19,7 @@
     {
       "id": "analytics",
       "title": "Analytics and technical data",
-      "body": "The site runs analytics scripts to understand visits and page use. These scripts and ordinary hosting security logs can process technical details such as requested URLs, referring pages, timestamps, browser type and approximate location.",
+      "body": "Two kinds of counting run on this site and they are kept separate. First, our own first-party aggregate event counting records anonymous totals such as a completed analysis or an error code; it sets no cookies, uses no visitor or session identifier, and stores nothing on your device. Second, third-party measurement tools load as disclosed under Processors: Google Analytics 4 (G-XGR8V5Y22E) (loaded via Google Tag Manager GTM-P4ZDSRQF, setting the _ga cookie), Google Tag Manager itself (the tag container, which sets no cookie of its own beyond what its tags set), Microsoft Clarity (zwz8wmfb2d) (heatmaps and session recordings, setting _clck and _clsk cookies), and Plausible Analytics (songkeyandbpmfinder.com) (aggregate page counts without cross-site cookies). Audio files themselves are never uploaded for analysis; the anonymous job summary carries no filename, audio bytes, waveform or result.",
       "items": [
         {
           "title": "Cookies and similar storage",
@@ -59,6 +59,11 @@
           "body": "Use browser privacy settings to delete cookies or restrict scripts. Local audio sessions do not create a server-side audio account that needs closing; see the [terms of service](/terms/) for service conditions."
         }
       ]
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
     }
   ],
   "schema": {

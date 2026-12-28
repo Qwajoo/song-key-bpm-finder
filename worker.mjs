@@ -197,6 +197,7 @@ async function retainedStyle(request, response, env, ctx) {
 }
 
 import { handleApi } from "./backend/api.mjs";
+import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
 
 export default {
   async fetch(request, env, ctx) {
@@ -206,7 +207,17 @@ export default {
     if (canonical) return Response.redirect(canonical, 308);
     // The site's own API answers before the static assets: /api/* is never a
     // page, so it never goes through the assets layer or its redirects.
-    if (new URL(request.url).pathname.startsWith("/api/")) return handleApi(request, env);
+    const reqUrl = new URL(request.url);
+    if (reqUrl.pathname === "/pitch-bpm-changer" || reqUrl.pathname === "/pitch-bpm-changer/") {
+      const dest = new URL("/bpm-changer/", reqUrl.origin);
+      dest.search = reqUrl.search;
+      return new Response(null, { status: 301, headers: { location: dest.toString(), "Cache-Control": "public, max-age=3600" } });
+    }
+    if (reqUrl.pathname.startsWith("/api/")) {
+      const authResponse = await handleShipsiteAuth(request, env);
+      if (authResponse) return authResponse;
+      return handleApi(request, env);
+    }
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);

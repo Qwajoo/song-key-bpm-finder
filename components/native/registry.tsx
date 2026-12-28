@@ -7,14 +7,12 @@ import type { PageContent } from "../../lib/content";
 import { HomePage } from "./HomePage";
 import { AbletonAutoDetectBpmPage } from "./AbletonAutoDetectBpmPage";
 import { AccuracyPage } from "./AccuracyPage";
-import { BatchAnalyzerPage } from "./BatchAnalyzerPage";
-import { BpmFinderPage } from "./BpmFinderPage";
+import { PitchBpmChangerPage } from "./PitchBpmChangerPage";
 import { CamelotKeyFinderPage } from "./CamelotKeyFinderPage";
 import { CamelotWheelPage } from "./CamelotWheelPage";
 import { ContactPage } from "./ContactPage";
 import { CookiesPage } from "./CookiesPage";
 import { HowToFindTheKeyPage } from "./HowToFindTheKeyPage";
-import { PitchBpmChangerPage } from "./PitchBpmChangerPage";
 import { PricingPage } from "./PricingPage";
 import { PrivacyPage } from "./PrivacyPage";
 import { RefundPage } from "./RefundPage";
@@ -36,14 +34,12 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/": HomePage,
   "/ableton-auto-detect-bpm/": AbletonAutoDetectBpmPage,
   "/accuracy/": AccuracyPage,
-  "/batch-analyzer/": BatchAnalyzerPage,
-  "/bpm-finder/": BpmFinderPage,
+  "/bpm-changer/": PitchBpmChangerPage,
   "/camelot-key-finder/": CamelotKeyFinderPage,
   "/camelot-wheel/": CamelotWheelPage,
   "/contact/": ContactPage,
   "/cookies/": CookiesPage,
   "/how-to-find-the-key-of-a-song/": HowToFindTheKeyPage,
-  "/pitch-bpm-changer/": PitchBpmChangerPage,
   "/pricing/": PricingPage,
   "/privacy/": PrivacyPage,
   "/refund/": RefundPage,

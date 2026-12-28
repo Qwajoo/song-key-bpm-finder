@@ -46,6 +46,11 @@
       ]
     },
     {
+      "id": "consequences-of-violations",
+      "title": "Consequences of violations and termination",
+      "body": "If you violate these terms—including mass scraping, overloading or disrupting the service, automating abusive access, or misusing the tools—we may take proportionate action depending on severity: issuing a warning, throttling or restricting access, suspending or terminating your account, and removing offending data. You are responsible for breaches caused by your use or your automated access, and where unused credits or refunds apply the terms below govern them. Termination for a breach does not remove liability for misuse that occurred before it; you can also stop using the service and ask for account deletion at any time under [termination, suspension and refunds](#termination-and-refunds)."
+    },
+    {
       "id": "readings-and-availability",
       "title": "Readings and availability",
       "body": "Audio analysis produces estimates from the recording's signal, not certified facts about a composition. Keep that distinction in mind when a reading affects paid work or a live performance.",

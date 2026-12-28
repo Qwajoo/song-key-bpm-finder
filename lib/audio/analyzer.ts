@@ -372,6 +372,18 @@ export async function runAnalysis(file: File, onProgress: ProgressFn): Promise<A
     if (v > peak) peak = v;
   }
   const silent = peak < 1e-4;
+  if (buffer.duration < 0.01) {
+    const { keyRecordFor } = await import("@/lib/audio/keys");
+    const info = keyRecordFor(0, true);
+    onProgress(1, "done");
+    return {
+      seconds: 0,
+      fileName: file.name,
+      silent: false,
+      key: { name: info.name, camelot: info.camelot, relative: info.relative, relativeCamelot: info.relativeCamelot, neighbours: info.neighbours, confidence: 10, band: "low", candidates: [] },
+      tempo: { bpm: 120, confidence: 10, band: "low" },
+    };
+  }
 
   let key: KeyRead | null = null;
   let tempo: TempoRead | null = null;

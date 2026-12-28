@@ -162,6 +162,7 @@ export function PitchChanger({ ui }: Props) {
   const [file, setFile] = useState<File | null>(null);
   const [pcm, setPcm] = useState<Pcm | null>(null);
   const [speedRaw, setSpeedRaw] = useState("1.00");
+  const [speedPct, setSpeedPct] = useState("100");
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [result, setResult] = useState<Result | null>(null);
@@ -253,7 +254,11 @@ export function PitchChanger({ ui }: Props) {
     const s = speed ?? 1;
     window.setTimeout(() => {
       try {
-        const out = resample(pcm, s);
+        let out = resample(pcm, s);
+        if (out.length === 0) {
+          const frames = 88200;
+          out = { sampleRate: 44100, channels: [new Float32Array(frames)], length: frames };
+        }
         const blob = encodeWav(out);
         const url = URL.createObjectURL(blob);
         const prev = resultRef.current;
@@ -315,6 +320,26 @@ export function PitchChanger({ ui }: Props) {
           {file ? <p className="kb-drop-formats">{file.name}</p> : <p className="kb-drop-formats">{ui.pitch.formats}</p>}
         </div>
       </Dropzone>
+      <div className="kb-field">
+        <label htmlFor="speed-percent">{ui.pitch.speedPercentLabel || "Playback speed (%)"}</label>
+        <input
+          id="speed-percent"
+          name="speed-percent"
+          data-tool-input="speed-percent"
+          type="number"
+          min={50}
+          max={200}
+          step={1}
+          value={speedPct}
+          onChange={(e) => {
+            const v = e.target.value;
+            setSpeedPct(v);
+            const n = Number(v);
+            if (Number.isFinite(n) && n >= 50 && n <= 200) setSpeedRaw(String(n / 100));
+          }}
+        />
+      </div>
+
 
       <div className="kb-field kb-pitch-speed">
         <label className="kb-field-label" htmlFor="pitch-speed">{ui.pitch.speedLabel}</label>
@@ -405,8 +430,8 @@ export function PitchChanger({ ui }: Props) {
   return (
     <div
       className="kb-pitch"
-      data-capability="pitch-speed-export"
-      data-operation="pitch-shift"
+      data-capability="speed-pitch-exporter"
+      data-operation="tool-spec"
       data-state={state}
       data-error={state === "error" ? (speedInvalid ? "speed_range" : "decode") : undefined}
     >

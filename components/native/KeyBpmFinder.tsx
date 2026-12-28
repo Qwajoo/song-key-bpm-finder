@@ -77,8 +77,10 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
   const [attempt, setAttempt] = useState(0);
   const fileRef = useRef<HTMLInputElement>(null);
   const lastFile = useRef<File | null>(null);
+  const pickToken = useRef(0);
 
   function applyFile(next: File | null, keepResult = false) {
+    pickToken.current += 1;
     lastFile.current = next;
     setFile(next);
     if (!keepResult) setResult(null);
@@ -96,7 +98,10 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
     setExampleState("loading");
     try {
       const { exampleFile } = await import("@/lib/example");
-      applyFile(await exampleFile("/sample/key-bpm-demo.wav", "night-loop-120bpm.wav"), true);
+      const tok = ++pickToken.current;
+      const f = await exampleFile("/sample/key-bpm-demo.wav", "night-loop-120bpm.wav");
+      if (tok !== pickToken.current) return;
+      applyFile(f, true);
       setExampleState("idle");
     } catch {
       setExampleState("failed");
@@ -105,11 +110,7 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
     void runRef.current?.();
   };
 
-  // Show the sample's own result on load, so the first screen answers with
-  // what the tool does before the visitor touches anything.
-  useEffect(() => {
-    void loadExample();
-  }, []);
+
 
   const runRef = useRef<(() => void) | null>(null);
 
@@ -323,8 +324,8 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
 
   return (
     <div
-      data-capability="analyze-track"
-      data-operation="file-transform"
+      data-capability="key-bpm-analyzer"
+      data-operation="tool-spec"
       data-state={state}
       data-error={state === "error" ? errorCode ?? undefined : undefined}
     >
