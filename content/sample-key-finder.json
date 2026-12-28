@@ -1,139 +1,100 @@
 {
-  "title": "How to find the key of a sample – Sample Key Finder",
-  "description": "Free sample key finder: drop in a loop or a WAV or MP3 sample and get its musical key, Camelot code and BPM in your browser. No upload, no sign-up.",
-  "h1": "Sample Key Finder",
-  "heroText": "Load a loop, a one-shot or a full track and this page returns its musical key, the Camelot code DJs use to mix it, and its tempo in BPM, with a confidence note when the clip is too short or too busy to read cleanly.",
+  "title": "Sample Key Finder – Find Sample Keys Free | Song Key BPM Finder",
+  "description": "Sample key finder for loops, chords and vocal phrases. Read a sample's musical key in your browser without uploading the audio file.",
+  "h1": "Sample Key Finder – Find the Key of Any Sample",
+  "heroText": "This sample key finder reads a loop, chord stab, bass phrase or vocal snippet and returns its musical key and Camelot code, with half-time and double-time tempo readings for context. Analysis happens inside your browser, so the audio is not uploaded. You get 1 full-track analysis per session on the free plan; choose the most representative audio file for the sound you want to place in a track.",
   "ctas": [
     {
-      "label": "Analyze my sample",
+      "label": "Find my sample key",
       "href": "/sample-key-finder/",
       "primary": true
     },
     {
-      "label": "See the Camelot wheel",
-      "href": "/camelot-wheel/",
+      "label": "Check the main song finder",
+      "href": "/",
       "primary": false
     }
   ],
   "sections": [
     {
-      "id": "tool",
-      "title": "Key and tempo of any sample",
-      "body": "Load the loop, one-shot or full track you are working with and read its key and tempo straight away. The analysis runs in your browser, so the audio file is never uploaded to this site and no account is needed to get a reading.",
-      "items": [
-        {
-          "title": "The musical key, named",
-          "body": "You get the key as sheet-music names such as F minor or C# major, the same note names your instrument, sampler or DAW shows."
-        },
-        {
-          "title": "The Camelot code",
-          "body": "Every result also comes with its Camelot code (for example 8A or 5B), so you can check a mix against the [Camelot wheel](/camelot-wheel/) without converting anything by hand."
-        },
-        {
-          "title": "The BPM, plus half and double time",
-          "body": "The tempo is returned in beats per minute with the half-time and double-time readings beside it, because a 90 BPM loop and a 180 BPM track describe the same grid."
-        },
-        {
-          "title": "A confidence flag",
-          "body": "When a clip is ambiguous the result says so, so a doubtful answer is flagged rather than presented as certain."
-        }
-      ]
-    },
-    {
-      "id": "sample-workflow",
-      "title": "Getting a clean read on a loop",
-      "body": "Short clips are read the same way as full songs, but how much of the loop you give the tool decides how sure the result can be.",
+      "id": "sample-key-workflow",
+      "title": "Sample key workflow from slice to session",
+      "body": "A clean musical phrase gives the analysis clearer pitch evidence than a crowded transition full of unrelated sounds. Prepare the source deliberately, then verify the detected root against the notes you already hear.",
       "steps": [
         {
-          "title": "Trim to the loop, not the intro",
-          "body": "Cut at the loop boundaries if the file still has a count-in or a silence at the start. A few seconds of silence at the front wastes the part of the clip that carries the tempo."
+          "title": "Pick one complete musical phrase",
+          "body": "Choose a passage where the bassline, chord or melodic figure resolves as expected. A single slice with only two notes may suggest several possible keys, while a complete phrase gives harmony and bass movement together."
         },
         {
-          "title": "Give it at least two bars",
-          "body": "A two-bar loop usually carries enough beat and harmony to pin both the key and the tempo. An eight-bar loop is more reliable, and a 16-bar loop is about as good as a full song for this job."
+          "title": "Separate pitched and unpitched layers when possible",
+          "body": "If a bounce contains drums, effects and a synth line together, transient noise can mask the sustained pitches. Analyze a stem, loop stem or cleaner bounce of the melodic layer rather than a busy master-bus capture."
         },
         {
-          "title": "Read the key and the BPM together",
-          "body": "Check the notated key against the Camelot code beside it, and check the BPM, the half-time reading and the double-time reading as a set. One of the three matches the grid you are cutting on."
+          "title": "Run the analysis and note the result",
+          "body": "Load the saved audio file into the finder above and record both the key name and its Camelot code in your sampler or project notes. Keeping the code beside the file name makes later harmonic matching faster."
         },
         {
-          "title": "Read the confidence flag before you commit",
-          "body": "If the result is flagged as low confidence, try a longer section of the same sample or a section with fewer layers, then compare the two answers."
+          "title": "Play it against the tonic in your project",
+          "body": "Test the sample over a simple bass note or root-position chord in your session. If the detected label and your ear disagree, check whether you are hearing the relative minor or major center before shifting the sample."
         }
       ]
     },
     {
-      "id": "limitations",
-      "title": "Where a sample result can go wrong",
-      "body": "The analysis works on what a short clip actually contains, and a clip carries less evidence than a whole track.",
+      "id": "hard-to-label-samples",
+      "title": "Why some samples give an uncertain answer",
+      "body": "Not every usable sound has one stable key. Knowing what confuses pitch analysis helps you decide whether to tune, transpose or leave a sample untouched.",
       "items": [
         {
-          "title": "Very short one-shots can miss a key",
-          "body": "A single kick, a snare or a one-note stab may simply not contain enough distinct notes for a key to be read. The tempo can still be identifiable on a drum loop."
+          "title": "Atmospheric drones and pads",
+          "body": "Wide detuning, chorus and slowly evolving overtones spread energy across neighboring pitches. Listen for the lowest sustained fundamental and compare the detector's answer with a held bass note at a quiet volume."
         },
         {
-          "title": "Pitched or bent samples",
-          "body": "A loop pitched down in a sampler is read at its new pitch. That is the right answer for the file you loaded, even if it differs from the key of the original record you cut it from."
+          "title": "Chord voicings and extended harmony",
+          "body": "Ninth, suspended and altered chords may emphasize scale degrees that a simpler profile interprets differently. A minor ninth voicing and its relative major can also share nearly the entire pitch collection."
         },
         {
-          "title": "Dense or layered loops",
-          "body": "Heavily layered loops, or clips buried in reverb and noise, can blur the chord and the beat. Feed the tool the clearest section you have."
-        },
-        {
-          "title": "WAV and MP3 are the formats to bring",
-          "body": "The file you load is decoded in the browser, so a standard WAV, MP3, OGG, FLAC or M4A sample is what a browser can open. Compressed files work; keep an MP3 at a decent bitrate rather than a heavily re-encoded copy."
+          "title": "Vocal chops and tape-style loops",
+          "body": "Sung vowels carry vibrato and formants, and analog-style pitch drift moves a loop continuously around a nominal pitch. Tune by musical phrase rather than forcing every momentary note onto a rigid grid."
         }
       ]
     },
     {
-      "id": "next-steps",
-      "title": "After you have the sample's key",
-      "body": "Once the key, Camelot code and tempo are known, the next job is usually moving the sample's pitch or speed, or working through a folder of them.",
-      "items": [
-        {
-          "title": "Change the sample's speed and key",
-          "body": "The [pitch and BPM changer](/) changes playback speed and pitch together in your browser and exports the result as a WAV file."
-        },
-        {
-          "title": "Batch sample-folder analysis (coming soon)",
-          "body": "Whole-folder batch analysis — one row per sample with its key, Camelot code and BPM — and CSV export are planned and coming soon, not yet available. For now, analyze samples one file at a time here on the page."
-        },
-        {
-          "title": "Check how the method works",
-          "body": "[How the detection method works](/accuracy/) explains what the analysis measures and where it is reliable, and [how to find the key of a song](/how-to-find-the-key-of-a-song/) compares the ways people do this by ear, in a DAW, and with a tool."
-        }
-      ]
+      "id": "tuning-speed-and-tempo",
+      "title": "Pitch, beats per minute and tuning",
+      "body": "Transposing a sample changes its pitch without changing its length; resampling at a different playback speed changes both. Raising a loop's speed therefore raises its key as well as its beats per minute. When you need that combined change and a downloadable file, use the [BPM changer and speed tool](/bpm-changer/) after checking the original key here."
     },
     {
-      "id": "tool-cta",
-      "title": "Ready to read your sample?",
-      "body": "No upload, no sign-up, straight results from the file you load."
+      "id": "use-key-in-your-daw",
+      "title": "Apply the result in your sampler",
+      "body": "Once you know the source key, transpose the sample in semitones inside your instrument or audio editor until its root matches your song. For example, moving a C minor phrase up three semitones produces E-flat minor, while moving it down two semitones produces B-flat minor. Check the octave on a keyboard as well as the pitch class so a corrected sample does not sit an octave away from your bassline. The [step-by-step key finding guide](/how-to-find-the-key-of-a-song/) covers verifying roots by ear, and the [song key and BPM finder homepage](/) suits full reference tracks rather than isolated phrases. If you also plan transitions with neighboring codes, the [Camelot key finder for harmonic moves](/camelot-key-finder/) applies the same reading to DJ sets."
+    },
+    {
+      "id": "sample-labels-and-packs",
+      "title": "Sample-pack labels are clues, not guarantees",
+      "body": "A folder label may describe the key intended by the pack maker, while your chopped, reversed or pitch-stretched edit now behaves differently. Re-check heavily edited phrases and keep your own verified label beside the original pack name. If a loop contains a clear chord progression, label the overall key separately from any individual slice so future edits do not overwrite the musical context."
+    },
+    {
+      "id": "try-sample-key",
+      "title": "Check the loop before you build around it",
+      "body": "Run the sample finder above and write the verified key into your project notes."
     }
   ],
   "faq": [
     {
-      "question": "Can I find the key of a short vocal chop?",
-      "answer": "Often, but not always. A sung phrase of a few seconds carries enough notes for a key to be read if it is in tune; a single held note or a shout may not. If the confidence flag comes back low, try a longer phrase from the same take."
+      "question": "Can I find the key of a drum loop with this tool?",
+      "answer": "A purely unpitched drum loop usually has no meaningful musical key, although pitched kicks, toms or rimshots can pull the result toward a note. Use its rhythm and tempo instead, and rely on the key result mainly for melodic, bass or chord material. If a drum-heavy loop returns a label, verify it against the pitched elements rather than tuning the whole kit to that note."
     },
     {
-      "question": "What if my sample is a drum loop with no melody?",
-      "answer": "The tempo can still be read from the rhythm, and the key may come back flagged as low confidence or may not be identifiable at all. A drum-only loop has no chord to measure, so treat the key reading as a hint and the BPM reading as the reliable part."
+      "question": "Why do relative minor and major keys seem to give the same notes?",
+      "answer": "Relative keys share the same scale collection: A minor and C major both use the white-key notes. What distinguishes them is which note sounds like home and how the phrase resolves. Listen to the final bass movement and the chord where the loop feels settled; that resolution often separates the relative pair better than pitch content alone."
     },
     {
-      "question": "How does this compare with a sampler's built-in detection?",
-      "answer": "A sampler reads the audio the same way, but it only tells you after the sample is loaded into that device. Here the file is analysed in your browser and you get a written key and Camelot code you can paste into your notes or your crate list."
+      "question": "What happens if I transpose a loop after finding its key?",
+      "answer": "Transposing by a fixed number of semitones shifts every pitched element by that interval, so subtract or add semitones from the detected root accordingly. Semitone transposition changes only pitch; playback-speed changes also alter duration and tempo. After a large upward shift, listen for shortened formants or unnatural timbre and consider re-slicing if the texture becomes harsh."
     },
     {
-      "question": "Does the analysis change my sample?",
-      "answer": "No. The file stays where it is on your device and is only read to work out the key and tempo. Nothing about the file is uploaded, and the tool does not write back to it. When you want the sample changed, use the [pitch and BPM changer](/)."
-    },
-    {
-      "question": "Can I export the result for a whole folder of samples?",
-      "answer": "Not yet. Only single-file in-browser analysis is currently available to end users. Whole-folder batch analysis (including dropping or picking a whole folder at once) and CSV, Rekordbox and Serato exports are planned / coming soon and not yet available. Today you can analyze one audio file at a time in your browser. The free allowance is 1 full-track analysis per session on the free plan."
-    },
-    {
-      "question": "What formats work for a sample?",
-      "answer": "Standard audio your browser can decode, which covers WAV and MP3 among others. A very low-bitrate MP3 makes the pitch and harmony harder to read, so keep the clip at a normal quality if you have a choice."
+      "question": "Does a one-shot sound have a key?",
+      "answer": "A pitched one-shot has a fundamental pitch rather than a progression, so its note name is usually more useful than a full song key. A short click or noisy impact may not sustain enough harmonic energy for a stable estimate. For tuning a kick or bass hit, compare it directly with a clean sine tone at the same pitch."
     }
   ],
   "schema": {
@@ -141,51 +102,50 @@
     "@graph": [
       {
         "@type": "SoftwareApplication",
-        "name": "Sample Key Finder",
+        "name": "Song Key BPM Finder",
         "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "Any modern desktop or mobile browser",
+        "operatingSystem": "Web browser",
         "url": "https://songkeyandbpmfinder.com/sample-key-finder/",
-        "isAccessibleForFree": true,
         "offers": {
           "@type": "Offer",
           "price": "0",
           "priceCurrency": "USD"
-        },
-        "description": "Free in-browser sample key and BPM finder returning musical key, Camelot code, tempo in BPM and a confidence flag without uploading the file.",
-        "publisher": {
-          "@type": "Organization",
-          "name": "Song Key BPM Finder",
-          "url": "https://songkeyandbpmfinder.com/"
         }
       },
       {
-        "@type": "Article",
-        "headline": "Sample Key Finder – Free Key & BPM for Any Sample",
-        "description": "Free sample key finder: drop in a loop or a WAV or MP3 sample and get its musical key, Camelot code and BPM in your browser.",
-        "mainEntityOfPage": {
-          "@type": "WebPage",
-          "@id": "https://songkeyandbpmfinder.com/sample-key-finder/"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "Song Key BPM Finder",
-          "url": "https://songkeyandbpmfinder.com/"
-        }
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
+        "@type": "FAQPage",
+        "mainEntity": [
           {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Song Key & BPM Finder",
-            "item": "https://songkeyandbpmfinder.com/"
+            "@type": "Question",
+            "name": "Can I find the key of a drum loop with this tool?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A purely unpitched drum loop usually has no meaningful musical key, although pitched kicks, toms or rimshots can pull the result toward a note."
+            }
           },
           {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Sample Key Finder",
-            "item": "https://songkeyandbpmfinder.com/sample-key-finder/"
+            "@type": "Question",
+            "name": "Why do relative minor and major keys seem to give the same notes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Relative keys share the same scale collection: A minor and C major both use the white-key notes. What distinguishes them is which note sounds like home and how the phrase resolves."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if I transpose a loop after finding its key?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Transposing by a fixed number of semitones shifts every pitched element by that interval, so subtract or add semitones from the detected root accordingly."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does a one-shot sound have a key?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A pitched one-shot has a fundamental pitch rather than a progression, so its note name is usually more useful than a full song key."
+            }
           }
         ]
       }

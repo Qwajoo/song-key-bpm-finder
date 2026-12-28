@@ -1,79 +1,128 @@
 {
-  "title": "Tap Tempo – Tap to Find Any Song's BPM Free",
-  "description": "Tap along with a song and get its average BPM from your last eight taps. Free, in your browser, nothing uploaded. No account needed.",
-  "h1": "Tap Tempo",
-  "heroText": "Tap along to any song at its beat and the average of your last eight taps comes back as its tempo in BPM. Reset and tap again whenever you lose the beat. Everything happens in your browser, so nothing uploaded ever leaves your device.",
+  "title": "Song Key BPM Finder: Tap Tempo BPM Counter",
+  "description": "Use this free tap tempo tool in your browser to measure a song's BPM by tapping along, average your last eight taps, and reset between tracks.",
+  "h1": "Tap Tempo – Find a Song's BPM by Tapping",
+  "heroText": "Tap along with any beat and get its tempo in beats per minute (BPM) from the average of your last eight taps. This free tap tempo tool runs entirely in your browser, needs no account, and includes a reset for a clean start on the next track. When you need harmony as well as pulse, open the [full key and tempo analyzer](/).",
   "ctas": [
     {
-      "label": "Tap the tempo",
+      "label": "Start tapping tempo",
       "href": "/tap-tempo/",
       "primary": true
     }
   ],
   "sections": [
     {
-      "id": "tap-vs-analyze",
-      "title": "Tapping vs. analyzing a file",
-      "body": "A tap gives you a number from your own sense of the beat; an analysis reads the audio itself. Use whichever matches what you have in front of you.",
+      "id": "tapping-vs-analysis",
+      "title": "Tapping vs. file analysis",
+      "body": "Choose manual tapping when a track plays somewhere you cannot open as a file, and signal analysis when you want measurements taken from the recording itself.",
       "items": [
         {
-          "title": "Tap when you can hear the beat",
-          "body": "DJing a set, watching a live band, or counting a riff in your head: tap in time and the average arrives in a couple of seconds."
+          "title": "When tapping wins",
+          "body": "A stream, a club PA, a vinyl record or a rehearsal room only needs to be audible to you. Nothing has to be uploaded or decoded, so you can check a beat during playback without interrupting the session."
         },
         {
-          "title": "Analyze when you have the file",
-          "body": "Drop a song into the [BPM Finder](/) and it reads the tempo, key and [Camelot code](/camelot-key-finder/) straight from the audio, half-time and double-time readings included."
+          "title": "What analysis adds",
+          "body": "The [browser audio analyzer](/) reads the file directly and returns musical key, a Camelot code for compatible mixes, half-time and double-time tempo alternatives, and a confidence flag that marks uncertain readings."
+        },
+        {
+          "title": "Cross-checking doubtful results",
+          "body": "If your tapped number and Live or DJ software disagree, compare both against a full-file reading and review our [tempo and key accuracy tests](/accuracy/) before changing a project's master tempo."
         }
       ]
     },
     {
-      "id": "where-tapping-works",
-      "title": "Where tapping works best",
-      "body": "Tapping is the fastest way to answer a question about tempo, and the least accurate when the tempo drifts.",
-      "items": [
+      "id": "beat-interval-math",
+      "title": "How beat intervals become BPM",
+      "body": "Each tap records a timestamp. Tempo is 60,000 milliseconds divided by the average interval between taps, because one minute contains 60,000 milliseconds.",
+      "steps": [
         {
-          "title": "One tempo for the whole song",
-          "body": "Tap the first few bars and then again halfway through. If the numbers match, the song holds a steady tempo and the reading is reliable."
+          "title": "A 500 ms gap",
+          "body": "Beats arriving every 500 milliseconds divide into a minute 120 times, so the tempo is 120 BPM. Four taps span three gaps; averaging several intervals smooths small timing slips."
         },
         {
-          "title": "Half-time and double-time traps",
-          "body": "Tap a slow ballad twice as fast and you get double the real BPM. Tap a drum-and-bass track at half speed and you get half. Both readings describe the same groove, so pick the one you count."
+          "title": "A 600 ms gap",
+          "body": "An interval of 600 milliseconds gives 60,000 ÷ 600, which is 100 BPM. This sits in the range of relaxed hip-hop, downtempo and many melodic midtempo tracks."
         },
         {
-          "title": "Live players",
-          "body": "Tapping works without a file at all. Use it to check what BPM a drummer is playing at before you set a click."
+          "title": "A 750 ms gap",
+          "body": "A longer 750-millisecond interval gives 80 BPM. Slower pulse is not a measurement error: tapping twice as fast would simply double the reported figure to 160 BPM."
         }
       ]
+    },
+    {
+      "id": "clean-tapping-technique",
+      "title": "Tap the steady pulse, not every sound",
+      "body": "Consistent placement matters more than speed. Follow the main beat you would nod or count to, rather than busy drum fills or syncopated hi-hats.",
+      "items": [
+        {
+          "title": "Start on a clear downbeat",
+          "body": "Begin tapping where a phrase or bar lands. Once the rhythm is established, keep your taps on the quarter-note pulse even if the song briefly drops its kick drum."
+        },
+        {
+          "title": "Reset after a gap or edit",
+          "body": "Use reset before a new song, a breakdown at a different speed, or a restart after an interruption so an older rhythm does not pull the current average away from the music."
+        },
+        {
+          "title": "Judge settling by steadiness",
+          "body": "Watch whether consecutive readings hover around the same value. If they jump, narrow your attention to one repeating element, such as the kick or bass rhythm, and continue evenly."
+        }
+      ]
+    },
+    {
+      "id": "where-a-bpm-number-goes",
+      "title": "Where a measured BPM helps",
+      "body": "A reliable tempo feeds a DAW project grid, a metronome practice session, DJ beatmatching or a delay synced to musical subdivisions. Ableton users can also compare their reading with [Live's auto-detect and Warp behavior](/ableton-auto-detect-bpm/).",
+      "items": [
+        {
+          "title": "Double or halve deliberately",
+          "body": "A drum-and-bass track may be counted at 87 or 174 BPM depending on the pulse you follow. Both describe related motion; choose the value that matches your grid and groove."
+        },
+        {
+          "title": "Change audio speed separately",
+          "body": "Measuring tempo does not alter the recording. When you want the audio itself faster or slower, use the [BPM changer for speed and pitch](/bpm-changer/) after noting the original value."
+        }
+      ]
+    },
+    {
+      "id": "measure-another-tempo",
+      "title": "Measure another tempo",
+      "body": "Tap along above to catch the next track's pulse."
     }
   ],
   "faq": [
     {
-      "question": "How many taps does Tap Tempo need before it shows a BPM?",
-      "answer": "The reading is the average of your last eight taps, so the number settles after eight taps. Early taps count too; they are simply replaced as the window fills."
+      "question": "Can tapping find a song's musical key?",
+      "answer": "No. Tapping measures time between beats, not pitch relationships, so it cannot identify major or minor harmony. Key detection needs to analyze the notes in the audio itself; use the site's file analyzer when you need key alongside tempo."
     },
     {
-      "question": "Does the tap tempo reading change if I tap faster or slower?",
-      "answer": "Yes. It averages the interval between your last eight taps, so tapping double time gives you double the BPM. Slow or speed up to the beat you actually count."
+      "question": "What if the song speeds up during a live performance?",
+      "answer": "A live drummer or unquantized recording can drift. Treat the reading as a local average for the passage you tapped, reset at a clear section boundary, and measure a faster chorus or breakdown separately rather than forcing one number across the whole track."
     },
     {
-      "question": "Is tapping a tempo accurate enough to trust?",
-      "answer": "It is as accurate as your sense of the beat over eight taps. A steady song gives you a repeatable number; if the tempo drifts, tap again at the point you care about."
+      "question": "Does tap tempo work with headphones?",
+      "answer": "Yes. The calculation only needs the moments you tap, not microphone input or sound captured by the page. You can hear the beat through closed headphones, a stage monitor or a speaker in another room and tap directly against what you hear."
     },
     {
-      "question": "Does Tap Tempo know the key of the song?",
-      "answer": "No. Tapping gives you tempo only. To get the musical key and Camelot code of a song, use the [key finder](/camelot-key-finder/) with the audio file."
+      "question": "How do I turn BPM into a quarter-note delay time?",
+      "answer": "Divide 60,000 by the BPM to get quarter-note milliseconds. At 120 BPM that is 500 ms; at 100 BPM it is 600 ms. A dotted eighth is three-quarters of that value, or 375 ms at 120 BPM, while a half-note delay uses twice it."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Tap Tempo",
-    "applicationCategory": "UtilitiesApplication",
-    "operatingSystem": "Any modern browser",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
-    }
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Song Key BPM Finder Tap Tempo",
+        "applicationCategory": "MusicApplication",
+        "operatingSystem": "Web browser",
+        "url": "https://songkeyandbpmfinder.com/tap-tempo/",
+        "description": "Browser tap tempo counter that averages the visitor's last eight taps and resets for a new measurement.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    ]
   }
 }

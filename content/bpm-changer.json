@@ -1,0 +1,216 @@
+{
+  "title": "BPM Changer – Change Song Tempo & Pitch Free | Song Key BPM Finder",
+  "description": "Free BPM changer that shifts a song's speed and pitch together in your browser and exports a WAV file. Convert tempo by ratio with no upload or sign-up.",
+  "h1": "BPM Changer",
+  "heroText": "This BPM changer adjusts an audio file's playback speed and pitch together and gives you a downloadable WAV file of the result. Processing stays on your device with no upload, and a 0.5 to 2.0 speed range covers slowing a demo down to practice or pushing a loop up to match a set.",
+  "ctas": [
+    {
+      "label": "Change a track's BPM",
+      "href": "/bpm-changer/",
+      "primary": true
+    },
+    {
+      "label": "Measure original BPM first",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "target-bpm-and-speed-ratio",
+      "title": "Target BPM and ratio",
+      "body": "Changing tempo is a simple ratio: divide the target BPM by the source track's original BPM, and that number is the speed multiplier to apply. On a 120 BPM track, 1.25 times speed produces 150 BPM, while 0.8 times speed produces 96 BPM.",
+      "steps": [
+        {
+          "title": "Confirm the starting tempo",
+          "body": "Measure the unedited file with the [Song Key & BPM Finder](/) first so your ratio uses a real source tempo rather than a guess typed into the file name."
+        },
+        {
+          "title": "Divide target by source",
+          "body": "To move a 100 BPM demo to 110 BPM, divide 110 by 100 for a 1.1x multiplier. Keep the multiplier inside the supported 0.5 to 2.0 playback range, then export and check the new file against your drum grid."
+        }
+      ],
+      "table": {
+        "caption": "Speed multipliers applied to a 120 BPM source track",
+        "columns": [
+          "Speed multiplier",
+          "Resulting tempo"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "0.5x (half speed)",
+              "60 BPM"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "0.75x",
+              "90 BPM"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "1.0x (original speed)",
+              "120 BPM"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "1.25x",
+              "150 BPM"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "1.5x",
+              "180 BPM"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "2.0x (double speed)",
+              "240 BPM"
+            ],
+            "status": "working"
+          }
+        ],
+        "lastCheckedAt": "2026-12-28"
+      }
+    },
+    {
+      "id": "pitch-and-octave-relationship",
+      "title": "Speed and pitch math",
+      "body": "Resampling changes playback speed and pitch together, like a vinyl record turning faster. Doubling speed raises the sound by one octave (12 semitones), halving speed lowers it by one octave, and any factor in between moves pitch by 12 times log2 of that factor in semitones.",
+      "items": [
+        {
+          "title": "Semitone shifts by factor",
+          "body": "A 1.5x change adds about 7.02 semitones (a perfect fifth), a 1.25x change adds about 3.86 semitones, and a 0.75x change drops about 4.98 semitones."
+        },
+        {
+          "title": "When the musical key changes",
+          "body": "Take a 100 BPM loop in C major. At 2.0x speed it plays at 200 BPM and still in C major, just an octave higher. At 1.5x speed its root note moves up a fifth to G, so the loop now sounds in G major."
+        },
+        {
+          "title": "Matching a new key target",
+          "body": "After exporting, look up compatible neighbors for the adjusted file's new key with the [Camelot key finder](/camelot-key-finder/) if you plan to mix it into a harmonic set, because the old key label no longer applies."
+        }
+      ]
+    },
+    {
+      "id": "wav-export-and-limits",
+      "title": "WAV export and limits",
+      "body": "The finished conversion downloads as a WAV file, an uncompressed audio format that opens directly in Ableton Live, Logic Pro, FL Studio and most samplers. Your original file on disk is never modified.",
+      "items": [
+        {
+          "title": "Larger file size",
+          "body": "Because WAV stores audio samples without MP3-style compression, a converted three-minute track takes far more disk space than its MP3 source. Budget for that size when exporting several demos at once."
+        },
+        {
+          "title": "Device memory bounds",
+          "body": "Decoding and resampling happen in browser memory, with audio bytes decoded through the browser's own audio pipeline as described in [MDN's decodeAudioData reference](https://developer.mozilla.org/en-US/docs/Web/API/AudioContext/decodeAudioData). Very long DJ sets can hit a phone's memory ceiling, so use a desktop browser for full-length sets."
+        },
+        {
+          "title": "Compare with DAW warping",
+          "body": "A tape-style resample is only one way to change tempo. Our notes on [Ableton's auto-detected BPM and warping](/ableton-auto-detect-bpm/) explain how a DAW handles tempo grids differently."
+        }
+      ]
+    },
+    {
+      "id": "try-the-changer",
+      "title": "Change a song's tempo now",
+      "body": "Load an audio file into the BPM changer above and listen to the adjusted version before exporting."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I change BPM without changing pitch?",
+      "answer": "Not with this BPM changer: speed and pitch move together by design, using tape-style resampling. To change tempo while locking the original pitch, you need time-stretching with a warp or elastic mode inside a digital audio workstation, such as the clip modes described in [Ableton's manual](https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping). Use this page when the tape-style pitch shift is acceptable or wanted."
+    },
+    {
+      "question": "How far can I stretch a 90 BPM song?",
+      "answer": "With a 0.5 to 2.0 multiplier, a 90 BPM track can be rendered anywhere from 45 BPM at half speed to 180 BPM at double speed. A tempo outside that span, such as 40 BPM or 200 BPM from a 90 BPM original, falls beyond the supported multiplier range for one pass."
+    },
+    {
+      "question": "Is WAV export better quality than the source MP3?",
+      "answer": "WAV avoids adding a second round of lossy MP3 compression to the exported result, but it cannot restore detail an MP3 already discarded. Treat WAV here as a clean, uncompressed container for your edited audio rather than a fidelity upgrade over the file you started with."
+    },
+    {
+      "question": "Why do vocals sound odd at half speed?",
+      "answer": "Slowing a recording to half speed also drops every voice and instrument by an octave, which deepens a singer's formants and makes drums sound longer and heavier. That thick, slowed character suits lo-fi and practice loops, but it is a real pitch change rather than a playback-only trick."
+    },
+    {
+      "question": "Will exporting overwrite the song on my computer?",
+      "answer": "No. The source file stays exactly where it was with its original bytes untouched. Each export saves a separate new WAV download through your browser, so you can keep several tempo versions side by side and delete the ones you do not need."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://songkeyandbpmfinder.com/bpm-changer/#app",
+        "name": "Song Key BPM Finder",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any operating system with a modern web browser",
+        "url": "https://songkeyandbpmfinder.com/bpm-changer/",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I change BPM without changing pitch?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not with this BPM changer: speed and pitch move together by design, using tape-style resampling. Use a digital audio workstation's warp or elastic time-stretch mode when you need to lock the original pitch."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How far can I stretch a 90 BPM song?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With a 0.5 to 2.0 multiplier, a 90 BPM track can be rendered anywhere from 45 BPM at half speed to 180 BPM at double speed. Tempos outside that span fall beyond one pass's supported range."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is WAV export better quality than the source MP3?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "WAV avoids adding a second round of lossy MP3 compression to the exported result, but it cannot restore detail an MP3 already discarded. It is a clean container for your edited audio rather than a fidelity upgrade."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why do vocals sound odd at half speed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Slowing a recording to half speed also drops every voice and instrument by an octave, which deepens a singer's formants and makes drums sound longer and heavier. It is a real pitch change rather than a playback-only trick."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will exporting overwrite the song on my computer?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The source file stays exactly where it was with its original bytes untouched. Each export saves a separate new WAV download through your browser."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

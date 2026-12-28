@@ -1,7 +1,41 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T14:57:23.167Z",
+  "updatedAt": "2026-12-28T15:26:16.278Z",
   "assets": {
+    "/images/camelot-booth-hand.png": {
+      "path": "/images/camelot-booth-hand.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#0b0e0a",
+        "#14140b",
+        "#131913",
+        "#291a0b",
+        "#362919"
+      ],
+      "contentDescription": "A person's hand with a white wristband turns a knob on a DJ mixer, surrounded by illuminated pads, knobs, a waveform display, and a turntable with a colored vinyl record in dim lighting.",
+      "subjectTags": [
+        "dj",
+        "mixer",
+        "turntable",
+        "music",
+        "hands",
+        "nightclub"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 78,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-28T15:26:16.278Z",
+      "sourceEtag": "448876fce341d7b84c013a03da37e829"
+    },
     "/images/check-by-ear.png": {
       "path": "/images/check-by-ear.png",
       "width": 867,
@@ -60,6 +94,6 @@
     }
   },
   "vision": {
-    "lastVlmSuccessAt": "2026-12-26T14:57:23.167Z"
+    "lastVlmSuccessAt": "2026-12-28T15:26:16.278Z"
   }
 }

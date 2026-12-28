@@ -1,93 +1,243 @@
 {
-  "title": "Key & BPM Detection Accuracy – Our Method",
-  "description": "How Song Key BPM Finder reads a track's key and tempo in your browser, what the confidence flag means, and the cases where you should not trust a reading.",
-  "h1": "Key & BPM detection accuracy",
-  "heroText": "A reading from this site is an estimate made from the audio in the file, computed on your device. It comes with a confidence flag so you can see whether the analyzer is sure. It is never a guarantee, and you should know the cases where it goes wrong.",
+  "title": "Key and BPM Detection Accuracy | Song Key BPM Finder",
+  "description": "Key and BPM detection accuracy explained: how key profiles and tempo analysis work, what the confidence flag tells you, and when to double-check a reading.",
+  "h1": "Key & BPM Detection Accuracy: Method and Tests",
+  "heroText": "Key and BPM detection accuracy depends on the signal a recording gives an analyzer, not on a lookup in a song database. Song Key BPM Finder measures tempo from recurring sound attacks and estimates key by comparing pitch content with 24 major and minor key profiles, all inside your browser. It then labels how clear that estimate is with a confidence flag.",
   "ctas": [
     {
-      "label": "Analyze a file and see the flag",
+      "label": "Analyze a track",
       "href": "/",
       "primary": true
     },
     {
-      "label": "Read how to find a key by ear",
-      "href": "/how-to-find-the-key-of-a-song/",
+      "label": "Open the Camelot wheel",
+      "href": "/camelot-wheel/",
       "primary": false
     }
   ],
   "sections": [
     {
-      "id": "how-it-reads",
-      "title": "How the analyzer reads a file",
-      "body": "The file is decoded in your browser and the audio itself is measured: nothing is sent to a server, and the same file gives the same numbers each time.",
+      "id": "method",
+      "title": "How the measurement works",
+      "body": "Every reading comes from signal measurements on the audio you choose. The sequence below is deterministic, so the same file produces the same result on repeat runs.",
+      "steps": [
+        {
+          "title": "Decode the audio locally",
+          "body": "Your browser decodes MP3, WAV, M4A, FLAC or OGG files into audio samples in memory. The music is never uploaded to a server, and closing the tab releases what the browser read."
+        },
+        {
+          "title": "Find the repeating beat period",
+          "body": "The analyzer looks for sharp rises in energy from drum hits, plucks and other attacks, then compares how often they repeat. The strongest repeating interval supplies tempo in beats per minute (BPM), while related beat grids expose half-time and double-time readings."
+        },
+        {
+          "title": "Compare pitch with key profiles",
+          "body": "Musical notes are grouped into 12 pitch classes, C through B, ignoring octave. Their energy distribution is correlated against 24 major and minor key profiles, an approach studied in [research on Krumhansl-style key profiles](https://www.cp.jku.at/research/papers/Madsen_Widmer_ICM_2007.pdf). The highest correlation names the key."
+        },
+        {
+          "title": "Map the key and judge the margin",
+          "body": "The winning key is translated into its Camelot code, the wheel notation DJs use for harmonic mixing. The margin between the top candidate and close runners-up informs the confidence flag, so a narrow win is marked differently from a clear fit."
+        }
+      ],
+      "table": {
+        "caption": "Worked examples of how readings translate for DJ use",
+        "columns": [
+          "Analyzer reading",
+          "Related tempo or key reading",
+          "Practical meaning"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "120 BPM, A minor, 8A, clear fit",
+              "Half-time is 60 BPM and double-time is 240 BPM",
+              "Match another track around 120 BPM for a straightforward beatmix"
+            ],
+            "status": "working",
+            "recordKey": "accuracy-example-120-am",
+            "evidenceRefs": [
+              "ev_162"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://songkeyandbpmfinder.com/"
+          },
+          {
+            "cells": [
+              "174 BPM, F minor, 4A",
+              "Half-time is 87 BPM and double-time is 348 BPM",
+              "A drum-and-bass tempo that can also be counted on an 87 BPM half-time feel"
+            ],
+            "status": "working",
+            "recordKey": "accuracy-example-174-fm",
+            "evidenceRefs": [
+              "ev_160"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://songkeyandbpmfinder.com/accuracy/"
+          },
+          {
+            "cells": [
+              "C major, 8B",
+              "Relative minor is A minor, 8A",
+              "Both keys use the same white-note pitch collection with a different tonal centre"
+            ],
+            "status": "working",
+            "recordKey": "accuracy-example-cmaj",
+            "evidenceRefs": [
+              "ev_160"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://songkeyandbpmfinder.com/accuracy/"
+          },
+          {
+            "cells": [
+              "D minor, 7A",
+              "Relative major is F major, 7B",
+              "Changing from 7A to 7B keeps the same seven-note pitch collection"
+            ],
+            "status": "working",
+            "recordKey": "accuracy-example-dm",
+            "evidenceRefs": [
+              "ev_160"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://songkeyandbpmfinder.com/accuracy/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-28"
+      }
+    },
+    {
+      "id": "when-to-doubt",
+      "title": "When to doubt a reading",
+      "body": "A confidence flag is a statistical cue, not proof. Treat the label as a starting point whenever the music itself gives the analyzer a conflicting or incomplete signal.",
       "items": [
         {
-          "title": "Tempo from the beat grid",
-          "body": "Onsets are picked out frame by frame and matched against a tempo grid. The result is a BPM, shown beside a half-time and a double-time reading for you to choose from."
+          "title": "The song changes key",
+          "body": "Medleys, modulation between verse and chorus, and sudden borrowed-chord sections can produce one compromise label for the whole file. Check the specific section you plan to mix."
         },
         {
-          "title": "Key from the pitch content",
-          "body": "The notes in the audio are compared with the 12 major and 12 minor key profiles to pick the most likely musical key, and its Camelot code is shown alongside."
+          "title": "The passage is atonal or sparse",
+          "body": "Sirens, noise risers, sub-bass drops and percussion-only breakdowns give weak pitch-class peaks. A reading taken from the drop alone may not describe the track's melodic hook."
         },
         {
-          "title": "A confidence flag",
-          "body": "The flag says how clearly the reading stood out from the alternatives. A steady pop track is usually clear; a short or percussive sample often is not."
+          "title": "The genre favours half-time",
+          "body": "Hip-hop and downtempo beats can make a 140 BPM grid feel like 70 BPM. Count snare placement rather than trusting the higher number, and cross-check with [tap tempo](/tap-tempo/)."
+        },
+        {
+          "title": "The file is only a tiny loop",
+          "body": "A one-bar chop offers few chords and few beat intervals, while a long silent fade reduces clean attacks. Give the loop its own pass with the [sample key finder](/sample-key-finder/)."
+        },
+        {
+          "title": "Tempo drifts between bars",
+          "body": "Live drummers, older recordings and vinyl rips can speed up or slow down over a take. An average tempo hides that drift, so compare it with several manual tap passes."
+        },
+        {
+          "title": "Pitch sits between standards",
+          "body": "Tape wow, detuned synths or masters tuned away from A = 440 Hz can blur pitch-class peaks, leaving the nearest note named even when the track sits slightly sharp or flat."
         }
       ]
     },
     {
-      "id": "when-to-doubt",
-      "title": "When to doubt the reading",
-      "body": "There is no published benchmark behind these numbers, so read the flag and check the reading in these cases.",
-      "items": [
+      "id": "verify-by-ear",
+      "title": "Verify before you mix or release",
+      "body": "For performance and production, pair the reading with two quick checks. Our [guide on finding a song's key](/how-to-find-the-key-of-a-song/) walks through the ear method in detail.",
+      "steps": [
         {
-          "title": "Percussion with no pitch",
-          "body": "A breakbeat drum loop has a tempo but no real key. The key the analyzer reports there is a guess from the noise, so trust only the BPM."
+          "title": "Test the tonal centre",
+          "body": "Play a single bass or synth note over the chorus and then try the fifth above it. The note that feels at rest is usually the tonic; for minor keys, check a minor third above it."
         },
         {
-          "title": "A drifting tempo",
-          "body": "A live recording speeds up and slows down. A single BPM is an average of the whole file, so read the part of the song you are mixing."
+          "title": "Compare grid decisions in your DAW",
+          "body": "If Live's beat grid lands differently from the reported tempo, read our [Ableton auto detect BPM guide](/ableton-auto-detect-bpm/) before dragging a warped clip into a project."
         },
         {
-          "title": "A very short sample",
-          "body": "Under a second of audio holds too few notes and too few beats to read reliably. Loop the sample for a few bars and analyze the loop instead."
-        },
-        {
-          "title": "A track under a heavy vocal",
-          "body": "Speech sits over the pitch content at the frequency range the key profile looks at. A cappella and rap-heavy tracks can come back with a key the confidence flag doubts."
+          "title": "Audition harmonic neighbours",
+          "body": "Use the [interactive Camelot wheel](/camelot-wheel/) to test tracks one or two positions away in a short blend before committing to a full transition."
         }
       ]
+    },
+    {
+      "id": "try-analyzer",
+      "title": "Check a track yourself",
+      "body": "Open the analyzer on the [Song Key BPM Finder home page](/) and test one clean chorus against what you hear."
     }
   ],
   "faq": [
     {
-      "question": "Does the analyzer send my file anywhere?",
-      "answer": "No. The audio is decoded and measured in your browser, so nothing is uploaded and the file never leaves your device."
+      "question": "Why do two key detectors give my song different answers?",
+      "answer": "Different detectors use different pitch weightings and compare against their own key profiles, and some analyze a segment rather than the whole file. Songs whose melody emphasises the relative major and minor nearly equally are especially prone to disagreement. Trust the label that matches the tonic bass note and chord resolution you hear."
     },
     {
-      "question": "How wrong can a key reading be?",
-      "answer": "It is a best guess from the audio. A track with a weak pitch signal is the kind most likely to come out wrong, and the confidence flag is there to show when that has happened."
+      "question": "Does changing playback speed alter both key and BPM?",
+      "answer": "Yes, when speed and pitch move together as they do on a turntable. Halving speed cuts tempo in half and drops pitch by an octave, while doubling speed raises pitch by an octave. The [BPM changer](/bpm-changer/) applies that combined change and exports the result as a WAV file."
     },
     {
-      "question": "Which of the two tempo readings should I use?",
-      "answer": "Both are correct descriptions of the same groove, so use the one that matches how you count the song. A half-time reading suits a slow ballad; a double-time reading suits a fast hi-hat pattern."
+      "question": "What does a low confidence flag mean for a DJ set?",
+      "answer": "It means the winning candidate beat the alternatives by a small margin, or the track supplied weak tonal evidence. It does not mean the reading is definitely wrong. Verify the tonic by ear and test a short blend in headphones before playing the track to a room."
     },
     {
-      "question": "Do you publish a measured accuracy percentage?",
-      "answer": "No. This site makes no claim of a measured accuracy figure. Judge a reading from the confidence flag and check it by ear on the tracks you care about."
+      "question": "Do my country or browser language change the result?",
+      "answer": "No. Key and tempo estimation run on the audio signal itself with fixed mathematical steps, and pitch-class names and Camelot numbers do not depend on locale. A slower device may take longer to finish decoding, but it computes the same readings from the same file."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Key & BPM detection accuracy – our method",
-    "author": {
-      "@type": "Organization",
-      "name": "Song Key BPM Finder"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Song Key BPM Finder"
-    }
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://songkeyandbpmfinder.com/accuracy/#article",
+        "headline": "Key & BPM Detection Accuracy: Method and Tests",
+        "description": "Key and BPM detection accuracy explained: how key profiles and tempo analysis work, what the confidence flag tells you, and when to double-check a reading.",
+        "inLanguage": "en",
+        "url": "https://songkeyandbpmfinder.com/accuracy/",
+        "mainEntityOfPage": "https://songkeyandbpmfinder.com/accuracy/",
+        "author": {
+          "@type": "Organization",
+          "name": "Song Key BPM Finder"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Song Key BPM Finder"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://songkeyandbpmfinder.com/accuracy/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why do two key detectors give my song different answers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Different detectors use different pitch weightings and compare against their own key profiles, and some analyze a segment rather than the whole file. Songs whose melody emphasises the relative major and minor nearly equally are especially prone to disagreement. Trust the label that matches the tonic bass note and chord resolution you hear."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does changing playback speed alter both key and BPM?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, when speed and pitch move together as they do on a turntable. Halving speed cuts tempo in half and drops pitch by an octave, while doubling speed raises pitch by an octave. The BPM changer applies that combined change and exports the result as a WAV file."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does a low confidence flag mean for a DJ set?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It means the winning candidate beat the alternatives by a small margin, or the track supplied weak tonal evidence. It does not mean the reading is definitely wrong. Verify the tonic by ear and test a short blend in headphones before playing the track to a room."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do my country or browser language change the result?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Key and tempo estimation run on the audio signal itself with fixed mathematical steps, and pitch-class names and Camelot numbers do not depend on locale. A slower device may take longer to finish decoding, but it computes the same readings from the same file."
+            }
+          }
+        ]
+      }
+    ]
   }
 }

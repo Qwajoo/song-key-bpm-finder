@@ -1,131 +1,172 @@
 {
-  "title": "Ableton Auto-Detect BPM vs. In-Browser Detection",
-  "description": "How Ableton's auto-warp guesses a clip's tempo compared with reading the file in a browser first. What each does, where each is wrong, and when to use both.",
-  "h1": "Ableton auto-detect BPM vs. browser detection",
-  "heroText": "Ableton can guess a clip's tempo when you warp it, and it can guess wrong on a loop that starts off the beat. Reading the file in a browser first gives you a BPM and key to type in, with nothing uploaded. The two answer the same question from different directions.",
+  "title": "Song Key BPM Finder: Ableton Auto-Detect BPM Guide",
+  "description": "Learn how Ableton auto-detect BPM and Auto-Warp behave, then verify a track's real tempo in your browser with half-time and double-time checks.",
+  "h1": "Ableton BPM Detect: Verify Auto-Detected Tempo",
+  "heroText": "Check a recording independently when Ableton auto-detect bpm results look twice too fast, half too slow, or misaligned with the beat. Drop the audio into the browser analyzer above to read its tempo, key, Camelot code, half-time and double-time alternatives, and confidence flag with no upload. The allowance is 1 full-track analysis per session on the free plan.",
   "ctas": [
     {
-      "label": "See how the reading is made",
-      "href": "/accuracy/",
-      "primary": false
+      "label": "Analyze a track's tempo",
+      "href": "/ableton-auto-detect-bpm/",
+      "primary": true
     }
   ],
   "sections": [
     {
-      "id": "how-ableton-reads",
-      "title": "How Ableton reads a clip's tempo",
-      "body": "Live warps a clip to the set's tempo using warp markers. Auto-warp places the first markers for you and offers a detected tempo you can then correct by hand.",
+      "id": "how-live-reads-tempo",
+      "title": "How Live reads imported audio",
+      "body": "Live's first analysis finds transients, which [Ableton's Live 12 manual](https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping/) describes as amplitude peaks indicating where notes or beats begin. Those peaks guide initial Warp Markers and playback sync.",
       "items": [
         {
-          "title": "It needs the whole loop",
-          "body": "Auto-warp works from the clip's transients. A clip trimmed mid-bar or a recording with pickup notes often gets a tempo that is one beat out."
+          "title": "Auto-Warp changes sync, not identity",
+          "body": "Auto-Warp Long Samples is enabled by default and places a Warp Marker on each bar's first beat after warping. A warped clip normally follows the Live Set's tempo rather than exposing one fixed number as the whole story."
         },
         {
-          "title": "It is a DAW, not an analyzer",
-          "body": "Ableton returns a tempo to warp against; it does not hand you a musical key or a Camelot code for the clip."
+          "title": "The Warp switch decides the reference",
+          "body": "With Warp on, a rhythmically structured clip is stretched to the Set tempo. With Warp off, the sample plays at its original tempo unaffected by that Set value, which is why the same clip can appear to disagree with your expectations."
+        },
+        {
+          "title": "One-shots need different handling",
+          "body": "Live's Auto default leaves non-rhythmic material such as percussion one shots, textures, sound effects and spoken word unwarped, while loops and full songs are intended for tempo synchronization."
         }
       ]
     },
     {
       "id": "side-by-side",
-      "title": "Side by side",
-      "body": "The differences that decide which one to reach for:",
-      "table": {
-        "caption": "Ableton auto-warp and this site's browser analysis, compared",
-        "columns": [
-          "What",
-          "Ableton auto-warp",
-          "Song Key BPM Finder"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Where it runs",
-              "In Ableton Live, on your computer",
-              "In your browser, on your computer"
-            ],
-            "status": "working",
-            "recordKey": "cmp-runs"
-          },
-          {
-            "cells": [
-              "What it returns",
-              "A tempo for warping the clip",
-              "BPM, musical key and Camelot code"
-            ],
-            "status": "working",
-            "recordKey": "cmp-returns"
-          },
-          {
-            "cells": [
-              "What it needs",
-              "An audio clip loaded in Live",
-              "An audio file you choose"
-            ],
-            "status": "working",
-            "recordKey": "cmp-needs"
-          },
-          {
-            "cells": [
-              "Cost to try",
-              "Ableton Live (paid licence)",
-              "Free"
-            ],
-            "status": "working",
-            "recordKey": "cmp-cost"
-          }
-        ]
-      }
-    },
-    {
-      "id": "when-to-use-each",
-      "title": "When to use each",
-      "body": "They do not compete; you can use both in one workflow.",
+      "title": "Set tempo, clip tempo and independent checks",
+      "body": "These numbers answer different questions. Comparing them side by side shows whether you are looking at playback speed, source material speed or a timing estimate.",
       "items": [
         {
-          "title": "Before you open the DAW",
-          "body": "Read the file in the [BPM Finder](/) and the [key finder](/camelot-key-finder/) first. Type the BPM into Live and the warp markers line up on the grid without a guess."
+          "title": "Set tempo controls the session grid",
+          "body": "The Control Bar Tempo field sets Live playback speed in BPM down to hundredths. Warped follower clips stretch to it, so a Set already running at 140 BPM will pull a compatible loop toward 140 unless tempo relationships are overridden."
         },
         {
-          "title": "Inside Ableton",
-          "body": "Once the clip is warped, auto-warp is what keeps it on the grid. Correct the first marker to the downbeat and the rest follows."
+          "title": "Clip leadership can reverse the direction",
+          "body": "In Arrangement View, a clip set to Lead makes the Set follow tempo determined by that clip's Warp Markers and deactivates the normal tempo field. Only one leader actually governs when several are present, with priority rules applying across tracks."
         },
         {
-          "title": "For a DJ set",
-          "body": "Need the key and tempo of a whole crate? Whole-folder batch analysis and CSV export are planned and coming soon — not yet available. Today you can analyze one track at a time in your browser."
+          "title": "Independent analysis measures the source",
+          "body": "Running a copy through the [Song Key & BPM Finder home analyzer](/) measures the audio file before Live stretches it. It also supplies half-time and double-time candidates, which helps explain a reading of 70 BPM against 140 BPM without guessing which pulse you meant."
+        },
+        {
+          "title": "Manual tapping checks your perceived beat",
+          "body": "Live's own Tap Tempo button follows clicks or mapped keys and responds immediately, becoming more accurate with more taps. Use our [online tap counter](/tap-tempo/) when you want the same listening-based check without changing the Set's transport tempo."
+        }
+      ]
+    },
+    {
+      "id": "verify-a-suspect-reading",
+      "title": "Verify a suspect reading step by step",
+      "body": "Work from the listening reference back to the grid so you can tell a wrong detection from an intentional stretch.",
+      "steps": [
+        {
+          "title": "Confirm whether Warp is enabled",
+          "body": "Open the clip's audio settings and note the Warp state before comparing numbers. Remember that a follower clip playing at Set speed is expected to differ from its unwarped source if the two tempos differ."
+        },
+        {
+          "title": "Compare unwarped playback with analysis",
+          "body": "Temporarily switch Warp off to hear the sample unaffected by Set tempo, then run the file through the independent analyzer. Cross-check half and double values and read the [method behind the tempo estimate](/accuracy/) if confidence is low."
+        },
+        {
+          "title": "Inspect transient placement at bar starts",
+          "body": "If the number is right but loops drift, look at initial markers rather than only BPM. Move a misplaced downbeat marker to the real attack or add markers where manual transients are missing so the grid locks to musical beats."
+        },
+        {
+          "title": "Adjust exported speed only after confirming",
+          "body": "Once you know the source tempo you actually want, use the [tempo and pitch changer](/bpm-changer/) to produce a cleanly timed copy with WAV export before bringing it back into a project."
+        }
+      ]
+    },
+    {
+      "id": "settings-and-tempo-exceptions",
+      "title": "Live settings that change the outcome",
+      "body": "Record, Warp & Launch settings decide defaults for newly loaded material; existing edited clips can behave differently because their saved markers and Warp state remain attached.",
+      "items": [
+        {
+          "title": "Short sample defaults are separate",
+          "body": "Loop/Warp Short Samples offers unwarped one shot, warped one shot, warped loop and Auto choices. Auto is selected by default, so Live chooses behavior according to the specific sample instead of treating every sound as a loop."
+        },
+        {
+          "title": "Default Warp Mode affects sound",
+          "body": "Beats is the initial default Warp Mode, but the chosen mode defines the time-stretching algorithm and therefore the clip's sound. A timing mismatch and an audio-quality artifact are separate problems."
+        },
+        {
+          "title": "Nudging and Follower serve other jobs",
+          "body": "Phase Nudge buttons temporarily speed up or slow down Set playback for live sources or turntables, while Tempo Follower synchronizes Live's tempo with an external audio source rather than permanently labeling a file on disk."
         }
       ]
     }
   ],
   "faq": [
     {
-      "question": "Does Ableton auto-warp always get the BPM right?",
-      "answer": "No. It relies on transients, so a loop that starts off the beat, a trimmed sample or a recording with a slow intro can come out one beat out. Setting the first warp marker on the downbeat fixes it."
+      "question": "What is the .asd file Ableton creates?",
+      "answer": "When a sample is first added to a Live Set, Live creates a companion .asd analysis file. According to [Ableton's file manual](https://www.ableton.com/en/live-manual/12/managing-files-and-sets), its analyzed data optimizes stretching quality when warping, detects the tempo of long samples, and draws the sample waveform. Live reads this file instead of analyzing the sample again, and Ableton recommends keeping it beside the original audio so it can be found."
     },
     {
-      "question": "Can I get a BPM to type into Ableton without owning Live?",
-      "answer": "Yes. Drop the file into the browser-based [BPM finder](/) and read the number; nothing is uploaded and no account is needed."
+      "question": "Why does Live's Tempo field show decimals?",
+      "answer": "Live displays coarse tempo in BPM alongside fine tempo in hundredths of a BPM. Both values can be key- or MIDI-mapped separately, which is useful when a performance needs small tempo adjustments rather than whole-number jumps."
     },
     {
-      "question": "Does this site connect to Ableton?",
-      "answer": "No. Song Key BPM Finder is an independent site and is not affiliated with or endorsed by Ableton. It reads the file and gives you the numbers to type in."
+      "question": "Can I map Ableton's Tap Tempo to a keyboard key?",
+      "answer": "Yes. Ableton's manual describes turning on Key Map Mode in the Control Bar, selecting the Tap Tempo button, pressing your chosen computer key, and leaving Key Map Mode. You can also assign Tap Tempo to a MIDI note or footswitch controller."
     },
     {
-      "question": "Why does the same clip read at half or double the tempo?",
-      "answer": "A tempo grid can always be counted at half or double speed. Tap along to check which one your count matches with the [tap tempo tool](/tap-tempo/)."
+      "question": "Why does playback restart with four taps?",
+      "answer": "If Ableton's Start Playback with Tap Tempo option is enabled in Record, Warp & Launch settings, tapping can trigger transport as well as set tempo. In a 4/4 time signature, Live takes four taps before starting song playback at that tempo."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Ableton auto-detect BPM vs. browser detection",
-    "author": {
-      "@type": "Organization",
-      "name": "Song Key BPM Finder"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Song Key BPM Finder"
-    }
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Ableton Auto-Detect BPM: How It Works and How to Verify",
+        "mainEntityOfPage": "https://songkeyandbpmfinder.com/ableton-auto-detect-bpm/",
+        "author": {
+          "@type": "Organization",
+          "name": "Song Key BPM Finder"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Song Key BPM Finder"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the .asd file Ableton creates?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When a sample is first added to a Live Set, Live creates a companion .asd analysis file. According to [Ableton's file manual](https://www.ableton.com/en/live-manual/12/managing-files-and-sets), its analyzed data optimizes stretching quality when warping, detects the tempo of long samples, and draws the sample waveform. Live reads this file instead of analyzing the sample again, and Ableton recommends keeping it beside the original audio so it can be found."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does Live's Tempo field show decimals?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Live displays coarse tempo in BPM alongside fine tempo in hundredths of a BPM. Both values can be key- or MIDI-mapped separately, which is useful when a performance needs small tempo adjustments rather than whole-number jumps."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I map Ableton's Tap Tempo to a keyboard key?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ableton's manual describes turning on Key Map Mode in the Control Bar, selecting the Tap Tempo button, pressing your chosen computer key, and leaving Key Map Mode. You can also assign Tap Tempo to a MIDI note or footswitch controller."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does playback restart with four taps?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If Ableton's Start Playback with Tap Tempo option is enabled in Record, Warp & Launch settings, tapping can trigger transport as well as set tempo. In a 4/4 time signature, Live takes four taps before starting song playback at that tempo."
+            }
+          }
+        ]
+      }
+    ]
   }
 }

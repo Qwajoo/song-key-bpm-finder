@@ -1,163 +1,70 @@
 {
-  "title": "Song Key BPM Finder Privacy Policy – Files Analysed in Your Browser",
-  "description": "How Song Key BPM Finder handles your files and data: audio is analysed in your browser and never uploaded, and this page states what the site does store.",
+  "title": "Privacy Policy – Song Key BPM Finder",
+  "description": "How Song Key BPM Finder handles browser-based audio analysis, analytics scripts, contact messages, cookies and privacy requests.",
   "h1": "Privacy Policy",
-  "heroText": "Song Key BPM Finder analyses your audio in your browser, so the files you open are never sent to this site or to anyone else. This policy states what the site does and does not keep.",
+  "heroText": "This policy explains what information Song Key BPM Finder processes when you analyse audio, browse pages or send a message. Your chosen audio file is analysed in your browser, while analytics and contact-form submissions can involve data processed on servers.",
   "ctas": [
     {
-      "label": "Contact us about privacy",
+      "label": "Send a privacy request",
       "href": "/contact/",
       "primary": true
     }
   ],
   "sections": [
     {
-      "id": "what-we-do-with-your-files",
-      "title": "Your audio files",
-      "body": "Audio you choose is read by the analysis running in your browser on your own device. Your audio content, file names, and analysis results (key, Camelot code and BPM) stay on your device and are never uploaded. The site only records anonymous, non-identifying job summary telemetry (such as duration, format, and success/failure status) without any file content, file name, or personal data.",
+      "id": "local-audio",
+      "title": "Audio stays in your browser",
+      "body": "Audio chosen for key, tempo or speed-and-pitch processing is decoded and analysed locally on your device rather than uploaded to the site. Decoding uses in-memory browser audio features described in [MDN's Web Audio documentation](https://developer.mozilla.org/en-US/docs/Web/API/BaseAudioContext/decodeAudioData), and refreshing or closing the page ends that session without leaving a server copy of your audio."
+    },
+    {
+      "id": "analytics",
+      "title": "Analytics and technical data",
+      "body": "The site runs analytics scripts to understand visits and page use. These scripts and ordinary hosting security logs can process technical details such as requested URLs, referring pages, timestamps, browser type and approximate location.",
       "items": [
         {
-          "title": "What is not sent",
-          "body": "Your audio content, file names, and analysis results (key, Camelot code and BPM) are never sent to this site. They stay on your device: we do not receive, upload or store your audio files, their file names, or your key, Camelot code and BPM readings. The site only records anonymous, non-identifying job summary telemetry (such as duration, format, and success/failure status), with no file content, file name or personal data."
+          "title": "Cookies and similar storage",
+          "body": "Analytics scripts may set or read cookies or similar browser storage. The [cookie policy](/cookies/) describes these practices, and browser settings let you block or clear cookies, though preferences may not persist."
         },
         {
-          "title": "What happens in the browser",
-          "body": "The browser decodes the file for long enough to measure pitch and tempo, then releases it. Closing or reloading the page ends that session. Only anonymous, non-identifying job summary telemetry (such as duration, format and success/failure status) is recorded, with no file content, file name or analysis results."
+          "title": "What measurements are used for",
+          "body": "Aggregate visit measurements help identify broken routes, show which tools people use and assess whether pages answer visitors' questions. Audio file contents are not collected for analytics."
         }
       ]
     },
     {
-      "id": "what-the-site-stores",
-      "title": "What this site keeps",
-      "body": "This site keeps only anonymous, non-identifying job summary telemetry about analysis runs, standard hosting request logs needed to deliver pages, and the messages you choose to send it.",
-      "items": [
-        {
-          "title": "Anonymous job summary telemetry",
-          "body": "The site only records anonymous, non-identifying job summary telemetry from analysis runs, such as duration, format, and success/failure status. No file content, no file name, no audio data and no analysis results (key, Camelot code or BPM) are included, and this telemetry contains no personal data. Page-view and cookie measurements are separate and are disclosed under Cookies, analytics and other parties below."
-        },
-        {
-          "title": "Server records",
-          "body": "Like any website, the hosting provider records the request that delivered the page, which includes an IP address, browser type and the page requested. These records are used to deliver pages and to keep the service running, and they are not tied to the audio you analyse."
-        },
-        {
-          "title": "Local browser storage",
-          "body": "The site may keep a small amount of data on your device, such as your display preferences, so a setting you made is remembered. It is stored in your browser and does not travel with you to other sites."
-        },
-        {
-          "title": "Messages you send",
-          "body": "If you write through the form on the [contact page](/contact/), the site receives your name, your contact address if you give one, and your message, so it can reply. These are kept only as long as the conversation needs them."
-        }
-      ]
+      "id": "messages",
+      "title": "Messages you send",
+      "body": "When you submit the contact form, the text you write and your reply details are stored by the site's backend so the owner can respond. Operational metadata such as submission time or spam-prevention signals may be stored alongside the message."
     },
     {
-      "id": "cookies-and-third-parties",
-      "title": "Cookies, analytics and other parties",
-      "body": "The key, BPM and tap tools do not require cookies to work. The site does load third-party analytics and tag-management tools to measure page traffic, feature usage and interactions. It runs no advertising network and shows no ad slots.",
-      "items": [
-        {
-          "title": "Google Analytics 4 (GA4)",
-          "body": "Measurement ID G-XGR8V5Y22E. Measures page views, feature usage, and device and browser information. GA4 sets cookies named _ga and _ga_* to distinguish visits and sessions, and sends that usage data to Google."
-        },
-        {
-          "title": "Google Tag Manager (GTM)",
-          "body": "Container ID GTM-P4ZDSRQF. A tag management container used to load configured analytics tags on the site."
-        },
-        {
-          "title": "Microsoft Clarity",
-          "body": "Project ID zwz8wmfb2d. Captures interaction analytics such as clicks, scroll depth, session diagnostics and heatmaps, and sends that data to Microsoft. Clarity sets cookies named _clck and _clsk."
-        },
-        {
-          "title": "Plausible Analytics",
-          "body": "A privacy-friendly, cookieless aggregate traffic measurement tool configured for songkeyandbpmfinder.com. It measures aggregate page visits without setting cookies or using a persistent visitor identifier."
-        },
-        {
-          "title": "Your audio files are not sent to analytics",
-          "body": "Audio files or songs you open in the tools are analysed locally in your browser and are never sent to Google Analytics 4, Google Tag Manager, Microsoft Clarity, Plausible Analytics or any other analytics provider. These tools receive page-view and interaction metrics only, never your music files, file names or key and BPM readings. Your analysis results (key, Camelot code and BPM) stay on your device and are never sent to analytics providers either."
-        },
-        {
-          "title": "Payment provider",
-          "body": "If paid credit packs open for purchase, checkout will be handled by a payment provider, which processes the card details and receives what it needs to confirm the purchase. Card numbers never reach this site."
-        },
-        {
-          "title": "Sign-in",
-          "body": "If a free account is offered later, sign-in would use a third-party identity provider to verify who you are, and that provider would see the address you signed in with."
-        }
-      ]
+      "id": "sharing",
+      "title": "Service providers and disclosures",
+      "body": "Third-party services for hosting, analytics or site security may process data on the site's behalf to deliver those functions. Information may also be disclosed where required by law or needed to protect the site and its visitors from abuse. Contact messages are not sold as a business product."
     },
     {
-      "id": "your-rights",
-      "title": "Your choices and rights",
-      "body": "You can ask about the data the site holds, manage or block analytics cookies in your browser, and use the tools without giving the site anything about yourself.",
+      "id": "retention-rights",
+      "title": "Retention and your choices",
+      "body": "Contact messages are kept for as long as reasonably needed to handle an enquiry and maintain business records, unless deletion is granted sooner. Server logs and analytics records follow the retention settings of the services producing them.",
       "items": [
         {
-          "title": "Managing or opting out of analytics cookies",
-          "body": "You can block or delete the _ga, _ga_*, _clck and _clsk cookies in your browser's privacy settings, browse in a private window, use a content or script blocker that stops analytics scripts from loading, or install Google's official Google Analytics opt-out browser add-on. Blocking or clearing analytics cookies does not affect the key, BPM, batch or tap tools, which work without any cookies. Our [cookie policy](/cookies/) explains these steps in more detail."
+          "title": "Access and correction",
+          "body": "Use the contact page to ask what personal details in a stored message relate to you or to correct inaccurate details. Identify the approximate date of your message so it can be matched."
         },
         {
-          "title": "Ask for a copy or a deletion",
-          "body": "Write to the site through the [contact page](/contact/) and ask what is held about you, or ask for it to be corrected or deleted. The site answers requests about the data it holds."
+          "title": "Deletion requests",
+          "body": "You can ask for a contact message to be deleted. Records still required by law or a legitimate security obligation may be retained, and you will be told if that limits the request."
         },
         {
-          "title": "Requests are answered",
-          "body": "A request about stored messages or account data is answered directly. Audio you analysed never left your device and so cannot be deleted from the site: there is nothing stored to delete."
+          "title": "Browser controls",
+          "body": "Use browser privacy settings to delete cookies or restrict scripts. Local audio sessions do not create a server-side audio account that needs closing; see the [terms of service](/terms/) for service conditions."
         }
       ]
-    },
-    {
-      "id": "changes-and-contact",
-      "title": "Changes to this policy",
-      "body": "If the data practices change, this page is updated with the new wording, and the date below shows when the policy last changed.",
-      "items": [
-        {
-          "title": "Questions about privacy",
-          "body": "If anything in this policy is unclear, send it through the [contact page](/contact/) and the site will answer it."
-        },
-        {
-          "title": "Related documents",
-          "body": "Our [terms of service](/terms/) and [cookie policy](/cookies/) set out the rest of how this site is run."
-        }
-      ]
-    },
-    {
-      "id": "your-files",
-      "title": "Your Files",
-      "body": "Your audio content, file names, and analysis results (key, Camelot code and BPM) stay on your device and are never uploaded. Only single-file in-browser analysis is currently available, and it runs entirely in your browser on your own device. The site only records anonymous, non-identifying job summary telemetry (such as duration, format, and success/failure status) without any file content, file name, or personal data. Your audio files, their names and your readings are also never sent to Google Analytics 4, Google Tag Manager, Microsoft Clarity, Plausible Analytics or any other analytics provider."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Article",
-        "headline": "Song Key BPM Finder Privacy Policy – Files Analysed in Your Browser",
-        "description": "How Song Key BPM Finder handles your files and data: audio is analysed in your browser and never uploaded, and this page states what the site does store.",
-        "mainEntityOfPage": {
-          "@type": "WebPage",
-          "@id": "https://songkeyandbpmfinder.com/privacy/"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "Song Key BPM Finder",
-          "url": "https://songkeyandbpmfinder.com/"
-        }
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Song Key & BPM Finder",
-            "item": "https://songkeyandbpmfinder.com/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Privacy Policy",
-            "item": "https://songkeyandbpmfinder.com/privacy/"
-          }
-        ]
-      }
-    ]
+    "@type": "WebPage",
+    "name": "Privacy Policy – Song Key BPM Finder",
+    "url": "https://songkeyandbpmfinder.com/privacy/"
   }
 }

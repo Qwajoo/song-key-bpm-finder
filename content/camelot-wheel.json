@@ -1,162 +1,489 @@
 {
-  "title": "Camelot Wheel – Interactive DJ Key Wheel",
-  "description": "Read the Camelot wheel at a glance: neighbours that mix cleanly, relative major and minor pairs, and how to spin a set in one key. Free, no sign-up.",
-  "h1": "Camelot Wheel",
-  "heroText": "The Camelot wheel puts all 24 musical keys on one numbered circle so you can see which tracks mix cleanly before you load them. Every key gets a number from 1 to 12 and a letter, A for minor and B for major. Neighbouring numbers sit next to each other because they share notes.",
+  "title": "Camelot Wheel – Song Key BPM Finder Mixing Chart",
+  "description": "Use this Camelot wheel chart to find compatible keys from 1A to 12B, plan harmonic mixes, and check a song's key and BPM before your next transition.",
+  "h1": "Camelot Wheel: Harmonic Mixing Chart",
+  "heroText": "Use this Camelot wheel reference to find keys that blend cleanly before you mix two tracks. Look up a code from 1A to 12B in the full chart below, or [detect a track's key and Camelot code in your browser](/camelot-key-finder/) first when you are starting from an audio file.",
   "ctas": [
     {
-      "label": "Find a track's Camelot code",
-      "href": "/camelot-key-finder/",
+      "label": "Find a track's key and BPM",
+      "href": "/",
       "primary": true
     }
   ],
   "sections": [
     {
-      "id": "reading-the-wheel",
-      "title": "Reading the wheel",
-      "body": "Using a Camelot wheel for harmonic mixing comes down to a few repeatable moves. The two that cover most DJ sets are stepping one number round the circle, or switching letter at the same number — both keep the tracks inside the same key family.",
+      "id": "reading-the-chart",
+      "title": "How to read the wheel",
+      "body": "The inner ring marked A holds the twelve minor keys, while the outer ring marked B holds their relative major keys. Numbers 1 to 12 run around the circle of fifths, and position 12 connects straight back to position 1 in the [harmonic mixing guide published by Mixed In Key](https://mixedinkey.com/harmonic-mixing-guide).",
       "items": [
         {
-          "title": "One number up or down",
-          "body": "8A to 9A, or 8A to 7A. Neighbouring numbers share six of seven notes, so the blend sounds clean while the harmony shifts by a step."
+          "title": "Enharmonic spellings share a code",
+          "body": "The same pitch collection can be written with sharps or flats. G♯ minor and A♭ minor are both 1A, so either spelling points you to the same row in the table."
         },
         {
-          "title": "Same number, other letter",
-          "body": "8A to 8B. This is the relative major or minor of the same key (A minor to C major), so the chords fit without moving the number."
-        },
-        {
-          "title": "The energy jump",
-          "body": "Jump three numbers round the wheel (8A to 11A) for a harder harmonic shift. It can clash, so check by ear before you drop it in the mix."
+          "title": "Match software labels carefully",
+          "body": "Some decks print a musical key such as F minor rather than a code. Find that key name in the table first, then read its neighbouring codes across the row."
         }
       ]
     },
     {
-      "id": "a-set-in-practice",
-      "title": "A set in practice: building a harmonic DJ mix on the Camelot wheel",
-      "body": "The Camelot wheel is a map of the 24 musical keys arranged like a clock: numbers 1 to 12 run round the outside, A marks minor keys on the inner ring logic (A for minor, B for major) and B marks their relative major keys. To use the Camelot wheel for harmonic mixing, you read each track's code, then pick the next track by moving along safe paths — the same number and letter (same key), one number up or down with the same letter (adjacent key a perfect fifth away, sharing six of seven notes), or the same number with the other letter (relative major/minor pair sharing the exact same notes). Here is a realistic house set built from an opening track coded 8A (A minor) at 124 BPM, and how to run every move in BPM.",
-      "steps": [
-        {
-          "title": "Opening track — 8A at 124 BPM (A minor)",
-          "body": "Start on an 8A groove record at 124 BPM with a clean four-on-the-floor intro and a clear minor chord progression. Note the Camelot code from your library or run an unknown file through the [Camelot key finder](/camelot-key-finder/) before you cue it up. You now have three low-risk exits from this deck: stay at 8A for a pure same-key blend, move one number to 9A (E minor) or 7A (D minor), or flip the letter to 8B (C major)."
-        },
-        {
-          "title": "Move 1 — 8A → 9A: adjacent minor up (+1 number on the A ring)",
-          "body": "Load an 8A → 9A follow-up at 124 BPM (or 126 BPM). Moving from 8A (A minor) to 9A (E minor) steps one position clockwise on the minor ring: E minor is the dominant minor of A minor and shares six of A minor's seven notes, so sustained chords overlap smoothly. Tempo plan: if the second track is 126 BPM, either pitch it down 2 BPM (−1.6% on the fader) to lock at 124 BPM during the blend, or bring the outgoing deck up slowly from 124 to 125–126 BPM over a phrase. Energy effect: a gentle lift without a harsh key jump."
-        },
-        {
-          "title": "Move 2 — 9A → 9B: relative major / minor switch (same number, A → B)",
-          "body": "From 9A (E minor), step to 9B (G major) at 125–126 BPM. Keeping the number 9 and switching the letter moves to the relative major, which uses the identical seven notes as E minor — the difference is which chord feels like home. Because the pitch collection does not change, you can run long 16- or 32-bar blends with vocals and pads overlapping. Energy effect: lifts the mood from minor tension to a brighter, more open feel while keeping the drive at 126 BPM."
-        },
-        {
-          "title": "Move 3 — 9B → 8B: step down on the B ring (−1 number, G major → C major)",
-          "body": "Next bring in an 8B track (C major) around 126–128 BPM. Dropping from 9B (G major) to 8B (C major) moves one number anticlockwise on the major ring — the subdominant relationship, again sharing six of seven notes. Tempo plan: 126 BPM on deck A to 128 BPM on deck B is a +1.6% pitch adjustment on the incoming track, small enough for key lock to keep the vocal timbre natural. Energy effect: a clean step toward peak-time major-key bounce without leaving the harmonic family."
-        },
-        {
-          "title": "Move 4 — 8B → 8A: relative minor return (same number, B → A)",
-          "body": "To bring the room back down from peak major brightness, switch from 8B (C major) back to 8A (A minor) — the relative minor at the same number. If your next 8A track sits at 124 BPM while you are playing at 128 BPM, avoid a sudden −3.1% fader yank mid-phrase: either adjust the tempo gradually during an instrumental break over 16 bars, or pick an 8A track mastered around 126–128 BPM so the tempo gap stays within 1–2 BPM. This is also the point to remember the free plan allowance on the web tools: 1 full-track analysis per session on the free plan, so tag your library codes ahead of time and only analyze unknown tracks one at a time."
-        },
-        {
-          "title": "Energy lift or drop on the wheel: when to go further than one step",
-          "body": "Safe everyday moves are +1 / −1 with the same letter and A ↔ B at the same number. When you want a deliberate energy jump — for example 8A (A minor) up to 10A (B minor) or a bigger lift to 11A (C♯ minor) — expect real harmonic tension: 8A → 10A (A minor to B minor) shifts two notes and can clash on overlapping chords or vocals. Instead of long blends on a jump, use an echo-out, a drum-only loop, a breakdown with no chord pad, or a quick cut on the drop so the two keys never sing against each other."
-        },
-        {
-          "title": "What to avoid on the Camelot wheel",
-          "body": "Avoid mixing opposite sides of the wheel (6 numbers apart, like 8A into 2A, F minor) or jumping 2+ numbers during a long chord overlap — 8A (A minor) into 10A (B minor) clashes because B minor's F♯ and B fight A minor's C and E. Also avoid assuming matching codes mean matching tempos: 8A at 118 BPM into 8A at 132 BPM is still a trainwreck unless you beatmatch first. Always verify both key and BPM — for example with the [BPM finder on the home page](/) and [tap tempo](/tap-tempo/) — and check unfamiliar keys by ear, because automated detectors occasionally swap relative major and minor."
-        }
-      ],
+      "id": "wheel-chart",
+      "title": "Complete 1A to 12B key chart",
+      "body": "Each row lists the three standard neighbour positions that share the most harmonic overlap with the selected code. Use the code column to jump straight to the key names you see on your player.",
       "table": {
-        "caption": "Walkthrough summary: codes, keys and tempo moves for this Camelot wheel set",
+        "caption": "Camelot codes, musical keys and their three standard neighbouring positions",
         "columns": [
-          "Move",
-          "Keys on the wheel",
-          "Why it works",
-          "Tempo plan (BPM)"
+          "Code",
+          "Musical key",
+          "Neighbouring codes"
         ],
         "rows": [
           {
             "cells": [
-              "Start",
-              "8A — A minor",
-              "Home key for the opening section",
-              "124 BPM on deck A"
-            ]
+              "1A",
+              "G♯ minor (A♭ minor)",
+              "12A, 2A, 1B"
+            ],
+            "status": "working",
+            "recordKey": "camelot-1a",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel/"
           },
           {
             "cells": [
-              "8A → 9A",
-              "A minor → E minor",
-              "Adjacent minor (+1 on A ring): 6 of 7 notes shared",
-              "124 → 126 BPM via −1.6% pitch on incoming or gentle fader ramp"
-            ]
+              "2A",
+              "D♯ minor (E♭ minor)",
+              "1A, 3A, 2B"
+            ],
+            "status": "working",
+            "recordKey": "camelot-2a",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel/"
           },
           {
             "cells": [
-              "9A → 9B",
-              "E minor → G major",
-              "Relative major switch (same number, A → B): identical notes",
-              "126 BPM steady, long 16–32 bar blend"
-            ]
+              "3A",
+              "B♭ minor",
+              "2A, 4A, 3B"
+            ],
+            "status": "working",
+            "recordKey": "camelot-3a",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel/"
           },
           {
             "cells": [
-              "9B → 8B",
-              "G major → C major",
-              "Step down on B ring (−1 on B): 6 of 7 notes shared",
-              "126 → 128 BPM (+1.6% on incoming, key lock on)"
-            ]
+              "4A",
+              "F minor",
+              "3A, 5A, 4B"
+            ],
+            "status": "working",
+            "recordKey": "camelot-4a",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel/"
           },
           {
             "cells": [
-              "8B → 8A",
-              "C major → A minor",
-              "Relative minor return (same number, B → A): mood drop",
-              "Bring 128 down gradually toward 124–126 BPM in an intro"
-            ]
+              "5A",
+              "C minor",
+              "4A, 6A, 5B"
+            ],
+            "status": "working",
+            "recordKey": "camelot-5a",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel/"
           },
           {
             "cells": [
-              "Avoid (long blend)",
-              "8A → 10A or 8A → 2A",
-              "Two-step or opposite-wheel jumps clash on overlapping chords",
-              "Use drum-only loops, echo-outs or hard cuts instead"
-            ]
+              "6A",
+              "G minor",
+              "5A, 7A, 6B"
+            ],
+            "status": "working",
+            "recordKey": "camelot-6a",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel/"
+          },
+          {
+            "cells": [
+              "7A",
+              "D minor",
+              "6A, 8A, 7B"
+            ],
+            "status": "working",
+            "recordKey": "camelot-7a",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel/"
+          },
+          {
+            "cells": [
+              "8A",
+              "A minor",
+              "7A, 9A, 8B"
+            ],
+            "status": "working",
+            "recordKey": "camelot-8a",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel/"
+          },
+          {
+            "cells": [
+              "9A",
+              "E minor",
+              "8A, 10A, 9B"
+            ],
+            "status": "working",
+            "recordKey": "camelot-9a",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel/"
+          },
+          {
+            "cells": [
+              "10A",
+              "B minor",
+              "9A, 11A, 10B"
+            ],
+            "status": "working",
+            "recordKey": "camelot-10a",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel/"
+          },
+          {
+            "cells": [
+              "11A",
+              "F♯ minor",
+              "10A, 12A, 11B"
+            ],
+            "status": "working",
+            "recordKey": "camelot-11a",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel/"
+          },
+          {
+            "cells": [
+              "12A",
+              "C♯ minor (D♭ minor)",
+              "11A, 1A, 12B"
+            ],
+            "status": "working",
+            "recordKey": "camelot-12a",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel/"
+          },
+          {
+            "cells": [
+              "1B",
+              "B major",
+              "12B, 2B, 1A"
+            ],
+            "status": "working",
+            "recordKey": "camelot-1b",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel/"
+          },
+          {
+            "cells": [
+              "2B",
+              "F♯ major",
+              "1B, 3B, 2A"
+            ],
+            "status": "working",
+            "recordKey": "camelot-2b",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel/"
+          },
+          {
+            "cells": [
+              "3B",
+              "D♭ major (C♯ major)",
+              "2B, 4B, 3A"
+            ],
+            "status": "working",
+            "recordKey": "camelot-3b",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel/"
+          },
+          {
+            "cells": [
+              "4B",
+              "A♭ major (G♯ major)",
+              "3B, 5B, 4A"
+            ],
+            "status": "working",
+            "recordKey": "camelot-4b",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel/"
+          },
+          {
+            "cells": [
+              "5B",
+              "E♭ major (D♯ major)",
+              "4B, 6B, 5A"
+            ],
+            "status": "working",
+            "recordKey": "camelot-5b",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel/"
+          },
+          {
+            "cells": [
+              "6B",
+              "B♭ major (A♯ major)",
+              "5B, 7B, 6A"
+            ],
+            "status": "working",
+            "recordKey": "camelot-6b",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel/"
+          },
+          {
+            "cells": [
+              "7B",
+              "F major",
+              "6B, 8B, 7A"
+            ],
+            "status": "working",
+            "recordKey": "camelot-7b",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel/"
+          },
+          {
+            "cells": [
+              "8B",
+              "C major",
+              "7B, 9B, 8A"
+            ],
+            "status": "working",
+            "recordKey": "camelot-8b",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel/"
+          },
+          {
+            "cells": [
+              "9B",
+              "G major",
+              "8B, 10B, 9A"
+            ],
+            "status": "working",
+            "recordKey": "camelot-9b",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel/"
+          },
+          {
+            "cells": [
+              "10B",
+              "D major",
+              "9B, 11B, 10A"
+            ],
+            "status": "working",
+            "recordKey": "camelot-10b",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel/"
+          },
+          {
+            "cells": [
+              "11B",
+              "A major",
+              "10B, 12B, 11A"
+            ],
+            "status": "working",
+            "recordKey": "camelot-11b",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel/"
+          },
+          {
+            "cells": [
+              "12B",
+              "E major",
+              "11B, 1B, 12A"
+            ],
+            "status": "working",
+            "recordKey": "camelot-12b",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-28",
+            "sourceUrl": "https://mixedinkey.com/camelot-wheel/"
           }
-        ]
+        ],
+        "lastCheckedAt": "2026-12-28"
       }
     },
     {
-      "id": "what-the-wheel-is-not",
-      "title": "What the wheel is not",
-      "body": "The Camelot wheel is a mixing aid, not a music-theory textbook.",
+      "id": "mixing-moves",
+      "title": "Six ways to move between tracks",
+      "body": "Harmonic mixing works by keeping shared tones sounding while the bass and chords change underneath. Choose a move according to how long you blend and how much melodic contrast you want.",
       "items": [
         {
-          "title": "Not a substitute for your ears",
-          "body": "A compatible pair can still clash on a specific chord or vocal line. Treat the code as a strong hint, then listen before you commit a blend."
+          "title": "Hold one code for layered parts",
+          "body": "Playing two tracks at the same code leaves neither song's home chord fighting the other. It suits long blends of drums, pads or vocal phrases; when layering a short loop, verify it with the [sample key finder](/sample-key-finder/) first."
         },
         {
-          "title": "Not a notation system",
-          "body": "Musicians read keys as C major or A minor; the wheel gives you 8B and 8A for the same two keys. The two describe the same thing in different words."
+          "title": "Step one number either way",
+          "body": "Moving from 8A to 7A or 9A shifts the harmonic centre by a fifth while sharing most scale notes. Bring the incoming track in on a chorus or verse boundary so the new chord root sounds intentional."
+        },
+        {
+          "title": "Swap the letter on one number",
+          "body": "Crossing from 8A to 8B keeps the key signature's notes but changes the tonal colour from minor to major. Use that contrast when a breakdown lifts out of a darker groove into a brighter chorus."
+        },
+        {
+          "title": "Treat 12 to 1 as one step",
+          "body": "The clock face is circular, so 12B to 1B behaves like any single-number step rather than an eleven-position jump. Check the neighbour column for row 12B or 12A when planning the end of a set."
+        },
+        {
+          "title": "Save bigger jumps for drum passages",
+          "body": "Skipping two numbers or cutting across the circle changes several scale tones at once and can sound tense over sustained chords. Reserve those cuts for percussion-only intros, echo tails or deliberate resets on the floor."
+        },
+        {
+          "title": "Plan a sequence of positions",
+          "body": "A short chain such as 5A to 6A to 7A moves gradually in one direction and gives a set a sense of travel. Write each position down before playing so a sudden key change is a choice, not an accident."
         }
       ]
+    },
+    {
+      "id": "tempo-and-key-checks",
+      "title": "Key fit, tempo and confidence",
+      "body": "Two keys can sit comfortably together and still drift apart if their speeds disagree. Alongside key, our browser analysis returns beats per minute with half-time and double-time readings plus a confidence flag.",
+      "items": [
+        {
+          "title": "Check the confidence flag",
+          "body": "A low or borderline confidence flag means the harmony analysis found a less decisive pattern, such as a long drone or busy percussion. Treat that code cautiously and cross-check against a clear musical passage."
+        },
+        {
+          "title": "Resolve half-time tempo confusion",
+          "body": "A reading of 70 BPM instead of 140 BPM does not change the musical key, but it changes how you match phrase lengths. Compare the detected figure with a manual count using [tap tempo](/tap-tempo/) before syncing two tracks."
+        },
+        {
+          "title": "Close a remaining speed gap",
+          "body": "If a compatible track still runs too fast or slow, the [BPM changer](/bpm-changer/) shifts speed and pitch together in the browser and exports a WAV file. Use that result only when you also like its new key code."
+        }
+      ]
+    },
+    {
+      "id": "next-transition",
+      "title": "Plan your next transition",
+      "body": "Before choosing a neighbouring code, read the [step-by-step method for finding a song's key](/how-to-find-the-key-of-a-song/) so you can double-check any borderline detection by ear."
     }
   ],
   "faq": [
     {
-      "question": "What is the Camelot code of A minor?",
-      "answer": "A minor is 8A and C major, its relative key, is 8B. The number places the pair on the wheel; the letter says which of the two you have."
+      "question": "Why can two tracks with compatible codes still sound bad together?",
+      "answer": "Compatible keys do not remove every clash. Two lead melodies can compete for the same frequency range, overlapping vocal phrases can blur lyrics, and out-of-phase basslines can sound thin. Keep only one lead element forward during a blend, and use EQ or shorter phrase overlap when two busy parts collide."
     },
     {
-      "question": "How do I get the Camelot code of a song?",
-      "answer": "Analyze the audio file in the [Camelot Key Finder](/camelot-key-finder/) and it returns the musical key and the Camelot code together, read in your browser."
+      "question": "Is the Camelot system the same as the circle of fifths?",
+      "answer": "It rearranges the circle of fifths into a DJ-friendly numbering scheme rather than replacing the underlying music theory. Adjacent positions still sit a fifth apart, which is why one-number moves work. The codes replace sharp and flat key names with a number and a letter so positions are quicker to compare on a dark booth screen."
     },
     {
-      "question": "Is the Camelot wheel the same as the circle of fifths?",
-      "answer": "It is built on the circle of fifths: the numbers run round the circle and the letters split each position into major and minor. The wheel just labels them for mixing rather than for reading music."
+      "question": "Do all DJ programs display Camelot codes?",
+      "answer": "No. Some applications show traditional key names such as D minor, and certain libraries use Open Key notation with an m or d suffix instead. Convert the key name through the chart above before comparing neighbours, and check your software's own documentation for how it labels major and minor keys."
+    },
+    {
+      "question": "Can I use these positions for samples and mashups?",
+      "answer": "Yes, provided each part is pitched to the intended key before layering. A sample in 6A and an instrumental in 6B share their natural notes, but transposing one of them changes its code as well as its pitch. Always confirm the transposed result rather than relying on the original label."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Camelot Wheel"
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Song Key BPM Finder",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any modern web browser",
+        "url": "https://songkeyandbpmfinder.com/camelot-wheel/",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://songkeyandbpmfinder.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Camelot Wheel",
+            "item": "https://songkeyandbpmfinder.com/camelot-wheel/"
+          }
+        ]
+      }
+    ]
   }
 }

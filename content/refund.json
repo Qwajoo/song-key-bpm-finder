@@ -1,65 +1,65 @@
 {
-  "title": "Refund & Cancellation Policy – Song Key BPM Finder",
-  "description": "Song Key BPM Finder takes no payment today: checkout for credit packs is in preparation. What that means for refunds and cancellation, stated plainly.",
+  "title": "Refund & Cancellation Policy | Song Key BPM Finder",
+  "description": "Refund and cancellation policy for Song Key BPM Finder: no charges today, and how unused credits, billing errors and cancellations work when credit packs open.",
   "h1": "Refund & Cancellation Policy",
-  "heroText": "Song Key BPM Finder sells nothing at the moment. Checkout for credit packs is in preparation, so no charge can be taken and there is nothing to refund. This page states the policy that will apply when credits open.",
+  "heroText": "Song Key BPM Finder sells nothing at the moment. Checkout for credit packs is in preparation, so no charge can be taken, no order is created, and there is nothing to refund today. This page states the policy that will apply when credits open.",
   "ctas": [
     {
-      "label": "See current pricing",
-      "href": "/pricing/",
+      "label": "Analyze a track",
+      "href": "/",
       "primary": true
-    },
-    {
-      "label": "Contact us",
-      "href": "/contact/",
-      "primary": false
     }
   ],
   "sections": [
     {
-      "id": "today",
-      "title": "Today",
-      "body": "The analysis tools are free to use and no payment page is live. No card is asked for and no order is created.",
+      "id": "today-no-charges",
+      "title": "No charges today",
+      "body": "Every analysis and tempo tool on the site can be used without payment. No payment page is live.",
       "items": [
         {
-          "title": "No charges",
-          "body": "Nothing on Song Key BPM Finder takes payment while checkout is in preparation, so no refund is needed and none is due."
+          "title": "No card and no order",
+          "body": "Nothing on Song Key BPM Finder takes payment while checkout is in preparation. You are never asked for card details, so no refund is due."
         },
         {
-          "title": "Free analysis",
-          "body": "The key, tempo and Camelot readings run in your browser at no cost, with no account."
+          "title": "Free browser tools",
+          "body": "Key, tempo and Camelot readings run on your own device at no cost. Open the [pricing page](/pricing/) for current plan status."
         }
       ]
     },
     {
-      "id": "when-credits-open",
-      "title": "When credits open",
-      "body": "Credit packs will be one-time purchases rather than subscriptions, so there is nothing to cancel.",
+      "id": "credit-pack-refunds",
+      "title": "Refunds and cancellation when credit packs open",
+      "body": "Planned credit packs are one-time purchases rather than subscriptions, so there is no renewal to stop and nothing to cancel after buying. Any future subscription would be announced clearly on the pricing page before purchase.",
       "items": [
         {
-          "title": "Asking for a refund",
-          "body": "If you buy credits and want your money back, write through the [contact page](/contact/) with the date of purchase and the email address you used. A request is answered by the site's owner."
+          "title": "How to ask",
+          "body": "Send a request through the [contact form](/contact/) with your purchase date and the email address you used for the order, plus any receipt reference. The site's owner answers the request."
         },
         {
-          "title": "What is not owed",
-          "body": "Credits that have already been spent on a run of the tool are not refundable. Unused credits and charges made in error are the ones to report."
+          "title": "Unused credits and billing errors",
+          "body": "Credits you bought but have not spent on a run are refundable on request, as are charges made in error such as an accidental duplicate charge."
+        },
+        {
+          "title": "Spent credits are not owed",
+          "body": "Credits already used to run the tool are not refundable, because the work has already been delivered."
+        },
+        {
+          "title": "Disputed or unauthorised charges",
+          "body": "If you see a charge you do not recognise, contact the site promptly with the statement date and amount so the payment provider record can be checked. The [terms of service](/terms/) explain account and breach rules."
         }
       ]
-    }
-  ],
-  "faq": [
-    {
-      "question": "Can I get a refund right now?",
-      "answer": "You cannot be charged right now. Checkout is in preparation and no payment is taken, so there is no purchase to refund."
-    },
-    {
-      "question": "Do credit packs renew?",
-      "answer": "No. Credit packs are one-time purchases, so there is nothing to cancel and no renewal to stop. Any subscription added later will say so on the [pricing page](/pricing/)."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Refund & Cancellation Policy"
+    "name": "Refund & Cancellation Policy",
+    "url": "https://songkeyandbpmfinder.com/refund/",
+    "inLanguage": "en",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Song Key BPM Finder",
+      "url": "https://songkeyandbpmfinder.com/"
+    }
   }
 }
