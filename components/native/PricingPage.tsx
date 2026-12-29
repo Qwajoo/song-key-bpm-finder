@@ -24,7 +24,7 @@ export function PricingPage({ content }: NativeRouteProps) {
         {plans ? (
           <Section id={plans.id} title={plans.title} lead={plans.body ? <>{copyLinks(plans.body, plans.id)}</> : undefined}>
             <div className="kb-plan-grid">
-              {plans.items?.map((item) => (
+              {((plans.items ?? []) as Array<{ title: string; body: string; tier?: string; ctaLabel?: string }>).map((item) => (
                 <article key={item.title} className="kb-plan-card">
                   <h3 className="kb-plan-title">{item.title}</h3>
                   <p className="kb-plan-body">{copyLinks(item.body, plans.id)}</p>
