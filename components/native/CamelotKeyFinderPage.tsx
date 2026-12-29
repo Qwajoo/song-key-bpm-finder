@@ -6,6 +6,7 @@ export function CamelotKeyFinderPage(props: Parameters<typeof ToolVariantPage>[0
     <ToolVariantPage
       {...props}
       toolHref="/"
+      showLastUpdated
       afterSections={
         <Section id="tunebat-comparison" title="Compare with Tunebat's key finder">
           <p>

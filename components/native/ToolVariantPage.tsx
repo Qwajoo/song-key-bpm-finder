@@ -87,13 +87,15 @@ export function ToolVariantPage({
   closing,
   toolHref,
   afterSections,
-}: NativeRouteProps & { closing?: ToolVariantClosing; toolHref?: string; afterSections?: ReactNode }) {
+  showLastUpdated = false,
+}: NativeRouteProps & { closing?: ToolVariantClosing; toolHref?: string; afterSections?: ReactNode; showLastUpdated?: boolean }) {
   const fallbackClosing: ToolVariantClosing = {
     title: "Put it to work on your own track",
     line: "The finder on this page reads the whole song in your browser — nothing uploads.",
   };
   const resolved = closing ?? fallbackClosing;
   const ui = uiStringsFor(siteConfig.language);
+  const updated = siteConfig.routes.find((route) => route.path === "/camelot-key-finder/")?.lastModified;
   const faq = content.faq ?? [];
   const cta = content.ctas?.[0];
   return (
@@ -111,6 +113,11 @@ export function ToolVariantPage({
             <KeyBpmFinder ui={ui} />
           )}
         </HeroTool>
+        {showLastUpdated && updated ? (
+          <p className="kb-checked">
+            {ui.doc.updated} <time dateTime={updated}>{updated}</time>
+          </p>
+        ) : null}
         {content.sections.map(sectionPart)}
         {afterSections}
         {faq.length ? (
