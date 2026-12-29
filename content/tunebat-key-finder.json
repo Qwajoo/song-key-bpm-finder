@@ -1,0 +1,139 @@
+{
+  "title": "Tunebat Key Finder Review & Local Audio Test",
+  "description": "Compare Tunebat key finder's documented features and limits with this independent in-browser tool, then check key, Camelot code and BPM using local audio.",
+  "h1": "Tunebat Key Finder: Features, Limits and a Local Audio Check",
+  "heroText": "Use the analyzer on this screen for an immediate local-file check. Drop in an MP3, WAV, M4A, FLAC or OGG file to receive its musical key, Camelot code, BPM and confidence. Song Key & BPM Finder is an independent tool and is not affiliated with, sponsored by or endorsed by Tunebat.",
+  "ctas": [
+    {
+      "label": "Analyze my audio file",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Cross-check tempo by tapping",
+      "href": "/tap-tempo/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "which-choice-fits",
+      "title": "The short answer: which tool fits your task",
+      "body": "Choose Tunebat when you want its official key-finder workflow and its documented catalog or account features fit what you are doing. Choose Song Key & BPM Finder when the material is already a file on your device—an unreleased demo, a sample or a remix bounce—and you want a local key, Camelot and BPM reading with confidence information and tempo cross-checks. This is a task match, not a ranking: this page does not claim an accuracy winner.",
+      "items": [
+        {
+          "title": "Choose Tunebat for its documented service",
+          "body": "Its official workflow is the relevant choice if you specifically want Tunebat's lookup or account-based features. Confirm the current input method and limits on the [official Tunebat key finder page](https://tunebat.com/Key-Finder) before committing to a batch workflow."
+        },
+        {
+          "title": "Choose this browser tool for a local file",
+          "body": "The useful case is a track, loop or stem-like bounce you can open directly on your device. You get the key, Camelot code and tempo together, can inspect the confidence flag, and can continue to tempo or speed adjustment without changing sites. For short chops where harmony is sparse, the [sample key finder for loops and chops](/sample-key-finder/) is the more focused follow-up."
+        },
+        {
+          "title": "Do not choose on a claimed accuracy win",
+          "body": "A confident label is not proof, and agreement between two services is not independent proof either. A deciding check should use the same audio segment, the same start and end points, and a manual musical test of the tonic and tempo."
+        }
+      ]
+    },
+    {
+      "id": "features-and-limits",
+      "title": "Feature and limit check, item by item",
+      "body": "Tunebat's live pages—not an old review or search snippet—are the authority for its behavior. Live access to those pages, including a publication or access date for citation, was not available while this copy was prepared. Accordingly, no unverified Tunebat feature, allowance or price is presented as fact. Use the checks below against the official pages before deciding.",
+      "items": [
+        {
+          "title": "Input method and local-file behavior",
+          "body": "On the official key finder page, confirm whether the current control accepts a dropped or selected file, and whether it also offers search by artist, track or link. Then test a file that cannot exist in a public catalog: an unreleased local bounce. A service that finds commercial songs by metadata may still be unable to analyze that bounce. This tool's analyzer takes the local file itself rather than asking you to identify a catalog entry."
+        },
+        {
+          "title": "Supported inputs and outputs",
+          "body": "Check Tunebat's current upload control and its own documentation for accepted file types; do not assume that browser playback support equals analyzer support. For outputs, look for the musical key and tempo together, then check whether a Camelot value is supplied directly or must be converted. This page's analyzer explicitly returns all four results named above, including confidence, in one local pass."
+        },
+        {
+          "title": "Account and usage limits",
+          "body": "Read the upload screen and Tunebat's account pages for login requirements, per-file limits, daily or monthly allowances, batch features and paid-only actions. Record the exact allowance wording and the date you read it. If the limit is not visible before upload, treat that as an open question rather than assuming unlimited use."
+        },
+        {
+          "title": "Tunebat prices",
+          "body": "No Tunebat subscription price, one-time price or free-plan allowance is quoted here because a current official pricing page was not verified during preparation. Check Tunebat's linked pricing or premium options from its [official site](https://tunebat.com/) and compare billing period, renewal terms and included features with the upload screen. Do not rely on a third-party review's older price."
+        },
+        {
+          "title": "Privacy boundary",
+          "body": "A local browser workflow keeps analysis on your device; you can confirm that behavior in the browser's network panel by looking for an audio-file upload request. For Tunebat, do not infer the data path from its branding. Check its interface and privacy documentation, and test with non-sensitive audio first if upload behavior is unclear."
+        }
+      ]
+    },
+    {
+      "id": "local-audio-test",
+      "title": "A same-track check you can reproduce",
+      "body": "A paired measurement was not run in an audio-capable environment while this page was prepared, so this section does not invent a filename, test date, browser result or accuracy winner. The protocol below is the reproducible check to run before publishing a measured comparison. Record both tools' outputs separately; do not overwrite the first result after seeing the second.",
+      "items": [
+        {
+          "title": "Prepare one non-identifying test file",
+          "body": "Export one short segment from a project you own, such as a chorus bounce with bass, chords and drums. Give it a neutral filename such as paired-check-bounce.wav, note its format and segment boundaries, and keep an unchanged master copy. Avoid publishing a client's unreleased title or original filename."
+        },
+        {
+          "title": "Run the same segment through each tool",
+          "body": "Record the browser name, test date, segment length and every click or drop action. In this tool, open the [local audio analyzer](/), load the master copy and save key, Camelot code, BPM and confidence before doing anything else. In Tunebat, load the identical master through its official upload control and save the displayed fields and any visible limit message."
+        },
+        {
+          "title": "Compare differences without rounding them away",
+          "body": "Write both readings in two columns. A different enharmonic spelling can name the same pitches, whereas a different tonic or major-versus-minor mode changes the musical decision. A tempo near twice or half the other reading points to an octave-tempo interpretation issue, not necessarily a broken detector. Also record whether either tool shows alternate tempos, candidates or a confidence indicator."
+        },
+        {
+          "title": "Resolve the disagreement by ear and tap",
+          "body": "Loop a clear bar, hum the resting pitch, and test a major and minor chord on that tonic. Then tap the kick-and-snare pulse on the [tap tempo tool](/tap-tempo/) and compare its feel with the machine reading. Keep the manual observations in a third column so they do not silently replace either product's output."
+        }
+      ]
+    },
+    {
+      "id": "reading-the-results",
+      "title": "Key, Camelot code and BPM: how to read them",
+      "body": "Musical key names a tonal center and mode: the tonic is the note where phrases feel resolved, and major or minor describes the mode's color and interval structure. Camelot notation maps keys onto a mixing wheel. Each position has a number, A denotes the minor position and B the major position. Moving to an adjacent position on the wheel is a common way to look for a smoother harmonic transition; moving across to the relative position changes between related major and minor keys that share scale notes. Adjacency is a mixing convention, not a guarantee that two specific tracks sound good together. Use the [Camelot key finder](/camelot-key-finder/) when you want to explore wheel relationships more deeply.",
+      "items": [
+        {
+          "title": "BPM and the half- or double-time trap",
+          "body": "BPM means beats per minute, but a detector must decide which pulse is the beat. Sparse drums can produce a half-time reading; busy subdivisions can produce double-time. The practical question is whether the grid you would mix with matches the reading. Tap along to the main pulse and listen to where kicks and snares sit before changing a track's tempo."
+        },
+        {
+          "title": "What confidence can and cannot say",
+          "body": "The confidence flag describes strength or agreement in the analyzer's key evidence. It is not a promise that a label is correct. Low confidence calls for listening and comparison; high confidence still deserves a check when a track modulates, uses ambiguous harmony or contains long atonal sections."
+        },
+        {
+          "title": "How a reading supports a mixing decision",
+          "body": "Suppose two tracks show neighboring Camelot positions and a compatible main pulse: that supports trying a blend, so preview the transition and check the bass. If the keys match only after interpreting one label as relative major or minor, test the chorus rather than the intro. If key labels agree but one tempo is a half- or double-time reading, the musical tempo may still be compatible; align the felt pulse instead of forcing the numbers together. If confidence is low and tapping disagrees with the displayed BPM, do not treat the first reading as settled."
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "title": "When reading fails or looks suspicious",
+      "body": "Start with the simplest failure point—whether the browser can decode the file—before blaming the key algorithm. Change only one thing at a time and keep the original file untouched.",
+      "items": [
+        {
+          "title": "Browser decoding fails",
+          "body": "Re-select the file, confirm its extension matches its actual encoding, and try a fresh browser session. An M4A or OGG file can be valid in one application and awkward for a particular browser decoder. If the file came from a phone or messaging app, export it again rather than renaming the extension."
+        },
+        {
+          "title": "DRM-protected or damaged files",
+          "body": "Files protected by a playback license may refuse decoding or export. Use a DRM-free file you are authorized to access. A truncated download or damaged header can also fail; compare with a fresh export from the original project instead of repeatedly uploading the broken copy."
+        },
+        {
+          "title": "Convert to an ordinary WAV or MP3",
+          "body": "In an audio editor, export a conventional uncompressed WAV or a standard MP3 using default settings, then test the new file. This often removes unusual codecs, container metadata or sample-rate edge cases. Conversion is a diagnostic step: if both versions give the same suspicious key, decoding was not the cause."
+        },
+        {
+          "title": "Weak harmony and heavy percussion",
+          "body": "Drum loops, percussion solos, crowd noise and sound effects may contain too little sustained pitch information for a stable key. Choose a section with an exposed chord or bass line, or use the sample-focused workflow for a short musical chop. A weak key reading on a drum break is not evidence that the tempo reading is wrong."
+        },
+        {
+          "title": "Low-confidence key or tempo disagreement",
+          "body": "Treat a low-confidence key as a candidate, listen for the tonic, and compare alternate sections of the song. For half- or double-time disagreement, tap the pulse you would actually DJ with and verify the grid in your DJ software or DAW. Manual tapping is the cross-check here, not a substitute for listening to phrase accents."
+        }
+      ]
+    },
+    {
+      "id": "test-your-audio",
+      "title": "Test your own audio now",
+      "body": "Drop your own local file into the analyzer at the top of this page and save its key, Camelot code, BPM and confidence before opening another tool. If confidence is low, test a more harmonic section and compare by ear. If the tempo feels wrong, inspect the half- or double-time interpretation and verify the pulse by hand. From there, use the [Camelot key finder](/camelot-key-finder/) to plan compatible keys, the [tap tempo tool](/tap-tempo/) to settle disputed tempo, or the [sample key finder](/sample-key-finder/) for short loops and chops. You can always return to the [home analyzer](/) for another local track."
+    }
+  ]
+}

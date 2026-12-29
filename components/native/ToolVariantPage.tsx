@@ -86,7 +86,8 @@ export function ToolVariantPage({
   content,
   closing,
   toolHref,
-}: NativeRouteProps & { closing?: ToolVariantClosing; toolHref?: string }) {
+  afterSections,
+}: NativeRouteProps & { closing?: ToolVariantClosing; toolHref?: string; afterSections?: ReactNode }) {
   const fallbackClosing: ToolVariantClosing = {
     title: "Put it to work on your own track",
     line: "The finder on this page reads the whole song in your browser — nothing uploads.",
@@ -111,6 +112,7 @@ export function ToolVariantPage({
           )}
         </HeroTool>
         {content.sections.map(sectionPart)}
+        {afterSections}
         {faq.length ? (
           <Section id="faq" title="Frequently asked questions">
             <Faq items={faq.map((entry) => ({ question: entry.question, answer: entry.answer }))} />
