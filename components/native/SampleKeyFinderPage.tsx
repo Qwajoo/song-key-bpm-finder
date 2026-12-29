@@ -5,6 +5,7 @@ export function SampleKeyFinderPage(props: Parameters<typeof ToolVariantPage>[0]
   return (
     <ToolVariantPage
       {...props}
+      showLastUpdated
       afterSections={
         <Section id="tunebat-comparison" title="Compare with Tunebat's key finder">
           <p>

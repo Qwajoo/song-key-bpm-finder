@@ -74,6 +74,7 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
   const [errorCode, setErrorCode] = useState<string | null>(null);
   const [over, setOver] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [needsFile, setNeedsFile] = useState(false);
   const [attempt, setAttempt] = useState(0);
   const fileRef = useRef<HTMLInputElement>(null);
   const lastFile = useRef<File | null>(null);
@@ -85,6 +86,7 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
     setFile(next);
     if (!keepResult) setResult(null);
     setErrorCode(null);
+    setNeedsFile(false);
     setState("idle");
     setCopied(false);
   }
@@ -117,6 +119,7 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
   const run = useCallback(async () => {
     const target = lastFile.current;
     if (!target) {
+      setNeedsFile(true);
       fileRef.current?.focus();
       return;
     }
@@ -158,8 +161,14 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
   const pct = Math.round(progress.fraction * 100);
   const input = (
     <div className="kb-input">
-      <label
+      <div
+        className="kb-drop-hit"
         style={{ cursor: "pointer", display: "contents" }}
+        onClick={(event) => {
+          const hit = event.target as HTMLElement | null;
+          if (hit?.closest("label, button, a, input")) return;
+          fileRef.current?.click();
+        }}
         onDragOver={(event) => {
           event.preventDefault();
           setOver(true);
@@ -188,7 +197,7 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
           <p className="kb-drop-line">{file ? file.name : ui.finder.drop}</p>
           <p className="kb-drop-formats">{ui.finder.formats}</p>
         </Dropzone>
-      </label>
+      </div>
       <div className="kb-example">
         <button
           type="button"
@@ -207,16 +216,25 @@ export function KeyBpmFinder({ ui }: { ui: UiStrings }) {
         aria-disabled={!file || state === "working"}
         aria-busy={state === "working" ? true : undefined}
         onClick={() => {
-          if (!file || state === "working") {
-            if (!file) fileRef.current?.focus();
+          if (state === "working") return;
+          if (!file) {
+            setNeedsFile(true);
+            fileRef.current?.focus();
+            fileRef.current?.click();
             return;
           }
+          setNeedsFile(false);
           void run();
         }}
         hint={ui.finder.notReady}
       >
         {state === "working" ? ui.finder.running : ui.finder.run}
       </PrimaryAction>
+      {needsFile && !file ? (
+        <p className="kb-action-status" role="status" aria-live="polite">
+          Choose an audio file first — MP3, WAV, M4A, FLAC or OGG
+        </p>
+      ) : null}
       {state === "working" ? (
         <>
           <div className="kb-progressline">

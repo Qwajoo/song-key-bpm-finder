@@ -129,7 +129,7 @@
         },
         {
           "title": "Judge whether a track fits a mix",
-          "body": "Compare the checked tempo with the tempo of neighboring tracks in your set. A close tempo can still need phrase alignment and key compatibility, while a large difference may call for a deliberate transition instead of forcing a long stretch. The Camelot code from the same analysis gives you a starting point for checking harmonic compatibility alongside tempo."
+          "body": "Compare the checked tempo with the tempo of neighboring tracks in your set. A close tempo can still need phrase alignment and key compatibility, while a large difference may call for a deliberate transition instead of forcing a long stretch. The Camelot code from the same analysis gives you a starting point for checking harmonic compatibility alongside tempo. Look up its neighbouring codes and relative keys with the [Camelot key finder](/camelot-key-finder/) when planning a DJ transition."
         },
         {
           "title": "Adjust and export local audio carefully",

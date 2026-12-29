@@ -95,7 +95,8 @@ export function ToolVariantPage({
   };
   const resolved = closing ?? fallbackClosing;
   const ui = uiStringsFor(siteConfig.language);
-  const updated = siteConfig.routes.find((route) => route.path === "/camelot-key-finder/")?.lastModified;
+  const updated = siteConfig.routes.find((route) => route.title === content.title)?.lastModified
+    ?? siteConfig.routes.find((route) => route.path === "/camelot-key-finder/")?.lastModified;
   const faq = content.faq ?? [];
   const cta = content.ctas?.[0];
   return (
