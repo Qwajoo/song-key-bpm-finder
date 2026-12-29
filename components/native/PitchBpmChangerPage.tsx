@@ -126,7 +126,8 @@ export function PitchBpmChangerPage({ content, config }: NativeRouteProps) {
           </div>
         </div>
         <AdSlot />
-        <Closing
+                <p className="kb-page-ctas"><a className="kb-action-link" href="/ableton-find-bpm-of-clip/">Ableton: find the BPM of a clip and verify it</a></p>
+<Closing
           id="closing"
           title="Shift a key, hold a groove"
           line="Move pitch and tempo independently, hear the result, export it."

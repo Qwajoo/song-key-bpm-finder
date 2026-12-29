@@ -101,7 +101,8 @@ export function TapTempoPage({ content, config }: NativeRouteProps) {
             and test an audio file locally.
           </p>
         </Section>
-        <Closing
+                <p className="kb-page-ctas"><a className="kb-action-link" href="/ableton-find-bpm-of-clip/">Ableton: find the BPM of a clip and verify it</a></p>
+<Closing
           id="closing"
           title="No file, no upload — just the beat"
           line="Tap along with any playing song and read its tempo as you go."

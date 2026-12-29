@@ -95,7 +95,8 @@ export function AbletonAutoDetectBpmPage({ content, config }: NativeRouteProps) 
           </Section>
         ) : null}
         <AdSlot />
-        <Closing
+                <p className="kb-page-ctas"><a className="kb-action-link" href="/ableton-find-bpm-of-clip/">Ableton: find the BPM of a clip and verify it</a></p>
+<Closing
           id="closing"
           title="Cross-check the clip before you mix it"
           line="Let Live detect, tap along to sanity-check the grid, then drag the exported clip through the finder above for the whole-file BPM and the key."

@@ -1,0 +1,141 @@
+{
+  "title": "Ableton Find BPM of Clip: Verify Auto Tempo",
+  "description": "Learn how to find a clip's BPM in Ableton, then verify it with local browser analysis, half- and double-time checks, and an eight-tap cross-check.",
+  "h1": "Ableton: Find the BPM of a Clip and Verify It",
+  "heroText": "Quick answer: select the audio clip in Ableton Live, open Clip View, turn Warp on if it is off, and read the detected original tempo in the sample information—shown as Seg. BPM where that field is available. Then check the unedited source file in the Song Key & BPM Finder on [our home page](/): it analyzes the audio locally in your browser, with no upload, and gives you a tempo to compare against Live. For a practical answer to ableton find bpm of clip, treat Live's reading as the first estimate, not the final verdict.",
+  "ctas": [
+    {
+      "label": "Analyze the original audio file",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Confirm the beat by tapping",
+      "href": "/tap-tempo/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "read-clip-bpm",
+      "title": "Where to see clip BPM in Ableton",
+      "body": "This guide uses the English labels from Ableton Live 12: Clip View, Warp, Sample and Seg. BPM. If you use another Live version, compare these names with the fields shown in your own Clip View rather than assuming every label or location is identical.",
+      "items": [
+        {
+          "title": "Open the audio clip's Clip View",
+          "body": "Select the clip on its track so Live shows the lower Clip View panel. If the panel is hidden, show the clip-detail area and confirm that you selected audio, not a MIDI clip or a track. A drum rack or audio track title does not give you this clip's detected tempo."
+        },
+        {
+          "title": "Enable Warp when needed",
+          "body": "Find the Warp switch in the Sample area and enable it. Live then displays warping information and prepares the clip to follow the Set tempo. Leave the clip's musical range selected long enough to include a clear repeating pulse; a tiny sliver of audio gives analysis little rhythm to measure."
+        },
+        {
+          "title": "Read Seg. BPM, not the Set Tempo field",
+          "body": "Look in the sample information for Seg. BPM, where shown: that is Live's detected original tempo for the selected segment. The tempo box in Live's Control Bar is the Set tempo. For the related automatic workflow, see [Ableton auto detect BPM](/ableton-auto-detect-bpm/), which covers getting Live to analyze material in the first place."
+        }
+      ]
+    },
+    {
+      "id": "browser-check-original",
+      "title": "Check the original file in the browser",
+      "body": "Ableton's clip reading can describe a segment inside a larger file, so compare like with like. Locate the original unedited audio file—the same recording you imported, not a bounced loop rendered at your current project tempo. An exported, time-stretched file may already contain Live's tempo correction and will not provide an independent test.",
+      "items": [
+        {
+          "title": "Analyze it locally",
+          "body": "Open the [Song Key & BPM Finder](/) and drop in the source file. Its FFT-based analysis runs on your device in the browser, and the result gives you a tempo to place beside Seg. BPM. If you deliberately want to test only the same segment that Live measured, use an unwarped copy of that segment instead of a whole song."
+        },
+        {
+          "title": "Compare the main reading and candidates",
+          "body": "First note whether the browser's main BPM agrees with Seg. BPM. Then look for half-time and double-time candidates. A browser result near 60 with a 120 candidate beside a Live reading near 120 is not a serious conflict: both tools are describing related pulse levels. Treat a large disagreement at a non-multiple tempo as the stronger warning."
+        },
+        {
+          "title": "Carry the agreement forward",
+          "body": "If both readings match and the beat sounds right at that speed, keep it as your working clip BPM. If they disagree, do not average them or immediately type a compromise into Live. Use the listening and tap checks below to decide which tempo represents the pulse you actually want."
+        }
+      ]
+    },
+    {
+      "id": "set-tempo-warp",
+      "title": "Set tempo, clip tempo and Warp",
+      "body": "Live's Set tempo is the tempo of the Set. A clip's original tempo—called segment tempo in the Seg. BPM field—is a property of the audio analysis. These numbers often coincide when a clip is locked to a matching project, but they do not mean the same thing.",
+      "items": [
+        {
+          "title": "What follows a Set-tempo change",
+          "body": "With Warp on, Live stretches or compresses the audio so it plays at the current Set tempo. Change the Set tempo and the displayed number that follows is the Set Tempo field in the Control Bar. Seg. BPM remains the clip's original analyzed tempo rather than becoming the new project tempo. With Warp off, the audio plays at its own speed and does not follow that Set-tempo change."
+        },
+        {
+          "title": "Why typing Set tempo does not fix analysis",
+          "body": "Changing Set tempo changes playback and project timing; it is not a command to recalculate Seg. BPM. If Live reads 75 for a loop you hear at 150, typing 150 into Set tempo makes a Warped clip play faster relative to Live's analysis—it does not prove that 75 was replaced or corrected. Fix the clip's timing interpretation through Warp markers and tempo follow settings appropriate to your Live version, then re-check the clip readout."
+        },
+        {
+          "title": "A useful tempo ratio",
+          "body": "For a Warped clip, playback speed relative to the original is Set tempo divided by segment tempo. At a Set tempo of 120, a 120 Seg. BPM clip plays at its original speed; a 60 Seg. BPM clip has to be compressed by a factor of two to fit the Set. That large ratio is a clue to inspect half-time detection before judging the audio quality."
+        }
+      ]
+    },
+    {
+      "id": "fix-half-double",
+      "title": "Fix half- and double-time readings",
+      "body": "Half-time and double-time errors are related tempos, not random numbers. A felt pulse near 120 can be reported as 60 when a detector chooses the larger repeating cycle, or as 240 when it latches onto subdivisions. Work in this order so you change the cause rather than masking it.",
+      "items": [
+        {
+          "title": "Compare paired candidates first",
+          "body": "Put the Ableton reading beside the browser's main BPM and its alternate candidates. Test 60 against 120 and 75 against 150, then apply the same logic to any pair where one number is twice or half the other. A non-multiple mismatch needs closer listening rather than an automatic doubling."
+        },
+        {
+          "title": "Listen for the felt kick or snare pulse",
+          "body": "Play the loop without changing Warp markers and nod or tap to the beat you would dance or play along with. Decide whether that pulse is the steady quarter-note beat, a half-time backbeat feel or a busy eighth-note subdivision. In a half-time groove, a slow backbeat can make 60 feel plausible even when the musical quarter-note grid runs at 120."
+        },
+        {
+          "title": "Inspect Warp markers and transients",
+          "body": "Zoom into the waveform and check that the first strong downbeat transient sits on a beat and that subsequent Warp markers land on real kick or snare attacks, not ghost notes or hi-hat rolls. Extra markers can force Live to stretch a wrong length of audio into the grid. Remove stray markers or move them to verified transients before judging the result."
+        },
+        {
+          "title": "Confirm outside Ableton before editing",
+          "body": "Run the unedited source through the [browser analyzer](/) again if needed and test its alternate-tempo candidates. Then use the manual tap check below. Edit Ableton's tempo or marker placement only after the listening test and tap average support the candidate; for the underlying detection process, return to the [auto-detect BPM guide](/ableton-auto-detect-bpm/)."
+        }
+      ]
+    },
+    {
+      "id": "eight-tap-check",
+      "title": "Make an independent eight-tap check",
+      "body": "Open the site's [tap tempo tool](/tap-tempo/) in a separate browser tab while keeping Ableton's playback ready. Tap on one steady beat per quarter-note pulse: eight taps, not eight subdivisions inside one beat. The tool's average for the final eight taps is based on the intervals between them—seven gaps for eight taps—so settle into a regular rhythm before reading the average.",
+      "items": [
+        {
+          "title": "A playable 120 BPM reference",
+          "body": "Use a metronome or click sound set to 120 BPM for a real, playable reference: eight clicks at 0.5 seconds apart. Starting with click one at 0.00 seconds, the clicks fall at 0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0 and 3.5 seconds. The timing checks arithmetically: seven intervals of 0.5 seconds span 3.5 seconds from first click to last, and 60 divided by 0.5 equals 120 BPM. Tap along on those same quarter-note clicks and compare your final-eight average with 120."
+        },
+        {
+          "title": "Worked example: input to checked output",
+          "body": "Suppose the original file is a steady drum loop. In Live 12, Clip View with Warp enabled shows Seg. BPM 120. The browser analysis of the unedited WAV returns a 120 BPM reading with lower and higher octave-level candidates rather than a competing non-multiple tempo. Eight quarter-note taps in time with the loop give an average around 120, and the 0.5-second click reference matches the kick pulse. All three checks support using 120 as the musical clip tempo; you still leave Set tempo where your project needs it."
+        },
+        {
+          "title": "When tapping disagrees",
+          "body": "If your taps repeatedly land near a candidate's half or double value, check whether you tapped snare backbeats instead of kicks or counted twice per beat. If tapping itself drifts, repeat on the most exposed drum passage. Only after a repeatable average agrees with a listening choice should you adjust tempo or Warp markers, or audition a speed change with the [BPM changer](/bpm-changer/)."
+        }
+      ]
+    },
+    {
+      "id": "ableton-workflow-links",
+      "title": "Keep the Ableton workflow consistent",
+      "body": "The shortest reliable answer to how to find bpm of a clip in ableton is therefore a chain: read Seg. BPM, analyze the unedited source in the browser, compare candidates, then confirm with tapping. Treat ableton clip bpm as the clip's analyzed property and Set tempo as your arrangement's playback setting. Keep the [Ableton hub](/ableton) alongside this guide for related Live workflows, and return to the [browser tool](/) whenever a source-file check would settle the question faster than more warping."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why do Ableton and the browser give different BPM readings?",
+      "answer": "They may be analyzing different material: Live's Seg. BPM can describe the selected clip segment, while the browser analyzes the whole unedited file. Different sections, mixed intros or long ambient passages can shift the estimate. The tools can also choose different pulse levels within the same rhythm. Compare matching audio first, then test half- and double-time candidates and confirm the felt beat with taps."
+    },
+    {
+      "question": "Why does my loop read at half or double speed?",
+      "answer": "A loop can contain both a slow backbeat cycle and a faster quarter-note or subdivision pulse, leaving an analyzer to choose which repetition defines tempo. Short loops give fewer cycles to measure, and dense hats can pull detection toward a double-time reading. If Seg. BPM and browser candidates form a half-or-double pair, trust the level that matches your steady kick-and-snare pulse, then check the Warp grid and markers."
+    },
+    {
+      "question": "Does an unwarped clip show a reliable BPM?",
+      "answer": "Turning Warp off changes how Live plays the clip relative to the Set; it does not turn Seg. BPM into a guarantee of accuracy. The value is still an analysis result, and Live can continue to display clip tempo information while Warped playback is bypassed. Use an unwarped clip for a clean original-speed listen, but verify its number with the unedited source file and manual tapping."
+    },
+    {
+      "question": "Why is Set tempo not the same as clip BPM?",
+      "answer": "Set tempo controls the Live Set's timing clock. Seg. BPM records the tempo detected in the audio segment. With Warp on, Live uses that analysis to make playback follow Set tempo; with Warp off, the clip can run at a different speed from the Set. Editing Set tempo therefore changes playback conditions, not the underlying detected original tempo."
+    }
+  ]
+}
