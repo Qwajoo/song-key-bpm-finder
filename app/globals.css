@@ -482,6 +482,15 @@ summary.ss-more::marker,
   gap: 14px;
   min-width: 0;
 }
+
+/* Input-column action group: the stacked primary button shares the column's
+   width with the sample/secondary buttons above it instead of shrinking. */
+.kb-input > .ss-action {
+  align-items: stretch;
+}
+.kb-input > .ss-action > .ss-primary {
+  inline-size: 100%;
+}
 .kb-drop-line {
   margin: 0;
   font-family: var(--font-display);
