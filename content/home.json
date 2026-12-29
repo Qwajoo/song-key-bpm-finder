@@ -80,7 +80,7 @@
     {
       "id": "speed-after-detection",
       "title": "Speed and pitch checks",
-      "body": "Once you know a track's tempo, the homepage also lets you audition a speed change from 0.5 to 2.0 times the original while pitch shifts along with it, a tape-style relationship documented in [Ableton's Live manual](https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping). You can export that adjusted audio as a WAV, or use the dedicated [BPM Changer](/bpm-changer/) to plan a specific target tempo.",
+      "body": "Once you know a track's tempo, the homepage also lets you audition a speed change from 0.5 to 2.0 times the original while pitch shifts along with it, a tape-style relationship documented in [Ableton's Live manual](https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping). You can export that adjusted audio as a WAV, or use the dedicated [BPM Changer](/bpm-changer/) to plan a specific target tempo. Working on a short loop or clip inside Ableton Live? Our guide to [Ableton clip auto-BPM detection](/ableton-auto-detect-bpm/) walks through locating a clean beat and cross-checking the clip's tempo.",
       "items": [
         {
           "title": "When tempo alone misleads",

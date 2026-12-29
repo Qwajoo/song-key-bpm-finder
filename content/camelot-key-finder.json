@@ -17,9 +17,24 @@
   ],
   "sections": [
     {
+      "id": "upload-and-sample-analysis",
+      "title": "Upload a track or run the sample for a Camelot code",
+      "body": "Open the [homepage analyzer](/) to drop an MP3, WAV, M4A, FLAC or OGG file into the upload area, or press the sample button to load Night Loop from [key-bpm-demo.wav](/sample/key-bpm-demo.wav) without choosing a file. This camelot key finder decodes and analyzes the audio locally in your browser on your device, so the audio file itself is never uploaded. When the reading finishes, read the Camelot code beside the musical key name, tempo and confidence bands rather than trusting a code on its own.",
+      "links": [
+        {
+          "label": "Open the homepage key and BPM analyzer",
+          "href": "/"
+        },
+        {
+          "label": "Download the sample WAV (key-bpm-demo.wav)",
+          "href": "/sample/key-bpm-demo.wav"
+        }
+      ]
+    },
+    {
       "id": "how-to-read-camelot",
       "title": "How to read a Camelot code",
-      "body": "A Camelot code combines a number from 1 to 12 with the letter A or B. The number marks a position around the harmonic wheel, while the letter separates minor from major key areas.",
+      "body": "A Camelot code is a shorthand for a harmonic mixing key: one number from 1 to 12 plus the letter A or B. Numbers follow the circle of fifths, so one step around the ring changes the key signature by one sharp or flat. On the [interactive Camelot wheel](/camelot-wheel/), the inner ring marked A holds the twelve minor keys and the outer ring marked B holds their relative major keys — 8A is A minor on the inner ring, while its relative major, C major, sits at 8B on the outer ring with the same seven notes.",
       "steps": [
         {
           "title": "Read the number as a position",
@@ -136,8 +151,20 @@
     {
       "id": "choose-mix-moves",
       "title": "Turn codes into mix decisions",
-      "body": "A compatible code narrows the shortlist; arrangement and timing decide whether two records actually sit together. Try these moves when layering melodies, basslines or sustained pads.",
+      "body": "A compatible code narrows the shortlist; arrangement and timing decide whether two records actually sit together. In harmonic mixing, each harmonic mixing key move trades off ease of blend against how much the energy shifts, so try these moves when layering melodies, basslines or sustained pads.",
       "items": [
+        {
+          "title": "Adjacent codes (±1) for smooth blends",
+          "body": "Moving one number left or right keeps six of seven pitch classes in common: from 8A (A minor), 7A and 9A are the adjacent minor codes, and 8B is the relative major. Use a ±1 step when you want a vocal or pad to keep overlapping without a hard key change."
+        },
+        {
+          "title": "Same-number A/B letter switches for mood shifts",
+          "body": "Keeping the number and switching only the letter — 8A to 8B (A minor to C major), or 8B back to 8A — swaps between a minor tonic and its relative major. The pitch collection stays related while the home note and emotional color change."
+        },
+        {
+          "title": "Energy up and energy down moves",
+          "body": "For an energy-up move into a chorus or peak-time drop, many DJs step +1 (for example 8A to 9A) or switch from minor to relative major (8A to 8B) and bring the bass in gradually. For an energy-down move into a breakdown or after-hours stretch, try −1 (8A to 7A) or major-to-minor (8B to 8A), then audition the incoming bassline early before committing."
+        },
         {
           "title": "Blend during sparse sections",
           "body": "Mix melodies over drum-led intros or breakdowns where fewer sustained notes compete. Two theoretically compatible tracks can still sound crowded when both play busy chord patterns at once."
@@ -153,9 +180,38 @@
       ]
     },
     {
+      "id": "sample-worked-example",
+      "title": "Worked example: reading key-bpm-demo.wav and picking the next track",
+      "body": "Here is a complete run on this site's own sample loop, available from the sample button in the [homepage analyzer](/) or directly as [key-bpm-demo.wav](/sample/key-bpm-demo.wav) (12 seconds of audio, named night-loop-120bpm.wav when loaded by the button). These are the numbers the site's local analyzer actually returns for that file, plus how you would choose a follow-up record.",
+      "steps": [
+        {
+          "title": "1. Load the sample and run the analysis",
+          "body": "Press the sample button to fetch /sample/key-bpm-demo.wav, or drop the WAV into the upload field, then run the analysis. The engine decodes the clip, builds a pitch-class profile for key and an onset envelope for tempo, and reports confidence bands for both."
+        },
+        {
+          "title": "2. Read the tempo alternatives and the key code together",
+          "body": "The sample reads 119.9 BPM — effectively 120 BPM, whose half-time and double-time alternatives are 60 BPM and 240 BPM (for comparison, a track truly at 128 BPM can be misread as 64 or 256 BPM in the same way). Its top key is A minor, which maps to 8A, with C major (8B) as its relative major; key confidence is 67% (mid band), and the next-closest key candidates are C major (8B) and F major (7B)."
+        },
+        {
+          "title": "3. Choose the next track's Camelot position",
+          "body": "Starting from 8A, you can stay at 8A for a seamless blend of two A minor tracks, step to 9A (+1) or 7A (−1) for a gentle harmonic shift, or move to 8B (C major) for a brighter same-number letter switch — a choice backed up here by 8B also appearing as the runner-up key candidate. If the incoming track reads 126–130 BPM, check its real pulse with tap tempo so a 64/256-style half- or double-time misread does not push you into a 60 vs 120 BPM clash."
+        }
+      ],
+      "links": [
+        {
+          "label": "Try the sample in the analyzer",
+          "href": "/"
+        },
+        {
+          "label": "See all 24 Camelot positions",
+          "href": "/camelot-wheel/"
+        }
+      ]
+    },
+    {
       "id": "confidence-and-ear-checks",
       "title": "When the result needs an ear check",
-      "body": "The confidence flag describes how clearly the analysis supports its answer, not how good a mix will sound. Dense chords, heavy distortion, abrupt key changes or short ambiguous passages can weaken key evidence; compare the detected tonic against a sustained bass note. If you want to understand the underlying wheel visually, open the [interactive Camelot wheel chart](/camelot-wheel/). For a broader method using recordings outside this page's workflow, read [how to find the key of a song](/how-to-find-the-key-of-a-song/)."
+      "body": "The confidence flag describes how clearly the analysis supports its answer, not how good a mix will sound. Dense chords, heavy distortion, abrupt key changes or short ambiguous passages can weaken key evidence; compare the detected tonic against a sustained bass note. On our 12-second demo reading, key confidence landed in the mid band (67%) while tempo confidence was high, which is a cue to listen for the bass note before trusting the letter, and to double-check half-time or double-time misreads against alternate tempo readings. If you want to understand the underlying wheel visually, open the [interactive Camelot wheel chart](/camelot-wheel/). For a broader method using recordings outside this page's workflow, read [how to find the key of a song](/how-to-find-the-key-of-a-song/)."
     },
     {
       "id": "speed-and-key-together",
@@ -164,8 +220,8 @@
     },
     {
       "id": "try-camelot",
-      "title": "Read the key before the blend",
-      "body": "Run the finder above to get the Camelot code for the track you want to mix next."
+      "title": "Keep exploring: wheel, analyzer and Ableton guides",
+      "body": "Run the finder above to get the Camelot code for the track you want to mix next, or open the [homepage key and BPM analyzer](/) for the full first-screen workflow. Keep the [Camelot wheel](/camelot-wheel/) open beside your playlist to pick the next code visually. Working from clips in a DAW instead? Our guide to [detecting tempo and key for Ableton clips](/ableton-auto-detect-bpm/) explains the same checks inside a session."
     }
   ],
   "faq": [
@@ -187,7 +243,15 @@
     },
     {
       "question": "Does the tool upload my music to a server?",
-      "answer": "No. Song Key BPM Finder processes the chosen audio file inside your browser and returns the analysis there. That keeps an unreleased track on your device during this step. You can review the site's method and published checks on the [accuracy and testing page](/accuracy/) before analyzing sensitive material."
+      "answer": "No. Song Key BPM Finder processes the chosen audio file inside your browser and returns the analysis there. That keeps an unreleased track on your device during this step. You can review the site's method and published checks on the [accuracy and testing page](/accuracy/) before analyzing sensitive material. The same local analysis runs whether you drop in your own file or load the built-in Night Loop sample (/sample/key-bpm-demo.wav)."
+    },
+    {
+      "question": "What does the sample track read in this camelot key finder?",
+      "answer": "The built-in sample (/sample/key-bpm-demo.wav) is a 12-second loop that reads 119.9 BPM (about 120 BPM, with 60 and 240 BPM half-time and double-time alternatives) in A minor (8A), with C major (8B) as its relative major and 67% key confidence. Load it with the sample button in the homepage analyzer to see the full result and candidate keys yourself."
+    },
+    {
+      "question": "How do I use a camelot code finder for harmonic mixing?",
+      "answer": "Run your track through the analyzer to get its harmonic mixing key code, then pick the next track from compatible positions on the wheel: the same code for the smoothest blend, ±1 neighbor codes (such as 7A or 9A from 8A) for a gentle shift, or a same-number letter switch (8A to 8B) between a minor key and its relative major. Always confirm ambiguous or low-confidence readings by ear and with tap tempo."
     }
   ],
   "schema": {
