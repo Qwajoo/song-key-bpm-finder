@@ -436,12 +436,27 @@
       "copyContractRef": "copy:4cfb3a8e102c5119219a3d53103a66e0e9a47f9cdbd0b285cba419482650151c",
       "verdict": "not_applicable",
       "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/find-bpm-of-youtube-song/",
+      "contentKey": "find-bpm-of-youtube-song",
+      "role": "guide",
+      "title": "How to Find the BPM of a YouTube Song",
+      "description": "Learn how to find and verify a YouTube song’s BPM using a local audio file, half-time and double-time readings, and eight-tap tempo checks in your browser.",
+      "index": true,
+      "navLabel": "YouTube BPM guide",
+      "lastModified": "2026-12-29",
+      "canonical": "/find-bpm-of-youtube-song/"
     }
   ],
   "nav": [
     {
       "label": "Pricing",
       "href": "/pricing/"
+    },
+    {
+      "href": "/find-bpm-of-youtube-song/",
+      "label": "YouTube BPM guide"
     }
   ],
   "navGroups": [
@@ -459,6 +474,10 @@
         {
           "label": "Tap Tempo",
           "href": "/tap-tempo/"
+        },
+        {
+          "label": "YouTube BPM guide",
+          "href": "/find-bpm-of-youtube-song/"
         }
       ]
     }
@@ -2870,6 +2889,10 @@
         {
           "label": "How to Find a Key",
           "href": "/how-to-find-the-key-of-a-song/"
+        },
+        {
+          "label": "YouTube BPM guide",
+          "href": "/find-bpm-of-youtube-song/"
         },
         {
           "label": "Accuracy",

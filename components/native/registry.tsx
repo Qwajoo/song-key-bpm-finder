@@ -13,6 +13,7 @@ import { CamelotWheelPage } from "./CamelotWheelPage";
 import { ContactPage } from "./ContactPage";
 import { CookiesPage } from "./CookiesPage";
 import { HowToFindTheKeyPage } from "./HowToFindTheKeyPage";
+import { FindBpmOfYoutubeSongPage } from "./FindBpmOfYoutubeSongPage";
 import { PricingPage } from "./PricingPage";
 import { PrivacyPage } from "./PrivacyPage";
 import { RefundPage } from "./RefundPage";
@@ -40,6 +41,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/contact/": ContactPage,
   "/cookies/": CookiesPage,
   "/how-to-find-the-key-of-a-song/": HowToFindTheKeyPage,
+  "/find-bpm-of-youtube-song/": FindBpmOfYoutubeSongPage,
   "/pricing/": PricingPage,
   "/privacy/": PrivacyPage,
   "/refund/": RefundPage,

@@ -1,0 +1,151 @@
+{
+  "title": "How to Find the BPM of a YouTube Song | Song Key BPM Finder",
+  "description": "Learn how to find and verify a YouTube song’s BPM using a local audio file, half-time and double-time readings, and eight-tap tempo checks in your browser.",
+  "h1": "How to Find the BPM of a YouTube Song",
+  "heroText": "The most reliable way to find the BPM of a YouTube song is to analyze a local audio file you are allowed to use, then confirm the result by tapping along. Start with the analyzer on Song Key BPM Finder, which processes audio locally in your browser. This site cannot accept, paste or parse a YouTube video link, and it does not download videos or decode a direct YouTube stream. If you searched for a bpm finder YouTube tool, that distinction matters: the workflow here begins with a file on your device, not a URL.",
+  "ctas": [
+    {
+      "label": "Analyze a local audio file",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Check tempo by tapping",
+      "href": "/tap-tempo/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prepare-audio",
+      "title": "Prepare an audio file you can legally use",
+      "body": "A search such as find BPM of YouTube song often assumes a website can inspect the video directly. Here, the accurate route is to supply the music as local audio and keep clear of access controls. Work with your own recording, an audio file you are authorized to use, or an export covered by an appropriate license. Do not use this workflow to get around a login, paywall, download restriction or other platform protection.",
+      "items": [
+        {
+          "title": "Choose a clear, representative passage",
+          "body": "Use a recording or licensed export in which the drums and bass are audible. If you have your own recording of a practice performance, a section with a steady backbeat is a better test source than a quiet spoken introduction. When the full song is only a reference in your browser tab, you can still learn its pulse with the tapping method later, but automatic analysis needs a local file."
+        },
+        {
+          "title": "Know what local analysis expects",
+          "body": "Standard unprotected local audio files work in the analyzer. Files protected by DRM, damaged files, and files in an unsupported format can fail when the browser tries to read them. A failure at loading is a file-access or decoding problem, not evidence that the song has no stable tempo. Try a valid, unprotected copy you are permitted to use rather than repeatedly reloading the same unusable file."
+        },
+        {
+          "title": "Keep the source relationship clear",
+          "body": "Tempo belongs to the performance you analyze, not automatically to every video carrying the same song title. A live version, radio edit, sped-up upload or fan-made remix can move at a different pace from the studio recording. Label your local file with the version and section you tested so that a later practice session or mix decision refers to the same audio."
+        }
+      ]
+    },
+    {
+      "id": "analyze-locally",
+      "title": "Run automatic analysis in the browser",
+      "body": "Open the analyzer at [Song Key & BPM Finder](/) and load your local audio file. The file is processed on your own device in the browser rather than uploaded for analysis. That local-processing approach is useful for unreleased demos and private recordings as well as ordinary library tracks. A YouTube BPM finder query may lead you to pages with very different input rules, so read the input control before assuming it accepts a link.",
+      "items": [
+        {
+          "title": "Load the file and wait for the reading",
+          "body": "Select the audio file in the analyzer’s file control and let automatic detection complete. The main job happens in one action: the analyzer computes its reading from the audio. If the browser reports that it cannot decode the file, resolve that file problem first instead of trying to interpret a blank result."
+        },
+        {
+          "title": "Read key, Camelot code, BPM and confidence together",
+          "body": "The result shows the musical key, its Camelot code, the detected BPM and a confidence flag. BPM is the tempo candidate; the confidence flag tells you how cautiously to treat it. The key and Camelot code are separate musical information, useful when tempo and harmony both matter for a DJ transition or a production decision. For a fuller explanation of that side of the result, see [how to find the key of a song](/how-to-find-the-key-of-a-song/)."
+        },
+        {
+          "title": "Inspect half-time and double-time candidates",
+          "body": "Before treating the displayed tempo as final, look at its half-time and double-time values. A track that feels laid-back may be detected at twice the beat you naturally count, while a sparse groove may be detected at half of the rate a dancer hears. These alternatives are not separate errors by default; they are related ways of organizing the same pulse. Your job is to decide which level matches the musical beat you intend to practice or mix."
+        }
+      ]
+    },
+    {
+      "id": "eight-tap-check",
+      "title": "Verify the tempo with eight taps",
+      "body": "Automatic detection gives you a fast candidate. Manual tapping gives an independent check based on what your hand hears. Use the [tap tempo tool](/tap-tempo/) when the reading has low confidence, when the groove is ambiguous, or whenever you need to check tempo of YouTube track playback by ear. You can also tap along with the reference playing in its original source, as long as you do not mistake a sound delay or your own latency for a tempo change.",
+      "items": [
+        {
+          "title": "Start on a clear rhythmic section",
+          "body": "Play a chorus, drum entrance or another passage where the beat is easy to hear. Let the rhythm establish itself before you tap. A snare pattern with a consistent backbeat is generally easier to follow than a sustained pad or an ambient opening."
+        },
+        {
+          "title": "Tap a steady beat eight times",
+          "body": "Tap once on each beat you want to represent the music’s pulse, keeping a relaxed and even motion. Do not tap every drum hit or try to follow fills. Eight taps give the check enough repeated intervals to smooth out one slightly early or late tap without turning the test into a long counting exercise."
+        },
+        {
+          "title": "Compare with the automatic reading",
+          "body": "Compare the average tempo from the last eight taps with the automatic BPM and its half-time and double-time candidates. Choose the displayed tempo when your tapping lands on the pulse you want to use, and choose the half or double candidate when that alternative matches your foot tapping and the musical bar structure. Treat a persistent difference as a reason to inspect the passage again, not as a reason to average two unrelated numbers together."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked example: from local file to checked BPM",
+      "body": "Suppose you have an authorized local audio export of a drum-led chorus and want to use it in rehearsal. Load that file on the home analyzer. For illustration, assume it returns a displayed tempo of 120 BPM, shows half-time and double-time candidates of 60 and 240 BPM, and gives you a result you still want to verify.",
+      "items": [
+        {
+          "title": "Test the displayed candidate",
+          "body": "Open [tap tempo](/tap-tempo/) and play the same chorus. Tap eight times on the beat your foot naturally follows. For a simplified illustration, imagine the relevant tap intervals average half a second each. Since one minute contains 120 half-second intervals, that tapping pattern corresponds to 120 BPM. The manual check therefore supports the analyzer’s displayed 120 BPM rather than its 60 or 240 BPM alternatives."
+        },
+        {
+          "title": "Make the musical decision",
+          "body": "Listen once more while counting groups of four at 120. If snare accents and phrase changes line up with that count, keep 120 BPM as the working tempo. If your taps instead follow one slower pulse per two of those beats and phrases make better sense there, use the 60 BPM interpretation for feel-based work. The numerical candidates are related; the rhythm and phrase alignment tell you which one is useful."
+        },
+        {
+          "title": "Record what you verified",
+          "body": "Write down the tempo, the version of the audio and the section you checked. For example: chorus export, 120 BPM, confirmed by tapping. If you later switch to another upload or a live performance, repeat the check instead of carrying this label over automatically."
+        }
+      ]
+    },
+    {
+      "id": "fix-inaccurate-results",
+      "title": "Fix inaccurate or confusing readings",
+      "body": "A disagreement between detection and tapping is useful information. It usually points to a passage or rhythm that gives the analyzer ambiguous evidence. Diagnose the source before discarding either method.",
+      "items": [
+        {
+          "title": "Ambient intros and sparse percussion",
+          "body": "Long pads, rain-like textures, vocals over silence or a slow build may not contain repeated drum events. Mentally skip the intro and tap from the first full groove. For local analysis, analyze a rhythm-heavy section when your workflow and permissions allow you to prepare that portion as a separate audio file."
+        },
+        {
+          "title": "Triplets and busy subdivisions",
+          "body": "Triplets can pull your attention toward three-note groupings while the main beat moves at a different rate. Tap only on the beat you could march or nod to consistently, ignoring ornaments between taps. If the automatic tempo matches your subdivisions but not your foot, inspect its half-time or double-time candidate."
+        },
+        {
+          "title": "Tempo changes and live timing",
+          "body": "One BPM number cannot summarize a recording that accelerates, slows down or deliberately stretches phrases. Check the intro, verse and chorus separately by ear and compare the tapping results. If each section differs, keep section-specific tempos for rehearsal instead of forcing a single average onto the whole performance."
+        },
+        {
+          "title": "Weak low-end transients and low confidence",
+          "body": "Soft kicks, washed-out percussion and heavily compressed low end can make beat onsets hard to distinguish. Re-tap during a section with clearer attacks, such as a drum entrance, and treat a low-confidence reading as provisional. Compare the alternate half and double tempos against that stronger section rather than repeatedly trusting the weakest part of the track."
+        },
+        {
+          "title": "Half-time and double-time traps",
+          "body": "A correct mathematical relationship can still be the wrong practical choice. Half-time drums may make a fast song feel half as quick, while double-time hi-hats can make a moderate groove appear twice as fast. Play a simple pattern at each candidate in your head or with a metronome and choose the rate that fits the bar, not merely the rate with more drum hits."
+        }
+      ]
+    },
+    {
+      "id": "use-verified-bpm",
+      "title": "Put the verified BPM to work",
+      "body": "Once automatic analysis and tapping agree on a practical tempo, use that checked value for the decision in front of you. Keep it attached to the specific recording and passage you tested.",
+      "items": [
+        {
+          "title": "Match practice or rehearsal tempo",
+          "body": "Set your rehearsal reference to the verified BPM so a drummer, loop or backing track starts from the same pulse. When a passage feels rushed even though its BPM is correct, adjust the feel by choosing the half-time interpretation rather than immediately changing the song’s speed."
+        },
+        {
+          "title": "Judge whether a track fits a mix",
+          "body": "Compare the checked tempo with the tempo of neighboring tracks in your set. A close tempo can still need phrase alignment and key compatibility, while a large difference may call for a deliberate transition instead of forcing a long stretch. The Camelot code from the same analysis gives you a starting point for checking harmonic compatibility alongside tempo."
+        },
+        {
+          "title": "Adjust and export local audio carefully",
+          "body": "Take your verified local audio into the [BPM changer](/bpm-changer/) when you need a 0.5–2.0× speed adjustment and WAV export. Preview the result and re-check its tempo and musical feel after adjusting it; an exported file should earn its own verification rather than inherit your earlier assumption. This is speed adjustment and WAV export of local audio, never YouTube link conversion or conversion of a YouTube stream."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I paste a YouTube URL into the analyzer?",
+      "answer": "No. The analyzer works from a local audio file selected on your device. It does not paste or parse YouTube video links, download videos or decode YouTube streams. To check the tempo of the audio playing in a video without a local file, use the manual tapping method with the reference playing."
+    },
+    {
+      "question": "Should I use the BPM, half-time or double-time value?",
+      "answer": "Use the value that matches the beat and bar structure you want to follow. Confirm it by tapping on a clear rhythmic section and checking where phrase accents land. The relationships between the values do not by themselves decide which one is musically practical."
+    }
+  ]
+}

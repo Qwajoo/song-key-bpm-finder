@@ -84,6 +84,13 @@ export function TapTempoPage({ content, config }: NativeRouteProps) {
           </div>
         </div>
         <AdSlot />
+        <Section title="Checking the BPM of a YouTube song">
+          <p>
+            If you heard a track on YouTube and want its tempo, our guide on{" "}
+            <a href="/find-bpm-of-youtube-song/">how to find the BPM of a YouTube song</a>{" "}
+            walks through local-file analysis and an eight-tap check you can compare against this tap tempo tool.
+          </p>
+        </Section>
         <Closing
           id="closing"
           title="No file, no upload — just the beat"
@@ -92,6 +99,7 @@ export function TapTempoPage({ content, config }: NativeRouteProps) {
             <>
               <a className="kb-action-link" href="#tap-tool">Tap a tempo now</a>
               <a className="kb-action-link" href="/how-to-find-the-key-of-a-song/">Find a song's key</a>
+              <a className="kb-action-link" href="/find-bpm-of-youtube-song/">How to find the BPM of a YouTube song</a>
             </>
           }
         />

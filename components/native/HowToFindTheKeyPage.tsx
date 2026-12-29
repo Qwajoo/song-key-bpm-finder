@@ -119,6 +119,9 @@ export function HowToFindTheKeyPage({ content }: NativeRouteProps) {
               <a className="kb-action-link" href="/tap-tempo/">
                 Tap out a tempo
               </a>
+              <a className="kb-action-link" href="/find-bpm-of-youtube-song/">
+                How to find the BPM of a YouTube song
+              </a>
             </>
           }
         />
