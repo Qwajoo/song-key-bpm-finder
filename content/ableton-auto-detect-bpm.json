@@ -83,7 +83,7 @@
       "items": [
         {
           "title": "Short sample defaults are separate",
-          "body": "Loop/Warp Short Samples offers unwarped one shot, warped one shot, warped loop and Auto choices. Auto is selected by default, so Live chooses behavior according to the specific sample instead of treating every sound as a loop."
+          "body": "Loop/Warp Short Samples offers unwarped one shot, warped one shot, warped loop and Auto choices. Auto is selected by default, so Live chooses behavior according to the specific sample instead of treating every sound as a loop. When a short clip is a pitched musical loop rather than a drum one shot, run it through the [sample key finder](/sample-key-finder/) to confirm its key before tuning it to the Set."
         },
         {
           "title": "Default Warp Mode affects sound",

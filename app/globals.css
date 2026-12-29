@@ -483,13 +483,49 @@ summary.ss-more::marker,
   min-width: 0;
 }
 
-/* Input-column action group: the stacked primary button shares the column's
-   width with the sample/secondary buttons above it instead of shrinking. */
-.kb-input > .ss-action {
-  align-items: stretch;
+/* Input-column action group: primary and sample buttons share one compact,
+   non-banner width; a missing-file click answers with a visible notice. */
+.kb-input > .ss-action > .ss-primary,
+.kb-example > .ss-secondary {
+  flex: 0 0 auto;
+  inline-size: auto;
+  min-inline-size: min(100%, 16rem);
+  max-inline-size: 100%;
 }
-.kb-input > .ss-action > .ss-primary {
-  inline-size: 100%;
+.kb-input [aria-disabled="true"] {
+  opacity: 0.62;
+  cursor: not-allowed;
+}
+.kb-input .ss-primary[aria-disabled="true"]:hover {
+  background: var(--accent);
+}
+.kb-action-status {
+  margin: 0 auto;
+  inline-size: fit-content;
+  max-inline-size: 100%;
+  padding: 8px 14px;
+  border: 1px solid var(--accent-line);
+  border-radius: 8px;
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.kb-input .ss-drop {
+  cursor: pointer;
+  transition: border-color 150ms ease, background-color 150ms ease;
+}
+.kb-input .ss-drop:hover { border-color: var(--accent); }
+.kb-input .ss-drop:active {
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+}
+.kb-input .ss-drop > .ss-file {
+  align-self: center;
+  inline-size: auto;
+  max-inline-size: 100%;
 }
 .kb-drop-line {
   margin: 0;
