@@ -1,13 +1,15 @@
 import { Section, Faq, Closing } from "@/components/Layout";
 import { copyLinks } from "./ToolVariantPage";
+import { planAction } from "@/components/PlanCheckoutAction";
 import { siteConfig } from "@/lib/site-config";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { AdSlot } from "@/components/site/AdSlot";
 import type { NativeRouteProps } from "@/components/native/registry";
 
-// /pricing/ — the plans page. Free is live and open; the credit packs are in
-// preparation, so nothing here links to checkout: the paid card states the
-// coming-soon state the approved copy and the commerce flag give.
+// /pricing/ — the plans page. Sales are open (owner decision 2026-12-29, Waffo
+// store STO_0OqakOUTiAyM1IiEN9vZRQ): each paid card carries its checkout link
+// (/api/pay/checkout?plan=…) through the shared planAction so pricing and the
+// home page always sell the same plans the same way.
 
 export function PricingPage({ content }: NativeRouteProps) {
   const faq = content.faq ?? [];
@@ -26,6 +28,9 @@ export function PricingPage({ content }: NativeRouteProps) {
                 <article key={item.title} className="kb-plan-card">
                   <h3 className="kb-plan-title">{item.title}</h3>
                   <p className="kb-plan-body">{copyLinks(item.body, plans.id)}</p>
+                  {item.tier && item.tier !== "free" && item.ctaLabel
+                    ? <div className="kb-plan-action">{planAction(item.tier, item.tier, item.ctaLabel)}</div>
+                    : null}
                 </article>
               ))}
             </div>

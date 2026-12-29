@@ -1,8 +1,8 @@
 {
-  "title": "Pricing – Song Key BPM Finder Free Plan & Credit Packs",
-  "description": "Check Song Key BPM Finder's free allowance, see why credit-pack checkout is paused, and find where future pack prices and refund terms will be published.",
+  "title": "Pricing – Song Key BPM Finder Free Plan & Pro ($5.99/mo, $39/yr, $49 lifetime)",
+  "description": "Song Key BPM Finder pricing: free in-browser key and BPM detection, or Pro at $5.99/month, $39.00/year or a $49.00 one-time lifetime plan. Refund terms and what each plan includes.",
   "h1": "Pricing for Song Key BPM Finder",
-  "heroText": "Run key and tempo detection in your browser on the free option today, or check the current status of planned credit packs. Future paid terms will be published in full before any payment is taken.",
+  "heroText": "Run key and tempo detection in your browser free today, or unlock Pro: ad-free browsing. Pro is sold through Waffo — monthly, yearly or a one-time lifetime plan. Whole-folder batch analysis and DJ exports are planned / coming soon — not yet included at purchase.",
   "ctas": [
     {
       "label": "Use the free key and BPM finder",
@@ -14,90 +14,137 @@
     {
       "id": "plans",
       "title": "Current plans",
-      "body": "The cards below state what you can use now and what is still being prepared. No paid tier is on sale today.",
+      "body": "The free plan runs in your browser today, no sign-up needed. Pro removes ads the moment checkout completes. Whole-folder batch analysis and CSV, Rekordbox and Serato export are planned / coming soon — not yet included at purchase.",
       "items": [
         {
-          "title": "Free plan",
-          "body": "$0. Includes 1 full-track analysis per session on the free plan, run locally in your browser without uploading the audio file. Tap tempo and browser-based speed-and-pitch processing are also available on the site."
+          "title": "Free plan — $0",
+          "body": "1 full-track analysis per session, run locally in your browser without uploading the audio file (10-minute MP3 cap). Tap tempo and browser-based speed-and-pitch processing are also included. The free site carries ads.",
+          "tier": "free"
         },
         {
-          "title": "Credit packs",
-          "body": "Price and credit quantity have not been announced. Planned as prepaid usage credits for future paid use; checkout is paused and nothing can be pre-ordered today."
+          "title": "Pro Monthly — $5.99 per month",
+          "body": "Everything in Pro: ad-free on every page. Whole-folder batch analysis and CSV, Rekordbox and Serato export with ID3 tag writing are planned / coming soon — not yet included at purchase. Renews monthly; cancel any time.",
+          "tier": "pro",
+          "ctaLabel": "Go Pro — $5.99/mo"
+        },
+        {
+          "title": "Pro Yearly — $39.00 per year",
+          "body": "Everything in Pro at the yearly rate — about $3.25 a month. Renews yearly; cancel any time.",
+          "tier": "pro-annual",
+          "ctaLabel": "Go Pro — $39.00/yr"
+        },
+        {
+          "title": "Pro Lifetime — $49.00, one time",
+          "body": "Everything in Pro, one payment, no renewals. Whole-folder batch analysis and DJ exports are planned / coming soon — not yet included at purchase; today's Pro entitlements stay yours for life.",
+          "tier": "pro-lifetime",
+          "ctaLabel": "Go Pro — $49.00 lifetime"
         }
       ]
     },
     {
       "id": "comparison",
-      "title": "Compare current options",
-      "body": "This table separates today's free access from the credit packs still in preparation. Figures will be added here before paid sales open.",
+      "title": "Compare the plans",
+      "body": "What each plan includes today. Pro entitlements apply as soon as checkout completes.",
       "table": {
-        "caption": "Current availability and checkout status",
+        "caption": "Free plan and Pro entitlements",
         "columns": [
           "Feature",
           "Free plan",
-          "Credit packs"
+          "Pro"
         ],
         "rows": [
           {
             "cells": [
-              "Price today",
+              "Price",
               "$0",
-              "Not announced"
+              "$5.99/mo · $39.00/yr · $49.00 lifetime"
             ],
             "status": "working",
             "recordKey": "pricing-price",
-            "observedAt": "2026-12-28",
+            "observedAt": "2026-12-29",
             "sourceUrl": "https://songkeyandbpmfinder.com/pricing/"
           },
           {
             "cells": [
-              "Checkout status",
-              "No payment required",
-              "Paused"
+              "In-browser key and BPM analysis",
+              "1 full track per session, 10-min MP3 cap",
+              "Included"
             ],
             "status": "working",
-            "recordKey": "pricing-checkout",
-            "observedAt": "2026-12-28",
+            "recordKey": "pricing-analysis",
+            "observedAt": "2026-12-29",
             "sourceUrl": "https://songkeyandbpmfinder.com/pricing/"
           },
           {
             "cells": [
-              "Billing basis",
-              "Per browser session",
-              "Prepaid credits, size unannounced"
+              "Ads",
+              "Yes",
+              "None"
             ],
             "status": "working",
-            "recordKey": "pricing-basis",
-            "observedAt": "2026-12-28",
+            "recordKey": "pricing-ads",
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://songkeyandbpmfinder.com/pricing/"
+          },
+          {
+            "cells": [
+              "Whole-folder batch analysis",
+              "Not included",
+              "Planned / coming soon — not yet included at purchase"
+            ],
+            "status": "working",
+            "recordKey": "pricing-batch",
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://songkeyandbpmfinder.com/pricing/"
+          },
+          {
+            "cells": [
+              "CSV, Rekordbox and Serato export, ID3 tags, Camelot sorting, WAV export",
+              "Not included",
+              "Planned / coming soon — not yet included at purchase"
+            ],
+            "status": "working",
+            "recordKey": "pricing-exports",
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://songkeyandbpmfinder.com/pricing/"
+          },
+          {
+            "cells": [
+              "Cloud stem separation",
+              "Not included",
+              "Planned / coming soon — not yet included at purchase"
+            ],
+            "status": "working",
+            "recordKey": "pricing-stems",
+            "observedAt": "2026-12-29",
             "sourceUrl": "https://songkeyandbpmfinder.com/pricing/"
           }
         ],
-        "lastCheckedAt": "2026-12-28"
+        "lastCheckedAt": "2026-12-29"
       }
     },
     {
       "id": "trust",
-      "title": "Checkout status",
-      "body": "No card details are collected while pack sales are paused. Verified payment methods and full purchase terms will appear beside the buy button before checkout opens."
-    },
-    {
-      "id": "faq",
-      "title": "Billing policy",
-      "body": "Published [refund and cancellation terms](/refund/) govern any future paid order. Direct policy questions through the [contact form](/contact/)."
+      "title": "Checkout and refunds",
+      "body": "Pro is sold through Waffo's hosted checkout, reached signed in so the entitlement lands on your account. The published [refund and cancellation terms](/refund/) apply to every order, including pro-rata handling; direct policy questions through the [contact form](/contact/)."
     }
   ],
   "faq": [
     {
-      "question": "Why are the credit-pack checkout buttons paused?",
-      "answer": "Paid sales stay closed while pack quantities, prices and credit-use rules are finalised. Keeping the buy buttons inactive prevents accidental orders and ensures buyers see complete terms beside the price before entering payment details."
+      "question": "What do I get immediately after paying for Pro?",
+      "answer": "Your entitlement is recorded on your account when the payment completes: ad-free browsing. Whole-folder batch analysis and CSV, Rekordbox and Serato export are planned / coming soon — not yet included at purchase, and neither is cloud stem separation."
     },
     {
-      "question": "Can I get a refund for a credit pack today?",
-      "answer": "No credit packs have been sold while checkout is paused, so there are no credit-pack orders to refund at present. Once paid orders exist, eligibility and request steps follow the published refund policy rather than a separate informal promise."
+      "question": "How do the three Pro prices differ?",
+      "answer": "Pro Monthly is $5.99 billed every month, Pro Yearly is $39.00 billed every 12 months, and Pro Lifetime is a single $49.00 payment with no renewals. All three carry the same Pro features; only the billing basis differs."
     },
     {
-      "question": "Will future credit packs renew automatically?",
-      "answer": "Credit packs are planned as prepaid credits rather than a stated recurring subscription, and no subscription is sold today. Before checkout opens, the purchase card will state the exact charge, period or one-time basis, and any renewal rule that applies."
+      "question": "How do I cancel a Pro subscription?",
+      "answer": "Monthly and yearly Pro renew through Waffo; cancel from your Waffo checkout receipt or by contacting us through the contact page before the next renewal date. The Lifetime plan never renews."
+    },
+    {
+      "question": "Can I get a refund?",
+      "answer": "Refunds follow the published refund policy, which covers pro-rata handling for subscriptions and the lifetime plan. Request one through the contact page with the email you paid with."
     },
     {
       "question": "What should I include when reporting a payment page problem?",
@@ -113,11 +160,26 @@
         "applicationCategory": "MultimediaApplication",
         "operatingSystem": "Any modern web browser",
         "url": "https://songkeyandbpmfinder.com/",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        }
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Pro Monthly",
+            "price": "5.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro Yearly",
+            "price": "39.00",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro Lifetime",
+            "price": "49.00",
+            "priceCurrency": "USD"
+          }
+        ]
       },
       {
         "@type": "BreadcrumbList",

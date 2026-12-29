@@ -26,11 +26,11 @@ export const FREE_LIMITS: PlanLimits = {
   mp3_cap_minutes: 10,
 };
 
-// Sales are paused by the owner (site-config: publicSalesAllowed = false):
-// there is no billing backend, so every visitor is on the free tier and no
-// plan request is made at all. When sales resume, restore the fetch of
-// /api/pay/plan below.
-const SALES_PAUSED = true;
+// Sales are open (owner decision 2026-12-29, store
+// STO_0OqakOUTiAyM1IiEN9vZRQ): usePlan() fetches /api/pay/plan, which reads
+// the D1 entitlement and answers free tier otherwise. The free-tier
+// fallback below is unchanged.
+const SALES_PAUSED = false;
 
 let planPromise: Promise<PlanState> | null = null;
 
