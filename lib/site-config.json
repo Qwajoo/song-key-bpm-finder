@@ -458,6 +458,17 @@
       "navLabel": "Tunebat comparison",
       "lastModified": "2026-12-29",
       "canonical": "/tunebat-key-finder/"
+    },
+    {
+      "path": "/ableton-find-bpm-of-clip/",
+      "contentKey": "ableton-find-bpm-of-clip",
+      "role": "guide",
+      "title": "Ableton Find BPM of Clip: Verify Auto Tempo",
+      "description": "Learn how to find a clip's BPM in Ableton, then verify it with local browser analysis, half- and double-time checks, and an eight-tap cross-check.",
+      "index": true,
+      "navLabel": "Ableton clip BPM",
+      "lastModified": "2026-12-29",
+      "canonical": "/ableton-find-bpm-of-clip/"
     }
   ],
   "nav": [
@@ -468,6 +479,10 @@
     {
       "href": "/find-bpm-of-youtube-song/",
       "label": "YouTube BPM guide"
+    },
+    {
+      "label": "Ableton clip BPM",
+      "href": "/ableton-find-bpm-of-clip/"
     }
   ],
   "navGroups": [
@@ -489,6 +504,10 @@
         {
           "label": "YouTube BPM guide",
           "href": "/find-bpm-of-youtube-song/"
+        },
+        {
+          "label": "Ableton clip BPM",
+          "href": "/ableton-find-bpm-of-clip/"
         }
       ]
     }
@@ -2920,6 +2939,10 @@
         {
           "label": "Tunebat comparison",
           "href": "/tunebat-key-finder/"
+        },
+        {
+          "label": "Ableton clip BPM",
+          "href": "/ableton-find-bpm-of-clip/"
         }
       ]
     },

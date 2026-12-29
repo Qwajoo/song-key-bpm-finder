@@ -5,6 +5,7 @@ import type { Route, SiteConfig } from "../../lib/site-config";
 import type { PageContent } from "../../lib/content";
 
 import { HomePage } from "./HomePage";
+import { AbletonFindBpmOfClipPage } from "./AbletonFindBpmOfClipPage";
 import { AbletonAutoDetectBpmPage } from "./AbletonAutoDetectBpmPage";
 import { AccuracyPage } from "./AccuracyPage";
 import { PitchBpmChangerPage } from "./PitchBpmChangerPage";
@@ -35,6 +36,7 @@ export type NativeRouteProps = {
 export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/": HomePage,
   "/ableton-auto-detect-bpm/": AbletonAutoDetectBpmPage,
+  "/ableton-find-bpm-of-clip/": AbletonFindBpmOfClipPage,
   "/accuracy/": AccuracyPage,
   "/bpm-changer/": PitchBpmChangerPage,
   "/camelot-key-finder/": CamelotKeyFinderPage,
