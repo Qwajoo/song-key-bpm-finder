@@ -447,6 +447,17 @@
       "navLabel": "YouTube BPM guide",
       "lastModified": "2026-12-29",
       "canonical": "/find-bpm-of-youtube-song/"
+    },
+    {
+      "path": "/tunebat-key-finder/",
+      "contentKey": "tunebat-key-finder",
+      "role": "compare",
+      "title": "Tunebat Key Finder Review & Local Audio Test",
+      "description": "Compare Tunebat key finder's documented features and limits with this independent in-browser tool, then check key, Camelot code and BPM using local audio.",
+      "index": true,
+      "navLabel": "Tunebat comparison",
+      "lastModified": "2026-12-29",
+      "canonical": "/tunebat-key-finder/"
     }
   ],
   "nav": [
@@ -2905,6 +2916,10 @@
         {
           "label": "Contact",
           "href": "/contact/"
+        },
+        {
+          "label": "Tunebat comparison",
+          "href": "/tunebat-key-finder/"
         }
       ]
     },

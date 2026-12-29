@@ -90,6 +90,16 @@ export function TapTempoPage({ content, config }: NativeRouteProps) {
             <a href="/find-bpm-of-youtube-song/">how to find the BPM of a YouTube song</a>{" "}
             walks through local-file analysis and an eight-tap check you can compare against this tap tempo tool.
           </p>
+          <p>
+            Comparing browser key and tempo tools? See our{" "}
+            <a href="/tunebat-key-finder/">Tunebat Key Finder features and limits</a>{" "}
+            and cross-check the result with local audio or tapping.
+          </p>
+          <p>
+            Comparing key finders as well as tempo? Read our{" "}
+            <a href="/tunebat-key-finder/">Tunebat Key Finder features and limits</a>{" "}
+            and test an audio file locally.
+          </p>
         </Section>
         <Closing
           id="closing"
@@ -100,6 +110,7 @@ export function TapTempoPage({ content, config }: NativeRouteProps) {
               <a className="kb-action-link" href="#tap-tool">Tap a tempo now</a>
               <a className="kb-action-link" href="/how-to-find-the-key-of-a-song/">Find a song's key</a>
               <a className="kb-action-link" href="/find-bpm-of-youtube-song/">How to find the BPM of a YouTube song</a>
+              <a className="kb-action-link" href="/tunebat-key-finder/">Tunebat Key Finder: features and limits</a>
             </>
           }
         />
