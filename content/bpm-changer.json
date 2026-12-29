@@ -1,6 +1,6 @@
 {
-  "title": "BPM Changer – Change Song Tempo & Pitch Free | Song Key BPM Finder",
-  "description": "Free BPM changer that shifts a song's speed and pitch together in your browser and exports a WAV file. Convert tempo by ratio with no upload or sign-up.",
+  "title": "BPM Changer – BPM Finder Guide & Tempo Shifter | Song Key BPM Finder",
+  "description": "Change an audio file's speed and pitch locally and export a WAV, plus a practical BPM finder guide: how to find the BPM of a song by local file analysis, beat math and tap tempo, and match DJ tempos.",
   "h1": "BPM Changer",
   "heroText": "This BPM changer adjusts an audio file's playback speed and pitch together and gives you a downloadable WAV file of the result. Processing stays on your device with no upload, and a 0.5 to 2.0 speed range covers slowing a demo down to practice or pushing a loop up to match a set.",
   "ctas": [
@@ -209,6 +209,227 @@
             }
           }
         ]
+      }
+    ]
+  },
+  "finderGuide": {
+    "lastUpdated": "2026-12-29",
+    "hint": "Looking for a BPM finder first? Find a song's tempo locally or by hand below, then set the speed ratio here to match it.",
+    "sections": [
+      {
+        "id": "measure-bpm-from-audio-file",
+        "title": "Measure BPM directly from a local audio file",
+        "paragraphs": [
+          "The fastest way to find the BPM of a song is to let software read its beat pattern for you. For automatic detection, use our [Song Key & BPM Finder on the home page](/). Open it, drop in an MP3, WAV, M4A, FLAC or OGG file, and the page decodes and analyzes the audio inside your browser tab. You get three connected pieces of information back from that local audio reading: the tempo in BPM (along with half-time and double-time readings so you can judge which pulse you want), the musical key, and the matching Camelot code for harmonic mixing. A confidence flag tells you how cleanly the beat grid stood out, and your audio file is never uploaded to a server.",
+          "It is important to be clear about what this page's tool above does and does not do. The BPM Changer at the top of this page is a speed-and-pitch changer, not an automatic tempo detector. It decodes your audio file locally, plays it back at the speed factor you enter, and exports a new 16-bit WAV file. It measures nothing about beats per minute on its own: its readouts show your chosen speed factor, playback percentage and output duration. If you type 1.20 into a 100 BPM file, it plays and exports at 120 BPM — it does so by trusting your ratio, not by detecting 100 BPM first. Use the analyzer on the homepage at / when you need a BPM number measured from the recording; use the changer here when you already know both tempos and want to move one to the other.",
+          "Because both tools run in the browser on your own machine, a practical song BPM finder workflow stays entirely private and works on unreleased demos, DJ edits and personal recordings that streaming services do not list. Keep the original file untouched and treat the exported WAV as a new mix version."
+        ],
+        "points": [
+          {
+            "title": "Step 1: Measure on the analyzer page",
+            "text": "Go to the [Song Key & BPM Finder](/), choose your audio file, and let the browser decode and analyze it. Note the main BPM, the half-time and double-time alternatives, the key and the Camelot code, and check the confidence flag."
+          },
+          {
+            "title": "Step 2: Confirm the tempo belongs to the right pulse",
+            "text": "If the analyzer offers a tempo that feels half or double the beat you tap along with, use the drum and genre checks in the sections below before treating that number as final."
+          },
+          {
+            "title": "Step 3: Bring the measured number back here",
+            "text": "Decide on your target tempo, compute the ratio target ÷ source, and enter it in the BPM Changer above. Preview in the browser and export a WAV once the groove feels right."
+          }
+        ]
+      },
+      {
+        "id": "calculate-bpm-from-beat-intervals",
+        "title": "Calculate BPM by hand from drum beat intervals",
+        "paragraphs": [
+          "Manual calculation is still the best cross-check when a song BPM finder guesses the wrong pulse or when you only have a few bars of a break. Tempo in beats per minute is simply how many beat intervals fit into one minute of 60,000 milliseconds. If the average gap between consecutive kicks is M milliseconds, the formula is **BPM = 60000 ÷ M**. Rearranged, one beat lasts M = 60000 ÷ BPM milliseconds: a 120 BPM track has 500 ms between beats, while a 128 BPM house track has about 468.75 ms between beats.",
+          "You can work from beat counts over a fixed time window instead of timing single gaps. Count the kick or beat impulses landing in 15 seconds and multiply by 4, or count for 30 seconds and multiply by 2. Start the clock exactly on a drum hit, count that hit as beat 1, and count every further beat that lands before the timer stops. Timing a longer stretch is more accurate than timing one beat gap, because a small reaction error on a single beat disappears into a larger total.",
+          "Here is a complete worked example from input to checked output. Suppose you tap along with a breakbeat and mark the exact times of beat 1 and beat 11 on an audio editor or phone stopwatch: beat 1 lands at 0 ms and beat 11 lands at 5,450 ms. Between beat 1 and beat 11 there are **10 intervals**, not 11 — the classic off-by-one mistake when counting beats. The mean interval is 5,450 ms ÷ 10 = **545 ms**, and 60,000 ÷ 545 gives **110.09 BPM**, so the true tempo is 110 BPM. Notice what happens when you use the 15-second counting shortcut at this same tempo: 110 BPM produces 27.5 beats in 15 seconds, so one honest count gives 27 beats (108 BPM) and the next gives 28 beats (112 BPM). That four-BPM spread is a rounding limit of the short window, not a fault in the track.",
+          "The most common hand-counting errors are easy to avoid once you know them. Do not count snares and kicks together unless both fall on the beat grid — in half-time hip-hop or drum and bass, counting kick plus snare doubles the tempo. Do not stop a stopwatch on a bar line and divide beats by seconds without converting minutes to milliseconds. And do not average a rounded BPM with its rounded reciprocal: compute 60000 ÷ average-milliseconds first, then round to a whole number only at the end."
+        ],
+        "table": {
+          "headers": [
+            "What you measured",
+            "Calculation",
+            "Checked BPM result"
+          ],
+          "rows": [
+            [
+              "500 ms average gap between beats",
+              "60000 ÷ 500",
+              "120 BPM"
+            ],
+            [
+              "31 intervals across 14,250 ms (32 beat hits)",
+              "(14250 ÷ 31) = 459.68 ms; 60000 ÷ 459.68",
+              "130.5 BPM"
+            ],
+            [
+              "27 beats counted in 15 seconds (short count)",
+              "27 × 4 (or 28 × 4 if a 28th lands inside the window)",
+              "108 BPM (true tempo ≈110, window rounding)"
+            ],
+            [
+              "45 beats counted in 30 seconds (longer count)",
+              "45 × 2",
+              "90 BPM"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "cross-check-with-tap-tempo-clicking",
+        "title": "Cross-check with tap tempo clicking",
+        "paragraphs": [
+          "Tap tempo sits between automatic detection and stopwatch math: you listen, tap the steady pulse, and let software average out your finger's jitter. Open our [tap tempo page](/tap-tempo/) on a laptop or phone and press the large tap pad — or press the **T** key on a keyboard — in time with the kick or the main backbeat. The pad's readout begins after four taps, keeps the last eight taps in a rolling window, and computes its tempo from the middle of the sorted beat intervals. That median-based reading ignores a single stray tap far better than a plain arithmetic mean: one tap that is 80 ms early cannot drag the whole average off tempo. A pause longer than 2 seconds resets the tap buffer automatically for you, and the page also includes its own reset control when you want a clean start on a new track.",
+          "To get a reliable reading, tap quarter notes rather than every hi-hat or every syncopated snare. Let the track play for a bar or two before you start so your hand locks into the groove, then give at least eight clean taps and watch whether the number settles. If the number drifts slowly upward or downward, you are probably chasing the melody's rhythm instead of the underlying beat grid.",
+          "Worked example: imagine tapping along with the same 110 BPM breakbeat from the last section, where exact quarter notes sit 545 ms apart. Suppose your eight taps produce seven usable intervals of 541, 549, 544, 558, 538, 547 and 546 ms. Sorted, those are 538, 541, 544, **546**, 547, 549, 558 ms, and the site's interval readout lands on 546 ms. Converting that back by hand gives 60,000 ÷ 546 = **109.89 BPM**, which rounds to **110 BPM** and matches a drum-interval measurement of 545 ms (110.09 BPM) and an automatic song BPM finder reading of 110 BPM within one beat per minute. Three methods agreeing within 1 BPM is strong evidence you have the right tempo.",
+          "If your tap result disagrees with an analyzer by a clean factor of two — say 70 BPM on tap against 140 BPM in the readout — do not average them. Decide which pulse you physically tap and dance to, check the drum pattern in the next sections, and compare the tap result with the half-time or double-time reading the analyzer shows."
+        ]
+      },
+      {
+        "id": "typical-bpm-reference-ranges-by-genre",
+        "title": "Typical BPM reference ranges by genre",
+        "paragraphs": [
+          "Knowing a genre's normal tempo band gives you an instant sanity check on any BPM finder online or hand calculation. When a detector reports 76 BPM on a house track, experience tells you the real pulse is almost certainly double-time at 152 — or that the track is actually downtempo hip-hop. Use the ranges below as a reference for common club and producer styles, not as rigid rules: subgenres and modern productions blur their boundaries.",
+          "The half-time equivalent column matters most for hip-hop, trap, dubstep and drum and bass. A track whose kick-snare pattern moves slowly can feel like half its hi-hat tempo, and different tools report different layers of the same groove."
+        ],
+        "table": {
+          "headers": [
+            "Genre",
+            "Typical full-time BPM range",
+            "Common half-time reading"
+          ],
+          "rows": [
+            [
+              "Hip-hop (boom bap and modern)",
+              "80–100",
+              "40–50 (rarely reported) or counted as 80–100"
+            ],
+            [
+              "Trap",
+              "130–160 (hi-hat pulse)",
+              "65–80"
+            ],
+            [
+              "Pop",
+              "100–130",
+              "50–65"
+            ],
+            [
+              "Disco and funk",
+              "105–120",
+              "52–60"
+            ],
+            [
+              "Reggaeton / dembow",
+              "90–100 (around 95)",
+              "45–50"
+            ],
+            [
+              "Dubstep / brostep",
+              "138–145 (140 is the classic centre)",
+              "69–72.5"
+            ],
+            [
+              "Deep house and house",
+              "118–130 (classic club 120–128)",
+              "59–65"
+            ],
+            [
+              "Trance and progressive",
+              "132–140",
+              "66–70"
+            ],
+            [
+              "Techno",
+              "125–140 (peak-time sets often 140–150)",
+              "62.5–70"
+            ],
+            [
+              "Drum and bass",
+              "170–180 (classic centre 174–175)",
+              "85–90"
+            ],
+            [
+              "Downtempo and chill electronic",
+              "60–95",
+              "30–47.5"
+            ]
+          ]
+        },
+        "paragraphsAfter": [
+          "Use these bands to choose between candidate tempos rather than to force a track into a label. A 124 BPM reading on a disco edit is plausible; a 62 BPM reading on a techno loop almost always means the detector followed half the pulse. When you mix two tracks from adjacent genres, compare their harmonic compatibility alongside tempo using the Camelot code from the [Song Key & BPM Finder](/), so you do not pitch-shift one track far outside its comfortable key just to make numbers match."
+        ]
+      },
+      {
+        "id": "how-to-tell-half-time-double-time",
+        "title": "How to tell half-time or double-time BPM readings",
+        "paragraphs": [
+          "An automatic tempo detector only hears onsets and their periodicities. In a track with heavy eighth- or sixteenth-note hi-hats, strong bass pulses on every half-beat, or swung percussion, the strongest repeating peak can be twice the tempo a drummer would tap. The reverse happens when syncopated breaks hide quarter-note kicks: the detector locks onto a slower half-time pulse. That is why one analyzer prints 70 while another prints 140, or why a liquid drum and bass track comes back as 87 instead of 174.",
+          "The snare or clap backbeat is your most reliable tie-breaker. In a straight 4/4 pattern at 140 BPM, the snare hits on beats 2 and 4 of every bar. If you hear snares spaced a full bar apart — a single big snare landing on beat 3 of a half-time bar — you are listening to a half-time groove whose headline tempo may be quoted at either 70 or 140 depending on convention. In modern trap, for instance, producers quote both 140–150 (the hi-hat and kick subdivision grid) and 70–75 (the half-time snare pulse). Neither number is broken audio analysis; they describe different layers of the same meter.",
+          "Drum and bass makes the choice practical rather than academic. Most DnB sits around 170–180 BPM (174–175 being the long-standing club standard), with kick and snare forming a two-step pattern that repeats every two beats and a full bar cycle that repeats every 4 beats. If a detector says 87 BPM on a fast rolling break, multiply by two: 87 × 2 = **174 BPM**, squarely in the DnB band. Conversely, a hip-hop track read at 140 BPM whose snares only land once every ~857 ms (one beat at 70 BPM) is better mixed as 70 BPM unless you deliberately match hi-hats with a 140 BPM track.",
+          "Three quick checks settle the choice every time. First, count bars against clock time: a 16-bar section lasts 16 × 4 × 60 ÷ BPM seconds, which is 60.5 seconds at 127.5 BPM — or if you count 32 bars in the same span, 127.5 was half of 255 (unlikely in house, pointing instead to a bar-counting slip). Second, listen for which interval you naturally nod to without speeding up. Third, check whether the analyzer's half-time or double-time alternative matches the kick-and-snare pattern better, then feed that chosen source tempo into your mixing math. Never double or halve a measured tempo in the BPM Changer by entering 2.0 or 0.5 just to fix a label: that changes the actual playback speed and pitch of the audio."
+        ],
+        "table": {
+          "headers": [
+            "Reported pair",
+            "What usually caused it",
+            "How to pick the right one"
+          ],
+          "rows": [
+            [
+              "70 vs 140 BPM (hip-hop / trap)",
+              "Detector followed 8th-note hi-hats (140) instead of the half-time backbeat (70)",
+              "Tap the snare pulse: one snare every ~857 ms points to 70 BPM"
+            ],
+            [
+              "87 vs 174 BPM (drum and bass)",
+              "Detector followed half the break's pulse",
+              "Genre band 170–180 plus two-step drum pattern confirms 174 BPM"
+            ],
+            [
+              "60 vs 120 BPM (pop / house)",
+              "Detector followed strong half-note bass or sparse kicks",
+              "Count snares on beats 2 and 4; 500 ms spacing confirms 120 BPM"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "change-tempo-after-finding-bpm",
+        "title": "Change tempo after finding BPM for mixing",
+        "paragraphs": [
+          "Once you have a verified source tempo and a target tempo for your set or remix, the conversion is a single division: **speed factor = target BPM ÷ source BPM**. To use the [BPM Changer tool above](#tool), decode your audio file on this page, type the factor into the speed field (or its percentage into the percentage field), listen to the preview, and press export to download a fresh WAV named retuned.wav. Both inputs accept speed factors from **0.5 to 2.0** (50% to 200% speed), covering double-speed or half-speed territory, though most musical tempo matching happens within a few percent of 1.00.",
+          "A worked mixing example shows both the tempo math and the side effect you must plan for. Suppose the Song Key & BPM Finder measures a loop at **100 BPM** and your set sits at **120 BPM**. The ratio is 120 ÷ 100 = **1.20**, or **120%**. Enter 1.2 (or 120 in the percentage field). A one-minute loop shortens to 1 ÷ 1.2 = 0.8333 minutes, so a **3:00 (180-second) file becomes 2:30 (150 seconds)**. At the same time, a tape-style speed change raises pitch: **semitones shifted = 12 × log₂(factor)**. For 1.20 that is 12 × log₂(1.2) = **+3.16 semitones**, roughly three semitones plus a tenth, so a note tuned to A4 at 440 Hz shifts up to about 528 Hz — close to C5 (523.25 Hz) but not exactly on it.",
+          "That pitch shift is the key difference between this tool and a DJ deck's key-lock mode. The BPM Changer resamples audio linearly, moving speed and pitch together like a turntable or tape machine: **factor 1.2 makes playback 20% faster and 20% higher in frequency (+3.16 semitones); factor 0.8 makes it 20% slower and 20% lower in pitch (−3.86 semitones, since 12 × log₂(0.8) = −3.863)**. A pitch-preserving time-stretcher keeps the original key while changing tempo; this tool never pretends to do that. For small DJ tempo nudges of ±2–4%, the pitch shift is small — for example 120 to 124.8 BPM is factor 1.04 and only +0.68 semitones — which is why many DJs accept or correct small varispeed shifts, while large jumps can push a track out of key with the rest of your mix.",
+          "Three choices keep your export clean and predictable. First, divide with enough decimal places: moving 120 BPM to 128 BPM is factor 1.066667, which you can enter as 106.67% in the percentage box; entering 1.07 instead gives 128.4 BPM, a small 0.4 BPM difference that can slowly drift out of sync over a long blend. Second, match keys on purpose: shifting tempo by a ratio that happens to land on an exact octave (factor 0.5 or 2.0, or ±12 semitones) preserves the key name, while other ratios move the root note — if you need the new key, re-analyze the exported WAV with the [Song Key & BPM Finder](/) rather than guessing the new Camelot number from pitch arithmetic alone. Third, remember that output sample rate and bit depth are fixed to the original sample rate at 16-bit PCM WAV: download the WAV and keep the untouched original in your library."
+        ],
+        "table": {
+          "headers": [
+            "Source BPM → target BPM",
+            "Ratio and input",
+            "Duration and pitch change"
+          ],
+          "rows": [
+            [
+              "120 → 128 BPM",
+              "128 ÷ 120 = 1.06667 (enter 106.67%)",
+              "Duration × 0.9375; pitch +1.13 semitones"
+            ],
+            [
+              "128 → 120 BPM",
+              "120 ÷ 128 = 0.9375 (enter 93.75%)",
+              "Duration × 1.0667; pitch −1.05 semitones"
+            ],
+            [
+              "120 → 120 BPM (unity check)",
+              "1.00 (100%)",
+              "Same duration and pitch, re-encoded WAV"
+            ]
+          ]
+        }
       }
     ]
   }

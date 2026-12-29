@@ -1,4 +1,4 @@
-import { HeroTool, Section, Points, Faq, Closing } from "@/components/Layout";
+import { HeroTool, Section, Points, Faq, Closing, inline } from "@/components/Layout";
 import { siteConfig } from "@/lib/site-config";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { AdSlot } from "@/components/site/AdSlot";
@@ -6,6 +6,19 @@ import PitchChanger from "@/components/native/PitchChanger";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { PageSection } from "@/lib/content";
 import type { NativeRouteProps } from "@/components/native/registry";
+
+type FinderGuide = {
+  lastUpdated?: string;
+  hint: string;
+  sections: {
+    id: string;
+    title: string;
+    paragraphs?: string[];
+    paragraphsAfter?: string[];
+    points?: { title: string; text: string }[];
+    table?: { headers?: string[]; columns?: string[]; rows: (string[] | { cells: string[] })[]; caption?: string };
+  }[];
+};
 
 // /pitch-bpm-changer/ — the shifter is the page: H1 + drop zone and sliders
 // first, the one-line answer under it, then how to shift and the plan's limits
@@ -49,7 +62,28 @@ function sectionPart(section: PageSection) {
   );
 }
 
+function guideTable(table: NonNullable<FinderGuide["sections"][number]["table"]>) {
+  const columns = table.headers ?? table.columns ?? [];
+  const rows = table.rows.map((row) => (Array.isArray(row) ? row : row.cells));
+  return (
+    <div className="ss-scroll">
+      <table>
+        {table.caption ? <caption>{table.caption}</caption> : null}
+        <thead>
+          <tr>{columns.map((column) => <th key={column} scope="col">{inline(column)}</th>)}</tr>
+        </thead>
+        <tbody>
+          {rows.map((row, index) => (
+            <tr key={index}>{row.map((cell, cellIndex) => <td key={cellIndex}>{inline(cell)}</td>)}</tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
 export function PitchBpmChangerPage({ content, config }: NativeRouteProps) {
+  const guide = (content as unknown as { finderGuide?: FinderGuide }).finderGuide;
   const ui = uiStringsFor(config.language);
   const faq = content.faq ?? [];
   const main = content.sections.filter((section) => section.id !== "faq");
@@ -59,11 +93,29 @@ export function PitchBpmChangerPage({ content, config }: NativeRouteProps) {
       <SiteHeader config={siteConfig} />
       <main id="main">
         <HeroTool id="pitch-tool" title={content.h1} intro={content.heroText}>
+          {guide ? <p className="ss-lead">{guide.hint}</p> : null}
           <PitchChanger ui={ui} />
         </HeroTool>
         <div className="ss-container ss-full">
           <div className="kb-cols">
-          <div className="kb-main">{main.map(sectionPart)}</div>
+          <div className="kb-main">
+            {main.map(sectionPart)}
+            {guide ? (
+              <>
+                {guide.lastUpdated ? (
+                  <p className="kb-checked">Last updated <time dateTime={guide.lastUpdated}>{guide.lastUpdated}</time></p>
+                ) : null}
+                {guide.sections.map((section) => (
+                  <Section key={section.id} id={section.id} title={section.title}>
+                    {section.paragraphs?.map((paragraph, i) => <p key={i}>{inline(paragraph)}</p>)}
+                    {section.table ? guideTable(section.table) : null}
+                    {section.points ? <Points items={section.points} /> : null}
+                    {section.paragraphsAfter?.map((paragraph, i) => <p key={`after-${i}`}>{inline(paragraph)}</p>)}
+                  </Section>
+                ))}
+              </>
+            ) : null}
+          </div>
           <aside className="kb-side">
             <div className="kb-sticky">
               <Section id="faq" title="Frequently asked questions" className="kb-side-card">
