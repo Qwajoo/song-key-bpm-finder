@@ -19,7 +19,7 @@
     {
       "id": "upload-and-sample-analysis",
       "title": "Upload a track or run the sample for a Camelot code",
-      "body": "Open the [homepage analyzer](/) to drop an MP3, WAV, M4A, FLAC or OGG file into the upload area, or press the sample button to load Night Loop from [key-bpm-demo.wav](/sample/key-bpm-demo.wav) without choosing a file. This camelot key finder decodes and analyzes the audio locally in your browser on your device, so the audio file itself is never uploaded. When the reading finishes, read the Camelot code beside the musical key name, tempo and confidence bands rather than trusting a code on its own.",
+      "body": "Open the [homepage analyzer](/) to drop an MP3, WAV, M4A, FLAC or OGG file into the upload area, or press the sample button to load Night Loop from [key-bpm-demo.wav](/sample/key-bpm-demo.wav) without choosing a file. This camelot key finder decodes and analyzes the audio locally in your browser on your device, so the audio file itself is never uploaded. When the reading finishes, read the Camelot code beside the musical key name, tempo and confidence bands rather than trusting a code on its own. Used this way, the tool acts as a camelot code finder and a full key checker in one pass: you see the letter and number beside the musical key name instead of translating a code from memory.",
       "links": [
         {
           "label": "Open the homepage key and BPM analyzer",
@@ -34,7 +34,7 @@
     {
       "id": "how-to-read-camelot",
       "title": "How to read a Camelot code",
-      "body": "A Camelot code is a shorthand for a harmonic mixing key: one number from 1 to 12 plus the letter A or B. Numbers follow the circle of fifths, so one step around the ring changes the key signature by one sharp or flat. On the [interactive Camelot wheel](/camelot-wheel/), the inner ring marked A holds the twelve minor keys and the outer ring marked B holds their relative major keys — 8A is A minor on the inner ring, while its relative major, C major, sits at 8B on the outer ring with the same seven notes.",
+      "body": "A Camelot code is a shorthand for a harmonic mixing key: one number from 1 to 12 plus the letter A or B. Numbers follow the circle of fifths, so one step around the ring changes the key signature by one sharp or flat. On the [interactive Camelot wheel](/camelot-wheel/), the inner ring marked A holds the twelve minor keys and the outer ring marked B holds their relative major keys — 8A is A minor on the inner ring, while its relative major, C major, sits at 8B on the outer ring with the same seven notes. For a clear camelot code to musical key mapping, read the number to find the pitch collection, then choose the inner ring (A) for a minor key or the outer ring (B) for its relative major key. The inner/outer pair at each number shares the same notes, which is why a camelot code finder can show 8A and 8B side by side as A minor and C major.",
       "steps": [
         {
           "title": "Read the number as a position",
@@ -57,8 +57,8 @@
         "caption": "Camelot codes, minor keys and relative major keys",
         "columns": [
           "Camelot code",
-          "Minor key (A)",
-          "Relative major key (B)"
+          "Inner ring: minor key (A)",
+          "Outer ring: relative major key (B)"
         ],
         "rows": [
           {
@@ -151,7 +151,7 @@
     {
       "id": "choose-mix-moves",
       "title": "Turn codes into mix decisions",
-      "body": "A compatible code narrows the shortlist; arrangement and timing decide whether two records actually sit together. In harmonic mixing, each harmonic mixing key move trades off ease of blend against how much the energy shifts, so try these moves when layering melodies, basslines or sustained pads.",
+      "body": "A compatible code narrows the shortlist; arrangement and timing decide whether two records actually sit together. In harmonic mixing, each harmonic mixing key move trades off ease of blend against how much the energy shifts, so try these moves when layering melodies, basslines or sustained pads. In practice, the two moves DJs reach for most are adjacent codes (+1/-1) to shift key color gently and energy switches (A<->B relative major/minor at the same number) to brighten or darken the mood without changing pitch collection.",
       "items": [
         {
           "title": "Adjacent codes (±1) for smooth blends",
@@ -177,12 +177,63 @@
           "title": "Treat percussion separately",
           "body": "Drum loops without pitched content do not belong to one musical key. Judge a percussion-only blend on rhythm, transient weight and tuning of kick or tom elements rather than rejecting its code label."
         }
-      ]
+      ],
+      "table": {
+        "caption": "Practical Camelot moves from 8A (A minor), with mix use cases",
+        "columns": [
+          "Move type",
+          "Example from 8A",
+          "What changes musically",
+          "Best moment to use it"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Same code (0)",
+              "8A to 8A",
+              "Same tonic and key signature; maximum note overlap",
+              "Long blends of two vocals or chord-driven tracks"
+            ]
+          },
+          {
+            "cells": [
+              "Adjacent code (+1/-1)",
+              "8A to 9A (+1) or 8A to 7A (-1)",
+              "One step on the circle of fifths; six of seven pitch classes overlap",
+              "+1 to lift energy gently into a chorus; -1 to ease into a darker breakdown"
+            ]
+          },
+          {
+            "cells": [
+              "Energy switch (A<->B)",
+              "8A to 8B, or 8B back to 8A",
+              "Relative minor and major share notes while the tonic center changes",
+              "8A to 8B for a brighter lift; 8B to 8A for a moodier turn on the same notes"
+            ]
+          },
+          {
+            "cells": [
+              "Two-step shift (+2/-2)",
+              "8A to 10A or 8A to 6A",
+              "A clearer brightness or darkness shift with less shared harmony",
+              "Short transitions or drum-led bridges after auditioning the overlap"
+            ]
+          },
+          {
+            "cells": [
+              "Distant code (±3 or more)",
+              "8A to 11A or 8A to 5A",
+              "Most pitch classes change, so open chords and basslines can clash",
+              "Breakdowns, effects sweeps or hard cuts with no bass overlap"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "sample-worked-example",
       "title": "Worked example: reading key-bpm-demo.wav and picking the next track",
-      "body": "Here is a complete run on this site's own sample loop, available from the sample button in the [homepage analyzer](/) or directly as [key-bpm-demo.wav](/sample/key-bpm-demo.wav) (12 seconds of audio, named night-loop-120bpm.wav when loaded by the button). These are the numbers the site's local analyzer actually returns for that file, plus how you would choose a follow-up record.",
+      "body": "Here is a complete run on this site's own sample loop, available from the sample button in the [homepage analyzer](/) or directly as [key-bpm-demo.wav](/sample/key-bpm-demo.wav) (12 seconds of audio, named night-loop-120bpm.wav when loaded by the button). These are the numbers the site's local analyzer actually returns for that file, plus how you would choose a follow-up record. Put together, the analyzed code and BPM give you a concrete shortlist for the next record: filter your library to 8A, 7A, 9A or 8B, then narrow to tracks near 120 BPM (roughly 116-124 BPM for a comfortable blend without heavy time-stretching). When a candidate near 120 BPM shows a 60 or 240 BPM alternate, trust the kick drum you can tap rather than the raw multiple.",
       "steps": [
         {
           "title": "1. Load the sample and run the analysis",
@@ -211,7 +262,68 @@
     {
       "id": "confidence-and-ear-checks",
       "title": "When the result needs an ear check",
-      "body": "The confidence flag describes how clearly the analysis supports its answer, not how good a mix will sound. Dense chords, heavy distortion, abrupt key changes or short ambiguous passages can weaken key evidence; compare the detected tonic against a sustained bass note. On our 12-second demo reading, key confidence landed in the mid band (67%) while tempo confidence was high, which is a cue to listen for the bass note before trusting the letter, and to double-check half-time or double-time misreads against alternate tempo readings. If you want to understand the underlying wheel visually, open the [interactive Camelot wheel chart](/camelot-wheel/). For a broader method using recordings outside this page's workflow, read [how to find the key of a song](/how-to-find-the-key-of-a-song/)."
+      "body": "The confidence flag describes how clearly the analysis supports its answer, not how good a mix will sound. Dense chords, heavy distortion, abrupt key changes or short ambiguous passages can weaken key evidence; compare the detected tonic against a sustained bass note. On our 12-second demo reading, key confidence landed in the mid band (67%) while tempo confidence was high, which is a cue to listen for the bass note before trusting the letter, and to double-check half-time or double-time misreads against alternate tempo readings. If you want to understand the underlying wheel visually, open the [interactive Camelot wheel chart](/camelot-wheel/). For a broader method using recordings outside this page's workflow, read [how to find the key of a song](/how-to-find-the-key-of-a-song/). Work through the cross-checks below in order whenever the confidence flag sits in the low or mid band, or when the reported tempo feels half or double the groove you hear.",
+      "items": [
+        {
+          "title": "Match the tonic against a sustained bass note",
+          "body": "Loop 8 to 16 bars where the bass plays a clear root and compare it with a reference tone on a keyboard or a tuner. If 8A (A minor) does not settle on the bass, test the runner-up candidates listed in your result, such as 8B (C major) or 7B (F major), before mixing on the code."
+        },
+        {
+          "title": "Test half-time and double-time against the genre's pulse",
+          "body": "A club track shown at 64 or 256 BPM usually has its true pulse at 128 BPM. The reverse happens with hip-hop and trap around 70-75 BPM (reported as 140-150 BPM) and drum and bass around 85-87 BPM (really 170-175 BPM): decide which pulse matches the kick and snare pattern you hear."
+        },
+        {
+          "title": "Verify the pulse independently with tap tempo",
+          "body": "Tap the kick or snare backbeat for 15 to 30 seconds with the [online tap tempo tool](/tap-tempo/) and compare the tapped average with the analyzer's primary and alternate BPM values. Agreement within 1 to 2 BPM from two independent methods is a reliable cue to lock the tempo."
+        },
+        {
+          "title": "Re-check on a fuller musical section",
+          "body": "Acapella intros, drum fills, heavy distortion and sudden chord changes produce weak key evidence. Analyze a chorus or verse passage with sustained bass and chords, and keep low- or mid-confidence codes on probation until the incoming track's first phrase passes a live headphone check."
+        }
+      ],
+      "table": {
+        "caption": "Half-time and double-time cross-check reference for common tempo readings",
+        "columns": [
+          "Displayed tempo",
+          "Half-time reading",
+          "Double-time reading",
+          "How to confirm the real pulse"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "64 BPM",
+              "32 BPM (rare for full tracks)",
+              "128 BPM",
+              "Count kicks for 15 seconds and multiply by 4; four-on-the-floor house usually sits near 128 BPM"
+            ]
+          },
+          {
+            "cells": [
+              "70 BPM",
+              "35 BPM",
+              "140 BPM",
+              "Listen for snare placement: 70 BPM half-time trap and 140 BPM double-time share the same spacing"
+            ]
+          },
+          {
+            "cells": [
+              "85 BPM",
+              "42.5 BPM",
+              "170 BPM",
+              "Check breakbeat or hi-hat speed; drum and bass at 170 BPM is frequently labeled 85 BPM"
+            ]
+          },
+          {
+            "cells": [
+              "119.9 BPM (Night Loop sample)",
+              "60 BPM",
+              "240 BPM",
+              "The sample's groove pulses at about 120 BPM; 60 and 240 BPM are mathematical alternates here"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "speed-and-key-together",
@@ -221,37 +333,39 @@
     {
       "id": "try-camelot",
       "title": "Keep exploring: wheel, analyzer and Ableton guides",
-      "body": "Run the finder above to get the Camelot code for the track you want to mix next, or open the [homepage key and BPM analyzer](/) for the full first-screen workflow. Keep the [Camelot wheel](/camelot-wheel/) open beside your playlist to pick the next code visually. Working from clips in a DAW instead? Our guide to [detecting tempo and key for Ableton clips](/ableton-auto-detect-bpm/) explains the same checks inside a session."
+      "body": "Run the finder above to get the Camelot code for the track you want to mix next, or open the [homepage key and BPM analyzer](/) for the full first-screen workflow. Keep the [Camelot wheel](/camelot-wheel/) open beside your playlist to pick the next code visually. Working from clips in a DAW instead? Our guide to [detecting tempo and key for Ableton clips](/ableton-auto-detect-bpm/) explains the same checks inside a session.",
+      "items": [
+        {
+          "title": "See moves on the Camelot wheel",
+          "body": "When you want to picture neighboring numbers and same-number letter switches before you queue a record, open the [interactive Camelot wheel](/camelot-wheel/) and trace a path from the code you just found."
+        },
+        {
+          "title": "Analyze the next track on the homepage",
+          "body": "To check an unreleased file or re-run the Night Loop sample with full upload and playback controls, drop your audio into the [homepage key and BPM analyzer](/) and read the key, Camelot code, BPM and confidence bands together."
+        }
+      ]
     }
   ],
   "faq": [
     {
-      "question": "Does Camelot notation tell me which track sounds better in a mix?",
-      "answer": "No. Camelot notation describes pitch relationships, not arrangement density, vocal range, timbre or rhythm. Two tracks with compatible codes can clash when both carry strong midrange melodies at the same moment. Treat a compatible code as a reason to audition the pair, then listen for masked vocals, clashing bass notes and an uncomfortable buildup of energy."
-    },
-    {
-      "question": "What is the difference between 8A and 8B?",
-      "answer": "8A represents A minor and 8B represents C major in standard Camelot notation. They contain the same natural notes, but A minor centers on A while C major centers on C. Switching between them at the same number can preserve shared pitch material while changing the passage's tonal center."
-    },
-    {
-      "question": "Can two tracks with the same Camelot code still clash?",
-      "answer": "Yes. A shared code cannot account for octave placement, microtonal tuning, blue notes, complex jazz voicings or different chord progressions. A sharp lead playing a raised fourth, for instance, may rub against a recording built around stable triads even when their broad key labels agree."
-    },
-    {
-      "question": "Should I avoid a mix when the codes are three numbers apart?",
-      "answer": "Not automatically. A distant code is a cue to preview carefully, not a prohibition. Percussion-led transitions, effects sweeps, a complete breakdown or a brief switch without overlapping bass can carry a large key jump cleanly. Judge the actual overlap and the point where you bring each element in."
-    },
-    {
-      "question": "Does the tool upload my music to a server?",
-      "answer": "No. Song Key BPM Finder processes the chosen audio file inside your browser and returns the analysis there. That keeps an unreleased track on your device during this step. You can review the site's method and published checks on the [accuracy and testing page](/accuracy/) before analyzing sensitive material. The same local analysis runs whether you drop in your own file or load the built-in Night Loop sample (/sample/key-bpm-demo.wav)."
-    },
-    {
-      "question": "What does the sample track read in this camelot key finder?",
-      "answer": "The built-in sample (/sample/key-bpm-demo.wav) is a 12-second loop that reads 119.9 BPM (about 120 BPM, with 60 and 240 BPM half-time and double-time alternatives) in A minor (8A), with C major (8B) as its relative major and 67% key confidence. Load it with the sample button in the homepage analyzer to see the full result and candidate keys yourself."
+      "question": "What is the difference between 8A and 8B in Camelot notation?",
+      "answer": "8A is A minor on the inner ring and 8B is C major on the outer ring. They share the same seven natural notes, so an A<->B switch changes the tonal center from A to C and brightens the mood without moving to an unrelated key."
     },
     {
       "question": "How do I use a camelot code finder for harmonic mixing?",
-      "answer": "Run your track through the analyzer to get its harmonic mixing key code, then pick the next track from compatible positions on the wheel: the same code for the smoothest blend, ±1 neighbor codes (such as 7A or 9A from 8A) for a gentle shift, or a same-number letter switch (8A to 8B) between a minor key and its relative major. Always confirm ambiguous or low-confidence readings by ear and with tap tempo."
+      "answer": "Analyze a track in this camelot key finder to read its harmonic mixing key code and BPM. From 8A, stay at 8A for the cleanest blend, step to a +1/-1 neighbor (9A or 7A) for a gentle shift, or move to 8B for a relative-major lift. Audition overlapping melodies and basslines before committing."
+    },
+    {
+      "question": "How do I check a low-confidence key or a half-time tempo reading?",
+      "answer": "Compare the strongest sustained bass note against a reference tone and test the runner-up key candidates shown in the result. For tempo, tap the kick drum for 15-30 seconds: if a house track reads 64 or 256 BPM, its true pulse is very likely near 128 BPM."
+    },
+    {
+      "question": "Can tracks with matching or nearby codes still clash, and what about distant codes?",
+      "answer": "Yes. Codes describe pitch overlap, not octave placement, blue notes, chord voicings or arrangement density, so even 8A to 8A can crowd the midrange. Distant codes three or more steps apart are not forbidden either, but preview them during drum-only passages or breakdowns."
+    },
+    {
+      "question": "Does this camelot key finder upload my music to a server?",
+      "answer": "No. Analysis runs locally in your browser, so unreleased tracks never leave your device. You get 1 full-track analysis per session on the free plan; drop an MP3, WAV, M4A, FLAC or OGG file into the homepage analyzer or press the sample button to test Night Loop."
     }
   ],
   "schema": {
@@ -275,42 +389,42 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Does Camelot notation tell me which track sounds better in a mix?",
+            "name": "What is the difference between 8A and 8B in Camelot notation?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Camelot notation describes pitch relationships, not arrangement density, vocal range, timbre or rhythm."
+              "text": "8A is A minor on the inner ring and 8B is C major on the outer ring. They share the same seven natural notes, so an A<->B switch changes the tonal center from A to C and brightens the mood without moving to an unrelated key."
             }
           },
           {
             "@type": "Question",
-            "name": "What is the difference between 8A and 8B?",
+            "name": "How do I use a camelot code finder for harmonic mixing?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "8A represents A minor and 8B represents C major in standard Camelot notation. They contain the same natural notes, but A minor centers on A while C major centers on C."
+              "text": "Analyze a track in this camelot key finder to read its harmonic mixing key code and BPM. From 8A, stay at 8A for the cleanest blend, step to a +1/-1 neighbor (9A or 7A) for a gentle shift, or move to 8B for a relative-major lift. Audition overlapping melodies and basslines before committing."
             }
           },
           {
             "@type": "Question",
-            "name": "Can two tracks with the same Camelot code still clash?",
+            "name": "How do I check a low-confidence key or a half-time tempo reading?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. A shared code cannot account for octave placement, microtonal tuning, blue notes, complex jazz voicings or different chord progressions."
+              "text": "Compare the strongest sustained bass note against a reference tone and test the runner-up key candidates shown in the result. For tempo, tap the kick drum for 15-30 seconds: if a house track reads 64 or 256 BPM, its true pulse is very likely near 128 BPM."
             }
           },
           {
             "@type": "Question",
-            "name": "Should I avoid a mix when the codes are three numbers apart?",
+            "name": "Can tracks with matching or nearby codes still clash, and what about distant codes?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Not automatically. A distant code is a cue to preview carefully, not a prohibition."
+              "text": "Yes. Codes describe pitch overlap, not octave placement, blue notes, chord voicings or arrangement density, so even 8A to 8A can crowd the midrange. Distant codes three or more steps apart are not forbidden either, but preview them during drum-only passages or breakdowns."
             }
           },
           {
             "@type": "Question",
-            "name": "Does the tool upload my music to a server?",
+            "name": "Does this camelot key finder upload my music to a server?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Song Key BPM Finder processes the chosen audio file inside your browser and returns the analysis there."
+              "text": "No. Analysis runs locally in your browser, so unreleased tracks never leave your device. You get 1 full-track analysis per session on the free plan; drop an MP3, WAV, M4A, FLAC or OGG file into the homepage analyzer or press the sample button to test Night Loop."
             }
           }
         ]
