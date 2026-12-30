@@ -8,9 +8,9 @@
    carry a hairline edge. */
 
 :root {
-  /* Reading measure: frame.css's 80ch measures about 95 characters a line at 1440px (advisory
-     A1, 2026-12-26). 72ch keeps every reading column inside the 45–90 character measure. */
-  --ss-measure: 72ch;
+  /* Reading measure: frame.css's 80ch measures about 95–102 characters a line at 1440px.
+     58ch keeps reading columns inside the 45–90 character measure. */
+  --ss-measure: 58ch;
   /* warm studio card: deep pine-green ground, warm-white tool cards, amber accent
      (approved design, recipe-styles.ts). Text on the ground is light; text on the
      light cards is dark ink. */
