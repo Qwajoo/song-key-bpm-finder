@@ -365,7 +365,7 @@
     },
     {
       "question": "Does this camelot key finder upload my music to a server?",
-      "answer": "No. Analysis runs locally in your browser, so unreleased tracks never leave your device. You get 1 full-track analysis per session on the free plan; drop an MP3, WAV, M4A, FLAC or OGG file into the homepage analyzer or press the sample button to test Night Loop."
+      "answer": "No. Analysis runs locally in your browser, so unreleased tracks never leave your device."
     }
   ],
   "schema": {
@@ -424,7 +424,7 @@
             "name": "Does this camelot key finder upload my music to a server?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Analysis runs locally in your browser, so unreleased tracks never leave your device. You get 1 full-track analysis per session on the free plan; drop an MP3, WAV, M4A, FLAC or OGG file into the homepage analyzer or press the sample button to test Night Loop."
+              "text": "No. Analysis runs locally in your browser, so unreleased tracks never leave your device."
             }
           }
         ]
