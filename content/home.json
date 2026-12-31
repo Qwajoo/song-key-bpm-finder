@@ -93,6 +93,102 @@
       ]
     },
     {
+      "id": "who-this-is-for",
+      "title": "Who uses a song key and BPM finder",
+      "body": "The same reading answers different jobs depending on what you do with music. A song reveals its key and tempo in seconds, and each situation below uses that pair differently.",
+      "items": [
+        {
+          "title": "DJs building a set",
+          "body": "A DJ planning an hour of music wants every track's code and speed before the gig. Run the night's folder through the song key and BPM finder the evening before, write each code down, and arrange harmonically safe neighbours ahead of time instead of guessing behind the decks."
+        },
+        {
+          "title": "Producers hunting samples",
+          "body": "When you flip a sample, its musical key tells you which chords and basslines sit underneath. A quick pass shows which loop belongs in your song and which one fights the tonal center, before you commit an hour of arranging."
+        },
+        {
+          "title": "Remixers matching vocals",
+          "body": "Before you drop an acapella over a new instrumental, compare both song key codes. Neighbouring codes mean a small pitch shift on the vocal is enough; distant codes call for a different arrangement or a transposed instrumental. The finder gives you both answers before you bounce audio."
+        },
+        {
+          "title": "Teachers and students",
+          "body": "Music classrooms use the page to connect theory to real recordings: load a familiar song, read its key and BPM, then discuss why a chorus feels brighter in its relative major. No install means a school laptop runs the whole lesson."
+        },
+        {
+          "title": "Podcast and video editors",
+          "body": "Podcast and video editors can check a song's BPM to time cuts to the beat and confirm its key will not clash with a voiceover's natural range."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples from real sessions",
+      "body": "Numbers make the method concrete. Each example below shows how a typical reading from Song Key BPM Finder turns into a mixing or production decision.",
+      "items": [
+        {
+          "title": "House set example",
+          "body": "A deep house track reads 126 BPM with code 11A. The next candidate reads 125 BPM in 12A: one number and one BPM apart, so a long crossfade during the breakdown will feel smooth. Had it read 4A, you would plan a percussion-only bridge instead."
+        },
+        {
+          "title": "Techno half-time example",
+          "body": "A warehouse loop reports 68 BPM with a double-time reading of 136. The higher figure matches the felt pulse of the genre, so the BPM you log for the set becomes 136 and every track stays in that tempo family."
+        },
+        {
+          "title": "Pop remix example",
+          "body": "A pop song's key comes back as 5B with a strong confidence flag, but your remix target sits two positions away. Transposing the stems by one semitone usually lands on a neighbouring code, and re-analyzing the bounce confirms the new song key before you ship it."
+        },
+        {
+          "title": "Sample pack example",
+          "body": "Ten loops from a pack carry different key names in their filenames. Loading each one takes seconds; three return the same code, so those three become the loop family you stack into one song idea."
+        }
+      ]
+    },
+    {
+      "id": "privacy-and-formats",
+      "title": "What stays on your device",
+      "body": "Because this song key and BPM finder runs entirely on your machine, the files you check never leave your device. That shapes who can rely on it and how.",
+      "items": [
+        {
+          "title": "No uploads",
+          "body": "No file transfer happens during analysis, so unreleased demos and client sessions stay private. The page also works on a plane, in an offline studio, and on a metered connection."
+        },
+        {
+          "title": "Formats handled",
+          "body": "MP3, WAV, M4A, FLAC and OGG decode through the browser's own audio stack, covering most downloads, song bounces from any DAW and voice-recorder exports without any converter."
+        },
+        {
+          "title": "Any device",
+          "body": "A modern browser is the only requirement, on Windows, macOS, Linux, Android or iOS. The layout adapts to a phone, so you can confirm a code at the record store or in the booth."
+        },
+        {
+          "title": "Free at the core",
+          "body": "Song Key BPM Finder measures files for free, with no account and no watermark on results. Batch analysis and CSV or Rekordbox exports are planned features, not part of today's tool, and the core analyzer stays open to everyone."
+        }
+      ]
+    },
+    {
+      "id": "build-your-workflow",
+      "title": "Chain the pages into a workflow",
+      "body": "A measurement is the first step, not the last. These pages extend what Song Key BPM Finder starts, from a single reading to a finished set folder.",
+      "items": [
+        {
+          "title": "Measure, then verify",
+          "body": "Start on the homepage, then confirm a doubtful pulse with [tap tempo](/tap-tempo/) before you trust it behind the decks."
+        },
+        {
+          "title": "Plan the transition",
+          "body": "Use the [interactive Camelot wheel](/camelot-wheel/) to pick the next track's code once the current song's key is measured, keeping every move inside a safe neighbour."
+        },
+        {
+          "title": "Adjust and export",
+          "body": "When two tracks drift apart in speed, the [BPM changer](/bpm-changer/) nudges tempo and pitch together and exports a WAV that drops straight back into your set folder."
+        },
+        {
+          "title": "Re-check before you ship",
+          "body": "Before publishing a beat, run the bounced file through this BPM finder again to confirm the key did not drift while you edited, and read the accuracy guide to know exactly what the analyzer can and cannot promise."
+        }
+      ]
+    },
+    {
       "id": "try-the-finder",
       "title": "Find a song's key now",
       "body": "Drop an audio file into the finder above to get its musical key and tempo in one pass."
@@ -114,6 +210,22 @@
     {
       "question": "Does the confidence flag mean the key is wrong?",
       "answer": "A low confidence flag means the tonal evidence in the audio is weak or split, not that the reading is definitely wrong. The estimated musical key is still the strongest candidate the analyzer found, but checking it by ear against a piano or comparing the relative major alternative is worth the extra minute."
+    },
+    {
+      "question": "How accurate are the song key and BPM results?",
+      "answer": "For clear, well-produced audio with steady percussion and obvious harmony, Song Key BPM Finder usually matches a manual check. Accuracy drops on live recordings, dense pads and tracks with tempo drift, which is why every result carries a confidence flag plus half-time and double-time readings. When a flag looks weak, tap the pulse by hand or re-check a cleaner section of the same song."
+    },
+    {
+      "question": "Can I analyze a whole album at once?",
+      "answer": "Not today. The analyzer reads one audio file at a time, and batch analysis of entire folders is a planned feature rather than something you can buy or use now. Until it ships, an album check means loading each song separately; each pass takes seconds and every result stays on your device."
+    },
+    {
+      "question": "Does it work on music without drums?",
+      "answer": "Tempo estimation needs a pulse, so an ambient piece with no percussion may return a low-confidence BPM or none at all. The key reading only needs harmony, so a solo piano or choral piece usually still returns a solid code even when the tempo field stays uncertain."
+    },
+    {
+      "question": "Why does another BPM finder report a different key for the same song?",
+      "answer": "Analyzers weigh pitch evidence differently: one locks onto a strong bass note while another follows the melody, and a relative major or minor mix-up is the most common disagreement. Compare candidate codes on a keyboard, then trust whichever survives an ear check against the actual song."
     }
   ],
   "schema": {
@@ -166,6 +278,38 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "A low confidence flag means the tonal evidence in the audio is weak or split, not that the reading is definitely wrong. The estimated musical key is still the strongest candidate the analyzer found, so verify it by ear."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How accurate are the song key and BPM results?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For clear, well-produced audio, Song Key BPM Finder usually matches a manual check. Accuracy drops on live recordings, dense pads and tracks with tempo drift, which is why every result carries a confidence flag plus half-time and double-time readings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I analyze a whole album at once?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The analyzer reads one audio file at a time, and batch analysis of entire folders is a planned feature rather than something you can use now. Until it ships, an album check means loading each song separately."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it work on music without drums?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tempo estimation needs a pulse, so an ambient piece with no percussion may return a low-confidence BPM or none at all. The key reading only needs harmony, so a piano or choral piece usually still returns a solid code."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does another BPM finder report a different key for the same song?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Analyzers weigh pitch evidence differently, and a relative major or minor mix-up is the most common disagreement. Compare candidate codes on a keyboard, then trust whichever survives an ear check against the actual song."
             }
           }
         ]

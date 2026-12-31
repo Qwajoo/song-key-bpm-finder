@@ -84,6 +84,102 @@
       ]
     },
     {
+      "id": "tap-tempo-scenarios",
+      "title": "Where tap tempo earns its keep",
+      "body": "Manual tapping solves measurement problems that file analysis cannot reach: anything playing out loud, anything performed live, and anything you want to verify against a grid. Tempo exists in performances, not just in files, and tapping follows the performance.",
+      "items": [
+        {
+          "title": "Club sets and vinyl",
+          "body": "A record spinning in the booth has no filename to analyze. Tap along for eight beats, read the average, and you have a matchable number without carrying the record to a laptop or interrupting the music."
+        },
+        {
+          "title": "Live bands and rehearsals",
+          "body": "Bands drift naturally, so a studio-perfect tempo does not exist. Tap the drummer for two bars and you get a rehearsal average to hand to a metronome app, keeping practice at the tempo the song actually breathes."
+        },
+        {
+          "title": "Radio, video and field recordings",
+          "body": "A stream or a phone video of a street parade moves at its own speed. Manual tapping is the only honest method there: the measurement follows the performance instead of assuming a produced grid."
+        },
+        {
+          "title": "Quick sanity checks",
+          "body": "Before committing a project to 124 BPM, run tap tempo against a reference track from the same genre. If the tapped average lands far from the genre's usual range, look for a double-time or half-time tempo reading first."
+        }
+      ]
+    },
+    {
+      "id": "tap-tempo-accuracy",
+      "title": "How accurate can manual tapping be?",
+      "body": "Tapping precision is bounded by human reaction time, but the last-eight average cleans most of that up: each tap lands a few milliseconds late, yet the intervals between taps stay honest. Understanding the error sources tells you when a tempo number deserves a second pass.",
+      "items": [
+        {
+          "title": "Reaction time is not error",
+          "body": "A constant delay between hearing and tapping shifts every tap equally, so the tempo math stays honest. Only inconsistent attention — anticipating a beat on one tap, lagging on the next — widens the spread."
+        },
+        {
+          "title": "The eight-tap window",
+          "body": "The pad averages your latest eight taps, which is long enough to cancel a single slip and short enough to track a tempo that gradually accelerates. After each tap the window recomputes, and older taps drop out automatically."
+        },
+        {
+          "title": "Interpolation helps",
+          "body": "Tapping every second beat on slow ballads, or counting the offbeat on fast tracks, turns an awkward pulse into a comfortable one; halve or double the displayed tempo to match your grid."
+        },
+        {
+          "title": "When to re-measure",
+          "body": "If readings keep wandering, the recording itself may drift. Reset the tap tempo pad, tap two different sections, and treat the track as having a tempo range rather than a single number."
+        },
+        {
+          "title": "Wireless headphones and latency",
+          "body": "Bluetooth headphones add a small, constant delay before the sound reaches your ears, and a constant delay does not disturb the intervals between your taps, so the computed average stays honest. What does hurt is jitter: a cheap wireless link that wobbles by tens of milliseconds spreads the intervals unevenly and drags the reading around. If a wireless session produces numbers that drift on every pass, plug in a wired pair or listen to the track's signal straight from an audio interface, then compare the two readings to learn how steady your own listening chain really is."
+        }
+      ]
+    },
+    {
+      "id": "from-tap-to-grid",
+      "title": "From a tap tempo result to a working grid",
+      "body": "A tapped tempo only becomes useful once it drives something: a DAW grid, a metronome, a delay pedal or a DJ sync button. These conversions cover the everyday cases.",
+      "items": [
+        {
+          "title": "Set the project grid",
+          "body": "Type the tapped value into your DAW's project tempo before importing stems, and quantization lands on the right lines. In most software you can then fine-tune in hundredths if the groove sits slightly ahead of the grid."
+        },
+        {
+          "title": "Quarter-note delay math",
+          "body": "Divide 60,000 by the tempo for a quarter-note delay in milliseconds. At 98 BPM that is about 612 ms; a dotted eighth divides it by one and a half, and an eighth divides it by two."
+        },
+        {
+          "title": "Practice with a metronome",
+          "body": "Load the tapped number into a metronome set to that tempo and play against it at reduced volume. When your part stops fighting the click, the band's internal clock has stabilized."
+        },
+        {
+          "title": "Beatmatch by ear first",
+          "body": "DJ software can auto-sync, but beatmatching by ear against the tapped reference builds the skill that saves a set when sync misreads a half-time intro."
+        }
+      ]
+    },
+    {
+      "id": "tap-tempo-on-any-device",
+      "title": "Tap tempo on any device",
+      "body": "The tap tempo pad works wherever a browser runs, and a few input habits make phone and laptop use equally reliable.",
+      "items": [
+        {
+          "title": "Keyboard shortcut",
+          "body": "On desktop, a large key such as the spacebar or T gives the most consistent tap timing. Rest your wrist and strike from a fixed height rather than reaching across the desk for every beat."
+        },
+        {
+          "title": "Phones and tablets",
+          "body": "Touch input works well with the pad held in one hand; tap with a finger pad rather than a fingertip edge, and keep the screen awake so the browser does not throttle the timing between taps."
+        },
+        {
+          "title": "Accessibility",
+          "body": "The pad responds to switch access and keyboard events the same way it responds to clicks, and the pad counts each tap from any input device a visitor's setup provides."
+        },
+        {
+          "title": "Silent counting",
+          "body": "In a quiet studio or late at night, you can tap against a metronome's silent visual pulse or against the remembered beat of a song you know by heart."
+        }
+      ]
+    },
+    {
       "id": "measure-another-tempo",
       "title": "Measure another tempo",
       "body": "Tap along above to catch the next track's pulse."
@@ -105,6 +201,22 @@
     {
       "question": "How do I turn BPM into a quarter-note delay time?",
       "answer": "Divide 60,000 by the BPM to get quarter-note milliseconds. At 120 BPM that is 500 ms; at 100 BPM it is 600 ms. A dotted eighth is three-quarters of that value, or 375 ms at 120 BPM, while a half-note delay uses twice it."
+    },
+    {
+      "question": "Does tap tempo work without audio playing through the page?",
+      "answer": "Yes. The calculation is based purely on your taps and their timestamps, so the sound can come from a speaker, headphones, a live room or your memory of the song. Nothing needs to be routed through the browser."
+    },
+    {
+      "question": "How many taps should I give the pad for a stable tempo?",
+      "answer": "Four is the minimum, eight is the default window, and ten or twelve taps give the steadiest average on tricky material. Keep tapping through one full phrase of the music so the window spans a complete cycle rather than a transient."
+    },
+    {
+      "question": "Can I use tap tempo to measure a song that changes speed?",
+      "answer": "Partly. Each average describes the passage you tapped, so reset at a section boundary and measure each part separately. Songs with gradual accelerando or ritardando do not have a single tempo; a range written in your notes is more truthful than one forced number."
+    },
+    {
+      "question": "Why does my tapped number differ from the DAW's detected tempo?",
+      "answer": "Automatic detectors analyze transients across the whole file and sometimes lock onto a subdivision, while your tap pattern follows the felt pulse. Both can be defensible; when they disagree by a factor of two, check which reading fits the groove before changing the grid."
     }
   ],
   "schema": {
