@@ -47,7 +47,7 @@
     {
       "path": "/bpm-changer/",
       "contentKey": "bpm-changer",
-      "title": "BPM Changer – Change Song Tempo & Pitch Free | Song Key BPM Finder",
+      "title": "BPM Changer – Change Song Tempo & Pitch in Your Browser",
       "description": "Free BPM changer that shifts a song's speed and pitch together in your browser and exports a WAV file. Convert tempo by ratio with no upload or sign-up.",
       "index": true,
       "canonical": "/bpm-changer/",

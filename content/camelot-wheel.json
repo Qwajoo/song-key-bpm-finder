@@ -410,6 +410,98 @@
       ]
     },
     {
+      "id": "why-the-wheel-works",
+      "title": "Why the Camelot wheel works",
+      "body": "The Camelot wheel is not an arbitrary layout: it is the circle of fifths redrawn so that every neighbouring position shares six of its seven scale notes with the one before it. That geometric fact is what makes one-number moves sound smooth, and it explains why the wheel has been adopted by harmonic DJs worldwide.",
+      "items": [
+        {
+          "title": "Neighbours share six notes",
+          "body": "Move one number along the wheel and only one scale note changes. A transition from 8A to 9A shifts a single Camelot number, so chords from both songs overlap almost completely and the ear accepts the move as intentional rather than as a mistake."
+        },
+        {
+          "title": "Same number, opposite mood",
+          "body": "Reading across the Camelot wheel from A to B keeps every note identical while switching minor to major. That is the cheapest dramatic lift available: same harmony, different feeling, and it works just as well dropping from bright to dark."
+        },
+        {
+          "title": "Big jumps change more",
+          "body": "Skip two Camelot positions on the wheel and four or five notes change at once. Over sustained chords that registers as tension, which is exactly why bigger jumps belong under percussion rather than under a vocal."
+        },
+        {
+          "title": "Why DJs prefer numbers",
+          "body": "Codes replace spelled keys like D♭ minor, which vary by notation. On the Camelot wheel every position looks the same at a glance, so you can plan a whole set from a printed page without translating theory in your head."
+        }
+      ]
+    },
+    {
+      "id": "genres-and-moods",
+      "title": "How genres use the chart",
+      "body": "Different genres lean on different regions of the Camelot wheel, and knowing the pattern helps you read a crate faster on the wheel itself.",
+      "items": [
+        {
+          "title": "Techno and minimal",
+          "body": "Techno lives in minor Camelot territory, often clustered between 8A and 11A, where dark drones and acid lines sit naturally. Staying inside that wheel block keeps sets cohesive; a move to 5A feels like sunrise and is usually saved for the final hour."
+        },
+        {
+          "title": "Melodic house and trance",
+          "body": "Melodic house and trance favour the relative-major side of the Camelot wheel, where euphoric progressions breathe. Producers in these genres often write entire albums within four adjacent codes so DJs can layer tracks from the same release."
+        },
+        {
+          "title": "Hip-hop and sampling",
+          "body": "Sample-based hip-hop uses the wheel differently: the producer picks a Camelot code for the loop, then writes bass and chords around it. Checking a loop's code before writing avoids the classic mistake of building a verse in a clashing key."
+        },
+        {
+          "title": "Pop and radio edits",
+          "body": "Pop arrangements move between relative minor and major constantly, which is why a pop song's Camelot code can differ between verse and chorus sections. Measure the section you will actually mix, not the loudest one."
+        }
+      ]
+    },
+    {
+      "id": "plan-a-full-set",
+      "title": "Plan a full set around the circle",
+      "body": "A one-hour set is easier to plan as a walk around the Camelot wheel than as a list of isolated tracks.",
+      "items": [
+        {
+          "title": "Start at the median",
+          "body": "Pick the code that appears most in your crate and open there. Building outward from the busiest position on the Camelot wheel means the first hour always has somewhere to go, instead of burning your rarest codes in the first twenty minutes."
+        },
+        {
+          "title": "Build an energy arc",
+          "body": "Walk clockwise for brighter, counter-clockwise for darker. Crossing from A to B on the Camelot wheel adds lift without changing notes, and saving one two-number jump for the peak hour gives the set its dramatic moment."
+        },
+        {
+          "title": "Leave reset points",
+          "body": "Plan two drum-only passages where nearly any jump is safe. Those reset points are where the Camelot rules relax, so a request from the dance floor can be slotted in without derailing the harmonic chain."
+        },
+        {
+          "title": "Write it down",
+          "body": "Print the chart or keep this page open on your phone. Every Camelot code you annotate before the gig is a decision you will not have to make mid-transition."
+        }
+      ]
+    },
+    {
+      "id": "codes-in-your-software",
+      "title": "Codes in your software",
+      "body": "Codes travel with your files, but every platform labels them differently. Here is how to keep a Camelot wheel library consistent across the tools you already use.",
+      "items": [
+        {
+          "title": "Dedicated analyzers",
+          "body": "Mixed In Key popularized the numbering and still writes codes into file tags. Because our analyzer computes the same Camelot scheme in your browser, the two can be cross-checked: load a file in both and compare the reported code before you trust either."
+        },
+        {
+          "title": "DJ software displays",
+          "body": "Rekordbox, Serato and Traktor can display either musical key names or Camelot codes depending on settings; Traktor's Open Key notation appends an m or d suffix. Pick one display convention so Camelot wheel sorting actually groups compatible tracks."
+        },
+        {
+          "title": "Keep tag hygiene",
+          "body": "If a track shows no Camelot code, analyze it once and the tag persists in the file. Renaming a file does not change its key, but re-encoding to lossy formats can alter pitch content slightly, so prefer analyzing the original."
+        },
+        {
+          "title": "When codes disagree",
+          "body": "Two tools returning different Camelot codes usually means one read the relative major. Compare both candidates at a keyboard and trust your ears; the wheel is a guide, not a referee."
+        }
+      ]
+    },
+    {
       "id": "tempo-and-key-checks",
       "title": "Key fit, tempo and confidence",
       "body": "Two keys can sit comfortably together and still drift apart if their speeds disagree. Alongside key, our browser analysis returns beats per minute with half-time and double-time readings plus a confidence flag.",
@@ -450,6 +542,22 @@
     {
       "question": "Can I use these positions for samples and mashups?",
       "answer": "Yes, provided each part is pitched to the intended key before layering. A sample in 6A and an instrumental in 6B share their natural notes, but transposing one of them changes its code as well as its pitch. Always confirm the transposed result rather than relying on the original label."
+    },
+    {
+      "question": "Where does the Camelot wheel numbering come from?",
+      "answer": "The Camelot scheme was introduced by Mixed In Key as a DJ-friendly rearrangement of the circle of fifths. Numbers track position around the circle and letters separate minor from major, so the whole wheel fits on a single printed page or phone screen."
+    },
+    {
+      "question": "Does the Camelot wheel work for tracks that change key mid-song?",
+      "answer": "Yes, with care. A track that modulates halfway has two codes; analyze the section you plan to blend, not the whole file. Our browser analyzer reports the strongest overall code, so use the confidence flag and compare candidates on the Camelot wheel chart before deciding."
+    },
+    {
+      "question": "Is 12A to 1A a legal move on the wheel?",
+      "answer": "Yes. The Camelot wheel is circular, so position 12 connects directly to position 1 exactly like any single-number step. The table above lists 1A among 12A's neighbours, which is easy to forget because the numbers look far apart on paper."
+    },
+    {
+      "question": "Can live bands use the Camelot wheel too?",
+      "answer": "The same theory applies: a guitarist can pick the next song's Camelot key from a neighbouring position so horn lines and vocal harmonies stay consonant. Bands rarely think in codes, so the practical step is translating each number back to a musical key name through the chart."
     }
   ],
   "schema": {
