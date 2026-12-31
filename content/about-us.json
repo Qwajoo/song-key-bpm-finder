@@ -1,0 +1,78 @@
+{
+  "title": "About Us | Song Key & BPM Finder",
+  "description": "Learn how Song Key & BPM Finder works as an independent browser-based music analysis site, how local file processing protects your tracks, and our policies.",
+  "h1": "About Song Key & BPM Finder",
+  "heroText": "An independent, browser-based music analysis site that reads musical key and tempo directly on your own device.",
+  "ctas": [
+    {
+      "label": "Try the Key & BPM Finder",
+      "href": "/",
+      "primary": true,
+      "action": "link"
+    },
+    {
+      "label": "Contact the team",
+      "href": "/contact/",
+      "action": "link"
+    }
+  ],
+  "sections": [
+    {
+      "id": "who-we-are",
+      "title": "An independent music analysis site",
+      "body": "Song Key & BPM Finder is an independent website built for DJs, producers, beatmakers and musicians who need to know the musical key and tempo of a track quickly. We focus on clear, practical browser tools — starting with our main [key and BPM finder](/) — rather than a large cloud studio. We are not affiliated with Mixed In Key, Tunebat, Ableton, Pioneer DJ or any other music software brand unless a page explicitly compares with them for reference."
+    },
+    {
+      "id": "local-file-processing",
+      "title": "Local file processing, not cloud uploads",
+      "body": "The core analysis engine runs in your web browser using deterministic audio signal processing: onset and beat tracking for tempo, and chroma pitch-class profiling for musical key. Because the computation happens on your own device, your audio files stay on your computer or phone. This keeps unreleased demos and client stems private and avoids server queue times. You can read more about how readings behave on real music on our [accuracy page](/accuracy/)."
+    },
+    {
+      "id": "current-tools",
+      "title": "Current tools on the site",
+      "body": "Our live tool set is free to use in the browser today:",
+      "items": [
+        {
+          "title": "Song Key & BPM Finder",
+          "body": "Drop an audio file to detect its musical key, Camelot code and BPM on our [home page](/)."
+        },
+        {
+          "title": "BPM Changer",
+          "body": "Adjust tempo and playback speed locally with the [BPM Changer](/bpm-changer/)."
+        },
+        {
+          "title": "Camelot Key Finder and Wheel",
+          "body": "Explore harmonic mixing compatibility with the [Camelot Key Finder](/camelot-key-finder/) and [Camelot Wheel](/camelot-wheel/)."
+        },
+        {
+          "title": "Sample Key Finder and Tap Tempo",
+          "body": "Pitch short one-shots with the [Sample Key Finder](/sample-key-finder/) or tap a beat by hand with [Tap Tempo](/tap-tempo/)."
+        }
+      ]
+    },
+    {
+      "id": "plans-and-unreleased-features",
+      "title": "Plans, pricing and feature honesty",
+      "body": "Some Pro features — such as batch analysis and library exports — are labelled “planned” or “coming soon” on our [pricing page](/pricing/) until they are genuinely available. We keep feature labels aligned with what the browser tool can actually deliver today, and we never describe an unreleased export format as included."
+    },
+    {
+      "id": "policies-and-contact",
+      "title": "Policies and how to reach us",
+      "body": "Please read our [Terms of Use](/terms/), [Privacy Policy](/privacy/), [Cookie Policy](/cookies/) and [Refund & Cancellation Policy](/refund/) for the rules that govern the site and any paid plans. Questions, feedback or corrections are welcome through our [Contact page](/contact/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Song Key & BPM Finder affiliated with Tunebat or Mixed In Key?",
+      "answer": "No. Song Key & BPM Finder is an independent browser-based music analysis project."
+    },
+    {
+      "question": "Does the site store my audio files on a server?",
+      "answer": "No. Audio files are processed locally in your browser and are not uploaded for analysis."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "AboutPage"
+  }
+}

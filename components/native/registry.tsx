@@ -23,6 +23,8 @@ import { SampleKeyFinderPage } from "./SampleKeyFinderPage";
 import { TapTempoPage } from "./TapTempoPage";
 import { TermsPage } from "./TermsPage";
 import { TunebatKeyFinderPage } from "./TunebatKeyFinderPage";
+import { HelpPage } from "./HelpPage";
+import { AboutUsPage } from "./AboutUsPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -54,5 +56,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/tap-tempo/": TapTempoPage,
   "/terms/": TermsPage,
   "/tunebat-key-finder/": TunebatKeyFinderPage,
+  "/help/": HelpPage,
+  "/about-us/": AboutUsPage,
 };
 

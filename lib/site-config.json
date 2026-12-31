@@ -480,6 +480,78 @@
       "navLabel": "rekordbox Key Detection",
       "lastModified": "2026-12-31",
       "canonical": "/rekordbox-key-detection/"
+    },
+    {
+      "path": "/help/",
+      "contentKey": "help",
+      "title": "Help & Troubleshooting | Song Key & BPM Finder",
+      "description": "How to use the key and BPM finder, fix wrong key or half-time BPM readings, and understand browser-local audio analysis. Contact us if you need more help.",
+      "index": false,
+      "canonical": "/help/",
+      "navLabel": "Help",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": false,
+      "compositionIdOrTemplateFamily": "route:/help/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "3131d1f914ed28d32466040d1806f2c810f5e97fe12efdbac4c40f2a88a57a82",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:3725d0414c8c22984e43de17aa3ce93ca6286e8c99348f05e640d185a97dc37a",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28",
+      "h1": "Help: Key & BPM Finder Guide",
+      "heroText": "Practical steps for finding a song’s key and tempo in your browser, reading the result, and solving the most common detection problems.",
+      "primaryKeyword": "key and bpm finder help",
+      "targetKeywords": [
+        "key and bpm finder help",
+        "song key and bpm finder",
+        "browser audio key bpm checker"
+      ]
+    },
+    {
+      "path": "/about-us/",
+      "contentKey": "about-us",
+      "title": "About Us | Song Key & BPM Finder",
+      "description": "Learn how Song Key & BPM Finder works as an independent browser-based music analysis site, how local file processing protects your tracks, and our policies.",
+      "index": false,
+      "canonical": "/about-us/",
+      "navLabel": "About Us",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": false,
+      "compositionIdOrTemplateFamily": "route:/about-us/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "3131d1f914ed28d32466040d1806f2c810f5e97fe12efdbac4c40f2a88a57a82",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:3725d0414c8c22984e43de17aa3ce93ca6286e8c99348f05e640d185a97dc37a",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28",
+      "h1": "About Song Key & BPM Finder",
+      "heroText": "An independent, browser-based music analysis site that reads musical key and tempo directly on your own device.",
+      "primaryKeyword": "about song key and bpm finder",
+      "targetKeywords": [
+        "about song key and bpm finder",
+        "song key and bpm finder",
+        "browser audio key bpm checker"
+      ]
     }
   ],
   "nav": [

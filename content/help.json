@@ -1,0 +1,111 @@
+{
+  "title": "Help & Troubleshooting | Song Key & BPM Finder",
+  "description": "How to use the key and BPM finder, fix wrong key or half-time BPM readings, and understand browser-local audio analysis. Contact us if you need more help.",
+  "h1": "Help: Key & BPM Finder Guide",
+  "heroText": "Practical steps for finding a song’s key and tempo in your browser, reading the result, and solving the most common detection problems.",
+  "ctas": [
+    {
+      "label": "Open the Key & BPM Finder",
+      "href": "/",
+      "primary": true,
+      "action": "link"
+    },
+    {
+      "label": "Contact support",
+      "href": "/contact/",
+      "action": "link"
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-to-use-key-bpm-finder",
+      "title": "How to use the key and BPM finder",
+      "body": "Our [Song Key & BPM Finder](/) runs a complete analysis in your browser. Drop an MP3, WAV, M4A, FLAC or OGG file onto the upload area, or click the upload control to choose a file from your device, then press “Analyse the track”. After a few seconds you get the detected musical key, Camelot code, tempo in BPM and a confidence reading you can use for mixing, sampling or harmonic mixing.",
+      "steps": [
+        {
+          "title": "Choose a clean audio file",
+          "body": "Pick an MP3, WAV, M4A, FLAC or OGG file you already have on your device. Full tracks work well, and isolated loops or stems are often even clearer."
+        },
+        {
+          "title": "Run the analysis",
+          "body": "Start the analysis from the tool on the [home page](/). Your browser decodes the audio and measures tempo and pitch locally."
+        },
+        {
+          "title": "Read key, Camelot and BPM together",
+          "body": "Use the musical key and Camelot code to match harmonic keys, and use the BPM figure to set project tempo. Our [Camelot wheel](/camelot-wheel/) explains compatible neighbour keys."
+        }
+      ]
+    },
+    {
+      "id": "common-result-issues",
+      "title": "Common result issues and what to try",
+      "body": "Automated key and tempo detection is statistical, so a difficult mix can produce a half-time tempo, a double-time tempo or a relative major/minor key. Read our [accuracy and limitations guide](/accuracy/) for measured examples and detailed explanations.",
+      "table": {
+        "caption": "Quick checks for common key and BPM results",
+        "columns": [
+          "What you see",
+          "Likely cause",
+          "What to try"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "BPM is half the tempo you expected",
+              "The detector locked onto slower beats in a sparse or half-time groove",
+              "Double the BPM value or tap the beat with our [Tap Tempo tool](/tap-tempo/) to compare"
+            ]
+          },
+          {
+            "cells": [
+              "BPM is double the tempo you expected",
+              "Strong eighth-note hi-hats or fast percussion pull the estimate up",
+              "Halve the BPM value and check whether the groove fits your project grid"
+            ]
+          },
+          {
+            "cells": [
+              "Wrong major or minor mood",
+              "Relative major and minor keys share the same notes and scale pitches",
+              "Compare the relative key shown beside the Camelot code and trust the tonal centre of the chorus"
+            ]
+          },
+          {
+            "cells": [
+              "Low confidence or no clear key",
+              "Ambient pads, noise, heavy modulation or percussion-only material",
+              "Try a cleaner section such as the first chorus, or test a short drum-free loop"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "browser-local-processing",
+      "title": "Browser-local processing and privacy",
+      "body": "Audio files are decoded and analysed locally inside your browser. Your tracks are never uploaded to our servers for analysis, so an internet interruption after the page loads will not send your audio anywhere. Closing or refreshing the tab clears the decoded audio from memory. Because your browser supplies the audio decoder, very old browsers or unusual codec variants inside M4A or OGG containers can fail to decode; converting the file to WAV or MP3 and trying again usually solves it."
+    },
+    {
+      "id": "more-tools-and-support",
+      "title": "Other tools and unanswered questions",
+      "body": "Need to audition a sample’s pitch or adjust playback speed and tempo? Try the [Sample Key Finder](/sample-key-finder/) or the [BPM Changer](/bpm-changer/). If your question is not answered here or on our [accuracy page](/accuracy/), send us a message through the [Contact page](/contact/) with your browser name, file format and what result you saw — never email us private unreleased audio unless you want to share a link yourself."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need an account to use the key and BPM finder?",
+      "answer": "No. The key and BPM finder on the home page works without signing in."
+    },
+    {
+      "question": "Are my audio files uploaded to a server?",
+      "answer": "No. Audio decoding and analysis happen locally in your browser on your device."
+    },
+    {
+      "question": "Which audio formats can I drop in?",
+      "answer": "MP3, WAV, M4A, FLAC and OGG files are supported through your browser’s built-in audio decoder."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}
