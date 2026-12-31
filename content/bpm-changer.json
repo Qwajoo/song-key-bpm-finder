@@ -404,7 +404,21 @@
           "Once you have a verified source tempo and a target tempo for your set or remix, the conversion is a single division: **speed factor = target BPM ÷ source BPM**. To use the [BPM Changer tool above](#tool), decode your audio file on this page, type the factor into the speed field (or its percentage into the percentage field), listen to the preview, and press export to download a fresh WAV named retuned.wav. Both inputs accept speed factors from **0.5 to 2.0** (50% to 200% speed), covering double-speed or half-speed territory, though most musical tempo matching happens within a few percent of 1.00.",
           "A worked mixing example shows both the tempo math and the side effect you must plan for. Suppose the Song Key & BPM Finder measures a loop at **100 BPM** and your set sits at **120 BPM**. The ratio is 120 ÷ 100 = **1.20**, or **120%**. Enter 1.2 (or 120 in the percentage field). A one-minute loop shortens to 1 ÷ 1.2 = 0.8333 minutes, so a **3:00 (180-second) file becomes 2:30 (150 seconds)**. At the same time, a tape-style speed change raises pitch: **semitones shifted = 12 × log₂(factor)**. For 1.20 that is 12 × log₂(1.2) = **+3.16 semitones**, roughly three semitones plus a tenth, so a note tuned to A4 at 440 Hz shifts up to about 528 Hz — close to C5 (523.25 Hz) but not exactly on it.",
           "That pitch shift is the key difference between this tool and a DJ deck's key-lock mode. The BPM Changer resamples audio linearly, moving speed and pitch together like a turntable or tape machine: **factor 1.2 makes playback 20% faster and 20% higher in frequency (+3.16 semitones); factor 0.8 makes it 20% slower and 20% lower in pitch (−3.86 semitones, since 12 × log₂(0.8) = −3.863)**. A pitch-preserving time-stretcher keeps the original key while changing tempo; this tool never pretends to do that. For small DJ tempo nudges of ±2–4%, the pitch shift is small — for example 120 to 124.8 BPM is factor 1.04 and only +0.68 semitones — which is why many DJs accept or correct small varispeed shifts, while large jumps can push a track out of key with the rest of your mix.",
-          "Three choices keep your export clean and predictable. First, divide with enough decimal places: moving 120 BPM to 128 BPM is factor 1.066667, which you can enter as 106.67% in the percentage box; entering 1.07 instead gives 128.4 BPM, a small 0.4 BPM difference that can slowly drift out of sync over a long blend. Second, match keys on purpose: shifting tempo by a ratio that happens to land on an exact octave (factor 0.5 or 2.0, or ±12 semitones) preserves the key name, while other ratios move the root note — if you need the new key, re-analyze the exported WAV with the [Song Key & BPM Finder](/) rather than guessing the new Camelot number from pitch arithmetic alone. Third, remember that output sample rate and bit depth are fixed to the original sample rate at 16-bit PCM WAV: download the WAV and keep the untouched original in your library."
+          "Three choices keep your export clean and predictable."
+        ],
+        "points": [
+          {
+            "title": "First, divide with enough decimal places",
+            "text": "Moving 120 BPM to 128 BPM is factor 1.066667, which you can enter as 106.67% in the percentage box; entering 1.07 instead gives 128.4 BPM, a small 0.4 BPM difference that can slowly drift out of sync over a long blend."
+          },
+          {
+            "title": "Second, match keys on purpose",
+            "text": "Shifting tempo by a ratio that happens to land on an exact octave (factor 0.5 or 2.0, or ±12 semitones) preserves the key name, while other ratios move the root note — if you need the new key, re-analyze the exported WAV with the [Song Key & BPM Finder](/) rather than guessing the new Camelot number from pitch arithmetic alone."
+          },
+          {
+            "title": "Third, keep the export format in mind",
+            "text": "Output sample rate and bit depth are fixed to the original sample rate at 16-bit PCM WAV: download the WAV and keep the untouched original in your library."
+          }
         ],
         "table": {
           "headers": [

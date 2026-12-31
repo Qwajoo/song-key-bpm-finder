@@ -77,11 +77,6 @@ export function HomePage({ content, config }: NativeRouteProps) {
           </p>
         ) : null}
         {main.map(sectionPart)}
-        {faq.length ? (
-          <Section id="faq" title={faqSection?.title || "Frequently asked questions"}>
-            <Faq items={faq.map((entry) => ({ question: entry.question, answer: entry.answer }))} />
-          </Section>
-        ) : null}
         <Section id="tap-tool" title="Tap the tempo yourself">
           <TapTempo ui={ui} />
         </Section>
@@ -91,6 +86,11 @@ export function HomePage({ content, config }: NativeRouteProps) {
         <Section id="pitch-tool" title="Change pitch and BPM">
           <PitchChanger ui={ui} omitSharedHints />
         </Section>
+        {faq.length ? (
+          <Section id="faq" title={faqSection?.title || "Frequently asked questions"}>
+            <Faq items={faq.map((entry) => ({ question: entry.question, answer: entry.answer }))} />
+          </Section>
+        ) : null}
         <AdSlot />
         <Closing
           id="closing"

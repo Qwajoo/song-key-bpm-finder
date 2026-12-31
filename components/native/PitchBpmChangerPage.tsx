@@ -96,6 +96,7 @@ export function PitchBpmChangerPage({ content, config }: NativeRouteProps) {
           {guide ? <p className="ss-lead">{guide.hint}</p> : null}
           <PitchChanger ui={ui} />
         </HeroTool>
+        <p className="kb-page-ctas"><a className="kb-action-link" href="/ableton-find-bpm-of-clip/">Ableton: find the BPM of a clip and verify it</a></p>
         <div className="ss-container ss-full">
           <div className="kb-cols">
           <div className="kb-main">
@@ -108,8 +109,8 @@ export function PitchBpmChangerPage({ content, config }: NativeRouteProps) {
                 {guide.sections.map((section) => (
                   <Section key={section.id} id={section.id} title={section.title}>
                     {section.paragraphs?.map((paragraph, i) => <p key={i}>{inline(paragraph)}</p>)}
-                    {section.table ? guideTable(section.table) : null}
                     {section.points ? <Points items={section.points} /> : null}
+                    {section.table ? guideTable(section.table) : null}
                     {section.paragraphsAfter?.map((paragraph, i) => <p key={`after-${i}`}>{inline(paragraph)}</p>)}
                   </Section>
                 ))}
@@ -126,8 +127,7 @@ export function PitchBpmChangerPage({ content, config }: NativeRouteProps) {
           </div>
         </div>
         <AdSlot />
-                <p className="kb-page-ctas"><a className="kb-action-link" href="/ableton-find-bpm-of-clip/">Ableton: find the BPM of a clip and verify it</a></p>
-<Closing
+        <Closing
           id="closing"
           title="Shift a key, hold a groove"
           line="Move pitch and tempo independently, hear the result, export it."
