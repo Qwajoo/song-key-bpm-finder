@@ -7,6 +7,7 @@ import type { PageContent } from "../../lib/content";
 import { HomePage } from "./HomePage";
 import { AbletonFindBpmOfClipPage } from "./AbletonFindBpmOfClipPage";
 import { AbletonAutoDetectBpmPage } from "./AbletonAutoDetectBpmPage";
+import { RekordboxKeyDetectionPage } from "./RekordboxKeyDetectionPage";
 import { AccuracyPage } from "./AccuracyPage";
 import { PitchBpmChangerPage } from "./PitchBpmChangerPage";
 import { CamelotKeyFinderPage } from "./CamelotKeyFinderPage";
@@ -47,6 +48,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/find-bpm-of-youtube-song/": FindBpmOfYoutubeSongPage,
   "/pricing/": PricingPage,
   "/privacy/": PrivacyPage,
+  "/rekordbox-key-detection/": RekordboxKeyDetectionPage,
   "/refund/": RefundPage,
   "/sample-key-finder/": SampleKeyFinderPage,
   "/tap-tempo/": TapTempoPage,

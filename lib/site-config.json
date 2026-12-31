@@ -469,6 +469,17 @@
       "navLabel": "Ableton clip BPM",
       "lastModified": "2026-12-29",
       "canonical": "/ableton-find-bpm-of-clip/"
+    },
+    {
+      "path": "/rekordbox-key-detection/",
+      "contentKey": "rekordbox-key-detection",
+      "role": "tool_variant",
+      "title": "rekordbox Key Detection: Settings, Key & BPM Check",
+      "description": "Use rekordbox key detection for key and BPM analysis, check tracks locally in your browser, convert keys to Camelot codes and plan harmonic mixes.",
+      "index": true,
+      "navLabel": "rekordbox Key Detection",
+      "lastModified": "2026-12-31",
+      "canonical": "/rekordbox-key-detection/"
     }
   ],
   "nav": [
@@ -483,6 +494,10 @@
     {
       "label": "Ableton clip BPM",
       "href": "/ableton-find-bpm-of-clip/"
+    },
+    {
+      "label": "rekordbox Key Detection",
+      "href": "/rekordbox-key-detection/"
     }
   ],
   "navGroups": [
@@ -2910,6 +2925,10 @@
         {
           "label": "Ableton BPM Detect",
           "href": "/ableton-auto-detect-bpm/"
+        },
+        {
+          "label": "rekordbox Key Detection",
+          "href": "/rekordbox-key-detection/"
         }
       ]
     },

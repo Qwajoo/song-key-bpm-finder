@@ -1,0 +1,115 @@
+{
+  "title": "rekordbox Key Detection: Settings, Key & BPM Check",
+  "description": "Use rekordbox key detection for key and BPM analysis, check tracks locally in your browser, convert keys to Camelot codes and plan harmonic mixes.",
+  "h1": "rekordbox Key Detection and Harmonic Mixing",
+  "heroText": "Check a track’s key, BPM, Camelot code and confidence before you rely on rekordbox key detection. The analyzer below runs on your device and starts with the editable Night Loop example; load your own file or use its tempo controls to verify a suspicious reading.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "check-key-and-bpm",
+      "title": "Upload tracks directly to check key and BPM",
+      "body": "Drop an MP3, WAV, M4A, FLAC or OGG file into the embedded analyzer, or press its sample button to reload Night Loop. Analysis is local to your browser, so the audio is not uploaded to Song Key & BPM Finder. You get 1 full-track analysis per session on the free plan. If you found this page by searching “rekordbox analyze key and bpm,” use this reading as an independent pre-import check rather than an extension of Pioneer DJ’s analysis engine.",
+      "items": [
+        {
+          "title": "Read four fields together",
+          "body": "Compare the musical key, Camelot code, BPM and confidence result. A Camelot code makes harmonic relationships easier to scan, while confidence helps you decide whether the key deserves another listening check. A high BPM reading and a low-confidence key do not confirm each other."
+        },
+        {
+          "title": "Resolve tempo traps before importing",
+          "body": "When the tempo feels half or twice the value shown, compare the half-time and double-time candidates with the track’s beat and phrase structure. Use tap tempo on a steady section, then inspect whether transients line up across several bars rather than on one downbeat. A workable BPM is still only a starting point for warping or beatgridding inside rekordbox."
+        }
+      ]
+    },
+    {
+      "id": "rekordbox-analysis-settings",
+      "title": "rekordbox key analysis and key display settings",
+      "body": "In rekordbox, track analysis calculates tempo and key data for the library; it does not turn a musical-key result into a guaranteed mix point. Import a file, select it and run analysis from the track context menu, using the labels shown in your installed version. When tracks were not analyzed on import, or after replacing an audio file, re-run analysis on the selected tracks. Editing only display metadata does not change the audio, but a moved file, corrected file association or newly rendered bounce is worth checking.",
+      "items": [
+        {
+          "title": "Choose or interpret the key notation",
+          "body": "rekordbox can display keys in different notation styles, commonly including classic musical names, alphanumeric notation and Open Key labels. The exact preference group, option names and behavior can change between releases. Open the current [official rekordbox manual](https://rekordbox.com/en/support/manual/) and search for key display format or key analysis for your version instead of relying on a memorized shortcut. An alphanumeric label and a Camelot code are not automatically interchangeable systems: check which notation rekordbox is configured to show before sorting by it."
+        },
+        {
+          "title": "Re-analyze deliberately, not repeatedly",
+          "body": "Start with one track and compare its BPM and Key columns after re-analysis. Confirm the file is fully decoded, not offline and not an unavailable cloud-only reference. If the value still looks wrong, test the same file in the browser analyzer above. For current version-specific behavior, cross-check the [official rekordbox support resources](https://rekordbox.com/en/support/); this site is independent and does not imply affiliation with AlphaTheta or Pioneer DJ."
+        }
+      ]
+    },
+    {
+      "id": "convert-key-to-camelot",
+      "title": "Convert a detected key to a Camelot code",
+      "body": "The Camelot wheel has 12 positions. A labels minor keys and B labels their relative major keys; each A/B pair shares the same pitch collection but has a different tonic center. For example, A minor is 8A and its relative major, C major, is 8B. After a rekordbox key analysis gives you a musical key name, find it below to plan moves without mentally translating notation every time.",
+      "items": [
+        {
+          "title": "Compact major/minor-to-Camelot reference",
+          "body": "**1A:** A-flat minor · **1B:** B major  \n**2A:** E-flat minor · **2B:** F-sharp major  \n**3A:** B-flat minor · **3B:** D-flat major  \n**4A:** F minor · **4B:** A-flat major  \n**5A:** C minor · **5B:** E-flat major  \n**6A:** G minor · **6B:** B-flat major  \n**7A:** D minor · **7B:** F major  \n**8A:** A minor · **8B:** C major  \n**9A:** E minor · **9B:** G major  \n**10A:** B minor · **10B:** D major  \n**11A:** F-sharp minor · **11B:** A major  \n**12A:** C-sharp minor · **12B:** E major"
+        },
+        {
+          "title": "Use the dedicated mapping tools for deeper checks",
+          "body": "For direct audio-to-code readings and mix directions, open the [Camelot key finder](/camelot-key-finder/). To see neighboring positions, enharmonic equivalents and inner/outer ring relationships visually, use the [Camelot wheel](/camelot-wheel/). Those pages cover the full system so the table above stays a quick translation reference."
+        }
+      ]
+    },
+    {
+      "id": "organize-key-analyzed-library",
+      "title": "Organize key-analyzed tracks in the rekordbox library",
+      "body": "Start with trustworthy columns. Confirm that BPM and Key are visible in the library view, then sort by BPM to group workable tempos and filter or search within that group for compatible Camelot or key values. The exact filter controls depend on your rekordbox version and library view, so consult the current manual rather than assuming a browser label or shortcut applies.",
+      "items": [
+        {
+          "title": "Build playlists from verified groups",
+          "body": "Create a candidate playlist from tracks that have already passed your key and tempo checks. Sort that playlist by BPM for a smooth tempo range, then audition adjacent key codes in sequence. Keep a separate review playlist for low-confidence keys, uncertain tempo grids and tracks whose key changes during a breakdown."
+        },
+        {
+          "title": "Use browser checks as pre-import notes",
+          "body": "Checking a local demo in this browser before importing lets you decide whether it belongs in the review pile, and you can re-check its tempo after importing. Browser readings are not promised to write rekordbox tags, update its analysis database, or modify playlist and hot-cue data. Rekordbox remains the source for what its own columns and analysis store."
+        },
+        {
+          "title": "Prepare tempo in the right tool",
+          "body": "If a track’s tempo, rather than its key, is the obstacle in a production workflow, the [Ableton auto detect BPM guide](/ableton-auto-detect-bpm/) covers a different host and checking context. Do not carry an Ableton tempo assumption into rekordbox without comparing its analyzed BPM and beatgrid."
+        }
+      ]
+    },
+    {
+      "id": "adjacent-key-mix-example",
+      "title": "Adjacent-key mixing example with Camelot",
+      "body": "Take 8A → 9A → 9B → 8B as one practice chain. 8A is A minor and 9A is E minor: the first move goes +1 while keeping letter A, so only one step around the circle changes. The second move, 9A → 9B, keeps number 9 and switches to relative major G major. The final move, 9B → 8B, goes −1 within letter B to C major.",
+      "items": [
+        {
+          "title": "Audition each transition’s own job",
+          "body": "For 8A → 9A, listen for bass notes that overlap without clashing and bring the incoming bass in gradually. For 9A → 9B, notice that related notes remain but the tonal center changes, which can feel like a mood lift even without a large pitch move. For 9B → 8B, check that both major-key hooks do not compete at once."
+        },
+        {
+          "title": "Check tempo independently of harmony",
+          "body": "Camelot compatibility does not replace beatmatching. Compare each track’s verified BPM candidates, including half-time and double-time readings, then align tempo and phase before blending pitched material. If one track’s tempo is near half the other’s, decide deliberately whether you are doing a half-time transition or correcting a wrong grid. Blend during drum-led intros or sparse breakdowns, and judge percussion-only tracks by rhythm and drum tuning rather than their key label alone."
+        }
+      ]
+    },
+    {
+      "id": "detected-key-differs-faq",
+      "title": "FAQ: what to do when the detected key differs from what you hear",
+      "body": "A disagreement between rekordbox key detection, another analyzer and your ear is a reason to investigate the passage and tuning, not to pick whichever label looks most confident. Play a short, harmony-rich section on repeat and compare both readings before changing your library tags.",
+      "items": [
+        {
+          "title": "Is it relative major/minor confusion?",
+          "body": "Relative keys share notes, so a detector can hear A minor as C major or vice versa when the tonic is weak. Listen for where phrases resolve and whether the bass or lead emphasizes the minor or major home note. On the Camelot wheel these pairs share a number but differ in letter, such as 8A and 8B; swapping the letter without checking the tonic can misdescribe the mood."
+        },
+        {
+          "title": "What if harmony is weak, detuned or mostly pads?",
+          "body": "Short samples, atonal sound design, heavy detuning and drifting pitch reduce clear chord evidence. Long pads can blur chord changes or emphasize an inner note instead of the root. Compare the detector with a reference tone or a keyboard: sustain the candidate root, then test its third and fifth to hear whether minor or major fits. Check pitch tuning separately from key, especially on samples pitched between semitones."
+        },
+        {
+          "title": "What about percussion-heavy mixes and key changes?",
+          "body": "Kick-heavy intros, drum breaks and long percussion passages may contain little stable pitched material, so one global key label can be arbitrary. Analyze a melodic chorus or breakdown instead. If the track genuinely changes key, a single whole-track result cannot summarize every section; note where the new tonal center arrives and use section-level listening for the mix."
+        },
+        {
+          "title": "How does BPM affect the result?",
+          "body": "A half-time or double-time grid does not change the pitches, but it can change which rhythmic segments and chord repetitions an analyzer treats as structure. Verify BPM with tap tempo and beat alignment first, then re-analyze the audio in the relevant software. If you edited or replaced the file, make sure both tools are reading the new version."
+        },
+        {
+          "title": "Re-check before you commit the mix",
+          "body": "When two readings still compete, audition the proposed transition with bass and lead material, then cross-check the winning candidate against a reference tone or keyboard. Re-analyze in rekordbox only after resolving file or tempo uncertainty, and keep the verified value. [Analyze a track](#tool) here for a fresh local comparison."
+        }
+      ]
+    }
+  ]
+}

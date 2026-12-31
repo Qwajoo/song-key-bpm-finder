@@ -95,7 +95,7 @@ export function AbletonAutoDetectBpmPage({ content, config }: NativeRouteProps) 
           </Section>
         ) : null}
         <AdSlot />
-                <p className="kb-page-ctas"><a className="kb-action-link" href="/ableton-find-bpm-of-clip/">Ableton: find the BPM of a clip and verify it</a></p>
+                <p className="kb-page-ctas"><a className="kb-action-link" href="/ableton-find-bpm-of-clip/">Ableton: find the BPM of a clip and verify it</a> <a className="kb-action-link" href="/rekordbox-key-detection/">rekordbox key detection and harmonic mixing</a></p>
 <Closing
           id="closing"
           title="Cross-check the clip before you mix it"

@@ -14,6 +14,10 @@ export function CamelotKeyFinderPage(props: Parameters<typeof ToolVariantPage>[0
             <a href="/tunebat-key-finder/">Tunebat Key Finder features and limits</a>{" "}
             and run a local audio check alongside this Camelot chart.
           </p>
+          <p>
+            Mixing tracks analyzed in Pioneer DJ software? Cross-check rekordbox readings and plan Camelot-compatible moves in our{" "}
+            <a href="/rekordbox-key-detection/">rekordbox key detection and harmonic mixing guide</a>.
+          </p>
         </Section>
       }
       closing={{
