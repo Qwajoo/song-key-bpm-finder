@@ -21,6 +21,7 @@ import { PrivacyPage } from "./PrivacyPage";
 import { RefundPage } from "./RefundPage";
 import { SampleKeyFinderPage } from "./SampleKeyFinderPage";
 import { TapTempoPage } from "./TapTempoPage";
+import { MusicTempoChangerPage } from "./MusicTempoChangerPage";
 import { TermsPage } from "./TermsPage";
 import { TunebatKeyFinderPage } from "./TunebatKeyFinderPage";
 import { HelpPage } from "./HelpPage";
@@ -48,6 +49,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/cookies/": CookiesPage,
   "/how-to-find-the-key-of-a-song/": HowToFindTheKeyPage,
   "/find-bpm-of-youtube-song/": FindBpmOfYoutubeSongPage,
+  "/music-tempo-changer/": MusicTempoChangerPage,
   "/pricing/": PricingPage,
   "/privacy/": PrivacyPage,
   "/rekordbox-key-detection/": RekordboxKeyDetectionPage,

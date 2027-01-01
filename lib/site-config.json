@@ -157,6 +157,32 @@
       "lastModified": "2026-12-28"
     },
     {
+      "path": "/music-tempo-changer/",
+      "contentKey": "music-tempo-changer",
+      "title": "Music Tempo Changer: Change a Song's BPM Online Free",
+      "description": "This music tempo changer speeds songs up or slows them down free in your browser — hear the new BPM before you export and keep the key unchanged.",
+      "index": true,
+      "canonical": "/music-tempo-changer/",
+      "navLabel": "Tempo Changer",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/music-tempo-changer/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-30"
+    },
+    {
       "path": "/camelot-wheel/",
       "contentKey": "camelot-wheel",
       "title": "Camelot Wheel – Song Key BPM Finder Mixing Chart",
@@ -587,6 +613,10 @@
         {
           "label": "Tap Tempo",
           "href": "/tap-tempo/"
+        },
+        {
+          "label": "Music Tempo Changer",
+          "href": "/music-tempo-changer/"
         },
         {
           "label": "YouTube BPM guide",
@@ -1795,39 +1825,7 @@
           "actions": [
             {
               "do": "click",
-              "target": "Tap tempo"
-            },
-            {
-              "do": "wait",
-              "ms": 500
-            },
-            {
-              "do": "click",
-              "target": "Tap tempo"
-            },
-            {
-              "do": "wait",
-              "ms": 500
-            },
-            {
-              "do": "click",
-              "target": "Tap tempo"
-            },
-            {
-              "do": "wait",
-              "ms": 500
-            },
-            {
-              "do": "click",
-              "target": "Tap tempo"
-            },
-            {
-              "do": "wait",
-              "ms": 500
-            },
-            {
-              "do": "click",
-              "target": "Tap tempo"
+              "target": "Play an example: 8 steady taps"
             }
           ]
         },
@@ -2989,6 +2987,10 @@
         {
           "label": "Tap Tempo",
           "href": "/tap-tempo/"
+        },
+        {
+          "label": "Music Tempo Changer",
+          "href": "/music-tempo-changer/"
         },
         {
           "label": "Camelot Wheel",
