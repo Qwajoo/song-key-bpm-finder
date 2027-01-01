@@ -1,0 +1,233 @@
+{
+  "title": "Music Tempo Changer: Change a Song's BPM Online Free",
+  "description": "This music tempo changer speeds songs up or slows them down free in your browser — hear the new BPM before you export and keep the key unchanged.",
+  "eyebrow": "Free · Runs in your browser · No upload",
+  "h1": "Music Tempo Changer",
+  "heroText": "Drop a song in, set the new BPM, and hear the result before you export. This music tempo changer speeds tracks up or slows them down without touching pitch, so the key — and its Camelot code — stays exactly where it was.",
+  "ctas": [
+    {
+      "label": "Open the key and BPM finder",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-to-change-tempo",
+      "title": "How to change a song's tempo in three steps",
+      "body": "Everything runs on your device: the file is decoded by the browser, stretched in JavaScript, and written back out as a WAV. There is no account step and no upload step, and nothing about the song leaves your machine. The tool reports the detected BPM first, then the new BPM after your change, so every number on screen can be checked against the others.",
+      "steps": [
+        {
+          "title": "1. Add a song",
+          "body": "Drop an MP3, WAV, M4A, FLAC or OGG file onto the frame, or press the sample button to hear the tool run on a built-in clip. Beat detection reads the pulse straight from the audio and reports the BPM it finds, together with the half-time and double-time readings of that figure."
+        },
+        {
+          "title": "2. Set the new tempo",
+          "body": "Type a target BPM, drag the speed slider, or take the half-time and double-time presets. The readout pairs the detected BPM with the new BPM and shows the half-time and double-time readings of both, so the size of the change is visible before you commit to it."
+        },
+        {
+          "title": "3. Preview and export",
+          "body": "Play the stretched audio right in the page. When the feel is right, export a 16-bit WAV. The export runs to completion before the success message appears, and a failed export keeps your file and settings in place so you can simply press the button again."
+        }
+      ]
+    },
+    {
+      "id": "half-double-time",
+      "title": "Half time and double time at a glance",
+      "body": "Detectors sometimes lock onto a subdivision of the beat, so a 174 BPM drum-and-bass loop may report 87, and a slow ballad may report double what the drummer plays. Both readings describe the same groove. The tool always prints the half-time and double-time readings beside the main figure, before the change and after it, so an octave mistake is obvious at a glance instead of hiding inside one confident number.",
+      "table": {
+        "caption": "The two readings the tool shows for a detected tempo",
+        "columns": ["Detected BPM", "Half-time reading", "Double-time reading"],
+        "rows": [
+          { "cells": ["70", "35", "140"] },
+          { "cells": ["90", "45", "180"] },
+          { "cells": ["100", "50", "200"] },
+          { "cells": ["120", "60", "240"] },
+          { "cells": ["128", "64", "256"] },
+          { "cells": ["140", "70", "280"] },
+          { "cells": ["160", "80", "320"] },
+          { "cells": ["174", "87", "348"] }
+        ]
+      }
+    },
+    {
+      "id": "target-bpm-vs-percent",
+      "title": "Target BPM or speed percent: pick one",
+      "body": "Two people ask for the same change in two different languages. A DJ thinks in numbers on a beatgrid; an editor thinks in how much faster the clip should feel. The tool takes either.",
+      "items": [
+        {
+          "title": "Target BPM",
+          "body": "Type the tempo you want — 140 for a peak-time edit of a 128 track, 96 for a rehearsal mix. The tool derives the speed from the detected reading, so a 120 BPM song asked for at 140 BPM stretches by about 16.7 percent, and the new BPM display confirms the arithmetic."
+        },
+        {
+          "title": "Speed percent",
+          "body": "Work in percentages when the feel matters more than the exact number: 90 percent for a laid-back edit, 125 percent to push a warm-up track forward. The new BPM updates as you drag, with its own half-time and double-time readings alongside."
+        },
+        {
+          "title": "Half-time and double-time presets",
+          "body": "The presets jump to the edges of the 50–200 percent range in one press. They are the two changes producers ask for most, and they halve or double the displayed BPM so you can verify the result instantly against the table above."
+        }
+      ]
+    },
+    {
+      "id": "tempo-vs-key",
+      "title": "Changing tempo without changing key",
+      "body": "Changing speed usually drags pitch along with it: play a record 4 percent fast and every note rises by roughly two-thirds of a semitone, which is why varispeed edits land in a different key. This tempo changer takes the other road. It time-stretches the audio while holding each pitch where it was, reassembling the waveform from overlapping frames instead of resampling it. The tempo moves; the notes do not.",
+      "items": [
+        {
+          "title": "The key stays put",
+          "body": "Because no pitch is shifted, the song's key is unchanged. An A-minor track stretched from 120 to 140 BPM is still A minor, still Camelot 8A, and still compatible with every record it blended with before the change."
+        },
+        {
+          "title": "Verifiable numbers",
+          "body": "The detected BPM and the new BPM sit side by side with their half-time and double-time readings. The change is printed on the screen, not implied, so you can confirm the tempo moved by exactly the amount you asked for."
+        },
+        {
+          "title": "Why it matters",
+          "body": "Mashups, remixes and practice tracks keep their harmonic relationships. You can move a track's tempo to match the room, a video cut or a choreography class and blend it with material in the same Camelot code without a second pitch pass."
+        }
+      ]
+    },
+    {
+      "id": "pair-with-tap-tempo",
+      "title": "Pair it with tap tempo",
+      "body": "Automatic detection needs a steady pulse to lock onto. On a live recording, an ambient piece or a spoken-word track with a loose beat, measure the tempo by hand instead: open [Tap Tempo](/tap-tempo/), tap along with the pulse for eight or ten beats, and read the average it settles on. Then bring that number here as the target BPM. The two tools are built to be used in that order — tap for the truth, this tempo changer for the change — and the tap page explains how to reset between sections of a track that drifts."
+    },
+    {
+      "id": "tempo-changer-vs-bpm-changer",
+      "title": "Tempo changer or BPM changer?",
+      "body": "The site also has a [BPM changer](/bpm-changer/) that moves speed and pitch together — the classic varispeed effect where faster also means higher, the way a sped-up sample sounds. Choose that one when you want the character of the effect itself. Choose this music tempo changer when the key has to survive the edit: beatmatching into another record, building a practice loop for dancers, slowing a lesson track down without transposing it, or fitting a cue to a video cut while keeping the original instrumentation in its original register."
+    },
+    {
+      "id": "key-finder-check",
+      "title": "Confirm the key after the change",
+      "body": "Trust, then verify. After a tempo change, run the exported file through a key finder and confirm the Camelot code is the one you started with. Key detection reads pitch content, and pitch content is untouched by this stretch, so the code should match the original exactly — if it does not, something else changed the file along the way. Try the loop yourself: change the tempo here, then check the key with the [sample key finder](/sample-key-finder/) or plan the mix that follows on the [Camelot wheel](/camelot-wheel/)."
+    },
+    {
+      "id": "quality-limits",
+      "title": "How far can you push a tempo change?",
+      "body": "Time-stretching is a reconstruction, and every reconstruction has limits. The tool allows 50 to 200 percent, which covers every practical case, but the material decides how clean the edges of that range sound.",
+      "items": [
+        {
+          "title": "The sweet spot",
+          "body": "Changes between 70 and 130 percent are close to transparent on most material. Full mixes, drum buses, vocals and acoustic instruments all hold their shape, and most listeners will not hear the processing at all."
+        },
+        {
+          "title": "Extreme stretches",
+          "body": "At 50 or 200 percent, sustained tones can shimmer and sharp transients can smear. If an extreme setting sounds rough, split the change into two passes — 100 to 140, then 140 to 200 — and compare; a smaller step usually rebuilds the waveform more faithfully."
+        },
+        {
+          "title": "Material choice",
+          "body": "Steady, produced recordings stretch more cleanly than live takes with natural timing drift. A quantized studio loop survives a full doubling far better than a rubato piano performance, whose tempo was never one number to begin with."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "body": "Three changes the tool was built for, with the numbers you should see on screen.",
+      "items": [
+        {
+          "title": "Gym edit: 128 to 140 BPM",
+          "body": "A running playlist at 128 feels lazy at a fast stride. Set the target to 140 for a 9.4 percent stretch. The new BPM display shows 140 with a half-time reading of 70, the key is untouched for the blend into the next track, and the export is a WAV any gym speaker system plays."
+        },
+        {
+          "title": "Rehearsal track: 120 to 96 BPM",
+          "body": "Dancers learning choreography want 80 percent speed. The new reading of 96 BPM, half time 48, tells the whole room the practice tempo at a glance, and because the pitch has not moved, vocal lines stay singable in the original key."
+        },
+        {
+          "title": "Film cue: 90 to 108 BPM",
+          "body": "Stretch a 90 BPM cue to 108 to sit against a tighter cut. Twenty percent is at the edge of the comfortable range, so preview before exporting and compare against a two-pass version if sustained strings start to shimmer."
+        }
+      ]
+    },
+    {
+      "id": "understanding-detected-bpm",
+      "title": "Reading the detected BPM sensibly",
+      "body": "Automatic tempo detection reads the energy of transients across the file and reports the pulse that explains them best. That makes it strong on produced music with a clear beat and cautious on anything else. Three habits make the reading trustworthy. First, look at the half-time and double-time readings: if the detected 87 BPM feels slow for the material, the true tempo is probably 174. Second, sanity-check against a known anchor — a drum machine pattern, a click track, or a tap-tempo reading from the same passage. Third, remember that a single number describes the whole file; a song that changes tempo between verse and chorus has one detection and several truths, and a target-BPM stretch will move all of them by the same proportion."
+    },
+    {
+      "id": "tempo-change-math",
+      "title": "The tempo change math, spelled out",
+      "body": "The relationship is one line of arithmetic: new BPM equals detected BPM multiplied by the speed, and the speed in percent equals the target divided by the detected, times one hundred. At 120 detected and 140 target, the speed is 140 ÷ 120 ≈ 116.7 percent, and the audio becomes 120 ÷ 140 ≈ 85.7 percent of its original length — the song finishes sooner because the seconds per beat have shrunk from 500 to about 429 milliseconds. The same arithmetic runs backwards for slowdowns: 100 percent of nothing changes, 50 percent doubles every duration and halves the BPM, 200 percent halves every duration and doubles it. The tool does this math for you and shows the result, but knowing it means you can predict the answer before you move a slider."
+    },
+    {
+      "id": "beatmatching-without-key-drift",
+      "title": "Beatmatching without key drift",
+      "body": "A classic DJ problem: the room wants 126 BPM and the track you loaded sits at 118, six percent slow. Nudge it up with a varispeed control and the key rises with it, quietly breaking every Camelot-code plan you made. Run it through this tempo changer instead: target 126, watch the new BPM and its half-time reading confirm the change, export, and the track arrives at the room's tempo still in its original key. The same loop works backwards for warm-down sets, and because the export is a WAV, the corrected file drops straight into the USB, the sampler or the edit session without a second conversion."
+    },
+    {
+      "id": "privacy-formats",
+      "title": "Formats, privacy and what leaves your device",
+      "body": "The tool accepts MP3, WAV, M4A, FLAC and OGG files and decodes them with the browser's own audio engine. Nothing is uploaded: the analysis, the stretch and the export all happen on your device, so a demo mix, an unreleased track or a licensed sample never leaves the machine you are working on. There is no server-side session to lose and nothing to sign out of. Close the tab and the work is gone; the trade-off of total privacy is that long files are processed at the speed of your own hardware."
+    },
+    {
+      "id": "export-details",
+      "title": "What you get when you export",
+      "body": "Exports come out as 16-bit PCM WAV at the file's original sample rate, in stereo when the source is stereo. WAV is chosen deliberately: it is the one format every DAW, sampler and video editor accepts without a second conversion, and it adds no codec artifacts on top of the stretch. The download only appears once the whole file has been written, and the progress line shows the work advancing while it runs. If an export fails — a full disk, a tab that lost its audio context mid-run — the error appears in place, the file and your speed setting stay loaded, and the export button simply tries again without re-uploading or re-analyzing anything."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does changing the tempo change the key of the song?",
+      "answer": "Not with this tool. It time-stretches the audio while holding every pitch where it was, so the key and its Camelot code are exactly what they were before the change. Only tools that resample the audio — changing speed and pitch together — transpose the key."
+    },
+    {
+      "question": "Which file formats can I change the tempo of?",
+      "answer": "MP3, WAV, M4A, FLAC and OGG files all work; the browser's own decoder handles them. Exports are 16-bit PCM WAV at the original sample rate, which every DAW and editor accepts directly."
+    },
+    {
+      "question": "Why does the detected BPM disagree with my DAW or DJ software?",
+      "answer": "Detectors sometimes report a subdivision or a multiple of the true beat. Check the half-time and double-time readings shown beside the detected figure: if your software says 128 and this tool says 64 or 256, both describe the same groove and the change you asked for still lands on the same audible tempo."
+    },
+    {
+      "question": "Can I change tempo without changing pitch anywhere online?",
+      "answer": "Yes — that is precisely what this page does, entirely in your browser. Many quick web tools resample the audio, which raises the pitch as the tempo rises; this one separates the two, which is why the key survives the edit."
+    },
+    {
+      "question": "How much can I slow down or speed up a song before it sounds bad?",
+      "answer": "Between 70 and 130 percent the change is close to transparent on most material. Toward the 50 and 200 percent edges, sustained tones can shimmer and transients can smear; splitting an extreme change into two smaller passes usually sounds cleaner than one jump."
+    },
+    {
+      "question": "Is my song uploaded to a server?",
+      "answer": "No. Decoding, tempo detection, stretching and export all run on your device inside the browser tab. The audio never leaves your machine, and there is no account or sign-in step in the workflow."
+    },
+    {
+      "question": "How do I change the tempo of a song that has no clear beat?",
+      "answer": "Measure it by hand first with the tap tempo tool: tap along for eight or ten beats, read the average, then enter that number as the target BPM here. The stretch itself does not need a detectable beat, so even loosely played material can be retimed to a target you trust."
+    },
+    {
+      "question": "Does the tempo changer work on a phone?",
+      "answer": "Yes, in any modern mobile browser. The controls are laid out for a narrow screen, and short files process in seconds. Very long files take proportionally longer because the stretching runs on the phone's own processor."
+    },
+    {
+      "question": "What are half time and double time, exactly?",
+      "answer": "They are the same groove read at half and twice the detected BPM: a detected 120 BPM track reads 60 at half time and 240 at double time. Detectors that lock onto the wrong subdivision produce one of these two readings, so the tool shows all three numbers before and after your change."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "Music Tempo Changer: Change a Song's BPM Online Free",
+        "url": "https://songkeyandbpmfinder.com/music-tempo-changer/",
+        "dateModified": "2026-12-30",
+        "description": "Change a song's tempo in the browser: speed up or slow down music, hear the new BPM before you export, and keep the key unchanged."
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Song Key BPM Finder Music Tempo Changer",
+        "applicationCategory": "MusicApplication",
+        "operatingSystem": "Web browser",
+        "url": "https://songkeyandbpmfinder.com/music-tempo-changer/",
+        "description": "Browser tempo changer that time-stretches audio without changing pitch, shows the detected and new BPM with half-time and double-time readings, previews the result and exports a WAV.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    ]
+  }
+}
